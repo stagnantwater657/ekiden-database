@@ -30,6 +30,17 @@ export function SiteFooter() {
         <p>日本大学驿传资料库 · 以可核验的记录，连接每一程。</p>
         <Link href="/results">数据查询与来源 ↗</Link>
       </div>
+      <div className="site-width mt-5 flex flex-col items-center gap-2 border-t border-[var(--line)] pt-4 text-center text-sm">
+        <p>备案网站名称：跑步笔记</p>
+        <a
+          href="https://beian.miit.gov.cn/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline underline-offset-4 hover:text-[var(--brand)] focus-visible:outline-2 focus-visible:outline-offset-4"
+        >
+          浙ICP备2026106618号-1
+        </a>
+      </div>
     </footer>
   );
 }

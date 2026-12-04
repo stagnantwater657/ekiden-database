@@ -1,4 +1,4 @@
-import { SiteFooter, SiteHeader } from "../../components/site-shell";
+import { SiteHeader } from "../../components/site-shell";
 export default function DatabaseLayout({
   children,
 }: {
@@ -8,7 +8,6 @@ export default function DatabaseLayout({
     <>
       <SiteHeader />
       <main className="site-width pb-8">{children}</main>
-      <SiteFooter />
     </>
   );
 }

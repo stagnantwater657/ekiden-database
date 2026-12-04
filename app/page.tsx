@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SiteFooter, SiteHeader } from "../components/site-shell";
+import { SiteHeader } from "../components/site-shell";
 import { getRepository } from "../lib/repository";
 import { formatTime } from "../lib/query";
 const raceLabels = [
@@ -201,7 +201,6 @@ export default async function Home() {
           </Link>
         </aside>
       </main>
-      <SiteFooter />
     </>
   );
 }

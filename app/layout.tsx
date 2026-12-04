@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SiteFooter } from "../components/site-shell";
 import "./globals.css";
 export const metadata: Metadata = {
   title: "Ekiden Database | 日本大学驿传数据库",
@@ -9,7 +10,10 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="zh-CN">
-      <body>{children}</body>
+      <body>
+        {children}
+        <SiteFooter />
+      </body>
     </html>
   );
 }

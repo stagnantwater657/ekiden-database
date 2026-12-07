@@ -48,6 +48,7 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
   const reading = officialRosterFact(athlete.id, "reading");
   const grade = officialRosterFact(athlete.id, "grade");
   const highSchool = officialRosterFact(athlete.id, "high_school");
+  const officialBirthDate = officialRosterFact(athlete.id, "birth_date");
   const hometown = officialRosterFact(athlete.id, "prefecture");
   const pbEvents: { id: PersonalBestEvent; label: string }[] = [
     { id: "5000m", label: "5000m" },
@@ -117,7 +118,7 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
           </div>}
           <div>
             <dt>出生日期</dt>
-            <dd>{profile.supplement?.birthDate?.value ?? athlete.birthDate ?? "尚未收录"}</dd>
+            <dd>{profile.supplement?.birthDate?.value ?? athlete.birthDate ?? (officialBirthDate ? <a className="archive-link" href={officialBirthDate.source_url}>{officialBirthDate.raw}</a> : "尚未收录")}</dd>
           </div>
           <div>
             <dt>出身高中</dt>

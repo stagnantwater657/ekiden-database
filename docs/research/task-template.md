@@ -1,5 +1,7 @@
 # DSH / Codex 可复用启动模板
 
+先选择 [AGENTS.md 的验收路径](../../AGENTS.md#数据验收路径)。下方逐人研究模板适用于路径 B；路径 A 写明官方入口、证据定位及哈希、实际记录、隔离事项、幂等与测试，报告 `research:complete: NOT APPLICABLE`。混合任务分别列出两个结果。
+
 将以下文本中的方括号替换为具体任务，不预填任何“已检索”结论：
 
 > 仓库 stagnantwater657/ekiden-database。先检查最新 main、目标分支和未提交修改，读取根 AGENTS.md、research Playbook、来源目录、v2 日志契约及适用数据契约。研究范围：[稳定 athleteId、字段、历史届次/路线、PB截止日期]；允许修改：[文件/分支]；不修改：[保护的数据/其他PR]。

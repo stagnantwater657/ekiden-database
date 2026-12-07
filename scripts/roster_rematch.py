@@ -6,8 +6,16 @@ from performance_import import load, atomic
 
 def rematch(repo, previous, classification):
  state=load(repo/'data/registry/university-rosters.json')
- registry,history=context(repo,state)
- matcher=Matcher(registry,history,load(repo/'scripts/identity-school-aliases.json')['aliases'])
+ registry,history=context(repo,state,historical_results=True)
+ rows,manifest=rematch_records(registry,history,load(repo/'scripts/identity-school-aliases.json')['aliases'],previous,classification)
+ rule_version='5.7e-dated-roster-name-university-v1'
+ for row in rows:row['rule_version']=rule_version
+ manifest['rule_version']=rule_version
+ return rows,manifest
+
+def rematch_records(registry,history,aliases,previous,classification):
+ counter={row['record_id']:row['counter_evidence'] for row in previous if row.get('counter_evidence')}
+ matcher=Matcher(registry,history,aliases,counter)
  ids={r['record_id'] for r in classification if '大学' in r['category']}
  names={a['id']:a['name'] for a in registry['athletes']}
  output=[]

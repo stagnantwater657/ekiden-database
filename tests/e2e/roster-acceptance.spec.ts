@@ -83,3 +83,21 @@ test("updated university lists and enriched profiles are visible", async ({page}
     if (output) await page.screenshot({path:`${output}/phase57b-${key}-profile.png`});
   }
 });
+import legacyEntities from "../../data/registry/entities.json" with {type:"json"};
+import legacyProfiles from "../../data/presentation/athlete-profiles.json" with {type:"json"};
+
+test("legacy athlete routes render without requiring a physical profile", async ({request}) => {
+  test.setTimeout(120_000);
+  const prior = new Set([...legacyProfiles.profiles, ...roster.profiles.slice(0,361)].map(p => p.athleteId));
+  const ids = legacyEntities.athletes.filter(a => !prior.has(a.id));
+  expect(ids).toHaveLength(823);
+  for (let i=0;i<ids.length;i+=12) {
+    await Promise.all(ids.slice(i,i+12).map(async ({id})=>{
+      const response = await request.get(`/athletes/${id}`);
+      try {
+        expect(response.status(),id).toBe(200);
+        expect(await response.text(),id).toContain("三大驿传战绩");
+      } finally { await response.dispose(); }
+    }));
+  }
+});

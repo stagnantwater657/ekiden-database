@@ -1,6 +1,6 @@
 import { officialRosterRole } from "../../lib/roster-registry.ts";
 import { test, expect } from "@playwright/test";
-import roster from "../../data/registry/university-rosters.json" with {type:"json"};
+import { additions as roster } from "../../lib/roster-registry.ts";
 import store from "../../data/performances/results.json" with {type:"json"};
 
 test("roster athletes are searchable and linked from each official university list", async ({page}) => {
@@ -64,6 +64,30 @@ test("all official roster profile routes return their canonical page", async ({r
       }
     }));
   }
+});
+test("Phase 5.7E search and biography preserve the type of their official source", async ({page}) => {
+  const school = roster.snapshots.find(s => s.key === "hakone103-qualifier-18")!;
+  const athlete = roster.athletes.find(a => a.sourceId.startsWith("roster-hakone103-qualifier-18-"))!;
+  const output = process.env.EKIDEN_SCREENSHOT_DIR;
+  await page.goto("/athletes");
+  await page.getByLabel("名录姓名").fill(athlete.name);
+  await page.getByRole("button", {name:"搜索选手"}).click();
+  const match = page.getByRole("region", {name:"选手名录"}).locator(`a[href="/athletes/${athlete.id}"]`);
+  await expect(match).toHaveCount(1);
+  if (output) await page.screenshot({path:`${output}/phase57e-search.png`});
+  await match.click();
+  const link = page.getByRole("link", {name:/箱根驿传预选赛官方报名资料/});
+  await expect(link).toHaveAttribute("href", school.roster_url);
+  await expect(page.getByRole("link", {name:"芝浦工業大学", exact:true})).toHaveAttribute("href", `/universities/${school.university_id}`);
+  await expect(page.getByText("尚未收录普通比赛成绩。")).toBeVisible();
+  await link.scrollIntoViewIfNeeded();
+  if (output) await page.screenshot({path:`${output}/phase57e-organizer-profile.png`});
+  const direct = roster.athletes.find(a => a.sourceId.startsWith("roster-nihon-"))!;
+  await page.goto(`/athletes/${direct.id}`);
+  const marks = page.getByRole("region", {name:"大学公开成绩"});
+  await expect(marks).toBeVisible();
+  await marks.scrollIntoViewIfNeeded();
+  if (output) await page.screenshot({path:`${output}/phase57e-university-profile.png`});
 });
 test("updated university lists and enriched profiles are visible", async ({page}) => {
   const output = process.env.EKIDEN_SCREENSHOT_DIR;

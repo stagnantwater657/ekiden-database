@@ -7,7 +7,7 @@ from performance_import import atomic,load,digest,apply,rollback
 
 def context(repo,state):
  base=load(repo/'data/registry/entities.json');reg=copy.deepcopy(base)
- for key in ['athletes','sources']:
+ for key in ['athletes','sources','universities']:
   reg[key].extend(state.get(key,[]))
  history={}
  for eid in load(repo/'data/manifest.json'):

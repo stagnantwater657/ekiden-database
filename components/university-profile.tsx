@@ -201,6 +201,7 @@ export function UniversityProfile({ profile }: { profile: UniversityArchive }) {
       {profile.rosterAthletes.length > 0 && (
         <section className="archive-section" aria-labelledby="official-roster">
           <h2 id="official-roster" className="section-heading">官方长距离队员名册</h2>
+          <p className="source-note">名单依据大学队员名册或赛事主办方的正式报名资料整理。每位选手的个人页面列出具体来源。</p>
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {profile.rosterAthletes.map(athlete => (
               <li key={athlete.id}><Link className="archive-link" href={`/athletes/${athlete.id}`}>{athlete.name}</Link></li>

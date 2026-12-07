@@ -1,5 +1,4 @@
-import { officialRosterFact, officialRosterRole } from "./roster-registry.ts";
-import roster from "../data/registry/university-rosters.json" with {type:"json"};
+import { additions as roster, officialRosterFact, officialRosterRole, rosterProfile } from "./roster-registry.ts";
 import { allSources } from "./presentation.ts";
 import {
   athleteSupplementFor,
@@ -80,6 +79,7 @@ export function representedUniversityId(row: ResultRow): string | null {
 
 export interface AthleteArchive {
   athlete: Athlete;
+  rosterAffiliations: (NonNullable<ReturnType<typeof rosterProfile>>["identitySources"][number] & { university: University })[];
   supplement: AthleteProfileSupplement | null;
   groups: { race: Race; rows: ResultRow[] }[];
   universities: { university: University; years: number[]; starts: number }[];
@@ -127,6 +127,10 @@ export function athleteArchive(
   });
   return {
     athlete,
+    rosterAffiliations: (rosterProfile(athleteId)?.identitySources ?? []).flatMap(evidence => {
+      const university = db.universities.find(item => item.id === evidence.universityId);
+      return university ? [{ ...evidence, university }] : [];
+    }),
     supplement,
     groups: races.map((race) => ({
       race,

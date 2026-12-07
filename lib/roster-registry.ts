@@ -1,10 +1,30 @@
-import supplements from "../data/rosters/profile-supplements.json" with {type:"json"};
-import additions from "../data/registry/university-rosters.json" with {type:"json"};
+import supplementData from "../data/rosters/profile-supplements.json" with {type:"json"};
+import rosterData from "../data/registry/university-rosters.json" with {type:"json"};
 import type { Registry } from "./model.ts";
+
+type RosterIdentity = {
+ universityId: string;
+ sourceId: string;
+ sourceUrl: string;
+ locator: string;
+ season: number | null;
+ retrievedAt: string;
+};
+type RosterStore = Pick<Registry, "athletes" | "sources"> & {
+ universities?: Registry["universities"];
+ profiles: {athleteId: string; registeredName: string; identitySources: RosterIdentity[]}[];
+ snapshots: {key: string; university_id: string; roster_url: string; source_type?: string}[];
+};
+type OfficialObservation = {field: string; date: string; raw: string; source_url: string; locator: string; season?: number | null; verification?: string};
+type OfficialProfile = {athleteId: string; facts: OfficialObservation[]; marks: OfficialObservation[]};
+type OfficialRole = {status: string; evidence: {source_url: string; raw: string}};
+const supplements: {profiles: OfficialProfile[]; roles: Record<string, OfficialRole>} = supplementData;
+export const additions: RosterStore = rosterData;
 export function withRosterRegistry(base: Registry): Registry {
  const output=structuredClone(base);
- for (const key of ["athletes","sources"] as const) {
-  for (const entity of additions[key]) {
+ const supplemental: Partial<Registry> = additions;
+ for (const key of ["athletes","sources","universities"] as const) {
+  for (const entity of supplemental[key] ?? []) {
    const previous=output[key].find(e=>e.id===entity.id);
    if (previous && JSON.stringify(previous)!==JSON.stringify(entity)) throw new Error(`Conflicting roster registry ID: ${entity.id}`);
    if (!previous) (output[key] as {id:string}[]).push(structuredClone(entity));
@@ -17,8 +37,9 @@ export function rosterProfile(athleteId: string) { return additions.profiles.fin
 /** Keep roster entities in their own append-only store when an ekiden batch is written. */
 export function withoutRosterAdditions(merged: Registry, base: Registry): Registry {
  const output=structuredClone(merged);
- for (const key of ["athletes", "sources"] as const) {
-  const extra=new Set(additions[key].map(e=>e.id));
+ const supplemental: Partial<Registry> = additions;
+ for (const key of ["athletes", "sources", "universities"] as const) {
+  const extra=new Set((supplemental[key] ?? []).map(e=>e.id));
   const original=new Set(base[key].map(e=>e.id));
   (output[key] as {id:string}[]) = output[key].filter(e=>original.has(e.id) || !extra.has(e.id));
  }

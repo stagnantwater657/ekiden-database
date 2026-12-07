@@ -1,4 +1,4 @@
-import { officialProfile, officialRosterFact, officialRosterRole, rosterProfile } from "../lib/roster-registry";
+import { officialProfile, officialRosterFact, officialRosterRole } from "../lib/roster-registry";
 import { OrdinaryPerformances } from "./ordinary-performances";
 import { athletePerformances } from "../lib/performance-results";
 import meetData from "../data/performances/meet-specifications.json";
@@ -42,7 +42,6 @@ export function ProfileSources({ sources }: { sources: Source[] }) {
 
 export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
   const { athlete } = profile;
-  const roster = rosterProfile(athlete.id);
   const official = officialProfile(athlete.id);
   const role = officialRosterRole(athlete.id);
   const reading = officialRosterFact(athlete.id, "reading");
@@ -174,7 +173,24 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
       {role?.status === "ROLE_UNCONFIRMED" && <p className="source-note">
         官方名册标注为 <a className="archive-link" href={role.evidence.source_url}>{role.evidence.raw}</a>，运动员角色待确认。
       </p>}
-      {roster && <section className="archive-section"><h2 className="section-heading">官方大学名册身份</h2><ul>{roster.identitySources.map(e=><li key={e.sourceId}><a className="archive-link" href={e.sourceUrl}>官方长距离队员名册 ↗</a> · {e.season ?? "年度未标注"} · 采集 {e.retrievedAt}</li>)}</ul><p className="text-xs text-[var(--muted)]">名册是身份来源；未参加驿传不会阻止建档。历史名册不代表当前在校状态。</p></section>}
+      {profile.rosterAffiliations.length > 0 && (
+        <section className="archive-section">
+          <h2 className="section-heading">官方大学名册身份</h2>
+          <ul>
+            {profile.rosterAffiliations.map(e => (
+              <li key={e.sourceId}>
+                <Link className="archive-link" href={`/universities/${e.university.id}`}>{e.university.name}</Link>
+                {" · "}
+                <a className="archive-link" href={e.sourceUrl}>
+                  {e.sourceId.startsWith("roster-hakone103-qualifier-") ? "箱根驿传预选赛官方报名资料" : "官方长距离队员名册"} ↗
+                </a>
+                {" · "}{e.season ?? "年度未标注"} · 采集 {e.retrievedAt}
+              </li>
+            ))}
+          </ul>
+          <p className="text-xs text-[var(--muted)]">大学归属以来源所载日期或年度为准。历史名册不代表当前在校状态。</p>
+        </section>
+      )}
       {official && official.marks.some(mark => ["1500m", "3000m", "5000m", "10000m", "half"].includes(mark.field)) && (
         <section className="archive-section" aria-label="大学公开成绩">
           <h2 className="section-heading">大学公开成绩</h2>

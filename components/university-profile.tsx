@@ -198,6 +198,16 @@ export function UniversityProfile({ profile }: { profile: UniversityArchive }) {
           <Empty>尚未收录可核验的历史选手。</Empty>
         )}
       </section>
+      {profile.rosterAthletes.length > 0 && (
+        <section className="archive-section" aria-labelledby="official-roster">
+          <h2 id="official-roster" className="section-heading">官方长距离队员名册</h2>
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {profile.rosterAthletes.map(athlete => (
+              <li key={athlete.id}><Link className="archive-link" href={`/athletes/${athlete.id}`}>{athlete.name}</Link></li>
+            ))}
+          </ul>
+        </section>
+      )}
       <ProfileSources sources={profile.sources} />
     </>
   );

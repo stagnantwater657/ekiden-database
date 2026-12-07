@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "meets": [
+    {
+      "meetId": "nssu-202611078",
+      "venue": "日本体育大学 横浜・健志台キャンパス陸上競技場",
+      "indoor": false,
+      "sourceUrl": "https://www.nittai.ac.jp/about/campus/yokohama.html",
+      "note": "大学官网说明全天候400m田径场及夜间照明；农大官方长距离队赛报确认333回在此举办；官方2026赛程确认11月7/8日，原始JSON确认项目与日期。",
+      "evidenceUrls": [
+        "https://nodai-track-field.jp/nodai20261109/",
+        "http://games.nssu-athletic.com/games_tf/2026pdf.pdf"
+      ],
+      "reviewedAt": "2026-12-07"
+    }
+  ]
+}

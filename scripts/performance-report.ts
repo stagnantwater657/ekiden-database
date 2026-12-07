@@ -1,0 +1,11 @@
+import { writeFileSync } from "node:fs";
+import store from "../data/performances/results.json" with {type:"json"};
+import meets from "../data/performances/meet-specifications.json" with {type:"json"};
+import claims from "../data/performances/pb-evidence.json" with {type:"json"};
+import profiles from "../data/presentation/athlete-profiles.json" with {type:"json"};
+import {knownBests,pbCandidates,specification} from "../lib/best-performances.ts";
+const best=knownBests(store.results,meets.meets);
+const candidates=[...new Set(store.results.map(r=>r.athleteId))].flatMap(id=>pbCandidates(store.results.filter(r=>r.athleteId===id),profiles.profiles.find(p=>p.athleteId===id)?.personalBests ?? [],meets.meets).map(c=>({...c,athleteId:id,officialPBClaim:claims.claims.find(x=>x.resultId===c.resultId) ?? null})));
+const results=store.results.map(r=>({...r,effectiveSpecification:specification(r,meets.meets),knownBest:best.some(b=>b.results.some(x=>x.id===r.id)),officialPBClaim:claims.claims.find(c=>c.resultId===r.id) ?? null}));
+const output={results,best,candidates,summary:{records:store.results.length,knownBestGroups:best.length,officialPBCandidates:candidates.filter(c=>c.officialPBClaim).length}};
+if(process.argv[2]) writeFileSync(process.argv[2],JSON.stringify(output,null,2)+"\n"); else console.log(JSON.stringify(output,null,2));

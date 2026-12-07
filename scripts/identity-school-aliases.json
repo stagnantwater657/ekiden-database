@@ -1,0 +1,22 @@
+{
+  "aliases": {
+    "日体大": "nippon-sport-science",
+    "青学大": "aoyama-gakuin",
+    "國學院大學": "kokugakuin",
+    "国学院大": "kokugakuin",
+    "国学院大学": "kokugakuin",
+    "駒大": "komazawa",
+    "東国大": "tokyo-international",
+    "中学大": "chuo-gakuin",
+    "中大": "chuo",
+    "早大": "waseda",
+    "順大": "juntendo",
+    "専大": "university-3e43790d0363",
+    "大東大": "daito-bunka",
+    "東農大": "university-dfbc7ad54b3f",
+    "明大": "university-07830b68b074",
+    "法大": "university-29abf9102602",
+    "日大": "nihon"
+  },
+  "basis": "现有大学注册表＋用户明确列举的无歧义大学简称；神大不映射，社团/高校后缀不截断"
+}

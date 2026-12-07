@@ -1,0 +1,50 @@
+[
+  {
+    "key": "meiji",
+    "university_id": "university-07830b68b074",
+    "university_name": "明治大学",
+    "official_website": "https://meiji-kyoso.com/",
+    "roster_url": "https://meiji-kyoso.com/genre/%E9%95%B7%E8%B7%9D%E9%9B%A2/",
+    "roster_season": 2026,
+    "source_type": "official-team",
+    "parser_type": "meiji-html",
+    "snapshot": "meiji.html",
+    "scope": "長距離 list + member modal",
+    "detail_rule": "WordPress public profile modal by data-id",
+    "retrieved_at": "2026-12-07",
+    "snapshot_sha256": "f7aeb3cfbc97a7aac8b9c920fee8b21ec27e942c8175b2dcbe0972c3a60b6986",
+    "collection_status": "COLLECTED"
+  },
+  {
+    "key": "surugadai",
+    "university_id": "university-622dc50c7aeb",
+    "university_name": "駿河台大学",
+    "official_website": "https://sports.surugadai.ac.jp/team/ekiden",
+    "roster_url": "https://sports.surugadai.ac.jp/member/ekiden",
+    "roster_season": null,
+    "source_type": "official-team",
+    "parser_type": "surugadai-html",
+    "snapshot": "surugadai.html",
+    "scope": "駅伝部 Wix repeater, athlete cards without staff role",
+    "detail_rule": "Inline card",
+    "retrieved_at": "2026-12-07",
+    "snapshot_sha256": "e42e175d06e201da4aef9b61d778c727bba68c82efb059c4f40cda255b43cf94",
+    "collection_status": "COLLECTED"
+  },
+  {
+    "key": "yamanashi",
+    "university_id": "university-ae98ed970e35",
+    "university_name": "山梨学院大学",
+    "official_website": "https://www.ygu.ac.jp/sport/long-ekiden/",
+    "roster_url": "https://www.ygu.ac.jp/sport/long-ekiden/member/",
+    "roster_season": 2026,
+    "source_type": "official-team",
+    "parser_type": "yamanashi-html",
+    "snapshot": "yamanashi.html",
+    "scope": "Official long-distance named profiles; partial coverage",
+    "detail_rule": "Inline profile",
+    "retrieved_at": "2026-12-07",
+    "snapshot_sha256": "4b6c57a85fa03032099b5424c28815dad5ffdb7dcda165aa2a16913a4b425a6d",
+    "collection_status": "COLLECTED"
+  }
+]

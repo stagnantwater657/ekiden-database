@@ -39,7 +39,7 @@ def parse_roster(text,config):
     if not active:continue
     if re.fullmatch('[1-4]年生',value):grade=value
     m=re.search(r'【\d+†(.+?)[（(]([^）)]+)[）)]】',value)
-    if m and grade:add(m[1],f'web-text L{line}',grade,m[2])
+    if m and grade:add(m[1],f'web-text L{line}',grade,reading=m[2])
   else:
    active=False;grade=None
    for i,(line,value) in enumerate(lines):

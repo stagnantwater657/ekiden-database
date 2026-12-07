@@ -1,3 +1,4 @@
+import { officialRosterRole } from "../lib/roster-registry.ts";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { database } from "../data/index.ts";
@@ -24,7 +25,7 @@ test("all roster identities resolve through the search, profile, university and 
     assert.equal(archive.supplement, athleteSupplementFor(id));
     assert.equal(searchAthleteDirectory(database, archive.athlete.name).filter(a => a.id === id).length, 1, id);
     for (const source of profile.identitySources) {
-      assert.equal(schools.get(source.universityId)?.rosterAthletes.filter(a => a.id === id).length, 1, id);
+      assert.equal(schools.get(source.universityId)?.rosterAthletes.filter(a => a.id === id).length, officialRosterRole(id)?.status === "ROLE_UNCONFIRMED" ? 0 : 1, id);
     }
     const rows = athletePerformances(id);
     assert.deepEqual(rows.map(r => r.id).sort(), performance.results.filter(r => r.athleteId === id).map(r => r.id).sort());

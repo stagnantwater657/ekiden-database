@@ -8,7 +8,7 @@ import {withRosterRegistry,withoutRosterAdditions,rosterProfile} from '../lib/ro
 
 test('roster registry exposes new identities without modifying historical entities',()=>{
  const before=structuredClone(base);const combined=withRosterRegistry(base);
- assert.equal(combined.athletes.length,1255);assert.deepEqual(base,before);
+ assert.equal(combined.athletes.length,base.athletes.length+additions.athletes.length);assert.deepEqual(base,before);
  assert.deepEqual(withRosterRegistry(combined),combined);
  assert.ok(rosterProfile(additions.athletes[0].id));
  assert.deepEqual(withoutRosterAdditions(combined,base),base);
@@ -19,5 +19,5 @@ test('ekiden importer retains its own future additions separately from official 
  const persisted=withoutRosterAdditions(combined,base);
  assert.equal(persisted.athletes.length,991);
  assert.ok(persisted.athletes.some(a=>a.id==='future-ekiden-id'));
- assert.equal(withRosterRegistry(persisted).athletes.length,1256);
+ assert.equal(withRosterRegistry(persisted).athletes.length,base.athletes.length+additions.athletes.length+1);
 });

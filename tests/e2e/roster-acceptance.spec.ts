@@ -1,3 +1,4 @@
+import { officialRosterRole } from "../../lib/roster-registry.ts";
 import { test, expect } from "@playwright/test";
 import roster from "../../data/registry/university-rosters.json" with {type:"json"};
 import store from "../../data/performances/results.json" with {type:"json"};
@@ -35,7 +36,7 @@ test("roster athletes are searchable and linked from each official university li
   for (const school of roster.snapshots) {
     await page.goto(`/universities/${school.university_id}`);
     const section = page.getByRole("region", {name:"官方长距离队员名册"});
-    const expected = roster.profiles.filter(p => p.identitySources.some(s => s.universityId === school.university_id));
+    const expected = roster.profiles.filter(p => officialRosterRole(p.athleteId)?.status !== "ROLE_UNCONFIRMED" && p.identitySources.some(s => s.universityId === school.university_id));
     await expect(section.getByRole("link")).toHaveCount(expected.length);
     await section.locator("h2").scrollIntoViewIfNeeded();
     await capture(`university-${school.key}`);
@@ -50,7 +51,7 @@ test("roster athletes are searchable and linked from each official university li
   await expect(page.locator("table").first()).toBeVisible();
   await capture("historical-edition");
 });
-test("all 265 new and 22 reused profile routes return their canonical page", async ({request}) => {
+test("all official roster profile routes return their canonical page", async ({request}) => {
   test.setTimeout(120_000);
   for (let offset = 0; offset < roster.profiles.length; offset += 8) {
     await Promise.all(roster.profiles.slice(offset, offset + 8).map(async profile => {
@@ -62,5 +63,23 @@ test("all 265 new and 22 reused profile routes return their canonical page", asy
         await response.dispose();
       }
     }));
+  }
+});
+test("updated university lists and enriched profiles are visible", async ({page}) => {
+  const output = process.env.EKIDEN_SCREENSHOT_DIR;
+  const schools = ["cgu", "meiji", "surugadai", "yamanashi"];
+  for (const key of schools) {
+    const school = roster.snapshots.find(source => source.key === key)!;
+    await page.goto(`/universities/${school.university_id}`);
+    const section = page.getByRole("region", {name:"官方长距离队员名册"});
+    const links = section.getByRole("link");
+    await expect(links.first()).toBeVisible();
+    await section.getByRole("heading").scrollIntoViewIfNeeded();
+    if (output) await page.screenshot({path:`${output}/phase57b-${key}.png`});
+    await links.first().click();
+    await expect(page.getByText("名册观测年级", {exact:true})).toBeVisible();
+    await expect(page.getByText("出身高中", {exact:true})).toBeVisible();
+    await page.getByText("出身高中", {exact:true}).scrollIntoViewIfNeeded();
+    if (output) await page.screenshot({path:`${output}/phase57b-${key}-profile.png`});
   }
 });

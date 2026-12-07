@@ -1,3 +1,4 @@
+import { officialRosterFact, officialRosterRole } from "./roster-registry.ts";
 import roster from "../data/registry/university-rosters.json" with {type:"json"};
 import { allSources } from "./presentation.ts";
 import {
@@ -243,7 +244,7 @@ export function yearRange(years: number[]): string {
 
 /** Published roster observations, separate from historical race representation. */
 export function officialRosterAthletes(db: Database, universityId: string) {
-  const ids = new Set(roster.profiles.filter(profile => profile.identitySources.some(
+  const ids = new Set(roster.profiles.filter(profile => officialRosterRole(profile.athleteId)?.status !== "ROLE_UNCONFIRMED" && profile.identitySources.some(
     source => source.universityId === universityId,
   )).map(profile => profile.athleteId));
   return db.athletes.filter(athlete => ids.has(athlete.id));
@@ -253,6 +254,6 @@ export function searchAthleteDirectory(db: Database, query: string) {
   const normalize = (value: string) => value.normalize("NFKC").replace(/\s+/g, "").toLowerCase();
   const key = normalize(query);
   return db.athletes.filter(athlete =>
-    [athlete.name, ...(athlete.aliases ?? [])].some(name => normalize(name).includes(key)),
+    [athlete.name, ...(athlete.aliases ?? []), String(officialRosterFact(athlete.id, "reading")?.raw ?? "")].some(name => normalize(name).includes(key)),
   ).sort((a, b) => a.name.localeCompare(b.name, "ja") || a.id.localeCompare(b.id));
 }

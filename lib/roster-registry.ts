@@ -1,3 +1,4 @@
+import supplements from "../data/rosters/profile-supplements.json" with {type:"json"};
 import additions from "../data/registry/university-rosters.json" with {type:"json"};
 import type { Registry } from "./model.ts";
 export function withRosterRegistry(base: Registry): Registry {
@@ -22,4 +23,17 @@ export function withoutRosterAdditions(merged: Registry, base: Registry): Regist
   (output[key] as {id:string}[]) = output[key].filter(e=>original.has(e.id) || !extra.has(e.id));
  }
  return output;
+}
+
+const officialProfiles = new Map(supplements.profiles.map(profile => [profile.athleteId, profile]));
+const rosterRoles = new Map(Object.entries(supplements.roles));
+export function officialProfile(athleteId: string) {
+ return officialProfiles.get(athleteId) ?? null;
+}
+export function officialRosterRole(athleteId: string) {
+ return rosterRoles.get(athleteId) ?? null;
+}
+export function officialRosterFact(athleteId: string, field: string) {
+ const matching = officialProfile(athleteId)?.facts.filter(fact => fact.field === field) ?? [];
+ return matching.sort((a,b) => b.date.localeCompare(a.date))[0] ?? null;
 }

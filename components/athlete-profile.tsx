@@ -1,4 +1,4 @@
-import { rosterProfile } from "../lib/roster-registry";
+import { officialProfile, officialRosterFact, officialRosterRole, rosterProfile } from "../lib/roster-registry";
 import { OrdinaryPerformances } from "./ordinary-performances";
 import { athletePerformances } from "../lib/performance-results";
 import meetData from "../data/performances/meet-specifications.json";
@@ -43,6 +43,12 @@ export function ProfileSources({ sources }: { sources: Source[] }) {
 export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
   const { athlete } = profile;
   const roster = rosterProfile(athlete.id);
+  const official = officialProfile(athlete.id);
+  const role = officialRosterRole(athlete.id);
+  const reading = officialRosterFact(athlete.id, "reading");
+  const grade = officialRosterFact(athlete.id, "grade");
+  const highSchool = officialRosterFact(athlete.id, "high_school");
+  const hometown = officialRosterFact(athlete.id, "prefecture");
   const pbEvents: { id: PersonalBestEvent; label: string }[] = [
     { id: "5000m", label: "5000m" },
     { id: "10000m", label: "10000m" },
@@ -106,14 +112,23 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
             <dt>日文姓名</dt>
             <dd lang="ja">{athlete.name}</dd>
           </div>
+          {reading && <div>
+            <dt>姓名假名</dt><dd lang="ja"><a className="archive-link" href={reading.source_url}>{reading.raw}</a></dd>
+          </div>}
           <div>
             <dt>出生日期</dt>
             <dd>{profile.supplement?.birthDate?.value ?? athlete.birthDate ?? "尚未收录"}</dd>
           </div>
           <div>
             <dt>出身高中</dt>
-            <dd>{profile.supplement?.highSchool?.value ?? "尚未收录"}</dd>
+            <dd>{profile.supplement?.highSchool?.value ?? (highSchool ? <a className="archive-link" href={highSchool.source_url}>{highSchool.raw}</a> : "尚未收录")}</dd>
           </div>
+          {hometown && <div>
+            <dt>出身地</dt><dd><a className="archive-link" href={hometown.source_url}>{hometown.raw}</a></dd>
+          </div>}
+          {grade && <div>
+            <dt>名册观测年级</dt><dd><a className="archive-link" href={grade.source_url}>{grade.raw}</a> · {grade.season ? `${grade.season} 年度` : grade.date}</dd>
+          </div>}
           <div>
             <dt>当前所属大学</dt>
             <dd>尚未收录</dd>
@@ -155,7 +170,24 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
           大学经历依据当届代表关系整理，年份为已收录出场年份，不代表完整在学期间或当前所属。
         </p>
       </section>
+      {role?.status === "ROLE_UNCONFIRMED" && <p className="source-note">
+        官方名册标注为 <a className="archive-link" href={role.evidence.source_url}>{role.evidence.raw}</a>，运动员角色待确认。
+      </p>}
       {roster && <section className="archive-section"><h2 className="section-heading">官方大学名册身份</h2><ul>{roster.identitySources.map(e=><li key={e.sourceId}><a className="archive-link" href={e.sourceUrl}>官方长距离队员名册 ↗</a> · {e.season ?? "年度未标注"} · 采集 {e.retrievedAt}</li>)}</ul><p className="text-xs text-[var(--muted)]">名册是身份来源；未参加驿传不会阻止建档。历史名册不代表当前在校状态。</p></section>}
+      {official && official.marks.some(mark => ["1500m", "3000m", "5000m", "10000m", "half"].includes(mark.field)) && (
+        <section className="archive-section" aria-label="大学公开成绩">
+          <h2 className="section-heading">大学公开成绩</h2>
+          <p className="source-note">来源为官方名册或选手介绍，保留原始口径，独立于已核验个人最佳与数据库已知最佳。</p>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {official.marks.filter(mark => ["1500m", "3000m", "5000m", "10000m", "half"].includes(mark.field)).map(mark => (
+              <li key={`${mark.field}-${mark.source_url}-${mark.locator}`}>
+                <a className="archive-link" href={mark.source_url}>{mark.field === "half" ? "半马" : mark.field}</a> · {String(mark.raw)}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section className="archive-section" aria-labelledby="athlete-pb">
         <div className="mb-5 flex flex-wrap items-baseline justify-between gap-3">
           <h2 id="athlete-pb" className="section-heading !mb-0">

@@ -97,9 +97,9 @@ def load_registry(repo):
  reg=load(repo/'data/registry/entities.json');extra=repo/'data/registry/university-rosters.json'
  if extra.exists():
   additions=load(extra)
-  for key in ['athletes','sources']:
+  for key in ['athletes','sources','universities']:
    ids={x['id']:x for x in reg[key]}
-   for entity in additions[key]:
+   for entity in additions.get(key,[]):
     if entity['id'] in ids and ids[entity['id']]!=entity:raise ValueError('Conflicting roster registry')
     if entity['id'] not in ids:reg[key].append(entity)
  return reg

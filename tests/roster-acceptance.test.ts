@@ -25,6 +25,7 @@ test("all roster identities resolve through the search, profile, university and 
     assert.equal(archive.supplement, athleteSupplementFor(id));
     assert.equal(searchAthleteDirectory(database, archive.athlete.name).filter(a => a.id === id).length, 1, id);
     for (const source of profile.identitySources) {
+      assert.ok(archive.rosterAffiliations.some(e => e.sourceId === source.sourceId && e.university.id === source.universityId), id);
       assert.equal(schools.get(source.universityId)?.rosterAthletes.filter(a => a.id === id).length, officialRosterRole(id)?.status === "ROLE_UNCONFIRMED" ? 0 : 1, id);
     }
     const rows = athletePerformances(id);

@@ -5,16 +5,21 @@ import copy,json,pathlib,uuid
 from identity_matching import Matcher,name
 from performance_import import atomic,load,digest,apply,rollback
 
-def context(repo,state):
+def context(repo,state,*,historical_results=False):
  base=load(repo/'data/registry/entities.json');reg=copy.deepcopy(base)
- for key in ['athletes','sources']:
+ for key in ['athletes','sources','universities']:
   reg[key].extend(state.get(key,[]))
  history={}
  for eid in load(repo/'data/manifest.json'):
   b=load(repo/'data/editions'/f'{eid}.json');entries={e['id']:e for e in b['entries']}
   for r in b['results']:history.setdefault(r['athleteId'],[]).append({'university_id':r.get('representingUniversityId') or entries[r['entryId']].get('universityId'),'date':b['edition']['date'],'result_id':r['id']})
  for profile in state.get('profiles',[]):
-  for evidence in profile['identitySources']:history.setdefault(profile['athleteId'],[]).append({'university_id':evidence['universityId'],'date':'','source_id':evidence['sourceId'],'effective_dates':'unknown; official roster affiliation'})
+  for evidence in profile['identitySources']:
+   # A roster observation establishes a school association for identity registration.
+   # A result dated before the observation needs separate historical evidence.
+   observed=evidence.get('retrievedAt')
+   if historical_results and not observed:continue
+   history.setdefault(profile['athleteId'],[]).append({'university_id':evidence['universityId'],'date':observed if historical_results else '', 'source_id':evidence['sourceId'],'effective_dates':'unknown; official roster affiliation'})
  return reg,history
 
 def register(registry,history,state,members,configs):

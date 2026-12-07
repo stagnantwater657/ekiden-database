@@ -4,7 +4,11 @@ import { mkdtempSync, cpSync, readFileSync, rmSync, writeFileSync } from 'node:f
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { registry, batches } from '../data/index.ts';
+// Replay the historical receipt against its immutable base registry, not later roster additions.
+import { batches } from '../data/index.ts';
+import entities from '../data/registry/entities.json' with {type:'json'};
+import type { Registry } from '../lib/model.ts';
+const registry=entities as Registry;
 import artifact from '../data/revisions/all-japan-2024-completeness.json' with {type:'json'};
 import { previewRevision, makeRevision, revisionHash } from '../lib/revisions.ts';
 import type { EditionRevision, RevisionChanges } from '../lib/revisions.ts';

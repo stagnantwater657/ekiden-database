@@ -1,0 +1,75 @@
+"""Persistent official university roster registration; UUIDs independent of race/year/school.
+The supplemental registry is atomic and append-only; original registry objects remain immutable.
+"""
+import copy,json,pathlib,uuid
+from identity_matching import Matcher,name
+from performance_import import atomic,load,digest,apply,rollback
+
+def context(repo,state):
+ base=load(repo/'data/registry/entities.json');reg=copy.deepcopy(base)
+ for key in ['athletes','sources']:
+  reg[key].extend(state.get(key,[]))
+ history={}
+ for eid in load(repo/'data/manifest.json'):
+  b=load(repo/'data/editions'/f'{eid}.json');entries={e['id']:e for e in b['entries']}
+  for r in b['results']:history.setdefault(r['athleteId'],[]).append({'university_id':r.get('representingUniversityId') or entries[r['entryId']].get('universityId'),'date':b['edition']['date'],'result_id':r['id']})
+ for profile in state.get('profiles',[]):
+  for evidence in profile['identitySources']:history.setdefault(profile['athleteId'],[]).append({'university_id':evidence['universityId'],'date':'','source_id':evidence['sourceId'],'effective_dates':'unknown; official roster affiliation'})
+ return reg,history
+
+def register(registry,history,state,members,configs):
+ state=copy.deepcopy(state);reg=copy.deepcopy(registry);history=copy.deepcopy(history);decisions=[]
+ source_map={c['key']:c for c in configs};aliases={u['id']:u['id'] for u in reg['universities']}
+ for m in members:
+  if not m.get('official') or m.get('role')!='athlete' or m.get('discipline') not in ('long-distance','middle-long-distance','ekiden'):
+   decisions.append({'name':m['name'],'status':'OUT_OF_SCOPE'});continue
+  c=source_map[m['source_key']];sid='roster-'+c['key']+'-'+c['snapshot_sha256'][:12]
+  if m['university_id']!=c['university_id'] or m['source_url']!=c['roster_url']:raise ValueError('Roster source binding mismatch')
+  matcher=Matcher(reg,history,aliases)
+  result=matcher.match({'record_id':m.get('record_id',name(m['name'])[0]),'athlete_name_original':m['name'],'school_name_original':m['university_id'],'race_date':m['retrieved_at']})
+  result.update(name=m['name'],university_id=m['university_id'],source_id=sid,locator=m['locator'])
+  if m.get('counter_evidence'):result['status']='IDENTITY_CONFLICT';decisions.append(result);continue
+  if result['status'] in ['POSSIBLE_DUPLICATE_ID','UNCONFIRMED_NAME_VARIANT','IDENTITY_CONFLICT','SCHOOL_MISSING_OR_UNRESOLVED']:decisions.append(result);continue
+  if not any(s['id']==sid for s in reg['sources']):
+   source={'id':sid,'title':c['university_name']+' 公式長距離名簿','url':c['roster_url'] if c['roster_url'].startswith('https://') else c['official_website'],'collectedAt':c['retrieved_at'],'locator':c['scope']+'; roster '+c['roster_url'],'coverage':'大学公式長距離選手の身份；PBは別途審査','revision':c['snapshot_sha256']}
+   state['sources'].append(source);reg['sources'].append(source)
+  aid=result['athlete_id']
+  if not aid:
+   aid='athlete-'+str(uuid.uuid4());athlete={'id':aid,'name':m['name'],'birthDate':None,'sourceId':sid};state['athletes'].append(athlete);reg['athletes'].append(athlete);result.update(status='REGISTERED_NEW',athlete_id=aid,possible_related_ids=result['name_candidate_ids'])
+  else:result['status']='REUSED_EXISTING'
+  result.update(review_required=False,reason=result['status'],audit_marker='OFFICIAL_ROSTER_NAME_UNIVERSITY')
+  profile=next((p for p in state['profiles'] if p['athleteId']==aid),None)
+  if profile is None:
+   profile={'athleteId':aid,'registeredName':next(a['name'] for a in reg['athletes'] if a['id']==aid),'identitySources':[],'optionalObservations':[]};state['profiles'].append(profile)
+  evidence={'universityId':m['university_id'],'sourceId':sid,'sourceUrl':m['source_url'],'locator':m['locator'],'season':m['roster_season'],'retrievedAt':m['retrieved_at']}
+  if evidence not in profile['identitySources']:profile['identitySources'].append(evidence)
+  observation={k:m.get(k) for k in ['grade','reading','high_school','published_marks']};observation['sourceId']=sid
+  if observation not in profile['optionalObservations']:profile['optionalObservations'].append(observation)
+  history.setdefault(aid,[]).append({'university_id':m['university_id'],'date':'','source_id':sid})
+  decisions.append(result)
+ for c in configs:
+  if c not in state['snapshots']:state['snapshots'].append(c)
+ return state,decisions
+
+def empty():return dict(schemaVersion=1,athletes=[],sources=[],profiles=[],snapshots=[])
+def rollback_registration(repo,receipt,write=False):
+ path=repo/'data/registry/university-rosters.json';current=load(path);saved=load(receipt)
+ prior=json.loads(saved['before']) if saved['before'] else empty()
+ removed={a['id'] for a in current['athletes']}-{a['id'] for a in prior['athletes']}
+ results=load(repo/'data/performances/results.json')['results']
+ if any(r['athleteId'] in removed for r in results):raise ValueError('Rollback imported performances before their registered identities')
+ return rollback(path,receipt,write)
+def main():
+ import argparse
+ p=argparse.ArgumentParser();p.add_argument('--repo',type=pathlib.Path,default=pathlib.Path(__file__).resolve().parents[1]);p.add_argument('--members');p.add_argument('--decisions');p.add_argument('--backup');p.add_argument('--rollback',action='store_true');p.add_argument('--write',action='store_true');a=p.parse_args()
+ if a.rollback:
+  if not a.backup:p.error('--backup required for rollback')
+  print(json.dumps(rollback_registration(a.repo,a.backup,a.write)));return
+ if not a.members or not a.decisions:p.error('--members and --decisions required')
+ path=a.repo/'data/registry/university-rosters.json';state=load(path) if path.exists() else empty();reg,hist=context(a.repo,state);out,decisions=register(reg,hist,state,load(a.members),load(a.repo/'data/rosters/sources.json'))
+ written=False
+ if a.write and out!=state:
+  if not a.backup:p.error('--backup required for a changed registry')
+  written=apply(path,out,a.backup)
+ atomic(a.decisions,(json.dumps(decisions,ensure_ascii=False,indent=2)+'\n').encode());print(json.dumps({'new_ids':len(out['athletes'])-len(state['athletes']),'profiles':len(out['profiles']),'written':written}))
+if __name__=='__main__':main()

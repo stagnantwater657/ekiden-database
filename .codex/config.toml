@@ -1,0 +1,5 @@
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
+# V1 only. On all backends AGENTS.md assigns delegation to the root session.
+max_depth = 1

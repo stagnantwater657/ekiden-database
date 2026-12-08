@@ -1,0 +1,127 @@
+{
+  "phase": "Automation Phase A",
+  "baseline_sha": "85fd177b3b61f24718851a261e10e5831747b7c6",
+  "branch": "codex/issue-33-native-agents",
+  "data_baseline": {
+    "tree": "704bfcebe76575712ca604968ed2aaeb2ccbf870",
+    "ordinary_results": 140,
+    "pending_candidates": 101,
+    "files": 96,
+    "local_bytes_manifest_sha256": "bbebd42526b5574c49520c09d91c8087a7f556f040810d2e6a0f33bbd57cd445"
+  },
+  "task": "Issue #33 有限修复：核验校验器自身冻结 SHA-256，覆盖 Git 忽略的未跟踪文件",
+  "status": "awaiting_review",
+  "authorization": {
+    "source": "https://github.com/stagnantwater657/ekiden-database/issues/33#issuecomment-7519746901",
+    "allowed": [
+      "原 Developer 仅修改 scripts/automation/verify_phase_a.py 的两项检查",
+      "Auditor 只读审计，Tester 在临时目录执行测试和回归",
+      "Orchestrator 同步 Phase A 状态、报告、审计后冻结值及本轮差异"
+    ],
+    "forbidden": [
+      "正式数据、身份、档案、PB、历史审批、稳定 ID 和身份匹配规则变更",
+      "导入 Phase 5.8A 的 101 条候选",
+      "部署设施、认证、服务安装、无人值守调度",
+      "提交、推送、创建 PR、合并、部署或自动进入下一阶段"
+    ]
+  },
+  "blockers": [],
+  "handoff": {
+    "implementers": [
+      "/root",
+      "/root/developer"
+    ],
+    "auditor": "/root/auditor",
+    "tester": "/root/tester_recheck",
+    "verification": {
+      "audited_script_sha256": "15f8a4abc0590275f8cb22f28d9ae6a41fb3e4d459076d45ede7ee57d1fdf394",
+      "audit": "原 Auditor 独立核准冻结脚本，主会话登记双重校验值。",
+      "tests": "独立临时克隆矩阵 28/28 符合预期，另做一次恢复；原七项反例均拒绝。Node 212/212、Python 37/37，数据与研究验证通过。",
+      "evidence": "docs/automation/phase-a-report.md"
+    }
+  },
+  "tasks": [
+    {
+      "owner": "/root",
+      "scope": [
+        "AGENTS.md",
+        ".codex/config.toml",
+        ".codex/agents/",
+        "docs/automation/"
+      ],
+      "task": "协调、角色与交接配置，汇总证据",
+      "status": "done",
+      "depends_on": [],
+      "id": "coordination"
+    },
+    {
+      "owner": "/root/researcher",
+      "scope": [],
+      "task": "只读核实版本、文档和角色加载",
+      "status": "done",
+      "depends_on": [],
+      "id": "capabilities"
+    },
+    {
+      "owner": "/root/developer",
+      "scope": [
+        "scripts/automation/verify_phase_a.py"
+      ],
+      "task": "原作者完成两项有限修复并冻结脚本",
+      "status": "done",
+      "depends_on": [],
+      "id": "implementation"
+    },
+    {
+      "owner": "/root/auditor",
+      "scope": [],
+      "task": "只读比较旧补丁并独立核准冻结摘要",
+      "status": "done",
+      "depends_on": [
+        "implementation"
+      ],
+      "id": "audit"
+    },
+    {
+      "owner": "/root/tester_recheck",
+      "scope": [],
+      "task": "从磁盘恢复，在隔离克隆中检验哈希、Git 忽略与原有回归",
+      "status": "done",
+      "depends_on": [
+        "audit"
+      ],
+      "id": "testing"
+    }
+  ],
+  "evidence": [
+    "docs/automation/README.md",
+    "docs/automation/phase-a-report.md",
+    ".codex/config.toml",
+    "scripts/automation/verify_phase_a.py"
+  ],
+  "next_step": "停止，等待用户审阅 Issue #33 的两项有限修复。任何后续业务阶段需要另行授权。",
+  "repository": "https://github.com/stagnantwater657/ekiden-database",
+  "worktree": "C:/Users/86152/.codex/worktrees/issue-33/ekiden-database",
+  "limited_repair": {
+    "baseline_patch_sha256": "75905d6e8a4e5b29bbf94e26a34ad814f4161d84bd4b4f7ec8964af15ab89e32",
+    "previous_audited_script_sha256": "a0105cadae91467d92d2b8f110a1eb2f33a3c3e5c796166b1ab049167979e4a7",
+    "owners": {
+      "/root/developer": [
+        "scripts/automation/verify_phase_a.py"
+      ],
+      "/root": [
+        "docs/automation/phase-a-state.json",
+        "docs/automation/phase-a-report.md"
+      ],
+      "/root/auditor": [],
+      "/root/tester_recheck": []
+    },
+    "status": "awaiting_review",
+    "stop_condition": "awaiting_review；等待用户审阅，不启动 Phase B",
+    "protected_files": {
+      "count": 101,
+      "before_sha256": "72000b39c2c697013a6a59e9d12611517bef2bb090d4d6bd5a2a7f5527a6b091",
+      "after_sha256": "72000b39c2c697013a6a59e9d12611517bef2bb090d4d6bd5a2a7f5527a6b091"
+    }
+  }
+}

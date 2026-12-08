@@ -1,5 +1,7 @@
 # Ekiden Database：AI 协作入口
 
+多 Agent 任务由当前主会话担任 Orchestrator。接手时先读[项目交接状态](docs/automation/phase-a-state.json)，按[委派与验收流程](docs/automation/README.md)核对授权和文件所有权。达到等待审阅状态即停止，后续业务阶段须另获用户授权。
+
 适用于 Codex、DSH 及其他助手。先检查分支、最新 main 与工作区；保留用户未提交修改。按任务边界创建独立 PR，不自动合并或部署，不修改 SSH、sudoers、BuildKit、部署授权机制。
 
 ## 数据验收路径

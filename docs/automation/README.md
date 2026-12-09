@@ -1,10 +1,17 @@
 # 多 Agent 任务交接
 
-接手这个工作区时，先打开 [Phase A 状态](phase-a-state.json)。`awaiting_review` 表示只向维护者展示交付并等待决定。状态文件位于本次未提交的分支工作区，另一台机器或新检出的同名分支不会自动拥有它。切换聊天时保留这个工作区，并向新会话提供其绝对路径。
+接手时先运行 `python -B scripts/automation/task_handoff.py show`，读取[最新交接](task-handoff.json)及其指向的完整提示词。首次运行前从当轮任务单恢复。项目正式事实继续遵守根 AGENTS.md。[Phase A 状态](phase-a-state.json)保留为当时的验收快照。
 
-## 从磁盘恢复
+### 当前收尾入口
 
-在状态记录的工作区运行下列只读命令。检查终端显示的分支、SHA、当前任务、授权、审计者及下一步，再打开状态引用的证据。远端 main、当前 HEAD、文件归属或授权与记录冲突时，记录阻塞并交回主会话。新会话不能根据上一轮建议推定用户已批准。
+1. 主会话在[本轮任务单](tasks/phase-b.json)登记任务 ID、用户原始要求、授权、明确的完成目标及各角色回报。新任务复制格式并使用独立 ID。带有明确来源的后续需求可放入候选列表，选择、去重、当前进度及提示词正文由程序生成。
+2. 在仓库中运行 `python -B scripts/automation/task_handoff.py inspect --task docs/automation/tasks/phase-b.json`。独立 Auditor 与 Tester 各自核验同一 Git / 交付指纹后回报 ID 和结论，由 Orchestrator 登记。缺签收、暂停和失败也要如实交接。
+3. 运行 `python -B scripts/automation/task_handoff.py finish --task docs/automation/tasks/phase-b.json`。前台入口查询 Git、GitHub 并运行适用的隔离测试，自动判定、归档并展示结果。测试命令来自代码中许可的项目测试配置。后续任务若需其他测试配置，要在该任务的授权范围内增加实现。
+4. 从任意新进程运行 `show`，可加 `--json`。终端显示状态、Agent、测试、PR/CI、阻塞原因和完整提示词。[能力矩阵、状态模型和恢复细节](phase-b.md)说明了哪些证据必须由主会话交回。
+
+## 复验冻结的 Phase A
+
+以下是历史 Phase A 的专用验收入口。须在其原始基线和规定分支的隔离副本中覆盖当时的 11 份交付文件，再运行以下检查。Phase B 的日常恢复使用上面的 `show`。新会话不能根据上一轮建议推定用户已批准。
 
 ```powershell
 git branch --show-current

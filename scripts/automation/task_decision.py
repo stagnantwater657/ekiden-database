@@ -120,6 +120,15 @@ def evaluate(spec, obs):
     github = obs.get("github", {})
     if github.get("available") is not True:
         return "blocked", False, "GitHub 状态不可核实。"
+    # New receipts can also attest branch workflows without a pull request.
+    # Historical Phase B receipts retain their original PR-only contract.
+    branch_ci = github.get("workflow_ci", "none")
+    if branch_ci == "failed":
+        return "failed", False, "当前分支和 HEAD 对应的工作流失败。"
+    if branch_ci == "pending":
+        return "awaiting_review", False, "当前分支和 HEAD 对应的工作流仍在运行。"
+    if branch_ci not in ("none", "passed"):
+        return "blocked", False, "当前分支的工作流状态无法核实。"
 
     tests = obs.get("tests")
     if not isinstance(tests, list) or not spec["test_profiles"]:

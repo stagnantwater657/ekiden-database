@@ -15,7 +15,7 @@ from unittest.mock import patch
 MODULES = Path(__file__).resolve().parents[1] / "scripts" / "automation"
 sys.path.insert(0, str(MODULES))
 from task_decision import build_handoff
-from task_handoff import git_snapshot, github_snapshot, observation, read_turn
+from task_handoff import REPO, SOURCE_FILES, git_snapshot, github_snapshot, observation, read_turn
 from task_store import publish, restore
 
 
@@ -354,7 +354,7 @@ class RepositoryTests(unittest.TestCase):
         # local test profile. Avoid recursion into this enclosing test suite.
         path = self.task_file()
         self.spec["target"] = "local_review"
-        for name in ("task_handoff.py", "task_decision.py", "task_store.py"):
+        for name in SOURCE_FILES:
             dest = self.repo / "scripts" / "automation" / name
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(MODULES / name, dest)
@@ -370,7 +370,7 @@ class RepositoryTests(unittest.TestCase):
         runner = (
             "import os,sys; from pathlib import Path; sys.path.insert(0, sys.argv[1]);"
             "import task_handoff as cli; import task_store as store;"
-            "cli.gh_json = lambda root,args: [];"
+            "cli.gh_json = lambda root,args: {'total_count':0,'workflow_runs':[]} if args[0]=='api' else [];"
             "store.os.fsync = (lambda fd: os._exit(77)) if sys.argv[2]=='crash' else store.os.fsync;"
             "sys.argv = ['cli','finish','--task',sys.argv[3],'--json']; cli.main()"
         )
@@ -397,7 +397,7 @@ class RepositoryTests(unittest.TestCase):
 
     def test_gh_matches_exact_commit_and_distinguishes_no_pr(self):
         local = git_snapshot(self.repo, self.spec)
-        current = {"number": 12, "state": "OPEN", "url": "https://example.test/pull/12",
+        current = {"number": 12, "state": "OPEN", "url": f"https://github.com/{REPO}/pull/12",
                    "isDraft": True, "headRefName": local["branch"], "headRefOid": local["head"],
                    "baseRefName": "main", "isCrossRepository": False,
                    "statusCheckRollup": [{"name": "CI", "status": "IN_PROGRESS"}]}
@@ -407,6 +407,8 @@ class RepositoryTests(unittest.TestCase):
         def gh(_root, args):
             if args[:2] == ["pr", "list"] and "--head" in args:
                 return candidates
+            if args[0] == "api":
+                return {"total_count": 0, "workflow_runs": []}
             return []
         with patch("task_handoff.gh_json", side_effect=gh):
             absent = github_snapshot(self.repo, self.spec, local)

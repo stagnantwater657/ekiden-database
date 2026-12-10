@@ -13,12 +13,13 @@ import tempfile
 
 sys.dont_write_bytecode = True
 from task_decision import build_handoff, text, validate_spec
-from task_store import digest as record_digest, load_history, publish, regular, restore
+from task_store import check_id, digest as record_digest, load_history, publish, regular, restore
 
-REPO = "stagnantwater657/ekiden-database"
+from workflow_evidence import REPO, checks_state, scoped_runs, workflow_ci
+
 BASE = "docs/automation"
 PRIVATE = BASE + "/.local"
-SOURCE_FILES = ("task_handoff.py", "task_decision.py", "task_store.py")
+SOURCE_FILES = ("task_handoff.py", "task_decision.py", "task_store.py", "workflow_evidence.py")
 TEST = "tests/automation_phase_b_test.py"
 DEFAULT_TASK = PRIVATE + "/tasks/phase-c.json"
 
@@ -40,10 +41,12 @@ def safe_file(root, name):
         raise ValueError(f"Invalid repository path {name!r}")
     rel = PurePosixPath(name)
     if (rel.is_absolute() or rel.as_posix() != name or not rel.parts
-            or any(x in (".", "..") or x.lower() == ".git" or PureWindowsPath(x).is_reserved()
+            or any(x in (".", "..") or x.endswith((" ", ".")) or x.lower() == ".git" or PureWindowsPath(x).is_reserved()
                    for x in rel.parts)):
         raise ValueError(f"Invalid repository path {name!r}")
     path = root / rel
+    for parent in rel.parents:
+        regular(root / parent, directory=True)
     if path.resolve() != path or not path.is_relative_to(root):
         raise ValueError(f"Linked path outside the input contract: {name}")
     return path
@@ -83,6 +86,18 @@ def task_path(root, name, base):
     return path
 
 
+def draft_bytes(base, binding):
+    if not isinstance(binding, dict) or binding.keys() != {"id", "sha256"}:
+        raise ValueError("Expected a Supervisor candidate and exact draft digest")
+    check_id(binding["id"])
+    path = safe_file(base, binding["id"] + ".md")
+    regular(path)
+    raw = path.read_bytes()
+    if sha(raw) != binding["sha256"]:
+        raise ValueError("Supervisor draft digest differs from the task receipt")
+    return raw
+
+
 def output_paths(base):
     owned = set()
     for rec in load_history(base):
@@ -90,6 +105,10 @@ def output_paths(base):
         owned.add(PRIVATE + "/task-handoff.json")
         if rec["prompt_path"]:
             owned.add(f"{PRIVATE}/{rec['prompt_path']}")
+        draft = rec.get("evidence", {}).get("supervisor_draft")
+        if draft and regular(base / (draft["candidate_id"] + ".md")):
+            draft_bytes(base, {"id": draft["candidate_id"], "sha256": draft["sha256"]})
+            owned.add(f"{PRIVATE}/{draft['candidate_id']}.md")
         # Previous tasks can retain their private descriptors indefinitely.
         # Recognize only a descriptor named by a validated archived task.
         source = rec.get("evidence", {}).get("trigger", {}).get("source")
@@ -129,6 +148,10 @@ def git_snapshot(root, spec):
     task_file = spec.get("record_path")
     if task_file and base == root / PRIVATE:
         outputs.add(task_path(root, task_file, base).relative_to(root).as_posix())
+        binding = spec.get("supervisor_draft")
+        if binding is not None:
+            draft_bytes(base, binding)
+            outputs.add(f"{PRIVATE}/{binding['id']}.md")
     changes = [{"path": p, "status": s} for s, p in sorted(changes)
                if not (s == "!!" and p in outputs)]
     if base == root / PRIVATE and any(
@@ -186,76 +209,23 @@ def gh_json(root, args):
     return json.loads(result.stdout.decode("utf-8"))
 
 
-def checks_state(pr):
-    if pr is None or not pr.get("statusCheckRollup"):
-        return "none"
-    states = []
-    for check in pr["statusCheckRollup"]:
-        value = (check.get("conclusion") or check.get("status") or check.get("state") or "").upper()
-        if value in ("FAILURE", "ERROR", "CANCELLED", "TIMED_OUT", "ACTION_REQUIRED", "STARTUP_FAILURE", "STALE"):
-            states.append("failed")
-        elif value in ("QUEUED", "PENDING", "IN_PROGRESS", "WAITING", "REQUESTED", "EXPECTED"):
-            states.append("pending")
-        elif value == "SUCCESS":
-            states.append("passed")
-        else:
-            states.append("unknown")
-    return next((s for s in ("failed","pending","unknown") if s in states), "passed")
-
-
-def workflow_ci(runs, branch, head):
-    """Check only this repository's branch at this SHA. Truncated lists cannot prove success."""
-    if not isinstance(runs, list) or len(runs) >= 100:
-        return "unknown"
-    states = set()
-    for row in runs:
-        if not isinstance(row, dict) or not row.get("headSha") or not row.get("headBranch"):
-            states.add("unknown")
-            continue
-        if row["headSha"] != head or row["headBranch"] != branch:
-            continue
-        if row.get("headRepository") not in (None, REPO):
-            continue
-        status, conclusion = row.get("status"), row.get("conclusion")
-        if status in ("queued", "pending", "in_progress", "waiting", "requested"):
-            states.add("pending")
-        elif status != "completed":
-            states.add("unknown")
-        elif conclusion in ("failure", "cancelled", "timed_out", "action_required", "startup_failure", "stale"):
-            states.add("failed")
-        elif conclusion == "success" and row.get("headRepository") == REPO:
-            states.add("passed")
-        else:
-            states.add("unknown")
-    return next((s for s in ("failed", "pending", "unknown", "passed") if s in states), "none")
-
-
-def scoped_runs(response):
-    rows, total = response["workflow_runs"], response["total_count"]
-    if not isinstance(rows, list) or type(total) is not int or total != len(rows):
-        raise ValueError("Incomplete workflow run evidence")
-    return [{"databaseId":r["id"], "name":r["name"], "status":r["status"], "conclusion":r["conclusion"],
-             "headSha":r["head_sha"], "headBranch":r["head_branch"],
-             "headRepository":(r.get("head_repository") or {}).get("full_name"),
-             "event":r["event"], "url":r["html_url"]} for r in rows]
+def verify_origin(root):
+    origin = git(root, "remote", "get-url", "origin").decode().strip().removesuffix(".git")
+    if origin not in (f"https://github.com/{REPO}", f"git@github.com:{REPO}",
+                      f"ssh://git@github.com/{REPO}"):
+        raise ValueError("Origin does not match the authorized repository")
 
 
 def github_snapshot(root, spec, local):
     result = {"available": False, "pr": None, "ci":"unknown", "issues":[], "open_prs":[], "runs":[]}
     try:
-        origin = git(root, "remote", "get-url", "origin").decode().strip().removesuffix(".git")
-        if origin not in (f"https://github.com/{REPO}", f"git@github.com:{REPO}",
-                          f"ssh://git@github.com/{REPO}"):
-            raise ValueError("Origin does not match the authorized repository")
+        verify_origin(root)
         fields = "number,url,state,isDraft,headRefName,headRefOid,baseRefName,isCrossRepository,mergedAt,statusCheckRollup"
         queries = {
             "branch_prs":["pr","list","--head",local["branch"],"--state","all","--limit","100","--json",fields],
             "open_prs":["pr","list","--state","open","--limit","100","--json","number,url,title,headRefName,headRefOid,isDraft"],
-            "runs":["run","list","--commit",local["head"],"--limit","100","--json","databaseId,name,status,conclusion,headSha,headBranch,event,url"],
+            "runs":["api", "--method", "GET", f"repos/{REPO}/actions/runs?head_sha={local['head']}&per_page=100"],
         }
-        scoped = spec.get("phase") == "Automation Phase C"
-        if scoped:
-            queries["runs"] = ["api", "--method", "GET", f"repos/{REPO}/actions/runs?head_sha={local['head']}&per_page=100"]
         issue_numbers = spec.get("issue_numbers", [])
         if not isinstance(issue_numbers,list) or any(type(n)!=int or n<=0 for n in issue_numbers):
             raise ValueError("Invalid issue numbers")
@@ -267,19 +237,23 @@ def github_snapshot(root, spec, local):
             queries["previous_pr"] = ["pr","view",str(n),"--json","number,url,state,baseRefName,mergeCommit,mergedAt"]
         with ThreadPoolExecutor(max_workers=4) as executor:
             values = dict(zip(queries, executor.map(lambda a: gh_json(root, a), queries.values())))
-        runs = scoped_runs(values["runs"]) if scoped else values["runs"]
-        result.update(open_prs=values["open_prs"], runs=runs,
-                      issues=[values[f"issue_{n}"] for n in issue_numbers])
-        if scoped:
-            result["workflow_ci"] = workflow_ci(runs, local["branch"], local["head"])
-        result["previous_pr"] = values.get("previous_pr")
-        branches = [pr for pr in values["branch_prs"] if not pr["isCrossRepository"]
+        if not isinstance(values["branch_prs"], list) or len(values["branch_prs"]) >= 100:
+            raise ValueError("Incomplete task pull request evidence")
+        branches = [pr for pr in values["branch_prs"] if pr["isCrossRepository"] is False
                     and pr["headRefName"] == local["branch"] and pr["baseRefName"] == "main"]
         exact = [pr for pr in branches if pr["headRefOid"] == local["head"]]
-        pr = max(exact, key=lambda x:x["number"], default=None)
+        if len(exact) > 1:
+            raise ValueError("Ambiguous task pull request")
+        pr = next(iter(exact), None)
+        runs = scoped_runs(values["runs"], pr)
+        scope = {"repository": REPO, "task_id": spec["task_id"], "branch": local["branch"],
+                 "head": local["head"], "total_count": values["runs"]["total_count"]}
+        result.update(runs=runs, workflow_scope=scope, workflow_ci=workflow_ci(runs, local["branch"], local["head"]),
+                      open_prs=values["open_prs"], issues=[values[f"issue_{n}"] for n in issue_numbers],
+                      previous_pr=values.get("previous_pr"))
         result.update(available=True, pr=pr, ci=checks_state(pr), branch_prs=[
             {"number":x["number"],"state":x["state"],"headRefOid":x["headRefOid"],"url":x["url"]} for x in branches])
-    except (OSError, KeyError, TypeError, ValueError, subprocess.SubprocessError) as err:
+    except (OSError, KeyError, TypeError, ValueError, AttributeError, subprocess.SubprocessError) as err:
         result["error"] = str(err)
     return result
 
@@ -317,10 +291,12 @@ def run_suite(root, fingerprint, profile, suite, modules):
 
 def read_turn(path, expected_thread_id, spec):
     """Read the last turn of a caller-supplied, completed exec --json capture."""
-    if not expected_thread_id:
+    if not text(expected_thread_id):
         raise ValueError("Set cli_thread_id in the task receipt before using a CLI capture")
     agents = [dict(a) for a in spec["agents"]]
     bound = {a["thread_id"]: a for a in agents if a.get("thread_id")}
+    if len(bound) != sum(bool(a.get("thread_id")) for a in agents) or expected_thread_id in bound:
+        raise ValueError("Each agent must use an independent child thread")
     seen_thread = False
     event = "interrupted"
     active = False
@@ -361,7 +337,7 @@ def read_turn(path, expected_thread_id, spec):
     return event, agents
 
 
-def observation(root, spec, with_tests):
+def observation(root, spec, with_tests, *, archive=None):
     local = git_snapshot(root, spec)
     plan_path = "docs/PROJECT_PLAN.md"
     raw = safe_file(root, plan_path).read_bytes()
@@ -371,7 +347,19 @@ def observation(root, spec, with_tests):
     merged_in_baseline = (prior_pr.get("state") == "MERGED" and prior_pr.get("baseRefName") == "main"
                           and re.fullmatch("[0-9a-f]{40}", merge_sha)
                           and run(root, ["git", "merge-base", "--is-ancestor", merge_sha, spec["baseline_sha"]]).returncode == 0)
-    if "previous_task_id" in spec:
+    if "previous_source_digest" in spec:
+        previous_id = spec["previous_task_id"]
+        check_id(previous_id)
+        if previous_id.casefold() == spec["task_id"].casefold():
+            raise ValueError("The predecessor cannot be the current task")
+        history = load_history(archive if archive is not None else private_archive(root))
+        prior = next((row for row in reversed(history) if row["task_id"] == previous_id), None)
+        if prior is None or record_digest(prior) != spec["previous_source_digest"]:
+            raise ValueError("Missing or superseded private predecessor")
+        previous = {"task_id": previous_id, "status": prior["status"], "task": prior["task_title"],
+                    "source": spec["previous_source_digest"], "technical_complete": prior["technical_complete"],
+                    "merged_pr": prior_pr if merged_in_baseline else None}
+    elif "previous_task_id" in spec:
         # The working index advances at finish. Read the predecessor from the
         # immutable baseline so later invocations cannot select this task itself.
         path = BASE + "/task-handoff.json"
@@ -421,44 +409,95 @@ def display(s):
     return "\n".join(parts)
 
 
+def private_directory(path):
+    folder = path.absolute()
+    if folder != folder.resolve() or not folder.is_dir():
+        raise ValueError("Expected an existing, unlinked private directory")
+    for parent in (*reversed(folder.parents), folder):
+        regular(parent, directory=True)
+    if any(os.path.lexists(p / ".git") for p in (folder, *folder.parents)):
+        raise ValueError("Private handoff must be outside Git worktrees")
+    return folder
+
+
+def attach_supervisor_draft(record, spec, folder):
+    """Use the independently reviewed draft only for the candidate selected by Phase B."""
+    binding = spec.get("supervisor_draft")
+    if binding is None or not record["technical_complete"]:
+        return record
+    if not folder or not isinstance(binding, dict) or binding.keys() != {"id", "sha256"}:
+        raise ValueError("A supervisor draft requires a private archive and an explicit binding")
+    if record["next_task"] is None or binding["id"] != record["next_task"]["id"]:
+        raise ValueError("Supervisor draft differs from the selected candidate")
+    if spec["task_id"] != record["task_id"]:
+        raise ValueError("Supervisor draft belongs to a different task")
+    raw = draft_bytes(folder, binding)
+    evidence = dict(record["evidence"], test_profiles=spec["test_profiles"], supervisor_draft={
+        "parent_task_id": record["task_id"], "candidate_id": binding["id"], "sha256": binding["sha256"],
+        "delivery_fingerprint": record["evidence"]["git"]["fingerprint"],
+    })
+    return dict(record, generated_prompt=raw.decode("utf-8"), evidence=evidence)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["inspect","finish","show"])
-    parser.add_argument("--task",default=DEFAULT_TASK,help="repository-relative task receipt")
+    locations = parser.add_mutually_exclusive_group()
+    locations.add_argument("--task", help="repository-relative task receipt")
+    locations.add_argument("--private-dir", type=Path, help="external archive containing task.json")
     parser.add_argument("--json",action="store_true")
     parser.add_argument("--events", type=Path, help="optional, closed codex exec --json capture")
     args = parser.parse_args()
     root = Path(git(Path.cwd(),"rev-parse","--show-toplevel").decode().strip()).resolve()
-    base = private_archive(root)
-    if not load_history(base) and (root / BASE / "task-handoff.json").exists():
-        raise ValueError("No private history. Restore the history and task descriptor into " + PRIVATE
-                         + " before using the local handoff; the public Phase B snapshot is historical.")
+    external = args.private_dir is not None
+    base = private_directory(args.private_dir) if external else private_archive(root)
+    if not external and not load_history(base) and (root / BASE / "task-handoff.json").exists():
+        raise ValueError("Restore the private handoff history before using this checkout")
     if args.action == "show":
         snapshot = restore(base)
     else:
-        path = task_path(root, args.task, base)
+        path = safe_file(base, "task.json") if external else task_path(root, args.task or DEFAULT_TASK, base)
+        regular(path)
         raw_task = path.read_bytes()
         spec = json.loads(raw_task)
         validate_spec(spec)
-        logical = spec["record_path"]
-        if task_path(root, logical, base) != path or logical not in spec["authorization"]["files"]:
-            raise ValueError("task record must identify its authorized repository path")
-        trigger = {"kind":"orchestrator", "source":logical}
+        if external:
+            if spec.get("record_path") is not None:
+                raise ValueError("External task receipts must omit the repository record_path")
+            source = "private task receipt"
+        else:
+            source = spec["record_path"]
+            if task_path(root, source, base) != path or source not in spec["authorization"]["files"]:
+                raise ValueError("Task record must identify its authorized repository path")
+        trigger = {"kind":"orchestrator", "source":source}
         if args.events:
-            event_hash = sha(args.events.read_bytes())
+            capture = args.events.absolute()
+            if capture.resolve() != capture:
+                raise ValueError("Expected an unlinked CLI capture")
+            for parent in capture.parents:
+                regular(parent, directory=True)
+            regular(capture)
+            event_hash = sha(capture.read_bytes())
             spec["event"], spec["agents"] = read_turn(args.events, spec.get("cli_thread_id"), spec)
             if sha(args.events.read_bytes()) != event_hash:
                 raise ValueError("CLI capture changed while reading")
-            trigger = {"kind":"exec-jsonl","sha256":event_hash,"thread_id":spec["cli_thread_id"]}
-        obs = observation(root, spec, args.action == "finish")
+            trigger = {"kind": "exec-jsonl", "sha256": event_hash, "thread_id": spec["cli_thread_id"],
+                       "source": source}
+        obs = observation(root, spec, args.action == "finish", archive=base)
         obs["trigger"] = trigger
         if args.action == "inspect":
             print(json.dumps(obs, ensure_ascii=False,indent=2))
             return
         def assemble(history):
-            if path.read_bytes() != raw_task or git_snapshot(root,spec)["fingerprint"] != obs["git"]["fingerprint"]:
+            regular(path)
+            if path.resolve() != path or path.read_bytes() != raw_task or git_snapshot(root,spec)["fingerprint"] != obs["git"]["fingerprint"]:
                 raise ValueError("Task evidence changed before publication; collect again")
-            return build_handoff(spec, obs, history)
+            record = build_handoff(spec, obs, history)
+            if "previous_source_digest" in spec:
+                prior = next((r for r in reversed(history) if r["task_id"] == spec["previous_task_id"]), None)
+                if prior is None or record_digest(prior) != spec["previous_source_digest"]:
+                    raise ValueError("Private predecessor changed before publication")
+            return attach_supervisor_draft(record, spec, base)
         snapshot = publish(base, assemble)
     print(json.dumps(snapshot, ensure_ascii=False,indent=2) if args.json else display(snapshot))
 

@@ -20,6 +20,15 @@ jobs:
       - run: npm run lint
       - run: npm run research:validate
       - run: npm test
+      - name: Run isolated automation suites
+        run: |
+          python -B tests/automation_phase_b_test.py
+          python -B tests/automation_phase_c_test.py
+          python -B tests/automation_privacy_test.py
+          python -B tests/project_supervisor_test.py
+          python -B tests/automation_supervisor_archive_test.py
+          python -B tests/automation_supervisor_ci_test.py
+          python -B tests/supervisor_approval_test.py
       - run: npm run build
       - name: Install browser for navigation tests
         # Use the lockfile-selected browser; avoid apt/font downloads on hosted runners.

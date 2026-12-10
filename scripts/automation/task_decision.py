@@ -3,6 +3,7 @@
 import hashlib
 import re
 from pathlib import PurePosixPath, PureWindowsPath
+from workflow_evidence import archived_ci, scoped_receipt
 
 
 EVENTS = {"pending", "running", "finished", "failed", "interrupted", "paused"}
@@ -58,8 +59,8 @@ def validate_spec(spec):
         scope = role.get("scope")
         if not strings(scope) or len(scope) != len(set(scope)):
             raise ValueError("Expected explicit unique agent scope")
-        if role["role"] in ("auditor", "tester", "researcher") and scope:
-            raise ValueError("Independent audit, test and research assignments are read-only")
+        if role["role"] in ("auditor", "tester", "researcher", "project_supervisor") and scope:
+            raise ValueError("Independent review, test and research assignments are read-only")
         if assigned.intersection(scope):
             raise ValueError("Overlapping agent write ownership")
         assigned.update(scope)
@@ -122,7 +123,17 @@ def evaluate(spec, obs):
         return "blocked", False, "GitHub 状态不可核实。"
     # New receipts can also attest branch workflows without a pull request.
     # Historical Phase B receipts retain their original PR-only contract.
-    branch_ci = github.get("workflow_ci", "none")
+    branch_ci = "none"
+    if scoped_receipt(github):
+        pr, pr_ci, (branch_ci, _) = archived_ci(github, spec["task_id"], git["branch"], git["head"])
+        if pr_ci == "failed":
+            return "failed", False, "当前 PR 的 CI 失败。"
+        if branch_ci != "failed" and pr_ci == "pending":
+            return "awaiting_review", False, "当前 PR 的 CI 尚在运行。"
+        if branch_ci not in ("failed", "pending") and (pr_ci == "unknown" or (pr and pr_ci == "none")):
+            return "blocked", False, "当前 PR 的检查结果与回执不一致或未经核实。"
+    elif "workflow_ci" in github:
+        _, _, (branch_ci, _) = archived_ci(github, spec["task_id"], git["branch"], git["head"])
     if branch_ci == "failed":
         return "failed", False, "当前分支和 HEAD 对应的工作流失败。"
     if branch_ci == "pending":

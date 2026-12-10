@@ -94,8 +94,9 @@ def rollback(path,backup,write=False):
   else:atomic(path,b['before'].encode())
  return {'rollbackReady':True,'written':write}
 def load_registry(repo):
- reg=load(repo/'data/registry/entities.json');extra=repo/'data/registry/university-rosters.json'
- if extra.exists():
+ reg=load(repo/'data/registry/entities.json')
+ for extra in (repo/'data/registry/university-rosters.json', repo/'data/registry/ordinary-athletes.json'):
+  if not extra.exists():continue
   additions=load(extra)
   for key in ['athletes','sources','universities']:
    ids={x['id']:x for x in reg[key]}

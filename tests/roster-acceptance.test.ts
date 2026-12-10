@@ -1,3 +1,4 @@
+import ordinaryAthletes from "../data/registry/ordinary-athletes.json" with {type:"json"};
 import { officialRosterRole } from "../lib/roster-registry.ts";
 import test from "node:test";
 import assert from "node:assert/strict";
@@ -15,7 +16,7 @@ test("all roster identities resolve through the search, profile, university and 
   const index = searchAthleteDirectory(database, "");
   const ids = new Set(index.map(a => a.id));
   assert.equal(ids.size, index.length);
-  assert.equal(ids.size, historical.athletes.length + roster.athletes.length);
+  assert.equal(ids.size, historical.athletes.length + roster.athletes.length + ordinaryAthletes.athletes.length);
   assert.equal(new Set(roster.profiles.map(p => p.athleteId)).size, roster.profiles.length);
   const schools = new Map(roster.snapshots.map(s => [s.university_id, universityArchive(database, s.university_id)!]));
   for (const profile of roster.profiles) {

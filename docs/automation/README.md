@@ -1,15 +1,16 @@
 # 多 Agent 任务交接
 
-接手时先运行 `python -B scripts/automation/task_handoff.py show`，读取[最新交接](task-handoff.json)及其指向的完整提示词。首次运行前从当轮任务单恢复。项目正式事实继续遵守根 AGENTS.md。[Phase A 状态](phase-a-state.json)保留为当时的验收快照。
+接手时先运行 `python -B scripts/automation/task_handoff.py show`。同一工作树的新进程从私有历史恢复当前状态及提示词。公开的 [Phase B 索引](task-handoff.json)与 [Phase A 状态](phase-a-state.json)仅供历史查阅。项目正式事实继续遵守根 AGENTS.md。
 
 ### 当前收尾入口
 
-以下示例针对既有 Phase B 归档。含真实执行回报或私有 Prompt 的新任务，请改用仓库外的专用目录和 `inspect/finish/show --private-dir <目录>`，任务单为目录中的 `task.json`。默认模式会把历史和 outbox 写到工作树内。参见[私有交付与恢复](../project-supervisor/README.md)。
-
-1. 主会话在[本轮任务单](tasks/phase-b.json)登记任务 ID、用户原始要求、授权、明确的完成目标及各角色回报。新任务复制格式并使用独立 ID。带有明确来源的后续需求可放入候选列表，选择、去重、当前进度及提示词正文由程序生成。
-2. 在仓库中运行 `python -B scripts/automation/task_handoff.py inspect --task docs/automation/tasks/phase-b.json`。独立 Auditor 与 Tester 各自核验同一 Git / 交付指纹后回报 ID 和结论，由 Orchestrator 登记。缺签收、暂停和失败也要如实交接。
-3. 运行 `python -B scripts/automation/task_handoff.py finish --task docs/automation/tasks/phase-b.json`。前台入口查询 Git、GitHub 并运行适用的隔离测试，自动判定、归档并展示结果。测试命令来自代码中许可的项目测试配置。后续任务若需其他测试配置，要在该任务的授权范围内增加实现。
+1. 主会话在工作树的 `docs/automation/.local/tasks/` 下维护独立任务单，登记用户要求、授权、完成目标和各角色回报。新任务使用新的 ID；后续需求须有明确来源。
+2. 在仓库中运行 `python -B scripts/automation/task_handoff.py inspect --task docs/automation/.local/tasks/<任务单>.json`。Auditor 与 Tester 独立核验同一指纹，Orchestrator 登记两份签收。
+3. 使用同一 `--task` 参数运行 `finish`。前台入口查询 Git、GitHub 并运行固定的隔离测试，将结果归档到私有目录。保留整个目录可恢复历史、任务单和附件；单独保存索引不足以重建历史链。
 4. 从任意新进程运行 `show`，可加 `--json`。终端显示状态、Agent、测试、PR/CI、阻塞原因和完整提示词。[能力矩阵、状态模型和恢复细节](phase-b.md)说明了哪些证据必须由主会话交回。
+
+
+也可为同一套命令显式指定仓库外已有的私有目录：`inspect --private-dir <目录>`、`finish --private-dir <目录>`、`show --private-dir <目录>`。该目录持有 `task.json`、历史和 outbox，任务单省略仓库相对的 `record_path`。在选定的同一归档内完成一次任务，并备份整条私有历史。新克隆须先恢复相应私有记录。
 
 ## 复验冻结的 Phase A
 
@@ -24,6 +25,8 @@ python -B scripts/automation/verify_phase_a.py
 ```
 
 ## 分工与所有权
+
+Phase C 的通用字段、测试入口和发布条件见[交接协议](phase-c.md)。具体授权、Agent 回报、签收及生成的提示词保存在私有目录。对外发布须再核对本次事件摘要、目标 Issue 与用户授权。
 
 Orchestrator 使用根会话，持有任务单、状态和报告的唯一写权。项目角色定义在 `.codex/agents/`。从受信任的项目工作区启动支持该机制的新会话；仅在确认角色可选时按名称派发。当前工具若只提供任务名和消息，主会话须在消息里显式交代角色约束，日志记录实际调用方式。角色文件只能缩减部分工具能力。需要操作系统强制只读时，另开只读父会话或使用只读挂载，再核实其实际权限。
 

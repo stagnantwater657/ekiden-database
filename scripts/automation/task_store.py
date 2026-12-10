@@ -11,6 +11,8 @@ import re
 import stat
 import tempfile
 
+from task_decision import evaluate, text, validate_spec
+
 
 STATES = {"pending", "running", "completed", "failed", "interrupted",
           "awaiting_review", "awaiting_authorization", "blocked"}
@@ -28,13 +30,30 @@ def validate(record):
     if record["status"] not in STATES or type(record["technical_complete"]) is not bool:
         raise ValueError("Invalid handoff status or completion flag")
     prompt, task = record["generated_prompt"], record["next_task"]
-    if task is None and prompt is None:
+    evidence = record.get("evidence", {})
+    if task is None and prompt is None and "supervisor_draft" not in evidence:
         return
     if not record["technical_complete"] or not isinstance(task, dict) or not isinstance(prompt, str) or not prompt.strip():
         raise ValueError("A prompt needs a completed handoff and a next task")
     check_id(task["id"])
     if task["id"].casefold() == record["task_id"].casefold():
         raise ValueError("A task cannot suggest itself")
+    if "supervisor_draft" in evidence:
+        expected = {"parent_task_id": record["task_id"], "candidate_id": task["id"],
+                    "sha256": hashlib.sha256(prompt.encode("utf-8")).hexdigest(),
+                    "delivery_fingerprint": evidence["git"]["fingerprint"]}
+        if evidence["supervisor_draft"] != expected or task.get("requires_user_confirmation") is not True:
+            raise ValueError("Invalid Supervisor task, delivery or proposal binding")
+        spec = {k: record[k] for k in ("phase", "task_id", "task_title", "baseline_sha", "branch",
+                                      "target", "authorization")}
+        spec.update(agents=record["agent_assignments"], event=evidence["event"], candidates=[task],
+                    reviews=record["audit_results"], requirements=evidence["requirements"],
+                    test_profiles=evidence["test_profiles"])
+        validate_spec(spec)
+        obs = dict(evidence, github=record["github_status"], tests=record["test_results"])
+        status, accepted, _ = evaluate(spec, obs)
+        if not accepted or status != record["status"] or record["current_sha"] != evidence["git"]["head"]:
+            raise ValueError("Supervisor proposal requires independent receipts for this delivery")
 
 
 def encode(record):
@@ -138,6 +157,8 @@ def write_file(path, content, temporary, *, replace=False):
 
 
 def load_history(base):
+    for parent in (*reversed(base.parents), base):
+        regular(parent, directory=True)
     history = base / "history"
     records = []
     previous = None
@@ -155,6 +176,51 @@ def load_history(base):
             records.append(record)
             previous = checksum
     return records
+
+
+def verify_signoffs(record):
+    """Require two independent read-only signers for this exact archived delivery."""
+    git = record["evidence"]["git"]
+    fingerprint = git.get("fingerprint")
+    if (not isinstance(fingerprint, str) or not re.fullmatch("[a-f0-9]{64}", fingerprint)
+            or record["current_sha"] != git["head"] or record["branch"] != git["branch"]):
+        raise ValueError("Invalid archived delivery identity")
+    assignments = record["agent_assignments"]
+    identities = [agent["id"].strip().casefold() for agent in assignments]
+    threads = [agent["thread_id"].strip().casefold() for agent in assignments if agent.get("thread_id")]
+    if not all(identities) or len(set(identities)) != len(identities) or len(set(threads)) != len(threads):
+        raise ValueError("Independent agent identities required")
+    for role in ("auditor", "tester"):
+        receipt = record["audit_results"].get(role)
+        if (not isinstance(receipt, dict) or receipt.get("verdict") != "passed"
+                or receipt.get("fingerprint") != fingerprint):
+            raise ValueError("Missing matching independent review")
+        owner = next((agent for agent in assignments if agent["id"] == receipt.get("id")), None)
+        if (not owner or owner.get("role") != role or owner.get("scope") != []
+                or owner.get("status") != "completed" or not text(owner.get("result"))):
+            raise ValueError("Invalid independent signer assignment")
+
+
+def verify_attachment(base, record):
+    path = base / record["prompt_path"]
+    if not regular(path.parent, directory=True) or not regular(path):
+        raise ValueError("Missing private outbox attachment")
+    actual, expected = path.read_bytes(), record["generated_prompt"].encode("utf-8")
+    if "supervisor_draft" not in record.get("evidence", {}):
+        # Git may convert line endings in historical Phase B Markdown.
+        actual = actual.replace(b"\r\n", b"\n")
+        expected = expected.replace(b"\r\n", b"\n")
+    if actual != expected:
+        raise ValueError("Private outbox differs from archived handoff")
+
+
+def verify_supervisor_archives(base, history):
+    """Read-only verification of completion signoffs and corresponding attachments."""
+    for record in history:
+        if record["technical_complete"]:
+            verify_signoffs(record)
+        if record["prompt_path"] is not None:
+            verify_attachment(base, record)
 
 
 def active_record(history):
@@ -192,9 +258,7 @@ def reconcile(base, history, temporary):
             continue
         path = base / record["prompt_path"]
         if regular(path):
-            # Accept Git's LF/CRLF checkout conversion of Markdown.
-            if path.read_text(encoding="utf-8") != record["generated_prompt"].replace("\r\n", "\n"):
-                raise ValueError(f"Outbox file differs from history: {path}")
+            verify_attachment(base, record)
         else:
             outbox.mkdir(exist_ok=True)
             write_file(path, record["generated_prompt"].encode("utf-8"), temporary)
@@ -225,6 +289,17 @@ def publish(base, assemble):
         task_id = record["task_id"]
         revisions = [r for r in history if r["task_id"].casefold() == task_id.casefold()]
         prior = revisions[-1] if revisions else None
+        trigger = record.get("evidence", {}).get("trigger", {})
+        if trigger.get("kind") == "exec-jsonl":
+            checksum = trigger.get("sha256")
+            if not isinstance(checksum, str) or not re.fullmatch("[a-f0-9]{64}", checksum):
+                raise ValueError("Missing CLI capture identity")
+            for saved in history:
+                previous = saved.get("evidence", {}).get("trigger", {})
+                if previous.get("kind") == "exec-jsonl" and previous.get("sha256") == checksum:
+                    if saved != prior or observed(saved) != observed(record):
+                        raise ValueError("CLI capture was already archived with different or superseded evidence")
+                    return saved
         frozen = next((r for r in revisions if r["technical_complete"]), None)
         if prior is not None:
             if any(prior.get(k) != record.get(k) for k in ("task_id", "phase", "task_title")):
@@ -257,6 +332,9 @@ def publish(base, assemble):
                 raise ValueError("Next task already recorded in handoff history")
             if regular(base / name):
                 raise ValueError(f"Outbox path is already in use: {name}")
+        # A frozen projection can replace parts of a proposal. Validate the final
+        # binding before the immutable record is committed.
+        validate(record)
         number = len(history) + 1
         record = dict(record, sequence=number, prompt_path=name,
                       updated_at=datetime.now(timezone.utc).isoformat(),

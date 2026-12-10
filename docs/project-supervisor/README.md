@@ -13,7 +13,7 @@
 
 ## 调用与恢复
 
-主会话收到阶段完成、CI 改变、用户要求规划或阻塞消息后，先核实授权、任务 ID、分支、HEAD、文件所有权和审阅来源。Phase B 的默认归档位于仓库内。含私有回报和提示词的任务须在所有 Git 工作树外建立专用目录，存放 Phase B 格式的 `task.json`，省略 `record_path`，登记本轮实际授权的仓库文件及真实参与者。Orchestrator 运行 `python -B scripts/automation/task_handoff.py inspect --private-dir <私有目录>` 核对指纹，两方独立签收后用相同参数运行 `finish`。在可信私有终端使用 `show --private-dir <同一目录>` 恢复。三者的输出可能含私有材料。监督角色只读取相应历史；Phase C 已有私有归档可直接作为下面的 `--archive` 输入。
+主会话收到阶段完成、CI 改变、用户要求规划或阻塞消息后，先核实授权、任务 ID、分支、HEAD、文件所有权和审阅来源。默认从 Git 忽略的 `docs/automation/.local/` 恢复。已有私有任务也可显式指定库外目录，三种操作共用同一 `--private-dir <目录>`；目录中的 `task.json` 省略仓库相对的 `record_path`。公开 Phase B 历史用于核对旧事实。Orchestrator 先 `inspect`，两方签收相同交付后 `finish`，新进程用原目录 `show`。终端输出可能含私有资料。
 
 1. 在支持命名角色的前台 Codex 会话中委派 `project_supervisor`，使用独立上下文。交代工作树、具体任务、来源和只读范围，要求返回证据、判断和待批准的 Prompt。用户也可说“请用 Project Supervisor 审阅这次交付，并给出下一步草案”。
 2. 当前桌面若仅提供任务名与消息，启动真正的独立子 Agent，要求它先读取 [角色 TOML](../../.codex/agents/project_supervisor.toml) 的持久指令和本页。交付记录写明实际启动方式。模型随父会话，角色配置请求高推理；工具与沙箱取决于宿主。需要技术强制只读时使用只读父环境。
@@ -22,7 +22,19 @@
 4. 已知上次审阅的归档摘要时，运行下列前台只读检查。首次建档使用 `--initial`。结果中的 cursor 是当前历史位置；将它连同任务 ID、最后通知、未决事项和提示词摘要写入本次私有审阅记录后再交接。提交给用户的消息由主会话发送；检查器自身不会投递消息。
 
 ```text
-python -B scripts/automation/supervisor_review.py --archive docs/automation --after <上次已处理的归档摘要>
+python -B scripts/automation/supervisor_review.py --archive docs/automation/.local --after <上次已处理的归档摘要>
 ```
 
 换机器时从可信仓库恢复公共知识，从用户提供的私有备份恢复任务历史、审阅游标和附件，核对 SHA。换分支时先核实该记录归属的交付，只有相同历史链的游标才可继续。收件人尚未拿到相应私有归档时可以做公共证据审阅，涉及私有签收或正文的部分保持证据不足。
+
+## 领取一次已批准的私有提案
+
+Orchestrator 将候选原文以 UTF-8 保存到专用库外决策目录的 `<候选ID>.md`，在用户批准准确的正文、来源和范围后写入 `<候选ID>.approval.json`。从独立的批准记录取得该 JSON 原始字节的 SHA-256。决定必须明确 `granted`、`source_task_id`、`candidate_id`、已签收源记录的 `source_digest` 和 `delivery_fingerprint`、`prompt_sha256`、执行工作树的 `branch` 和 `head`、精确文件列表 `files`、带时区的 `expires_at`。撤销时在同一目录保留 `<候选ID>.revoked`。候选来自已有交接时，正文与文件范围须与该交接相符。
+
+在指定执行工作树内运行：
+
+```text
+python -B scripts/automation/supervisor_approval.py --decision-dir <库外决策目录> --source-task <源任务ID> --candidate <候选ID> --approval-sha256 <独立批准摘要>
+```
+
+源归档位于库外时另加 `--private-dir <源归档目录>`。命令只登记一次领取，返回允许范围，不执行提示词。领取记录位于当前账户主目录的 `.ekiden-supervisor/claims/`。有效期与撤销在领取时核验；领取后中断，先人工对账。跨设备恢复应恢复同一份私有台账；各自独立的账户和备份不共享防重状态。完整提示词、授权和回执均保留在私有位置。

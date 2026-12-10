@@ -7,7 +7,8 @@ import re
 import sys
 
 sys.dont_write_bytecode = True
-from task_store import digest, load_history, regular
+from task_store import digest, load_history, regular, verify_supervisor_archives
+from workflow_evidence import archived_ci
 
 WAITING = {"blocked", "failed", "interrupted", "awaiting_authorization"}
 
@@ -15,12 +16,9 @@ WAITING = {"blocked", "failed", "interrupted", "awaiting_authorization"}
 def review_facts(record):
     """Compare evidence relevant to a user decision, excluding observation times."""
     remote = record["github_status"]
-    pr = remote.get("pr") or {}
     branch, head = record["branch"], record["current_sha"]
-    workflows = {}
-    for run in sorted(remote.get("runs", []), key=lambda row: row.get("databaseId", 0)):
-        if run.get("headBranch") == branch and run.get("headSha") == head:
-            workflows[run["name"]] = (run["status"], run.get("conclusion"))
+    pr, pr_ci, workflows = archived_ci(remote, record["task_id"], branch, head)
+    pr = pr or {}
     tests = []
     for row in record["test_results"]:
         counts = re.findall(r"(?m)^Ran (\d+) tests?\b", row.get("output", ""))
@@ -33,7 +31,7 @@ def review_facts(record):
         "reviews": record["audit_results"],
         "tests": sorted(tests),
         "github": (remote.get("available"), pr.get("number"), pr.get("headRefOid"),
-                   pr.get("state"), pr.get("isDraft"), remote.get("ci"), workflows),
+                   pr.get("state"), pr.get("isDraft"), pr_ci, workflows),
         "proposal": hashlib.sha256(prompt.encode("utf-8")).hexdigest() if prompt else None,
     }
 
@@ -54,8 +52,13 @@ def changes_since(history, after):
         evidence_update = bool(prior) and bool({"authorization", "github", "reviews", "tests"} & set(changed))
         reviewable = record["status"] not in ("pending", "running") or resolved or evidence_update
         if reached and changed and reviewable:
-            events.append({"task_id": task, "sequence": record["sequence"], "status": record["status"],
-                           "changed": changed, "proposal_pending_approval": bool(facts["proposal"])})
+            event = {"task_id": task, "sequence": record["sequence"], "status": record["status"],
+                     "changed": changed, "proposal_pending_approval": bool(facts["proposal"])}
+            if "github" in changed:
+                state, failures = facts["github"][-1]
+                event.update(workflow_ci=state, failed_attempts=[
+                    {"run_id": run_id, "attempt": attempt or None} for run_id, attempt in failures])
+            events.append(event)
         previous[task] = facts
         if cursor == after:
             reached = True
@@ -75,7 +78,9 @@ def main():
     for parent in (*reversed(folder.parents), folder):
         if not regular(parent, directory=True):
             raise ValueError("Missing archive")
-    print(json.dumps(changes_since(load_history(folder), args.after), indent=2))
+    history = load_history(folder)
+    verify_supervisor_archives(folder, history)
+    print(json.dumps(changes_since(history, args.after), indent=2))
 
 
 if __name__ == "__main__":

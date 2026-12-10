@@ -63,14 +63,15 @@ class SupervisorTests(unittest.TestCase):
         self.assertEqual(self.delta(newer)[0]["changed"], ["delivery"])
 
     def test_identical_workflow_rerun_is_silent_but_recovery_is_visible(self):
+        repo = task_handoff.REPO
         run = dict(name="CI", headBranch=self.record["branch"], headSha=self.record["current_sha"],
-                   status="completed", conclusion="failure", databaseId=10)
-        self.record["github_status"]["runs"] = [run]
+                   status="completed", conclusion="failure", databaseId=10, runAttempt=1,
+                   event="push", headRepository=repo, url=f"https://github.com/{repo}/actions/runs/10")
+        self.record["github_status"].update(runs=[run], workflow_ci="failed")
         newer = self.updated()
-        rerun = dict(run, databaseId=11)
-        newer["github_status"]["runs"].insert(0, rerun)
         self.assertEqual(self.delta(newer), [])
-        rerun["conclusion"] = "success"
+        newer["github_status"]["runs"][0].update(runAttempt=2, conclusion="success")
+        newer["github_status"]["workflow_ci"] = "passed"
         self.assertEqual(self.delta(newer)[0]["changed"], ["github"])
 
     def test_blocker_and_resolution(self):

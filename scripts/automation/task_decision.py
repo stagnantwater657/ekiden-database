@@ -3,6 +3,7 @@
 import hashlib
 import re
 from pathlib import PurePosixPath, PureWindowsPath
+from workflow_evidence import archived_ci, scoped_receipt
 
 
 EVENTS = {"pending", "running", "finished", "failed", "interrupted", "paused"}
@@ -120,6 +121,25 @@ def evaluate(spec, obs):
     github = obs.get("github", {})
     if github.get("available") is not True:
         return "blocked", False, "GitHub 状态不可核实。"
+    # New receipts can also attest branch workflows without a pull request.
+    # Historical Phase B receipts retain their original PR-only contract.
+    branch_ci = "none"
+    if scoped_receipt(github):
+        pr, pr_ci, (branch_ci, _) = archived_ci(github, spec["task_id"], git["branch"], git["head"])
+        if pr_ci == "failed":
+            return "failed", False, "当前 PR 的 CI 失败。"
+        if branch_ci != "failed" and pr_ci == "pending":
+            return "awaiting_review", False, "当前 PR 的 CI 尚在运行。"
+        if branch_ci not in ("failed", "pending") and (pr_ci == "unknown" or (pr and pr_ci == "none")):
+            return "blocked", False, "当前 PR 的检查结果与回执不一致或未经核实。"
+    elif "workflow_ci" in github:
+        _, _, (branch_ci, _) = archived_ci(github, spec["task_id"], git["branch"], git["head"])
+    if branch_ci == "failed":
+        return "failed", False, "当前分支和 HEAD 对应的工作流失败。"
+    if branch_ci == "pending":
+        return "awaiting_review", False, "当前分支和 HEAD 对应的工作流仍在运行。"
+    if branch_ci not in ("none", "passed"):
+        return "blocked", False, "当前分支的工作流状态无法核实。"
 
     tests = obs.get("tests")
     if not isinstance(tests, list) or not spec["test_profiles"]:

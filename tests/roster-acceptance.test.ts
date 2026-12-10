@@ -7,7 +7,7 @@ import roster from "../data/registry/university-rosters.json" with {type:"json"}
 import historical from "../data/registry/entities.json" with {type:"json"};
 import performance from "../data/performances/results.json" with {type:"json"};
 import meets from "../data/performances/meet-specifications.json" with {type:"json"};
-import { athleteArchive, searchAthleteDirectory, universityArchive } from "../lib/profiles.ts";
+import { athleteArchive, athleteDirectoryRows, searchAthleteDirectory, universityArchive } from "../lib/profiles.ts";
 import { athletePerformances } from "../lib/performance-results.ts";
 import { knownBests } from "../lib/best-performances.ts";
 import { athleteSupplementFor } from "../lib/athlete-facts.ts";
@@ -35,4 +35,87 @@ test("all roster identities resolve through the search, profile, university and 
   }
   assert.ok(roster.athletes.every(a => ids.has(a.id) && roster.profiles.some(p => p.athleteId === a.id)));
   assert.ok(performance.results.every(row => ids.has(row.athleteId)));
+});
+
+test("the directory keeps identical names and selection teams scoped to the observed start", () => {
+  const rows = athleteDirectoryRows(database, searchAthleteDirectory(database, "近江周"));
+  assert.deepEqual(rows.map(row => [row.athlete.id, row.starts, row.finishedCount]), [
+    ["athlete-iz24-02-5", ["出云 2024 · 5区 · 東北学連選抜（山形大）"], 1],
+    ["athlete-iz25-03-2", ["出云 2025 · 2区 · 東北学連選抜"], 0],
+    ["athlete-iz26-03-3", ["出云 2026 · 3区 · 東北学連選抜"], 0],
+  ]);
+  assert.ok(rows.every(row => !row.roster.length));
+
+  const namesakes = athleteDirectoryRows(database, searchAthleteDirectory(database, "藤本 悠太郎"));
+  assert.deepEqual(namesakes.find(row => row.athlete.id === "athlete-aj23-25-1")?.starts,
+    ["全日本 2023 · 1区 · 鹿児島大"]);
+  assert.deepEqual(namesakes.find(row => row.athlete.id === "athlete-aj24-21-1")?.starts,
+    ["全日本 2024 · 1区 · 鹿児島大"]);
+});
+
+test("multiple appearances use race year, preserve the team and never inherit a namesake's roster", () => {
+  const namesakes = athleteDirectoryRows(database, searchAthleteDirectory(database, "古橋希翁"));
+  const selection = namesakes.find(row => row.athlete.id === "athlete-aj25-26-1")!;
+  assert.deepEqual(selection.starts, ["全日本 2025 · 1区 · 日本学連選抜"]);
+  assert.deepEqual(selection.roster, []);
+  assert.equal(selection.finishedCount, 0);
+  const runner = namesakes.find(row => row.athlete.id === "athlete-hk24-18-3")!;
+  assert.deepEqual(runner.starts, ["箱根 2026 · 2区 · 関東学生連合（駿河台大学）", "箱根 2024 · 3区 · 駿河台大学"]);
+  assert.equal(runner.finishedCount, 1);
+});
+
+test("roster evidence distinguishes undated, organizer and role-unconfirmed records", () => {
+  const [achiwa] = athleteDirectoryRows(database, searchAthleteDirectory(database, "アチワユウタ"));
+  assert.equal(achiwa.athlete.id, "athlete-2dbd63a1-97c7-4c30-ab7f-30199a15a976");
+  assert.deepEqual(achiwa.roster, ["日本体育大 · 官方名册 · 年度未标注"]);
+  assert.deepEqual(achiwa.starts, []);
+  assert.equal(achiwa.finishedCount, 0);
+  const [pending] = athleteDirectoryRows(database, searchAthleteDirectory(database, "石橋楽人"));
+  assert.deepEqual(pending.roster, ["中央学院大 · 官方名册 · 2026 · 角色待确认"]);
+  const [entrant] = athleteDirectoryRows(database, searchAthleteDirectory(database, "オンディソエズラ"));
+  assert.deepEqual(entrant.roster, ["関東学院大学 · 箱根预选赛报名 · 2026"]);
+});
+
+test("distinct roster seasons stay separate without turning duplicates or unknown schools into claims", () => {
+  const [athlete] = searchAthleteDirectory(database, "阿知和優汰");
+  const profile = roster.profiles.find(row => row.athleteId === athlete.id)!;
+  const [source] = profile.identitySources;
+  const profiles = [{ ...profile, identitySources: [
+    { ...source, season: 2026 },
+    { ...source, season: 2024 },
+    { ...source, season: 2024 },
+    { ...source, universityId: "missing" },
+  ] }];
+  const [row] = athleteDirectoryRows(database, [athlete], { profiles });
+  assert.deepEqual(row.roster, ["日本体育大 · 官方名册 · 2026", "日本体育大 · 官方名册 · 2024"]);
+});
+
+test("count valid ordinary finishes, excluding other IDs, invalid times and non-finishers", () => {
+  const [athlete] = searchAthleteDirectory(database, "阿知和優汰");
+  const valid = { athleteId: athlete.id, status: "finished", timeMilliseconds: 840000 };
+  const performances = [
+    valid,
+    { ...valid, timeMilliseconds: 850000 },
+    { ...valid, athleteId: "someone-else" },
+    ...["did-not-start", "did-not-finish", "disqualified", "reference"].map(status => ({ ...valid, status })),
+    ...[null, 0, -1, 123.4, Infinity, NaN].map(timeMilliseconds => ({ ...valid, timeMilliseconds })),
+  ];
+  const [row] = athleteDirectoryRows(database, [athlete], { performances });
+  assert.equal(row.finishedCount, 2);
+});
+
+test("page enrichment preserves input order and counts match eligible formal results by ID", () => {
+  const athletes = searchAthleteDirectory(database, "").reverse();
+  const rows = athleteDirectoryRows(database, athletes);
+  assert.deepEqual(rows.map(r => r.athlete.id), athletes.map(a => a.id));
+  const expected = new Map<string, number>();
+  for (const result of performance.results) {
+    if (knownBests([result]).length) {
+      expected.set(result.athleteId, (expected.get(result.athleteId) ?? 0) + 1);
+    }
+  }
+  for (const row of rows) {
+    assert.equal(row.finishedCount, expected.get(row.athlete.id) ?? 0, row.athlete.id);
+  }
+  assert.deepEqual(athleteDirectoryRows(database, []), []);
 });

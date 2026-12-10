@@ -1,4 +1,6 @@
 import { additions as roster, officialRosterFact, officialRosterRole, rosterProfile } from "./roster-registry.ts";
+import ordinary from "../data/performances/results.json" with { type: "json" };
+import type { Performance } from "./best-performances.ts";
 import { allSources } from "./presentation.ts";
 import {
   athleteSupplementFor,
@@ -20,7 +22,7 @@ import { getResultHonors } from "./scoreboard.ts";
 
 const raceOrder = ["hakone", "all-japan", "izumo"];
 
-function historyRows(db: Database): ResultRow[] {
+function historyRows(db: Database, results = db.results): ResultRow[] {
   const entries = new Map(db.entries.map((item) => [item.id, item]));
   const editions = new Map(db.editions.map((item) => [item.id, item]));
   const sections = new Map(db.sections.map((item) => [item.id, item]));
@@ -29,7 +31,7 @@ function historyRows(db: Database): ResultRow[] {
   const universities = new Map(db.universities.map((item) => [item.id, item]));
   const athletes = new Map(db.athletes.map((item) => [item.id, item]));
   const sources = new Map(db.sources.map((item) => [item.id, item]));
-  return db.results
+  return results
     .map((result) => {
       const entry = entries.get(result.entryId)!;
       const edition = editions.get(entry.editionId)!;
@@ -260,4 +262,68 @@ export function searchAthleteDirectory(db: Database, query: string) {
   return db.athletes.filter(athlete =>
     [athlete.name, ...(athlete.aliases ?? []), String(officialRosterFact(athlete.id, "reading")?.raw ?? "")].some(name => normalize(name).includes(key)),
   ).sort((a, b) => a.name.localeCompare(b.name, "ja") || a.id.localeCompare(b.id));
+}
+
+const directoryRaceNames = new Map([
+  ["hakone", "箱根"],
+  ["all-japan", "全日本"],
+  ["izumo", "出云"],
+]);
+
+interface DirectorySources {
+  profiles?: typeof roster.profiles;
+  performances?: readonly Pick<Performance, "athleteId" | "status" | "timeMilliseconds">[];
+}
+
+/** Enrich the current page in search order, joining each source by stable ID only. */
+export function athleteDirectoryRows(
+  db: Database,
+  athletes: Athlete[],
+  { profiles = roster.profiles, performances = ordinary.results }: DirectorySources = {},
+) {
+  const rows = athletes.map(athlete => ({
+    athlete,
+    roster: [] as string[],
+    starts: [] as string[],
+    finishedCount: 0,
+  }));
+  if (!rows.length) return rows;
+  const byId = new Map(rows.map(row => [row.athlete.id, row]));
+  const universities = new Map(db.universities.map(u => [u.id, u.name]));
+
+  for (const profile of profiles) {
+    const row = byId.get(profile.athleteId);
+    if (!row) continue;
+    const pending = officialRosterRole(profile.athleteId)?.status === "ROLE_UNCONFIRMED";
+    for (const source of profile.identitySources) {
+      const school = universities.get(source.universityId);
+      if (!school) continue;
+      const kind = source.sourceId.startsWith("roster-hakone103-qualifier-")
+        ? "箱根预选赛报名" : "官方名册";
+      const label = `${school} · ${kind} · ${source.season ?? "年度未标注"}${pending ? " · 角色待确认" : ""}`;
+      if (!row.roster.includes(label)) row.roster.push(label);
+    }
+  }
+
+  const results = db.results.filter(result => byId.has(result.athleteId));
+  for (const start of historyRows(db, results)) {
+    const race = directoryRaceNames.get(start.race.id) ?? start.race.name;
+    const schoolId = representedUniversityId(start);
+    const school = schoolId && universities.get(schoolId);
+    const team = start.team.name;
+    const affiliation = school && school !== team ? `${team}（${school}）` : team;
+    byId.get(start.athleteId)!.starts.push(
+      `${race} ${start.edition.year} · ${start.section.number}区 · ${affiliation}`,
+    );
+  }
+
+  // Match the eligibility used for known bests, but count every valid finish.
+  for (const { athleteId, status, timeMilliseconds } of performances) {
+    const row = byId.get(athleteId);
+    if (row && status === "finished" && timeMilliseconds !== null &&
+        Number.isSafeInteger(timeMilliseconds) && timeMilliseconds > 0) {
+      row.finishedCount++;
+    }
+  }
+  return rows;
 }

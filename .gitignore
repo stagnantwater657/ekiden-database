@@ -153,3 +153,6 @@ __pycache__/
 
 /playwright-report/
 /test-results/
+
+# Local task records, immutable handoff history and full prompts
+/docs/automation/.local/

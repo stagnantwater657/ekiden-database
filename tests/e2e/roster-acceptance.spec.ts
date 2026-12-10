@@ -125,3 +125,90 @@ test("legacy athlete routes render without requiring a physical profile", async 
     }));
   }
 });
+
+for (const width of [1440, 390]) {
+  test(`directory separates namesakes and links finished results at ${width}px`, async ({ page }) => {
+    const output = process.env.EKIDEN_SCREENSHOT_DIR;
+    await page.setViewportSize({ width, height: width === 390 ? 844 : 960 });
+    await page.goto("/athletes");
+    const directory = page.getByRole("region", { name: "选手名录" });
+    const search = async (name: string) => {
+      await directory.getByLabel("名录姓名").fill(name);
+      await directory.getByRole("button", { name: "搜索选手" }).click();
+      await expect(page).toHaveURL(url => url.searchParams.get("q") === name);
+    };
+    const checkLayout = async () => {
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    };
+
+    await search("近江周");
+    const items = directory.getByRole("listitem");
+    await expect(items).toHaveCount(3);
+    const samples = [
+      ["athlete-iz24-02-5", 2024, 5],
+      ["athlete-iz25-03-2", 2025, 2],
+      ["athlete-iz26-03-3", 2026, 3],
+    ] as const;
+    for (const [index, [id, year, section]] of samples.entries()) {
+      const item = items.nth(index);
+      await expect(item.getByRole("link", { name: "近江 周", exact: true })).toHaveAttribute("href", `/athletes/${id}`);
+      await expect(item).toContainText(`出云 ${year} · ${section}区`);
+      await expect(item).toContainText("東北学連選抜");
+      if (index === 0) {
+        await expect(item).toContainText("山形大");
+      } else {
+        await expect(item).not.toContainText("山形大");
+        await expect(item).toContainText("普通成绩尚未收录");
+      }
+    }
+    await checkLayout();
+    if (output) await page.screenshot({ path: `${output}/after-omi-${width}.png` });
+    await directory.getByRole("link", { name: "普通成绩 1 条" }).click();
+    await expect(page).toHaveURL(/\/athletes\/athlete-iz24-02-5#ordinary-results$/);
+    const result = page.getByRole("table", { name: "普通比赛成绩" }).locator("tbody tr");
+    await expect(result).toHaveCount(1);
+    await expect(result).toContainText("2026-11-08");
+    await expect(result).toContainText("5000m");
+    await expect(result).toContainText("14:27.81");
+    await result.getByText("来源详情").click();
+    const source = store.results.find(row => row.athleteId === "athlete-iz24-02-5")!.source;
+    await expect(result.getByRole("link", { name: "官方原始成绩" })).toHaveAttribute("href", source.url);
+    await expect(result).toContainText(source.pointer);
+    await checkLayout();
+    if (output) await page.screenshot({ path: `${output}/ordinary-source-${width}.png` });
+    await page.goBack();
+    await expect(items).toHaveCount(3);
+    await expect(directory.getByLabel("名录姓名")).toHaveValue("近江周");
+
+    await search("阿知和優汰");
+    await expect(items).toHaveCount(1);
+    await expect(items).toContainText("日本体育大");
+    await expect(items).toContainText("官方名册");
+    await expect(items).toContainText("年度未标注");
+    await expect(items).toContainText("普通成绩尚未收录");
+    await checkLayout();
+    if (output) await page.screenshot({ path: `${output}/after-achiwa-${width}.png` });
+    await items.getByRole("link", { name: "阿知和 優汰" }).click();
+    await expect(page.getByRole("heading", { name: "阿知和 優汰", exact: true })).toBeVisible();
+    await expect(page.getByText("尚未收录普通比赛成绩。")).toBeVisible();
+    await page.goBack();
+
+    await search("工藤慎作");
+    const history = items.filter({ has: page.locator('a[href="/athletes/athlete-aj24-05-8"]') });
+    const details = history.locator("details");
+    await details.locator("summary").click();
+    await expect(details.locator("p").first()).toBeVisible();
+    await checkLayout();
+
+    await search("田");
+    const pagination = directory.getByRole("navigation", { name: "名录分页" });
+    await expect(items).toHaveCount(50);
+    const first = await items.first().getByRole("link").first().getAttribute("href");
+    await pagination.getByRole("link", { name: "下一页" }).click();
+    await expect(page).toHaveURL(url => url.searchParams.get("q") === "田" && url.searchParams.get("directoryPage") === "2");
+    await expect(items.first().getByRole("link").first()).not.toHaveAttribute("href", first!);
+    await checkLayout();
+    await pagination.getByRole("link", { name: "上一页" }).click();
+    await expect(items.first().getByRole("link").first()).toHaveAttribute("href", first!);
+  });
+}

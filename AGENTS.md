@@ -4,6 +4,8 @@
 
 适用于 Codex、DSH 及其他助手。先检查分支、最新 main 与工作区；保留用户未提交修改。按任务边界创建独立 PR，不自动合并或部署，不修改 SSH、sudoers、BuildKit、部署授权机制。
 
+阶段交付、阻塞或下一步规划交给独立的 [Project Supervisor](docs/project-supervisor/README.md) 复核；其提案待用户决定，Orchestrator 持有任务单写权。
+
 ## 数据验收路径
 
 - **A · 官方批量数据**：官方大学名册、身份及稳定 ID、基础档案与资料、官方 PB 声明、官方赛事成绩、历史身份匹配及数据库已知最佳。核对证据 URL、原始定位和哈希、解析与角色、身份和字段冲突、有效性、去重、幂等、页面关联、历史保护及回滚；运行项目测试、数据验证和 `research:validate`。报告 `research:complete: NOT APPLICABLE`，无需 completion plan。

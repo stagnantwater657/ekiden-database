@@ -58,8 +58,8 @@ def validate_spec(spec):
         scope = role.get("scope")
         if not strings(scope) or len(scope) != len(set(scope)):
             raise ValueError("Expected explicit unique agent scope")
-        if role["role"] in ("auditor", "tester", "researcher") and scope:
-            raise ValueError("Independent audit, test and research assignments are read-only")
+        if role["role"] in ("auditor", "tester", "researcher", "project_supervisor") and scope:
+            raise ValueError("Independent review, test and research assignments are read-only")
         if assigned.intersection(scope):
             raise ValueError("Overlapping agent write ownership")
         assigned.update(scope)

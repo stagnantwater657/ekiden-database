@@ -13,7 +13,7 @@ import tempfile
 
 sys.dont_write_bytecode = True
 from task_decision import build_handoff, text, validate_spec
-from task_store import digest as record_digest, load_history, publish, restore
+from task_store import check_id, digest as record_digest, load_history, publish, restore
 
 REPO = "stagnantwater657/ekiden-database"
 BASE = "docs/automation"
@@ -306,25 +306,55 @@ def display(s):
     return "\n".join(parts)
 
 
+def private_directory(path):
+    folder = path.absolute()
+    if folder != folder.resolve() or not folder.is_dir():
+        raise ValueError("Expected an existing, unlinked private directory")
+    if any((p / ".git").exists() for p in (folder, *folder.parents)):
+        raise ValueError("Private handoff must be outside Git worktrees")
+    return folder
+
+
+def attach_supervisor_draft(record, spec, folder):
+    """Use the independently reviewed draft only for the candidate selected by Phase B."""
+    binding = spec.get("supervisor_draft")
+    if binding is None or not record["technical_complete"] or record["next_task"] is None:
+        return record
+    if not folder or not isinstance(binding, dict) or set(binding) != {"id", "sha256"}:
+        raise ValueError("A supervisor draft requires a private archive and an explicit binding")
+    check_id(binding["id"])
+    if binding["id"] != record["next_task"]["id"]:
+        raise ValueError("Supervisor draft differs from the selected candidate")
+    raw = safe_file(folder, binding["id"] + ".md").read_bytes()
+    if sha(raw) != binding["sha256"]:
+        raise ValueError("Supervisor draft digest differs from the task receipt")
+    return dict(record, generated_prompt=raw.decode("utf-8"))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["inspect","finish","show"])
-    parser.add_argument("--task",default=DEFAULT_TASK,help="repository-relative task receipt")
+    locations = parser.add_mutually_exclusive_group()
+    locations.add_argument("--task", help="repository-relative task receipt")
+    locations.add_argument("--private-dir", type=Path, help="external archive containing task.json")
     parser.add_argument("--json",action="store_true")
     parser.add_argument("--events", type=Path, help="optional, closed codex exec --json capture")
     args = parser.parse_args()
     root = Path(git(Path.cwd(),"rev-parse","--show-toplevel").decode().strip()).resolve()
-    base = safe_file(root, BASE)
+    base = private_directory(args.private_dir) if args.private_dir else safe_file(root, BASE)
     if args.action == "show":
         snapshot = restore(base)
     else:
-        path = safe_file(root, args.task)
+        task_path = args.task or DEFAULT_TASK
+        path = safe_file(base, "task.json") if args.private_dir else safe_file(root, task_path)
         raw_task = path.read_bytes()
         spec = json.loads(raw_task)
         validate_spec(spec)
-        if spec.get("record_path") != args.task or args.task not in spec["authorization"]["files"]:
+        if args.private_dir and spec.get("record_path") is not None:
+            raise ValueError("External task receipts must omit the repository record_path")
+        if not args.private_dir and (spec.get("record_path") != task_path or task_path not in spec["authorization"]["files"]):
             raise ValueError("task record must identify its authorized repository path")
-        trigger = {"kind":"orchestrator", "source":args.task}
+        trigger = {"kind":"orchestrator", "source":"private task receipt" if args.private_dir else task_path}
         if args.events:
             event_hash = sha(args.events.read_bytes())
             spec["event"], spec["agents"] = read_turn(args.events, spec.get("cli_thread_id"), spec)
@@ -339,7 +369,8 @@ def main():
         def assemble(history):
             if path.read_bytes() != raw_task or git_snapshot(root,spec)["fingerprint"] != obs["git"]["fingerprint"]:
                 raise ValueError("Task evidence changed before publication; collect again")
-            return build_handoff(spec, obs, history)
+            record = build_handoff(spec, obs, history)
+            return attach_supervisor_draft(record, spec, base if args.private_dir else None)
         snapshot = publish(base, assemble)
     print(json.dumps(snapshot, ensure_ascii=False,indent=2) if args.json else display(snapshot))
 

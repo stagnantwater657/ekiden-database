@@ -4,6 +4,8 @@
 
 ### 当前收尾入口
 
+以下示例针对既有 Phase B 归档。含真实执行回报或私有 Prompt 的新任务，请改用仓库外的专用目录和 `inspect/finish/show --private-dir <目录>`，任务单为目录中的 `task.json`。默认模式会把历史和 outbox 写到工作树内。参见[私有交付与恢复](../project-supervisor/README.md)。
+
 1. 主会话在[本轮任务单](tasks/phase-b.json)登记任务 ID、用户原始要求、授权、明确的完成目标及各角色回报。新任务复制格式并使用独立 ID。带有明确来源的后续需求可放入候选列表，选择、去重、当前进度及提示词正文由程序生成。
 2. 在仓库中运行 `python -B scripts/automation/task_handoff.py inspect --task docs/automation/tasks/phase-b.json`。独立 Auditor 与 Tester 各自核验同一 Git / 交付指纹后回报 ID 和结论，由 Orchestrator 登记。缺签收、暂停和失败也要如实交接。
 3. 运行 `python -B scripts/automation/task_handoff.py finish --task docs/automation/tasks/phase-b.json`。前台入口查询 Git、GitHub 并运行适用的隔离测试，自动判定、归档并展示结果。测试命令来自代码中许可的项目测试配置。后续任务若需其他测试配置，要在该任务的授权范围内增加实现。
@@ -32,6 +34,7 @@ Orchestrator 使用根会话，持有任务单、状态和报告的唯一写权�
 | Developer | 已授权的单一任务 → 文件清单、复现步骤和限制 | 仅分给自己的路径 |
 | Auditor | 已冻结的交付 → 带定位的发现、复验结果 | 只读，不能参与所审变更 |
 | Tester | 已审交付 → 命令、退出码、反例和恢复结果 | 只读交付；测试临时文件在隔离目录 |
+| Project Supervisor | 已归档任务、当前授权与交付证据 → 产品验收、知识修订建议、待批准 Prompt | 独立只读；Orchestrator 按[恢复与通知协议](../project-supervisor/README.md)登记结果 |
 
 主会话一次最多派发三个子任务，子 Agent 不再委派。每次派发前在状态的任务表登记任务、实际负责人、读写范围、依赖和状态。只有读集合与其他任务的写集合不相交，且写集合也互斥，才能并行。文件移交前原负责人必须结束写入；与既有未提交修改重叠时停止并报告。主会话逐次更新完整状态，写入时使用同目录临时文件加原子替换；中断后从最后完整的状态与磁盘差异恢复。
 

@@ -1,3 +1,4 @@
+import ordinaryAthletes from "../data/registry/ordinary-athletes.json" with {type:"json"};
 import supplementData from "../data/rosters/profile-supplements.json" with {type:"json"};
 import rosterData from "../data/registry/university-rosters.json" with {type:"json"};
 import type { Registry } from "./model.ts";
@@ -22,7 +23,11 @@ const supplements: {profiles: OfficialProfile[]; roles: Record<string, OfficialR
 export const additions: RosterStore = rosterData;
 export function withRosterRegistry(base: Registry): Registry {
  const output=structuredClone(base);
- const supplemental: Partial<Registry> = additions;
+ const supplemental: Partial<Registry> = {
+  ...additions,
+  athletes: [...additions.athletes, ...ordinaryAthletes.athletes],
+  sources: [...additions.sources, ...ordinaryAthletes.sources],
+ };
  for (const key of ["athletes","sources","universities"] as const) {
   for (const entity of supplemental[key] ?? []) {
    const previous=output[key].find(e=>e.id===entity.id);
@@ -37,7 +42,11 @@ export function rosterProfile(athleteId: string) { return additions.profiles.fin
 /** Keep roster entities in their own append-only store when an ekiden batch is written. */
 export function withoutRosterAdditions(merged: Registry, base: Registry): Registry {
  const output=structuredClone(merged);
- const supplemental: Partial<Registry> = additions;
+ const supplemental: Partial<Registry> = {
+  ...additions,
+  athletes: [...additions.athletes, ...ordinaryAthletes.athletes],
+  sources: [...additions.sources, ...ordinaryAthletes.sources],
+ };
  for (const key of ["athletes", "sources", "universities"] as const) {
   const extra=new Set((supplemental[key] ?? []).map(e=>e.id));
   const original=new Set(base[key].map(e=>e.id));

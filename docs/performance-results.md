@@ -9,3 +9,7 @@
 回滚预览：`python scripts/performance_import.py --rollback --backup <receipt.json>`；加 `--write` 执行。目标路径和后hash必须相符，否则拒绝，以免删除后续批次。备份不可覆盖；重复导入不写新备份。
 
 测试：`python -m unittest discover -s tests -p performance_import_test.py -v`；`npm test`包含读取接口测试。测试导入器真实来源使用本机审计快照；其他环境需提供原快照后运行，不跳过来源检查。普通成绩审计采用data/research/batches中的Markdown日志，旧研究JSON的race-result仅接受驿传edition，不能伪造届次或改作PB。
+
+## 大学范围分流
+
+新批次先执行[大学普通成绩固定分流](university-results-triage.md)，随后进入既有导入流程。

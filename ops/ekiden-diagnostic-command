@@ -1,0 +1,13 @@
+#!/bin/sh
+# Install as an account-wide ForceCommand, owned by root.
+set -eu
+[ "$#" -eq 0 ] || exit 64
+case "${SSH_ORIGINAL_COMMAND-}" in
+    diagnose-build) module=build ;;
+    diagnose-system) module=system ;;
+    diagnose-release) module=release ;;
+    diagnose-health) module=health ;;
+    diagnose-all) module=all ;;
+    *) exit 64 ;;
+esac
+exec /usr/bin/sudo -n -- /usr/local/libexec/ekiden-diagnostics.py "$module" </dev/null 2>/dev/null

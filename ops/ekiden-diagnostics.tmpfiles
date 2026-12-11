@@ -1,0 +1,5 @@
+# Diagnostic gate and the existing deployer's lock inode after reboot.
+# Colon modifiers preserve the owner and permissions of an existing deploy lock.
+d /run/ekiden-diagnostics 0700 root root -
+f /run/ekiden-diagnostics/gate 0600 root root -
+f /run/lock/ekiden-deploy.lock :0600 :root :root -

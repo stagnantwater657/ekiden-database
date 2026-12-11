@@ -1,5 +1,6 @@
 import { allSources, honorFacts } from "./presentation.ts";
 import { database as dataset } from "../data/index.ts";
+import { canonicalAthleteId, mergedCatalog } from "./athlete-merges.ts";
 import { seasonYearFor } from "./seasons.ts";
 import { validateIdentity, normalizeName } from "./identity.ts";
 import type { Database, ResultRow } from "./model.ts";
@@ -213,7 +214,7 @@ export function validateDatabase(db: Database): void {
         throw new Error("Invalid result value");
   }
 }
-export function createFileRepository(db: Database) {
+export function createFileRepository(db: Database, resolveAthlete = (id: string) => id) {
   validateDatabase(db);
   const rows: ResultRow[] = db.results.map((result) => {
     const entry = db.entries.find((x) => x.id === result.entryId)!;
@@ -237,6 +238,7 @@ export function createFileRepository(db: Database) {
     },
     async search(filters: Filters) {
       const normalize = normalizeName;
+      const athleteId = resolveAthlete(filters.athlete);
       const matched = rows.filter(
         (row) =>
           (!filters.race || row.race.id === filters.race) &&
@@ -248,7 +250,7 @@ export function createFileRepository(db: Database) {
           (!filters.university || row.university?.id === filters.university) &&
           (!filters.section ||
             String(row.section.number) === filters.section) &&
-          (!filters.athlete || row.athlete.id === filters.athlete) &&
+          (!athleteId || row.athlete.id === athleteId) &&
           (!filters.q ||
             [row.athlete.name, ...(row.athlete.aliases ?? [])].some((name) =>
               normalize(name).includes(normalize(filters.q)),
@@ -298,7 +300,11 @@ export type EkidenRepository = ReturnType<typeof createFileRepository>;
 // Async contract lets a PostgreSQL adapter replace this implementation without page changes.
 let repository: EkidenRepository | undefined;
 export function getRepository(): EkidenRepository {
-  return (repository ??= createFileRepository(dataset));
+  if (!repository) {
+    validateDatabase(dataset);
+    repository = createFileRepository(mergedCatalog(dataset), canonicalAthleteId);
+  }
+  return repository;
 }
 
 function compareNullable(

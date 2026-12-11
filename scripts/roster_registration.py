@@ -3,16 +3,28 @@ The supplemental registry is atomic and append-only; original registry objects r
 """
 import copy,json,pathlib,uuid
 from identity_matching import Matcher,name
-from performance_import import atomic,load,digest,apply,rollback
+from performance_import import active_context,atomic,load,digest,apply,rollback
 
 def context(repo,state,*,historical_results=False):
  base=load(repo/'data/registry/entities.json');reg=copy.deepcopy(base)
  for key in ['athletes','sources','universities']:
   reg[key].extend(state.get(key,[]))
- history={}
- for eid in load(repo/'data/manifest.json'):
-  b=load(repo/'data/editions'/f'{eid}.json');entries={e['id']:e for e in b['entries']}
-  for r in b['results']:history.setdefault(r['athleteId'],[]).append({'university_id':r.get('representingUniversityId') or entries[r['entryId']].get('universityId'),'date':b['edition']['date'],'result_id':r['id']})
+ reg,history=active_context(repo,reg)
+ if historical_results:
+  # The distinct ID for an approved namesake can live only in the ordinary
+  # registry. Use actual race dates, not a later roster, for its affiliation.
+  ordinary=load(repo/'data/registry/ordinary-athletes.json')
+  reg['athletes'].extend(ordinary['athletes'])
+  reg['sources'].extend(ordinary['sources'])
+  profiles=state['profiles']+load(repo/'data/presentation/athlete-profiles.json')['profiles']
+  reg['ordinary_match_profiles']=[p['athleteId'] for p in profiles]
+  active={a['id'] for a in reg['athletes']}
+  for result in load(repo/'data/performances/results.json')['results']:
+   aid=result['athleteId']
+   if aid not in active:raise ValueError(f'Inactive ordinary result identity: {aid}')
+   history.setdefault(aid,[]).append(dict(university_id=result['universityId'],date=result['date'],
+                                         source_record_id=result['identity']['sourceRecordId'],
+                                         source_row=(result['source']['sha256'],result['source']['pointer'])))
  for profile in state.get('profiles',[]):
   for evidence in profile['identitySources']:
    # A roster observation establishes a school association for identity registration.
@@ -35,6 +47,13 @@ def register(registry,history,state,members,configs):
   result.update(name=m['name'],university_id=m['university_id'],source_id=sid,locator=m['locator'])
   if m.get('counter_evidence'):result['status']='IDENTITY_CONFLICT';decisions.append(result);continue
   if result['status'] in ['POSSIBLE_DUPLICATE_ID','UNCONFIRMED_NAME_VARIANT','IDENTITY_CONFLICT','SCHOOL_MISSING_OR_UNRESOLVED']:decisions.append(result);continue
+  # A newly resolved ID does not retroactively register a previously held
+  # member of an already processed roster. New snapshots remain eligible.
+  if (result['athlete_id'] in reg.get('merged_primary_ids',[]) and c in state['snapshots']
+      and not any(p['athleteId']==result['athlete_id'] and any(e['sourceId']==sid for e in p['identitySources']) for p in state['profiles'])):
+   result.update(athlete_id=None,status='ARCHIVED_ROSTER_HOLD',review_required=True,
+                 audit_marker='ARCHIVED_ROSTER_HOLD',reason='No prior enrollment from this snapshot')
+   decisions.append(result);continue
   if not any(s['id']==sid for s in reg['sources']):
    source={'id':sid,'title':c['university_name']+' 公式長距離名簿','url':c['roster_url'] if c['roster_url'].startswith('https://') else c['official_website'],'collectedAt':c['retrieved_at'],'locator':c['scope']+'; roster '+c['roster_url'],'coverage':'大学公式長距離選手の身份；PBは別途審査','revision':c['snapshot_sha256']}
    state['sources'].append(source);reg['sources'].append(source)

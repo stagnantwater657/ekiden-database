@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "name": "三林 明弥",
+      "universityId": "shinshu",
+      "primaryId": "athlete-iz24-13-5",
+      "sameSchoolIds": [
+        "athlete-aj25-18-5"
+      ],
+      "selectionIds": [
+        "athlete-iz23-13-5"
+      ]
+    },
+    {
+      "name": "吉原 諒",
+      "universityId": "nagoya",
+      "primaryId": "athlete-aj23-19-4",
+      "sameSchoolIds": [
+        "athlete-aj25-19-1"
+      ],
+      "selectionIds": [
+        "athlete-aj26-27-6"
+      ]
+    },
+    {
+      "name": "吉田 黎大",
+      "universityId": "nippon-sport-science",
+      "primaryId": "athlete-aj25-17-5",
+      "sameSchoolIds": [
+        "athlete-hk26-15-8"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "向田 祐翔",
+      "universityId": "tohoku",
+      "primaryId": "athlete-aj24-25-8",
+      "sameSchoolIds": [
+        "athlete-aj26-10-8"
+      ],
+      "selectionIds": [
+        "athlete-iz26-03-5"
+      ]
+    },
+    {
+      "name": "坂本 亘生",
+      "universityId": "kansai",
+      "primaryId": "athlete-aj24-19-4",
+      "sameSchoolIds": [
+        "athlete-aj25-21-6",
+        "athlete-iz26-17-3"
+      ],
+      "selectionIds": [
+        "athlete-aj26-26-4"
+      ]
+    },
+    {
+      "name": "大野 憲尚",
+      "universityId": "university-800953e13eb7",
+      "primaryId": "athlete-iz25-02-2",
+      "sameSchoolIds": [
+        "athlete-iz26-02-1"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "奥村 日向",
+      "universityId": "university-800953e13eb7",
+      "primaryId": "athlete-iz25-02-1",
+      "sameSchoolIds": [
+        "athlete-iz26-02-3"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "小川 晴也",
+      "universityId": "hiroshima-economics",
+      "primaryId": "athlete-aj25-24-3",
+      "sameSchoolIds": [
+        "athlete-iz26-19-1",
+        "athlete-aj26-24-2"
+      ],
+      "selectionIds": [
+        "athlete-iz25-22-6"
+      ]
+    },
+    {
+      "name": "小川 海里",
+      "universityId": "nagoya",
+      "primaryId": "athlete-aj23-19-1",
+      "sameSchoolIds": [
+        "athlete-aj25-19-7"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "山本 涼介",
+      "universityId": "university-a26b3cd4582e",
+      "primaryId": "athlete-aj25-26-3",
+      "sameSchoolIds": [
+        "athlete-iz25-19-1"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "岩田 玄弥",
+      "universityId": "university-96e731540e16",
+      "primaryId": "athlete-aj25-27-3",
+      "sameSchoolIds": [
+        "athlete-aj26-19-2"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "弓削 佑太",
+      "universityId": "kagoshima",
+      "primaryId": "athlete-aj23-25-2",
+      "sameSchoolIds": [
+        "athlete-aj24-21-3"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "旭 隼佑",
+      "universityId": "okayama",
+      "primaryId": "athlete-iz24-18-6",
+      "sameSchoolIds": [
+        "athlete-aj24-23-3"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "松林 直亮",
+      "universityId": "shinshu",
+      "primaryId": "athlete-iz24-13-3",
+      "sameSchoolIds": [
+        "athlete-aj25-18-8",
+        "athlete-iz25-14-3"
+      ],
+      "selectionIds": [
+        "athlete-iz23-13-3",
+        "athlete-aj23-26-8"
+      ]
+    },
+    {
+      "name": "横山 昇太郎",
+      "universityId": "niigata",
+      "primaryId": "athlete-aj23-18-8",
+      "sameSchoolIds": [
+        "athlete-aj24-24-2"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "河﨑 憲祐",
+      "universityId": "nagoya",
+      "primaryId": "athlete-aj23-19-2",
+      "sameSchoolIds": [
+        "athlete-iz24-14-1",
+        "athlete-aj25-19-8"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "福嶋 明大",
+      "universityId": "shinshu",
+      "primaryId": "athlete-iz26-14-2",
+      "sameSchoolIds": [
+        "athlete-aj26-18-3"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "秋野 僚太",
+      "universityId": "university-800953e13eb7",
+      "primaryId": "athlete-iz25-02-6",
+      "sameSchoolIds": [
+        "athlete-iz26-02-6"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "藤井 奏汰",
+      "universityId": "hiroshima-economics",
+      "primaryId": "athlete-iz23-18-3",
+      "sameSchoolIds": [
+        "athlete-aj25-24-7"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "藤本 悠太郎",
+      "universityId": "kagoshima",
+      "primaryId": "athlete-aj23-25-1",
+      "sameSchoolIds": [
+        "athlete-aj24-21-1"
+      ],
+      "selectionIds": [
+        "athlete-aj26-26-8"
+      ]
+    },
+    {
+      "name": "谷端 良鷹",
+      "universityId": "niigata",
+      "primaryId": "athlete-aj24-24-5",
+      "sameSchoolIds": [
+        "athlete-iz25-15-6"
+      ],
+      "selectionIds": []
+    },
+    {
+      "name": "阿部 祥典",
+      "universityId": "nagoya",
+      "primaryId": "athlete-aj23-19-3",
+      "sameSchoolIds": [
+        "athlete-aj25-19-4"
+      ],
+      "selectionIds": [
+        "athlete-aj26-27-5"
+      ]
+    }
+  ]
+}

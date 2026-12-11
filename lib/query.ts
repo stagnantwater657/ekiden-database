@@ -1,3 +1,5 @@
+import { canonicalAthleteId } from "./athlete-merges.ts";
+
 export type QueryParams = Record<string, string | string[] | undefined>;
 export const sortKeys = [
   "default",
@@ -43,7 +45,7 @@ export function parseFilters(params: QueryParams): Filters {
     year: read("year"),
     university: read("university"),
     section: read("section"),
-    athlete: read("athlete"),
+    athlete: canonicalAthleteId(read("athlete")),
     q: read("q").slice(0, 100),
     sort: sortKeys.includes(sort as SortKey) ? (sort as SortKey) : "default",
     direction: read("direction") === "desc" ? "desc" : "asc",

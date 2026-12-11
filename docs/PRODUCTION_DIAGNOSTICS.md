@@ -22,6 +22,8 @@
 | `diagnose-health` | 固定 Compose 项目 ekiden 的 web 服务是否运行、健康状态、重启次数、运行时长、固定回环地址的 HTTP 状态与 JSON 契约 | 不接受 URL、不跟随重定向。HTTP 健康单项不能证明版本。多容器歧义时不挑选其中之一。 |
 | `diagnose-all` | 一次有界采集返回上述四组完整字段 | 缺证保留 `unknown`。明确失败优先于未知，不能把成功收到回执当作全部正常。 |
 
+系统模块先读取构建器的内存、Swap 和 OOM 计数，最后才请求一次 Docker 空间统计。采集总时限仍为 12 秒，Docker 命令预留 0.5 秒用于清理和返回。空间统计最多使用剩余预算中的 6 秒，其他单次 Docker 调用仍不超过 3 秒。若空间统计超时，仅镜像、容器、卷和构建缓存这四项会标为 `unknown` / `TIMEOUT`。先前缺证的发布历史保留 `UNAVAILABLE`，已确认的失败仍然计为失败。超时不会自动重试。
+
 固定字段目录见 [ekiden_diagnostic_fields.py](../ops/ekiden_diagnostic_fields.py)。`expected: "observed"` 表示仅采集这一项，不对机器设容量门槛。`collected_at` 为服务器 UTC 快照时间。服务端正式入口标记 `source: "server"`，合成采集的默认值是 `"fixture"`。Runner 拒绝后者。标识本身不提供身份认证，要同时核对主机公钥及运行来源。隔离测试里的时间与数值均为夹具，不能充作生产观测。以管理员提供的事故为例，之前 Docker 声明禁止额外 Swap，但内核实际无限制。合成回执中对应检查行如下（非生产采样，非完整报文）。
 
 ```json

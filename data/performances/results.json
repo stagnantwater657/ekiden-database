@@ -19781,6 +19781,178 @@
         "sha256": "9c29381ef70c64485a72fcf9705bf9474e0fdfda8f4a3b09fc096eccb49352c0",
         "pointer": "/ResultInfo/1/4/ResultList/7"
       }
+    },
+    {
+      "id": "performance-1710e5da19a9adc6f61f5c03",
+      "athleteId": "athlete-aj23-19-1",
+      "observedName": "小川 海里（02）",
+      "registeredName": "小川 海里",
+      "universityId": "nagoya",
+      "observedAffiliation": "名古屋大学",
+      "meetId": "nssu-202611078",
+      "meetName": "第３３３回日本体育大学長距離競技会兼２６th NITTAIDAI Challenge Games",
+      "date": "2026-11-08",
+      "event": "5000m",
+      "surface": "track",
+      "distanceMetres": 5000,
+      "indoor": null,
+      "variant": "regular",
+      "heat": 22,
+      "round": "final",
+      "timeMilliseconds": 860180,
+      "timeOriginal": "14:20.18",
+      "precision": "centisecond",
+      "rank": 7,
+      "rankScope": "group",
+      "status": "finished",
+      "identity": {
+        "marker": "AUTO_MATCHED_SAME_SCHOOL_MERGE",
+        "ruleVersion": "5.8a-same-school-closure-v1",
+        "sourceRecordId": "candidate-ccac35d0fe87cc8440d588b3",
+        "approval": {
+          "rule": "same-school-name",
+          "priorIds": [
+            "athlete-aj25-19-7"
+          ],
+          "batchRow": 10
+        }
+      },
+      "source": {
+        "id": "nssu-snapshot-ea2bcb427a7531718a1b",
+        "url": "https://nittai-honbu.pecori.jp/nittai-result/202611078/shtml/result/track/20261108_2-4-6-0-25-3-3-0-5_ResultTrackA.json?a=1795957797375",
+        "snapshotPath": "ea2bcb427a75-20261108_2-4-6-0-25-3-3-0-5_ResultTrackA.json",
+        "sha256": "ea2bcb427a7531718a1b31ff2e2bf7c58e618797c30e44d410b5fa03efc5d295",
+        "pointer": "/ResultInfo/1/21/ResultList/6"
+      }
+    },
+    {
+      "id": "performance-3200d210407c1e76f5a0156b",
+      "athleteId": "athlete-aj23-19-3",
+      "observedName": "阿部 祥典（02）",
+      "registeredName": "阿部 祥典",
+      "universityId": "nagoya",
+      "observedAffiliation": "名古屋大学",
+      "meetId": "nssu-202611078",
+      "meetName": "第３３３回日本体育大学長距離競技会兼２６th NITTAIDAI Challenge Games",
+      "date": "2026-11-08",
+      "event": "5000m",
+      "surface": "track",
+      "distanceMetres": 5000,
+      "indoor": null,
+      "variant": "regular",
+      "heat": 22,
+      "round": "final",
+      "timeMilliseconds": 875530,
+      "timeOriginal": "14:35.53",
+      "precision": "centisecond",
+      "rank": 20,
+      "rankScope": "group",
+      "status": "finished",
+      "identity": {
+        "marker": "AUTO_MATCHED_SAME_SCHOOL_MERGE",
+        "ruleVersion": "5.8a-same-school-closure-v1",
+        "sourceRecordId": "candidate-3537e17c4553782c05bbbb73",
+        "approval": {
+          "rule": "same-school-name",
+          "priorIds": [
+            "athlete-aj25-19-4"
+          ],
+          "batchRow": 13
+        }
+      },
+      "source": {
+        "id": "nssu-snapshot-ea2bcb427a7531718a1b",
+        "url": "https://nittai-honbu.pecori.jp/nittai-result/202611078/shtml/result/track/20261108_2-4-6-0-25-3-3-0-5_ResultTrackA.json?a=1795957797375",
+        "snapshotPath": "ea2bcb427a75-20261108_2-4-6-0-25-3-3-0-5_ResultTrackA.json",
+        "sha256": "ea2bcb427a7531718a1b31ff2e2bf7c58e618797c30e44d410b5fa03efc5d295",
+        "pointer": "/ResultInfo/1/21/ResultList/19"
+      }
+    },
+    {
+      "id": "performance-86e059235170fb9f0e0dadb6",
+      "athleteId": "athlete-aj23-19-4",
+      "observedName": "吉原 諒（02）",
+      "registeredName": "吉原 諒",
+      "universityId": "nagoya",
+      "observedAffiliation": "名古屋大学",
+      "meetId": "nssu-202611078",
+      "meetName": "第３３３回日本体育大学長距離競技会兼２６th NITTAIDAI Challenge Games",
+      "date": "2026-11-08",
+      "event": "5000m",
+      "surface": "track",
+      "distanceMetres": 5000,
+      "indoor": null,
+      "variant": "regular",
+      "heat": 25,
+      "round": "final",
+      "timeMilliseconds": 846680,
+      "timeOriginal": "14:06.68",
+      "precision": "centisecond",
+      "rank": 28,
+      "rankScope": "group",
+      "status": "finished",
+      "identity": {
+        "marker": "AUTO_MATCHED_SAME_SCHOOL_MERGE",
+        "ruleVersion": "5.8a-same-school-closure-v1",
+        "sourceRecordId": "candidate-5a96607746656c2f854ff0c4",
+        "approval": {
+          "rule": "same-school-name",
+          "priorIds": [
+            "athlete-aj25-19-1"
+          ],
+          "batchRow": 16
+        }
+      },
+      "source": {
+        "id": "nssu-snapshot-ea2bcb427a7531718a1b",
+        "url": "https://nittai-honbu.pecori.jp/nittai-result/202611078/shtml/result/track/20261108_2-4-6-0-25-3-3-0-5_ResultTrackA.json?a=1795957797375",
+        "snapshotPath": "ea2bcb427a75-20261108_2-4-6-0-25-3-3-0-5_ResultTrackA.json",
+        "sha256": "ea2bcb427a7531718a1b31ff2e2bf7c58e618797c30e44d410b5fa03efc5d295",
+        "pointer": "/ResultInfo/1/24/ResultList/27"
+      }
+    },
+    {
+      "id": "performance-06b3b846561e8b5a48ab5448",
+      "athleteId": "athlete-aj23-25-1",
+      "observedName": "藤本 悠太郎（01）",
+      "registeredName": "藤本 悠太郎",
+      "universityId": "kagoshima",
+      "observedAffiliation": "鹿児島大学",
+      "meetId": "nssu-202611078",
+      "meetName": "第３３３回日本体育大学長距離競技会兼２６th NITTAIDAI Challenge Games",
+      "date": "2026-11-07",
+      "event": "10000m",
+      "surface": "track",
+      "distanceMetres": 10000,
+      "indoor": null,
+      "variant": "regular",
+      "heat": 3,
+      "round": "final",
+      "timeMilliseconds": 1772750,
+      "timeOriginal": "29:32.75",
+      "precision": "centisecond",
+      "rank": 7,
+      "rankScope": "group",
+      "status": "finished",
+      "identity": {
+        "marker": "AUTO_MATCHED_SAME_SCHOOL_MERGE",
+        "ruleVersion": "5.8a-same-school-closure-v1",
+        "sourceRecordId": "candidate-766f82b49d6c38324214b267",
+        "approval": {
+          "rule": "same-school-name",
+          "priorIds": [
+            "athlete-aj24-21-1"
+          ],
+          "batchRow": 17
+        }
+      },
+      "source": {
+        "id": "nssu-snapshot-9c29381ef70c64485a72",
+        "url": "https://nittai-honbu.pecori.jp/nittai-result/202611078/shtml/result/track/20261107_2-6-6-0-5-3-3-0-5_ResultTrackA.json?a=1796052379723",
+        "snapshotPath": "9c29381ef70c-20261107_2-6-6-0-5-3-3-0-5_ResultTrackA.json",
+        "sha256": "9c29381ef70c64485a72fcf9705bf9474e0fdfda8f4a3b09fc096eccb49352c0",
+        "pointer": "/ResultInfo/1/2/ResultList/6"
+      }
     }
   ],
   "batches": [
@@ -20356,6 +20528,18 @@
       ],
       "importedOn": "2026-12-10",
       "ruleVersion": "5.8a-manual-distinct-athlete-v1"
+    },
+    {
+      "id": "phase5-8a-same-school-closure",
+      "inputHash": "03a88357e2ae060b5e06326467f477d87bf66134cab55f1fa1d5503faaf50bd9",
+      "recordIds": [
+        "performance-1710e5da19a9adc6f61f5c03",
+        "performance-3200d210407c1e76f5a0156b",
+        "performance-86e059235170fb9f0e0dadb6",
+        "performance-06b3b846561e8b5a48ab5448"
+      ],
+      "importedOn": "2026-12-11",
+      "ruleVersion": "5.8a-same-school-closure-v1"
     }
   ]
 }

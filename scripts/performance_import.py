@@ -2,6 +2,10 @@
 Never writes registry, editions, athlete profiles, PBs or source snapshots.
 """
 import argparse, copy, datetime, hashlib, json, os, pathlib, re, tempfile
+if __package__:
+ from .identity_matching import canonical_context
+else:
+ from identity_matching import canonical_context
 EVENTS={'5000m':('track',5000),'10000m':('track',10000),'half-marathon':('road',21097.5),'5km':('road',5000),'10km':('road',10000),'marathon':('road',42195)}
 def load(p):return json.loads(pathlib.Path(p).read_text(encoding='utf-8-sig'))
 def digest(v):return hashlib.sha256(json.dumps(v,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
@@ -93,6 +97,11 @@ def rollback(path,backup,write=False):
   if b['before'] is None:path.unlink()
   else:atomic(path,b['before'].encode())
  return {'rollbackReady':True,'written':write}
+def active_context(repo, registry):
+ merges=load(repo/'data/registry/athlete-merges.json')
+ editions=(load(repo/'data/editions'/f'{eid}.json') for eid in load(repo/'data/manifest.json'))
+ return canonical_context(registry,merges,editions)
+
 def load_registry(repo):
  reg=load(repo/'data/registry/entities.json')
  for extra in (repo/'data/registry/university-rosters.json', repo/'data/registry/ordinary-athletes.json'):
@@ -103,7 +112,8 @@ def load_registry(repo):
    for entity in additions.get(key,[]):
     if entity['id'] in ids and ids[entity['id']]!=entity:raise ValueError('Conflicting roster registry')
     if entity['id'] not in ids:reg[key].append(entity)
- return reg
+ # A stale manifest targeting a redirected ID must fail convert() before writing.
+ return active_context(repo,reg)[0]
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('--repo',type=pathlib.Path,default=pathlib.Path(__file__).resolve().parents[1]);p.add_argument('--input');p.add_argument('--batch');p.add_argument('--backup',required=True);p.add_argument('--write',action='store_true');p.add_argument('--rollback',action='store_true');a=p.parse_args();path=a.repo/'data/performances/results.json'

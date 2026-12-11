@@ -248,8 +248,75 @@ class SystemTests(unittest.TestCase):
         report = collector.collect("all", fixture)
         self.assertEqual(row(report, "memory_swap_max")["status"], "pass")
         self.assertEqual(row(report, "http_health")["error_code"], "TIMEOUT")
+        self.assertEqual(row(report, "activated_at")["error_code"], "UNAVAILABLE")
+        self.assertEqual(row(report, "web_running")["error_code"], "WEB_STOPPED")
+        self.assertEqual(row(report, "builder_oom_count")["status"], "pass")
         self.assertNotIn("SECRET", json.dumps(public.public_report(encode(report), "all")))
 
+    def test_inventory_timeout_preserves_release_history_and_builder_metrics(self):
+        fixture = SystemFixture()
+        fixture.record = lambda: {"sha": SHA, "image_id": IMAGE_ID, "config_digest": IMAGE_ID}
+        fixture.image_revision = lambda image: SHA
+        fixture.web = lambda: {"Image": IMAGE_ID, "RestartCount": 1, "State": {
+            "Running": True, "StartedAt": "2020-01-01T00:00:00Z", "Health": {"Status": "healthy"}}}
+        fixture.healthy_http = lambda: True
+        inventory = {"docker_images_bytes", "docker_containers_bytes", "docker_volumes_bytes",
+                     "docker_build_cache_bytes"}
+        for error in (TimeoutError, collector.CollectionDeadline, OSError):
+            with self.subTest(error=error), mock.patch.object(fixture, "docker_usage", side_effect=error) as call:
+                report = collector.collect("all", fixture)
+                call.assert_called_once_with()
+                summary = public.public_report(encode(report), "all")
+                self.assertEqual(summary["overall_status"], "unknown")
+                missing = {c["name"]: c["error_code"] for c in summary["checks"] if c["status"] == "unknown"}
+                self.assertEqual(missing, {
+                    **dict.fromkeys(inventory, "UNAVAILABLE" if error is OSError else "TIMEOUT"),
+                    **dict.fromkeys(("activated_at", "pending_activation", "last_deploy_result",
+                                     "last_failure_stage", "last_failure_code"), "UNAVAILABLE")})
+                self.assertEqual(sum(c["status"] == "pass" for c in summary["checks"]), 50)
+                for key in ("builder_memory_current_bytes", "builder_swap_current_bytes",
+                            "builder_oom_count", "builder_oom_kill_count"):
+                    self.assertEqual(row(summary, key)["actual"], "withheld")
+        self.assertEqual(collector.collect("system", fixture)["overall_status"], "pass")
+
+    def test_inventory_alarm_preserves_failure_and_unavailable_metrics(self):
+        fixture = SystemFixture()
+        fixture.limits["memory.swap.max"] = "max"
+        fixture.record = fixture.web = lambda: None
+        fixture.healthy_http = lambda: True
+        fixture.docker_fs_used = mock.Mock(side_effect=OSError)
+        fixture.docker_usage = mock.Mock(side_effect=collector.CollectionDeadline)
+        report = collector.collect("all", fixture)
+        self.assertEqual(report["overall_status"], "fail")
+        self.assertEqual(row(report, "memory_swap_max")["error_code"], "BUILD_LIMITS_INVALID")
+        self.assertEqual(row(report, "docker_filesystem_used_bytes")["error_code"], "UNAVAILABLE")
+        self.assertEqual(row(report, "docker_images_bytes")["error_code"], "TIMEOUT")
+
+    def test_hard_deadline_before_inventory_stops_collection(self):
+        fixture = SystemFixture()
+        fixture.docker_fs_used = mock.Mock(side_effect=collector.CollectionDeadline)
+        fixture.docker_usage = mock.Mock()
+        report = collector.collect("system", fixture)
+        self.assertEqual(row(report, "cpu_count")["actual"], 3)
+        self.assertEqual(row(report, "docker_filesystem_used_bytes")["error_code"], "TIMEOUT")
+        fixture.docker_usage.assert_not_called()
+
+    def test_inventory_uses_remaining_deadline_once(self):
+        with mock.patch.object(collector.time, "monotonic", return_value=100) as clock, \
+             mock.patch.object(collector, "run_docker", return_value="Images|3GB") as run:
+            probe = collector.LinuxProbe()
+            self.assertEqual(probe.deadline, 112)
+            probe.docker("info")
+            self.assertEqual(run.call_args.args[1], 3)
+            self.assertEqual(probe.docker_usage()["docker_images_bytes"], 3_000_000_000)
+            self.assertEqual(run.call_args.args[1], 6)
+            clock.return_value = 110
+            probe.docker_usage()
+            self.assertEqual(run.call_args.args[1], 1.5)
+            clock.return_value = 111.5
+            with self.assertRaises(TimeoutError):
+                probe.docker_usage()
+            self.assertEqual(run.call_count, 3)
 
 
 class ReleaseAndHealth(unittest.TestCase):

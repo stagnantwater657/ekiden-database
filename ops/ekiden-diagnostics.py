@@ -37,6 +37,9 @@ LOCK = Path("/run/lock/ekiden-deploy.lock")
 GATE = Path("/run/ekiden-diagnostics/gate")
 MAX_BYTES = 128 * 1024
 SESSION_SECONDS = 12
+TIMED_OUT = object()
+DOCKER_SIZES = {"Images": "docker_images_bytes", "Containers": "docker_containers_bytes",
+                "Local Volumes": "docker_volumes_bytes", "Build Cache": "docker_build_cache_bytes"}
 UNAVAILABLE = (OSError, ValueError, KeyError, TypeError, IndexError, AttributeError,
                OverflowError, RecursionError, http.client.HTTPException)
 
@@ -103,7 +106,9 @@ def report(module, values, missing="UNAVAILABLE"):
             continue
         for name, (expected, kind, code) in fields.items():
             actual = values.get(name)
-            if actual is None or not valid(name, kind, actual):
+            if actual is TIMED_OUT:
+                actual, status, error = None, "unknown", "TIMEOUT"
+            elif actual is None or not valid(name, kind, actual):
                 actual, status, error = None, "unknown", missing
             elif expected == catalog.OBSERVED or expected == actual:
                 status, error = "pass", None
@@ -217,10 +222,10 @@ def system(probe, out):
     disk = measured(probe.disk)
     if disk:
         out["disk_total_bytes"], out["disk_free_bytes"] = disk
-    out["docker_filesystem_used_bytes"] = measured(probe.docker_fs_used)
-    usage = measured(probe.docker_usage)
-    if usage:
-        out.update(usage)
+    try:
+        out["docker_filesystem_used_bytes"] = measured(probe.docker_fs_used)
+    except TimeoutError:
+        out["docker_filesystem_used_bytes"] = TIMED_OUT
     builder = measured(probe.builder)
     group = measured(probe.group, builder) if builder else None
     if group is not None:
@@ -231,12 +236,21 @@ def system(probe, out):
             out["builder_oom_count"] = measured(lambda: int(events["oom"]))
             out["builder_oom_kill_count"] = measured(lambda: int(events["oom_kill"]))
 
+    # Run the expensive inventory last. Even a hard alarm here must not
+    # overwrite earlier failures or relabel unavailable release history.
+    try:
+        usage = measured(probe.docker_usage)
+        if usage:
+            out.update(usage)
+    except (TimeoutError, CollectionDeadline):
+        out.update(dict.fromkeys(DOCKER_SIZES.values(), TIMED_OUT))
+
 
 def release(probe, out):
     # The deployer retains ready files after activation and does not journal outcomes.
     # Only an empty ready directory proves there is no prepared version.
-    if measured(probe.ready_empty) is True:
-        out["pending_activation"] = False
+    out.update(dict.fromkeys(("activated_at", "last_deploy_result", "last_failure_stage", "last_failure_code")))
+    out["pending_activation"] = False if measured(probe.ready_empty) is True else None
     record = measured(probe.record)
     if record:
         out["recorded_sha"] = record["sha"]
@@ -262,7 +276,10 @@ def release(probe, out):
 
 
 def health(probe, out):
-    out["http_health"] = measured(probe.healthy_http)
+    try:
+        out["http_health"] = measured(probe.healthy_http)
+    except TimeoutError:
+        out["http_health"] = TIMED_OUT
     web = probe.web()
     if web is None:
         out["web_running"] = False
@@ -286,8 +303,12 @@ def collect(module, probe):
         if module in ("all", name):
             try:
                 fn(probe, values)
-            except TimeoutError:
-                return report(module, values, "TIMEOUT")
+            except (TimeoutError, CollectionDeadline) as exc:
+                # Only uncollected fields in the interrupted module are affected.
+                for field in FIELDS[name]:
+                    values.setdefault(field, TIMED_OUT)
+                if isinstance(exc, CollectionDeadline):
+                    break
             except UNAVAILABLE:
                 pass
     return report(module, values)
@@ -392,17 +413,15 @@ WEB_VIEW = ('{"Image":{{json .Image}},"Config":{"Image":{{json .Config.Image}}},
 
 
 def docker_sizes(lines):
-    names = {"Images": "docker_images_bytes", "Containers": "docker_containers_bytes",
-             "Local Volumes": "docker_volumes_bytes", "Build Cache": "docker_build_cache_bytes"}
     result = {}
     for line in lines.splitlines():
         category, size = line.split("|")
-        if category not in names:
+        if category not in DOCKER_SIZES:
             continue
         match = re.fullmatch(r"([0-9]{1,12}(?:\.[0-9]{1,6})?)\s*(B|kB|KB|MB|GB|TB|PB)", size)
         if match:
             scale = {"B": 0, "kB": 1, "KB": 1, "MB": 2, "GB": 3, "TB": 4, "PB": 5}[match[2]]
-            result[names[category]] = round(float(match[1]) * 1000**scale)
+            result[DOCKER_SIZES[category]] = round(float(match[1]) * 1000**scale)
     return result
 
 
@@ -415,10 +434,12 @@ class LinuxProbe:
         return sibling("ekiden-source.py")
 
     def docker(self, *args):
-        remaining = self.deadline - time.monotonic()
+        # Reserve time for process cleanup and serialization before SIGALRM.
+        remaining = self.deadline - time.monotonic() - 0.5
         if remaining <= 0:
             raise TimeoutError
-        return run_docker(args, min(3.0, remaining))
+        limit = 6.0 if args[:2] == ("system", "df") else 3.0
+        return run_docker(args, min(limit, remaining))
 
     def config(self):
         # The same root-managed paths, image digest patterns and permissions as deploy.

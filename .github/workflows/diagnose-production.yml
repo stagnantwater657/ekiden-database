@@ -1,0 +1,37 @@
+name: Production diagnostics (manual read only)
+on:
+  workflow_dispatch:
+    inputs:
+      module:
+        description: Read one diagnostics module or a combined snapshot
+        type: choice
+        required: true
+        default: build
+        options: [build, system, release, health, all]
+permissions:
+  contents: read
+# A pending diagnostic must never replace a pending deployment.
+concurrency:
+  group: production-read-only-diagnostics
+  cancel-in-progress: false
+jobs:
+  diagnose:
+    if: github.repository == 'stagnantwater657/ekiden-database' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    environment:
+      name: production-diagnostics
+      deployment: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Read and validate the public diagnostic summary
+        env:
+          DIAG_MODULE: ${{ inputs.module }}
+          DIAG_HOST: ${{ secrets.DIAG_HOST }}
+          DIAG_PORT: ${{ secrets.DIAG_PORT }}
+          DIAG_KNOWN_HOST: ${{ secrets.DIAG_KNOWN_HOST }}
+          DIAG_SSH_KEY: ${{ secrets.DIAG_SSH_KEY }}
+        run: /bin/bash ops/runner-diagnostics.sh "$DIAG_MODULE"

@@ -1,0 +1,15 @@
+# Append this account-specific block at the end of the effective sshd config.
+Match User ekiden-diag
+    AuthenticationMethods publickey
+    PubkeyAuthentication yes
+    PasswordAuthentication no
+    KbdInteractiveAuthentication no
+    AuthorizedKeysFile /etc/ssh/ekiden-diag.keys
+    AuthorizedKeysCommand none
+    TrustedUserCAKeys none
+    ForceCommand /usr/local/libexec/ekiden-diagnostic-command
+    DisableForwarding yes
+    PermitTTY no
+    PermitTunnel no
+    PermitUserRC no
+    MaxSessions 1

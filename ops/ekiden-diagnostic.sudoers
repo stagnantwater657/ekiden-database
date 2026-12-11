@@ -1,0 +1,5 @@
+# Install as /etc/sudoers.d/ekiden-diagnostic, root:root 0440.
+Defaults:ekiden-diag env_reset,!setenv
+Defaults:ekiden-diag secure_path=/usr/sbin:/usr/bin:/sbin:/bin
+Defaults!/usr/local/libexec/ekiden-diagnostics.py !use_pty
+ekiden-diag ALL=(root) NOPASSWD: NOSETENV: /usr/local/libexec/ekiden-diagnostics.py build, /usr/local/libexec/ekiden-diagnostics.py system, /usr/local/libexec/ekiden-diagnostics.py release, /usr/local/libexec/ekiden-diagnostics.py health, /usr/local/libexec/ekiden-diagnostics.py all

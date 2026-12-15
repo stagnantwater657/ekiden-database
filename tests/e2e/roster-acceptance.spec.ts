@@ -1,3 +1,4 @@
+import { canonicalAthleteId } from "../../lib/athlete-merges.ts";
 import { officialRosterRole } from "../../lib/roster-registry.ts";
 import { test, expect } from "@playwright/test";
 import { additions as roster } from "../../lib/roster-registry.ts";
@@ -128,13 +129,20 @@ test("updated university lists and enriched profiles are visible", async ({page}
 import legacyEntities from "../../data/registry/entities.json" with {type:"json"};
 import legacyProfiles from "../../data/presentation/athlete-profiles.json" with {type:"json"};
 
-test("legacy athlete routes render without requiring a physical profile", async ({request}) => {
+test("legacy athlete routes render without requiring a physical profile", async ({request, page}) => {
   test.setTimeout(120_000);
   const prior = new Set([...legacyProfiles.profiles, ...roster.profiles.slice(0,361)].map(p => p.athleteId));
   const ids = legacyEntities.athletes.filter(a => !prior.has(a.id));
   expect(ids).toHaveLength(823);
-  for (let i=0;i<ids.length;i+=12) {
-    await Promise.all(ids.slice(i,i+12).map(async ({id})=>{
+  const direct = ids.filter(({id}) => canonicalAthleteId(id) === id);
+  for (const {id} of ids.filter(({id}) => canonicalAthleteId(id) !== id)) {
+    const target = canonicalAthleteId(id);
+    await page.goto(`/athletes/${id}`);
+    await expect(page).toHaveURL(url => url.pathname === `/athletes/${target}`);
+    await expect(page.getByRole("heading", { name: /三大驿传战绩/ })).toBeVisible();
+  }
+  for (let i=0;i<direct.length;i+=12) {
+    await Promise.all(direct.slice(i,i+12).map(async ({id})=>{
       const response = await request.get(`/athletes/${id}`);
       try {
         expect(response.status(),id).toBe(200);

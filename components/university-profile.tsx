@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { universityFinishers } from "../lib/performance-results";
 import type { UniversityArchive } from "../lib/profiles";
 import { yearRange } from "../lib/profiles";
 import { formatTime, queryHref } from "../lib/query";
@@ -6,6 +7,7 @@ import { ProfileSources } from "./athlete-profile";
 import { Empty } from "./database";
 export function UniversityProfile({ profile }: { profile: UniversityArchive }) {
   const { university, performances } = profile;
+  const finishers = universityFinishers(university.id);
   return (
     <>
       <header className="archive-header">
@@ -195,7 +197,7 @@ export function UniversityProfile({ profile }: { profile: UniversityArchive }) {
             )}
           </div>
         ) : (
-          <Empty>尚未收录可核验的历史选手。</Empty>
+          <Empty>尚未收录可核验的驿传出场选手。</Empty>
         )}
       </section>
       {profile.rosterAthletes.length > 0 && (
@@ -205,6 +207,20 @@ export function UniversityProfile({ profile }: { profile: UniversityArchive }) {
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {profile.rosterAthletes.map(athlete => (
               <li key={athlete.id}><Link className="archive-link" href={`/athletes/${athlete.id}`}>{athlete.name}</Link></li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {finishers.length > 0 && (
+        <section className="archive-section" aria-labelledby="ordinary-finishers">
+          <h2 id="ordinary-finishers" className="section-heading">普通比赛参赛选手</h2>
+          <p className="source-note">按成绩单所列的比赛当日所属汇总。当前在校状态请另查官方名册。</p>
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {finishers.map(({ id, name, finishes }) => (
+              <li key={id}>
+                <Link className="archive-link" href={`/athletes/${id}`} prefetch={false} lang="ja">{name}</Link>
+                <span className="ml-2 text-xs text-[var(--muted)]">{finishes} 次完赛</span>
+              </li>
             ))}
           </ul>
         </section>

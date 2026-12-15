@@ -1,0 +1,86 @@
+[
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2026/2026-05-30_result.pdf",
+    "sha256": "8a1bc9f22cb8a6ac39540d72f7ef92ace0a3ee4a889b25b5c5890526379e95ea",
+    "date": "2026-05-30",
+    "event": "10000m",
+    "meet_id": "nssu-329",
+    "meet_name": "第329回日本体育大学長距離競技会",
+    "pages": [19, 20],
+    "layout": "track-columns",
+    "kind": "track-pdf",
+    "variant": "regular"
+  },
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2026/2026-05-30_result.pdf",
+    "sha256": "8a1bc9f22cb8a6ac39540d72f7ef92ace0a3ee4a889b25b5c5890526379e95ea",
+    "date": "2026-05-31",
+    "event": "5000m",
+    "meet_id": "nssu-329",
+    "meet_name": "第329回日本体育大学長距離競技会",
+    "pages": [8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    "layout": "track-columns",
+    "kind": "track-pdf",
+    "variant": "regular"
+  },
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2026/2026-05-30_result.pdf",
+    "sha256": "8a1bc9f22cb8a6ac39540d72f7ef92ace0a3ee4a889b25b5c5890526379e95ea",
+    "date": "2026-05-31",
+    "event": "5000m",
+    "meet_id": "ncg-22",
+    "meet_name": "第22回NITTAIDAI Challenge Games",
+    "pages": [18],
+    "layout": "track-columns",
+    "kind": "track-pdf",
+    "variant": "NCG"
+  },
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2026/2026-11-21_result.pdf",
+    "sha256": "3da46a6954fcaf7c601464f59a55af954d6389a8c6c98267f78ca6460c68de26",
+    "date": "2026-11-21",
+    "event": "10000m",
+    "meet_id": "ncg-27",
+    "meet_name": "第27回NITTAIDAI Challenge Games",
+    "pages": [2, 3, 4],
+    "layout": "track-columns",
+    "kind": "track-pdf",
+    "variant": "NCG"
+  },
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2026/2026-11-28_result.pdf",
+    "sha256": "b6c1df7369428eeb003dc6741cbb5304ebd9fdfda01a7f3591ffae54fc8f0416",
+    "date": "2026-11-28",
+    "event": "5000m",
+    "meet_id": "nssu-334",
+    "meet_name": "第334回日本体育大学長距離競技会",
+    "pages": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+    "layout": "track-columns",
+    "kind": "track-pdf",
+    "variant": "regular"
+  },
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2026/2026-11-28_result.pdf",
+    "sha256": "b6c1df7369428eeb003dc6741cbb5304ebd9fdfda01a7f3591ffae54fc8f0416",
+    "date": "2026-11-28",
+    "event": "5000m",
+    "meet_id": "ncg-27",
+    "meet_name": "第27回NITTAIDAI Challenge Games",
+    "pages": [12],
+    "layout": "track-columns",
+    "kind": "track-pdf",
+    "variant": "NCG"
+  },
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2026/2026-11-28_result.pdf",
+    "sha256": "b6c1df7369428eeb003dc6741cbb5304ebd9fdfda01a7f3591ffae54fc8f0416",
+    "date": "2026-11-29",
+    "event": "10000m",
+    "meet_id": "nssu-334",
+    "meet_name": "第334回日本体育大学長距離競技会",
+    "pages": [13, 14, 15, 16, 17, 18],
+    "layout": "track-columns",
+    "kind": "track-pdf",
+    "variant": "regular"
+  }
+]

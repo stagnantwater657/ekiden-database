@@ -2,7 +2,7 @@
 The supplemental registry is atomic and append-only; original registry objects remain immutable.
 """
 import copy,json,pathlib,uuid
-from identity_matching import Matcher,name
+from identity_matching import Matcher,name,ordinary_context
 from performance_import import active_context,atomic,load,digest,apply,rollback
 
 def context(repo,state,*,historical_results=False):
@@ -18,8 +18,10 @@ def context(repo,state,*,historical_results=False):
   reg['sources'].extend(ordinary['sources'])
   profiles=state['profiles']+load(repo/'data/presentation/athlete-profiles.json')['profiles']
   reg['ordinary_match_profiles']=[p['athleteId'] for p in profiles]
+  results=load(repo/'data/performances/results.json')['results']
+  reg=ordinary_context(reg,load(repo/'data/registry/athlete-merges.json'),state['profiles'],results)
   active={a['id'] for a in reg['athletes']}
-  for result in load(repo/'data/performances/results.json')['results']:
+  for result in results:
    aid=result['athleteId']
    if aid not in active:raise ValueError(f'Inactive ordinary result identity: {aid}')
    history.setdefault(aid,[]).append(dict(university_id=result['universityId'],date=result['date'],

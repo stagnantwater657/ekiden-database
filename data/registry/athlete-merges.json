@@ -220,5 +220,231 @@
         "athlete-aj26-27-5"
       ]
     }
+  ],
+  "ordinaryRedirects": [
+    {
+      "primaryId": "athlete-f3106c8f-3be6-41aa-8cb4-d943b9cc3cf1",
+      "retiredId": "athlete-d02309f5-7aef-5c1e-8529-f560504510f3",
+      "name": "與那嶺斗翔",
+      "retiredName": "与那嶺 斗翔",
+      "universityId": "university-13d0f5d5778d",
+      "registrationResultId": "performance-cd0d26d5992ca28ef036501f"
+    },
+    {
+      "primaryId": "athlete-f574cfca-420b-40d4-bad8-b0197db1e9be",
+      "retiredId": "athlete-8f92ea24-71e9-5224-81f2-93f2d617923f",
+      "name": "齋藤 慶",
+      "retiredName": "齊藤 慶",
+      "universityId": "nippon-sport-science",
+      "registrationResultId": "performance-97d542df5ef53270f64a22f2"
+    },
+    {
+      "primaryId": "athlete-f266d162-b0dc-4f6b-961b-b4d0b3bc138f",
+      "retiredId": "athlete-2b6718da-6255-5a75-b003-37dde1d97a11",
+      "name": "松本 瑠生",
+      "retiredName": "松本 琉生",
+      "universityId": "university-f24e9a41eb0a",
+      "registrationResultId": "performance-afdf74d617b6ba9a57bf935c"
+    },
+    {
+      "primaryId": "athlete-14f355d9-a720-4e4c-a193-1b5e762f9bad",
+      "retiredId": "athlete-6e883581-f83b-52b0-9cc0-ef993f326e26",
+      "name": "國分 渉夢",
+      "retiredName": "國分 夢",
+      "universityId": "university-13d0f5d5778d",
+      "registrationResultId": "performance-28abea39fb9e8fe6e92e0036"
+    },
+    {
+      "primaryId": "athlete-445fc67a-0b30-4317-945a-07e76ffd05de",
+      "retiredId": "athlete-236a5694-1616-5143-a3cc-99c5f759481d",
+      "name": "岡﨑 新陽",
+      "retiredName": "岡 新陽",
+      "universityId": "university-a3923202960f",
+      "registrationResultId": "performance-214c8b8c4cc2529029a1871c"
+    },
+    {
+      "primaryId": "athlete-23bf1ea9-1003-48e3-ae90-1f22d99678f6",
+      "retiredId": "athlete-273d5b78-62a4-5d7c-8f1f-83bdd342fde3",
+      "name": "髙橋 遥斗",
+      "retiredName": "橋 遥斗",
+      "universityId": "university-f24e9a41eb0a",
+      "registrationResultId": "performance-7918e98938414f28fb29f092"
+    },
+    {
+      "primaryId": "athlete-1e3770e8-4af8-4d50-950c-3c04e60da681",
+      "retiredId": "athlete-6f926ad1-c2b4-572d-8d18-1f83e481b750",
+      "name": "野﨑 翔太郎",
+      "retiredName": "野 翔太郎",
+      "universityId": "university-29abf9102602",
+      "registrationResultId": "performance-d4a829f125af5251b10e58e4"
+    }
+  ],
+  "ordinaryCorrections": [
+    {
+      "id": "performance-569b75ab63f963f122ad61ba",
+      "old": "athlete-39a00428-b431-4970-bdf2-f53235af63eb",
+      "new": "athlete-e1725efc-9d40-51bc-acd6-caf6f373e934",
+      "oldName": "木村 駿太",
+      "newName": "木村 駿太",
+      "source": "candidate-b5037a40a393db285a746815",
+      "university": "university-f95b7ec36d5f",
+      "effectiveBatch": "r18-20261215",
+      "originalDigest": "c679c34e7e696353b728ed26b0df17d8a3ab8542a31b134eecd3d04de4ed452b"
+    },
+    {
+      "id": "performance-cd0d26d5992ca28ef036501f",
+      "old": "athlete-d02309f5-7aef-5c1e-8529-f560504510f3",
+      "new": "athlete-f3106c8f-3be6-41aa-8cb4-d943b9cc3cf1",
+      "oldName": "与那嶺 斗翔",
+      "newName": "與那嶺斗翔",
+      "source": "candidate-20c0b6fabf33d64d8383d81f",
+      "university": "university-13d0f5d5778d",
+      "effectiveBatch": "r18-20261215",
+      "originalDigest": "ac7fa0c0126ecfc1f49f33ff0cbcaef9d078b19bfdcaef13c1564b31251bf2b0"
+    },
+    {
+      "id": "performance-077fbfa0363c909f58c39d00",
+      "old": "athlete-b18848ad-5e9c-420c-a61b-f19c413e9aa7",
+      "new": "athlete-48012942-e7b4-58b5-9589-c536887a7da2",
+      "oldName": "小島 光稀",
+      "newName": "小島 光稀",
+      "source": "candidate-6e5a47d122a6c0ed0e3d73e4",
+      "university": "university-22e620dddc41",
+      "effectiveBatch": "r19-20261215",
+      "originalDigest": "605a1cb8b866d5463c75e787117c88909240b7f9fcaad9d4e5e7060b26498811"
+    },
+    {
+      "id": "performance-97d542df5ef53270f64a22f2",
+      "old": "athlete-8f92ea24-71e9-5224-81f2-93f2d617923f",
+      "new": "athlete-f574cfca-420b-40d4-bad8-b0197db1e9be",
+      "oldName": "齊藤 慶",
+      "newName": "齋藤 慶",
+      "source": "candidate-a60134ad04c5976fb994fca6",
+      "university": "nippon-sport-science",
+      "effectiveBatch": "r19-20261215",
+      "originalDigest": "07dc0e5f0c67722e2b544c5bb2a2aae083fd192a41b0ae9389a2e0a3dd9006e6"
+    },
+    {
+      "id": "performance-991f8832e9addf61ec963b24",
+      "old": "athlete-8f92ea24-71e9-5224-81f2-93f2d617923f",
+      "new": "athlete-f574cfca-420b-40d4-bad8-b0197db1e9be",
+      "oldName": "齊藤 慶",
+      "newName": "齋藤 慶",
+      "source": "candidate-914f970b68f3d4d8934c5ef9",
+      "university": "nippon-sport-science",
+      "effectiveBatch": "r19-20261215",
+      "originalDigest": "2b4e39fc7e6d498739a4b1a84f2ca7ddae394d6466f7fa07a01df6d42b74f053"
+    },
+    {
+      "id": "performance-afdf74d617b6ba9a57bf935c",
+      "old": "athlete-2b6718da-6255-5a75-b003-37dde1d97a11",
+      "new": "athlete-f266d162-b0dc-4f6b-961b-b4d0b3bc138f",
+      "oldName": "松本 琉生",
+      "newName": "松本 瑠生",
+      "source": "candidate-56bbb44efbd987622f986dba",
+      "university": "university-f24e9a41eb0a",
+      "effectiveBatch": "r19-20261215",
+      "originalDigest": "5160304bba1ac0b71a3f25d247cee21c5334dfcc5520243241f2f8fdba364ddc"
+    },
+    {
+      "id": "performance-214c8b8c4cc2529029a1871c",
+      "old": "athlete-236a5694-1616-5143-a3cc-99c5f759481d",
+      "new": "athlete-445fc67a-0b30-4317-945a-07e76ffd05de",
+      "oldName": "岡 新陽",
+      "newName": "岡﨑 新陽",
+      "source": "candidate-694a63173f1846ce060fb1db",
+      "university": "university-a3923202960f",
+      "effectiveBatch": "r19-20261215",
+      "originalDigest": "eb65602d2d4cfb2fcfa57d274c32243019cd2799a7c948bee21eef4272980c70"
+    },
+    {
+      "id": "performance-7918e98938414f28fb29f092",
+      "old": "athlete-273d5b78-62a4-5d7c-8f1f-83bdd342fde3",
+      "new": "athlete-23bf1ea9-1003-48e3-ae90-1f22d99678f6",
+      "oldName": "橋 遥斗",
+      "newName": "髙橋 遥斗",
+      "source": "candidate-4516eef0e02edac69dd9751b",
+      "university": "university-f24e9a41eb0a",
+      "effectiveBatch": "r19-20261215",
+      "originalDigest": "7fc6608d84102a1225bb52f90701df4f8a8f4e85eebf3365d4f2ffae3159e8a9"
+    },
+    {
+      "id": "performance-28abea39fb9e8fe6e92e0036",
+      "old": "athlete-6e883581-f83b-52b0-9cc0-ef993f326e26",
+      "new": "athlete-14f355d9-a720-4e4c-a193-1b5e762f9bad",
+      "oldName": "國分 夢",
+      "newName": "國分 渉夢",
+      "source": "candidate-6405cf0e7b56dc31d6931f82",
+      "university": "university-13d0f5d5778d",
+      "effectiveBatch": "r19-20261215",
+      "originalDigest": "83da2a1ba7af0b9d719688eddbef52843cfe2d5599de1935b7f98e1d4309133b"
+    },
+    {
+      "id": "performance-d4a829f125af5251b10e58e4",
+      "old": "athlete-6f926ad1-c2b4-572d-8d18-1f83e481b750",
+      "new": "athlete-1e3770e8-4af8-4d50-950c-3c04e60da681",
+      "oldName": "野 翔太郎",
+      "newName": "野﨑 翔太郎",
+      "source": "candidate-597bce2a039a18b2b9c1f301",
+      "university": "university-29abf9102602",
+      "effectiveBatch": "r19-20261215",
+      "originalDigest": "3baa362e8e30dcb8ae9ebd16ce3552bd594fc1f54d7b235d87dc1027922259f2"
+    },
+    {
+      "id": "performance-631a54b91552de945cd634ee",
+      "old": "athlete-aj25-03-1",
+      "new": "athlete-aj26-03-1",
+      "oldName": "椙山 一颯",
+      "newName": "榅山 一颯",
+      "source": "candidate-394141e9219714fb46aaed93",
+      "university": "aoyama-gakuin",
+      "effectiveBatch": "r19-20261215",
+      "originalDigest": "9e92a5c469880770f9cd1ae61eabda431ac33f83b23d544970aa80cc1c88ac56"
+    },
+    {
+      "id": "performance-b85413c6d8b3cc082507284f",
+      "old": "athlete-aj25-03-1",
+      "new": "athlete-aj26-03-1",
+      "oldName": "椙山 一颯",
+      "newName": "榅山 一颯",
+      "source": "candidate-c014cc2a1b6a533582757392",
+      "university": "aoyama-gakuin",
+      "effectiveBatch": "r19-20261215",
+      "originalDigest": "fb38b2b2137c58d3d005f8f9ca2c2008cfd3a295d5e412340e7eba4cfa9578d1"
+    },
+    {
+      "id": "performance-eb38825e02b9ff27b421b6ba",
+      "old": "athlete-aj25-03-1",
+      "new": "athlete-aj26-03-1",
+      "oldName": "椙山 一颯",
+      "newName": "榅山 一颯",
+      "source": "candidate-6035cc5be898babbab1fa793",
+      "university": "aoyama-gakuin",
+      "effectiveBatch": "r19-20261215",
+      "originalDigest": "20c0375458977b5c4ba4c4a62f07279973b8726045822c7dcce4fc0efdcb850e"
+    }
+  ],
+  "editionRedirects": [
+    {
+      "primaryId": "athlete-aj26-03-1",
+      "retiredId": "athlete-aj25-03-1",
+      "name": "榅山 一颯",
+      "retiredName": "椙山 一颯",
+      "universityId": "aoyama-gakuin"
+    },
+    {
+      "primaryId": "athlete-iz25-03-6",
+      "retiredId": "athlete-iz26-03-6",
+      "name": "岡田 卓",
+      "retiredName": "岡田 卓",
+      "universityId": "university-63ad7124182b"
+    },
+    {
+      "primaryId": "athlete-iz26-20-1",
+      "retiredId": "athlete-iz23-20-1",
+      "name": "チェボティビン サイラスキプラガット",
+      "retiredName": "チェボティビン サイラス キプラガト",
+      "universityId": "university-cbd863bd7858"
+    }
   ]
 }

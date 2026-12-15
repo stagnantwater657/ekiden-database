@@ -1,5 +1,6 @@
 export interface Performance {
- id: string; athleteId: string; meetId: string; meetName: string; date: string;
+ universityId?: string; observedAffiliation?: string;
+ id: string; athleteId: string; meetId: string; meetName: string; date: string; dateEnd?: string;
  event: string; surface: string; distanceMetres: number; indoor: boolean | null;
  variant: string; heat: number | string | null; round: string; timeMilliseconds: number | null;
  timeOriginal: string; precision: string; rank: number | null; rankScope: string; status: string;
@@ -10,6 +11,12 @@ export function specification(row: Performance, meets: readonly MeetSpecificatio
  const meet = meets.find(m => m.meetId === row.meetId);
  const indoor = row.indoor ?? meet?.indoor ?? null;
  return row.surface === "road" ? "road" : indoor === true ? "indoor" : indoor === false ? "outdoor" : "unknown";
+}
+/** Keep a meet window visible wherever a finish is shown, including sample bests. */
+export function finishDate({ date, dateEnd }: Pick<Performance, "date" | "dateEnd">) {
+ if (!dateEnd) return date;
+ const end = date.slice(0, 4) === dateEnd.slice(0, 4) ? dateEnd.slice(5) : dateEnd;
+ return `${date} 至 ${end}`;
 }
 export function ordinaryResults(rows: readonly Performance[], event = "", order = "desc") {
  return rows.filter(r => !event || r.event === event).sort((a,b) => (order === "asc" ? 1 : -1) * a.date.localeCompare(b.date) || a.id.localeCompare(b.id));

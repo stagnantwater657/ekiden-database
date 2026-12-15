@@ -1,13 +1,17 @@
 import Link from "next/link";
 import { Empty, Heading } from "../../../components/database";
 import { getRepository } from "../../../lib/repository";
+import { ordinaryUniversityIds } from "../../../lib/performance-results";
 export default async function Page() {
   const db = await getRepository().catalog();
+  const ordinary = ordinaryUniversityIds();
+  const selections = new Set(db.entries.filter(e => e.universityId === null).map(e => e.id));
+  const represented = new Set(db.results.filter(r => selections.has(r.entryId)).map(r => r.representingUniversityId));
   return (
     <>
       <Heading
         eyebrow="UNIVERSITY DIRECTORY"
-        description="沿着大学历届参赛记录，查阅综合表现与历史选手。统计仅覆盖本站已收录赛事。"
+        description="查阅大学历届驿传表现和普通比赛参赛选手。统计仅覆盖本站已收录赛事。"
       >
         大学档案
       </Heading>
@@ -29,7 +33,11 @@ export default async function Page() {
                   <p className="mt-2 text-[11px] text-[var(--muted)]">
                     {entries.length
                       ? `${entries.length} 届大学队参赛记录`
-                      : "已收录选拔队选手所属大学"}
+                      : represented.has(u.id)
+                        ? "已收录选拔队选手所属大学"
+                        : ordinary.has(u.id)
+                          ? "已收录普通比赛参赛选手"
+                          : "查看大学档案"}
                   </p>
                 </div>
                 <span

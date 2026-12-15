@@ -4,7 +4,19 @@ import { canonicalAthleteId, mergedCatalog } from "./athlete-merges.ts";
 import { seasonYearFor } from "./seasons.ts";
 import { validateIdentity, normalizeName } from "./identity.ts";
 import type { Database, ResultRow } from "./model.ts";
+import officialHttp from "../scripts/official_http.json" with { type: "json" };
 import type { Filters } from "./query.ts";
+
+// R11 is limited to registration rows backed by a reviewed result PDF.
+// Historical editions, roster profiles and other source types still require HTTPS.
+function reviewedRegistration(source: Database["sources"][number]): boolean {
+  if (!/^ordinary-(identity|university)-[a-f0-9]{16}$/.test(source.id)) return false;
+  const locator = /^\/pdf\/page\/([1-9]\d*)\/line\/[1-9]\d*\/slot\/[12]$/.exec(source.locator);
+  return !!locator && officialHttp.some(
+    entry => entry.url === source.url && entry.sha256 === source.revision &&
+      entry.meet_name === source.title && entry.pages.includes(Number(locator[1])),
+  );
+}
 
 export function validateDatabase(db: Database): void {
   if (db.schemaVersion !== 2) throw new Error("Unsupported data version");
@@ -30,7 +42,7 @@ export function validateDatabase(db: Database): void {
         throw new Error("Missing source");
   for (const source of db.sources)
     if (
-      !/^https:\/\//.test(source.url) ||
+      (!/^https:\/\//.test(source.url) && !reviewedRegistration(source)) ||
       !Number.isFinite(Date.parse(source.collectedAt))
     )
       throw new Error("Invalid source metadata");

@@ -9,9 +9,14 @@ async function noPageOverflow(page: Page) {
   ).toBe(true);
 }
 
-async function noGenericProfileForm(page: Page) {
+async function noGenericProfileForm(page: Page, hasOrdinaryResults = false) {
   await expect(page.locator("main form")).toHaveCount(0);
-  await expect(page.getByRole("combobox")).toHaveCount(0);
+  await expect(page.getByRole("combobox")).toHaveCount(hasOrdinaryResults ? 2 : 0);
+  if (hasOrdinaryResults) {
+    const results = page.getByRole("region", { name: "场地赛及公路赛成绩" });
+    await expect(results.getByRole("combobox", { name: "比赛项目" })).toBeVisible();
+    await expect(results.getByRole("combobox", { name: "日期排序" })).toBeVisible();
+  }
   await expect(page.getByRole("button", { name: "应用筛选" })).toHaveCount(0);
   await expect(
     page.getByRole("link", { name: "区间视图", exact: true }),
@@ -28,7 +33,11 @@ test("athlete archive retains verified cross-year identities and separates missi
   await page.getByRole("region", { name: "区间成绩表", exact: true }).getByRole("link", { name: "野中 恒亨", exact: true }).click();
   await expect(page).toHaveURL(/athletes\/athlete-aj24-01-5/);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("野中 恒亨");
-  await noGenericProfileForm(page);
+  await noGenericProfileForm(page, true);
+  const ordinary = page.getByRole("table", { name: "普通比赛成绩" });
+  for (const mark of ["13:28.47", "13:30.10", "27:41.33", "1:00:57"]) {
+    await expect(ordinary).toContainText(mark);
+  }
   const rows = database.results.filter(
     (row) => row.athleteId === "athlete-aj24-01-5",
   );

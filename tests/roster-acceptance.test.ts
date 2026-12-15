@@ -40,7 +40,7 @@ test("all roster identities resolve through the search, profile, university and 
 test("the directory keeps identical names and selection teams scoped to the observed start", () => {
   const rows = athleteDirectoryRows(database, searchAthleteDirectory(database, "近江周"));
   assert.deepEqual(rows.map(row => [row.athlete.id, row.starts, row.finishedCount]), [
-    ["athlete-iz24-02-5", ["出云 2024 · 5区 · 東北学連選抜（山形大）"], 1],
+    ["athlete-iz24-02-5", ["出云 2024 · 5区 · 東北学連選抜（山形大）"], 4],
     ["athlete-iz25-03-2", ["出云 2025 · 2区 · 東北学連選抜"], 0],
     ["athlete-iz26-03-3", ["出云 2026 · 3区 · 東北学連選抜"], 0],
   ]);
@@ -61,7 +61,10 @@ test("multiple appearances use race year, preserve the team and never inherit a 
   assert.equal(selection.finishedCount, 0);
   const runner = namesakes.find(row => row.athlete.id === "athlete-hk24-18-3")!;
   assert.deepEqual(runner.starts, ["箱根 2026 · 2区 · 関東学生連合（駿河台大学）", "箱根 2024 · 3区 · 駿河台大学"]);
-  assert.equal(runner.finishedCount, 1);
+  assert.equal(runner.finishedCount, 3);
+  assert.deepEqual(athletePerformances(runner.athlete.id).map(r => [r.date, r.timeOriginal]), [
+    ["2026-11-08", "13:57.38"], ["2026-10-17", "1:02:40"], ["2026-05-04", "29:50.35"],
+  ]);
 });
 
 test("roster evidence distinguishes undated, organizer and role-unconfirmed records", () => {
@@ -69,7 +72,27 @@ test("roster evidence distinguishes undated, organizer and role-unconfirmed reco
   assert.equal(achiwa.athlete.id, "athlete-2dbd63a1-97c7-4c30-ab7f-30199a15a976");
   assert.deepEqual(achiwa.roster, ["日本体育大 · 官方名册 · 年度未标注"]);
   assert.deepEqual(achiwa.starts, []);
-  assert.equal(achiwa.finishedCount, 0);
+  assert.equal(achiwa.finishedCount, 2);
+  const finishes = athletePerformances(achiwa.athlete.id);
+  assert.equal(finishes.length, 2);
+  const [november, finish] = finishes;
+  assert.equal(november.meetId, "nssu-334");
+  assert.equal(november.date, "2026-11-28");
+  assert.equal(november.event, "5000m");
+  assert.equal(november.heat, 9);
+  assert.equal(november.timeOriginal, "14:58.76");
+  assert.equal(november.timeMilliseconds, 898760);
+  assert.equal(november.source.pointer, "/pdf/page/5/line/15/slot/1");
+  assert.equal(november.source.sha256, "b6c1df7369428eeb003dc6741cbb5304ebd9fdfda01a7f3591ffae54fc8f0416");
+  assert.equal(november.source.url, "http://ld.nssu-athletic.com/uploads/2026/2026-11-28_result.pdf");
+  assert.equal(finish.meetId, "nssu-328042526");
+  assert.equal(finish.date, "2026-04-26");
+  assert.equal(finish.event, "5000m");
+  assert.equal(finish.timeOriginal, "14:56.20");
+  assert.equal(finish.timeMilliseconds, 896200);
+  assert.equal(finish.source.pointer, "/ResultInfo/1/6/ResultList/6");
+  assert.equal(finish.source.sha256, "de199487b9a45cd2d03e6130a8d586d4b483e9cff162ccdf3b9a18d5ead96a65");
+  assert.equal(finish.source.url, "https://nittai-honbu.pecori.jp/nittai-result/328042526/shtml/result/track/20260426_2-5-6-0-20-3-3-0-5_ResultTrackA.json?a=1796973928944");
   const [pending] = athleteDirectoryRows(database, searchAthleteDirectory(database, "石橋楽人"));
   assert.deepEqual(pending.roster, ["中央学院大 · 官方名册 · 2026 · 角色待确认"]);
   const [entrant] = athleteDirectoryRows(database, searchAthleteDirectory(database, "オンディソエズラ"));

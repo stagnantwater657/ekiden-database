@@ -5,8 +5,9 @@ import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
-from identity_matching import Matcher, canonical_context
-from performance_import import empty, load, load_registry, plan
+from identity_matching import Matcher, canonical_context, ordinary_context, variant
+from ordinary_identity import OrdinaryIdentities
+from performance_import import prior_assignments, legacy_view, digest, convert, empty, load, load_document_registry, load_registry, plan
 from roster_registration import context, register
 from roster_rematch import rematch_records
 
@@ -36,7 +37,105 @@ class MergeTests(unittest.TestCase):
                 self.assertNotIn(old, self.history)
                 stale = dict(source_record={}, status='AUTO_MATCHED', athlete_id=old)
                 with self.assertRaisesRegex(ValueError, 'Unconfirmed identity'):
+                    convert(stale, ids, {u['id'] for u in active['universities']})
+                with self.assertRaisesRegex(ValueError, 'New ordinary batches'):
                     plan(empty(), {'records': [stale]}, active, 'stale')
+
+    def test_reviewed_ordinary_spelling_resolves_only_the_registered_card(self):
+        primary = 'athlete-f3106c8f-3be6-41aa-8cb4-d943b9cc3cf1'
+        retired = 'athlete-d02309f5-7aef-5c1e-8529-f560504510f3'
+        documents = load_document_registry(ROOT)
+        self.assertNotIn(retired, self.history)
+        self.assertNotIn(retired, documents['registration_rows'])
+        self.assertNotIn(retired, documents['document_cards'])
+        for registry in [self.registry, load_registry(ROOT), documents]:
+            cards = {a['id']: a for a in registry['athletes']}
+            self.assertNotIn(retired, cards)
+            self.assertEqual(cards[primary]['name'], '與那嶺斗翔')
+            self.assertIn('与那嶺 斗翔', cards[primary]['aliases'])
+        self.assertNotEqual(variant('与那嶺 斗翔'), variant('與那嶺斗翔'))
+        matcher = Matcher(self.registry, self.history, self.aliases)
+        ordinary = OrdinaryIdentities(documents)
+        for spelling in ('与那嶺 斗翔（06）', '與那嶺斗翔'):
+            entry = dict(row(spelling, '平成国際大学'), source_id='new', source_record_pointer='/test')
+            self.assertEqual(matcher.match(entry)['athlete_id'], primary)
+            self.assertEqual(ordinary.decision(entry)['athlete_id'], primary)
+            other = dict(entry, school_name_original='名古屋大学')
+            self.assertIsNone(matcher.match(other)['athlete_id'])
+            self.assertIsNone(ordinary.decision(other))
+            self.assertIsNone(ordinary.decision(dict(entry, counter_evidence=['conflict'])))
+
+    def test_ordinary_redirect_requires_registration_row_and_nonoverlapping_roster(self):
+        redirect = self.merges['ordinaryRedirects'][0]
+        ordinary = load(ROOT / 'data/registry/ordinary-athletes.json')
+        old = next(a for a in ordinary['athletes'] if a['id'] == redirect['retiredId'])
+        primary = next(a for a in self.state['athletes'] if a['id'] == redirect['primaryId'])
+        base = dict(self.registry, athletes=[primary, old])
+        result = next(r for r in self.store['results'] if r['id'] == redirect['registrationResultId'])
+
+        def resolve(links, rows, registry=base):
+            return ordinary_context(registry, dict(self.merges, ordinaryRedirects=links), self.state['profiles'], rows)
+
+        active = resolve([redirect], [result])
+        self.assertEqual(active['athletes'], [dict(primary, aliases=[old['name']])])
+        self.assertEqual(base['athletes'], [primary, old])
+        self.assertNotIn('aliases', primary)
+        self.assertIs(resolve([], []), base)
+        with self.assertRaisesRegex(ValueError, 'Invalid ordinary redirects'):
+            resolve([{'primaryId': primary['id']}], [result])
+        with self.assertRaisesRegex(ValueError, 'edition start'):
+            canonical_context(base, dict(self.merges, groups=[], editionRedirects=[]),
+                              [dict(entries=[], results=[dict(athleteId=old['id'])])])
+        for change in [dict(primaryId='missing'), dict(retiredId=primary['id']),
+                       dict(primaryId=self.merges['groups'][0]['primaryId']), dict(name='別人'),
+                       dict(retiredName='別人'), dict(universityId='nagoya'), dict(registrationResultId='missing')]:
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                resolve([dict(redirect, **change)], [result])
+        with self.assertRaisesRegex(ValueError, 'overlapping'):
+            resolve([redirect, redirect], [result])
+        with self.assertRaisesRegex(ValueError, 'Conflicting birth'):
+            resolve([redirect], [result], dict(base, athletes=[
+                dict(primary, birthDate='2006-02-01'), dict(old, birthDate='2006-01-01')]))
+        for rows in [[], [result, result], [dict(result, athleteId=old['id'])], [dict(result, universityId='nagoya')],
+                     [dict(result, observedName='別人')], [dict(result, source=dict(result['source'], pointer='/other'))]]:
+            with self.assertRaises(ValueError):
+                resolve([redirect], rows)
+
+    def test_sealed_non_document_batch_cannot_revert_a_correction(self):
+        live = load_registry(ROOT)
+        store = load(ROOT / 'data/performances/results.json')
+        batch = next(b for b in store['batches'] if b['id'] == 'phase5-8a-user-approved-followup')
+        view, registry = legacy_view(store, live, batch)
+        corrections = [c for c in live['ordinary_corrections'] if c['id'] in batch['recordIds']]
+        self.assertTrue(corrections)
+        for change in corrections:
+            row = next(r for r in view['results'] if r['id'] == change['id'])
+            self.assertEqual(digest(row), change['originalDigest'])
+            self.assertIn(change['old'], {a['id'] for a in registry['athletes']})
+            current = next(r for r in store['results'] if r['id'] == change['id'])
+            self.assertEqual(current['athleteId'], change['new'])
+            bad = dict(live, ordinary_corrections=[dict(change, originalDigest='0' * 64)])
+            with self.assertRaisesRegex(ValueError, 'historical performance'):
+                legacy_view(store, bad, batch)
+        with self.assertRaisesRegex(ValueError, 'Batch ID content conflict'):
+            plan(store, dict(records=[], rule_version=batch['ruleVersion']), live, batch['id'])
+
+    def test_prior_timing_remains_on_original_card_only_during_replay(self):
+        live = load_document_registry(ROOT)
+        store = load(ROOT / 'data/performances/results.json')
+        batches, results = store['batches'], store['results']
+        previous = next(b for b in batches if b['id'] == 'bulk-rules-20261214')
+        view = prior_assignments(live, batches, previous, results)
+        self.assertIs(live, prior_assignments(live, batches, batches[-1], results))
+        for change in live['ordinary_corrections']:
+            def ids(reg, key):
+                return {h.get('source_record_id') for h in reg['document_history'][change[key]]}
+            self.assertIn(change['source'], ids(live, 'new'))
+            self.assertIn(change['source'], ids(view, 'old'))
+            self.assertNotIn(change['source'], ids(view, 'new'))
+            bad = dict(live, ordinary_corrections=[dict(change, source='wrong')])
+            with self.assertRaisesRegex(ValueError, 'Mismatched'):
+                prior_assignments(bad, batches, previous, results)
 
     def test_replay_without_the_four_imported_performances(self):
         expected = ['athlete-aj23-19-1', 'athlete-aj23-19-3', 'athlete-aj23-19-4', 'athlete-aj23-25-1']
@@ -67,10 +166,17 @@ class MergeTests(unittest.TestCase):
             self.assertEqual(hits[0]['date'], load(ROOT / 'data/editions/all-japan-2026.json')['edition']['date'])
 
     def test_distinct_namesakes_use_only_prior_independent_evidence(self):
-        matcher = Matcher(self.registry, self.history, self.aliases)
+        # Replay the November snapshot without just these runners' backfilled finishes.
+        batches = {'nssu-328-332-annual-20261213', 'nssu-327-330-331-annual-20261213', 'bulk-rules-20261214', 'r11-20261214', 'r13-20261214'}
+        added = {rid for batch in self.store['batches'] if batch['id'] in batches for rid in batch['recordIds']}
         for name, school, original, assigned in [
                 ('田中悠貴', '中央学院大学', 'candidate-a58ab1d58e27f63655d55fc7', 'athlete-cdbb20da-b5f4-4578-98c7-f20875980dc4'),
                 ('小林亮太', '神奈川大学', 'candidate-3e90f2c9fd4c100d9a2ffedb', 'athlete-4a8fcf9c-f085-517a-a98b-d009b0a7913a')]:
+            backfill = {r['identity']['sourceRecordId'] for r in self.store['results']
+                        if r['athleteId'] == assigned and r['id'] in added}
+            history = dict(self.history)
+            history[assigned] = [h for h in self.history[assigned] if h.get('source_record_id') not in backfill]
+            matcher = Matcher(self.registry, history, self.aliases)
             self.assertIsNone(matcher.match(row(name, school, '2026-11-01'))['athlete_id'])
             self.assertIsNone(matcher.match(row(name, school, '2026-11-07', original))['athlete_id'])
             source = next(r['source'] for r in self.store['results'] if r['identity']['sourceRecordId'] == original)
@@ -80,8 +186,66 @@ class MergeTests(unittest.TestCase):
             self.assertEqual(matcher.match(row(name, school))['athlete_id'], assigned)
             self.assertIsNone(matcher.match(row(name, '名古屋大学'))['athlete_id'])
 
+    def test_backfilled_namesakes_do_not_corroborate_their_own_first_finish(self):
+        matcher = Matcher(self.registry, self.history, self.aliases)
+        for name, school, assigned, first_date, other_school, other_id in [
+                ('田中悠貴', '中央学院大学', 'athlete-cdbb20da-b5f4-4578-98c7-f20875980dc4',
+                 '2026-04-26', '信州大学', 'athlete-aj25-18-7'),
+                ('小林亮太', '神奈川大学', 'athlete-4a8fcf9c-f085-517a-a98b-d009b0a7913a',
+                 '2026-03-26', '東洋大学', 'athlete-aj24-13-1')]:
+            with self.subTest(name=name):
+                first = min((r for r in self.store['results'] if r['athleteId'] == assigned),
+                            key=lambda r: r['date'])
+                self.assertEqual(first['date'], first_date)
+                self.assertIsNone(matcher.match(row(name, school, '2026-03-25'))['athlete_id'])
+                april = matcher.match(row(name, school, '2026-04-01'))['athlete_id']
+                self.assertEqual(april, assigned if first_date < '2026-04-01' else None)
+                original = row(name, school, first_date, first['identity']['sourceRecordId'])
+                self.assertIsNone(matcher.match(original)['athlete_id'])
+                relabeled = dict(row(name, school, first_date), source_file_sha256=first['source']['sha256'],
+                                 source_record_pointer=first['source']['pointer'])
+                self.assertIsNone(matcher.match(relabeled)['athlete_id'])
+                self.assertEqual(matcher.match(row(name, school, '2026-05-01'))['athlete_id'], assigned)
+                self.assertEqual(matcher.match(row(name, other_school, '2026-05-01'))['athlete_id'], other_id)
+                self.assertIsNone(matcher.match(row(name, '名古屋大学', '2026-05-01'))['athlete_id'])
+
+    def test_annual_spelling_and_external_school_records_preserve_starts(self):
+        docs = load_document_registry(ROOT)
+        active = {a['id']: a for a in docs['athletes']}
+        for link in self.merges['editionRedirects'] + self.merges['ordinaryRedirects']:
+            primary, old = link['primaryId'], link['retiredId']
+            self.assertNotIn(old, active)
+            self.assertNotIn(old, self.history)
+            self.assertEqual(active[primary]['name'], link['name'])
+            if link['retiredName'] != link['name']:
+                self.assertIn(link['retiredName'], active[primary]['aliases'])
+        self.assertIn('椙山 一颯', active['athlete-aj26-03-1']['aliases'])
+        self.assertEqual(active['athlete-aj26-03-1']['name'], '榅山 一颯')
+        starts = {h['result_id']: h['university_id'] for h in self.history['athlete-iz25-03-6'] if 'result_id' in h}
+        self.assertEqual(starts, {'iz25-result-03-6': None, 'iz26-result-03-6': None})
+
+    def test_selection_membership_is_not_school_evidence(self):
+        reg = load(ROOT / 'data/registry/entities.json')
+        reg['universities'].extend(self.state['universities'])
+        editions = [load(ROOT / 'data/editions' / f'{eid}.json') for eid in load(ROOT / 'data/manifest.json')]
+        pair = next(p for p in self.merges['editionRedirects'] if p['retiredId'] == 'athlete-iz26-03-6')
+        def resolve(*pairs):
+            return canonical_context(reg, dict(schemaVersion=1, groups=[], editionRedirects=list(pairs)), editions)
+        resolve(pair)
+        with self.assertRaisesRegex(ValueError, 'overlapping'):
+            resolve(pair, pair)
+        with self.assertRaisesRegex(ValueError, 'independent school'):
+            resolve(dict(pair, universityId='aoyama-gakuin'))
+        with self.assertRaisesRegex(ValueError, 'edition redirect'):
+            resolve(dict(pair, retiredName='別人'))
+        row = next(r for e in editions for r in e['results'] if r['athleteId'] == pair['retiredId'])
+        row['id'] = 'different-start'
+        with self.assertRaisesRegex(ValueError, 'independent school'):
+            resolve(pair)
+
     def test_conflicting_redirects_are_rejected(self):
         base = load(ROOT / 'data/registry/entities.json')
+        base['universities'].extend(self.state['universities'])
         example = self.merges['groups'][0]
         editions = [load(ROOT / 'data/editions' / f'{eid}.json') for eid in load(ROOT / 'data/manifest.json')]
         for bad in [dict(primaryId='missing'), dict(sameSchoolIds=[example['primaryId']]),

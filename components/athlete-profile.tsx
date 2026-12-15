@@ -1,3 +1,4 @@
+import { registry } from "../data/index";
 import { officialProfile, officialRosterFact, officialRosterRole } from "../lib/roster-registry";
 import { OrdinaryPerformances } from "./ordinary-performances";
 import { athletePerformances } from "../lib/performance-results";
@@ -42,6 +43,10 @@ export function ProfileSources({ sources }: { sources: Source[] }) {
 
 export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
   const { athlete } = profile;
+  const results = athletePerformances(athlete.id);
+  const schoolIds = new Set(results.filter(r => r.status === "finished" && r.timeMilliseconds > 0)
+    .map(r => r.universityId));
+  const schools = registry.universities.filter(u => schoolIds.has(u.id));
   const official = officialProfile(athlete.id);
   const role = officialRosterRole(athlete.id);
   const reading = officialRosterFact(athlete.id, "reading");
@@ -137,8 +142,24 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
             <dt>当前实业团 / 毕业后队伍</dt>
             <dd>尚未收录</dd>
           </div>
+          {schools.length > 0 && (
+            <div className="profile-facts-wide">
+              <dt>普通比赛所属大学 · 比赛当日</dt>
+              <dd>
+                <ul className="space-y-2">
+                  {schools.map(u => (
+                    <li key={u.id}>
+                      <Link className="archive-link" href={`/universities/${u.id}`} lang="ja">
+                        {u.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </dd>
+            </div>
+          )}
           <div className="profile-facts-wide">
-            <dt>大学经历 · 已收录参赛关系</dt>
+            <dt>大学经历 · 已收录驿传参赛关系</dt>
             <dd>
               {profile.universities.length ? (
                 <ul className="space-y-2">
@@ -167,7 +188,7 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
           </div>
         </dl>
         <p className="mt-5 text-xs leading-6 text-[var(--muted)]">
-          大学经历依据当届代表关系整理，年份为已收录出场年份，不代表完整在学期间或当前所属。
+          普通比赛所属取自成绩单，驿传参赛关系按当届记录整理。两者均不代表完整在学期间或当前所属。
         </p>
       </section>
       {role?.status === "ROLE_UNCONFIRMED" && <p className="source-note">
@@ -388,7 +409,7 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
           ))}
         </div>
       </section>
-      <OrdinaryPerformances rows={athletePerformances(athlete.id)} meets={meetData.meets} />
+      <OrdinaryPerformances rows={results} meets={meetData.meets} />
       <ProfileSources sources={profile.sources} />
     </>
   );

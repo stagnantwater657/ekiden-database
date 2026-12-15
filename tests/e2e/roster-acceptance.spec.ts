@@ -25,14 +25,14 @@ test("roster athletes are searchable and linked from each official university li
   await link.click();
   await expect(page.getByRole("heading", {name:result.registeredName, exact:true})).toBeVisible();
   await expect(page.getByRole("table", {name:"普通比赛成绩"})).toContainText(result.timeOriginal);
-  await page.locator("#known-best").scrollIntoViewIfNeeded();
+  await page.locator("#ordinary-results").scrollIntoViewIfNeeded();
   await capture("new-performance");
   await page.goto(`/athletes/${empty.id}`);
-  await expect(page.getByText("尚未收录普通比赛成绩。")).toBeVisible();
-  await expect(page.getByRole("heading", {name:"官方大学名册身份"})).toBeVisible();
+  await expect(page.getByText("暂无赛事记录。")).toBeVisible();
+  await expect(page.getByRole("region", {name:"基本档案"}).locator('a[href^="/universities/"]').first()).toBeVisible();
   await capture("minimal");
   await page.goto(`/athletes/${reused.athleteId}`);
-  await expect(page.getByRole("heading", {name:"官方大学名册身份"})).toBeVisible();
+  await expect(page.getByRole("region", {name:"基本档案"}).locator('a[href^="/universities/"]').first()).toBeVisible();
   await capture("reused");
   for (const school of roster.snapshots) {
     await page.goto(`/universities/${school.university_id}`);
@@ -43,7 +43,7 @@ test("roster athletes are searchable and linked from each official university li
     await capture(`university-${school.key}`);
   }
   await page.goto("/athletes/athlete-aj25-02-7");
-  await expect(page.getByRole("heading", {name:/个人最佳/})).toBeVisible();
+  await expect(page.getByRole("heading", {name:"个人 PB"})).toBeVisible();
   await capture("historical-profile");
   await page.goto("/results");
   await expect(page.locator("table").first()).toBeVisible();
@@ -59,7 +59,10 @@ test("all official roster profile routes return their canonical page", async ({r
       const response = await request.get(`/athletes/${profile.athleteId}`);
       try {
         expect(response.status(), profile.athleteId).toBe(200);
-        expect(await response.text(), profile.athleteId).toContain("官方大学名册身份");
+        const html = await response.text();
+        for (const {universityId} of profile.identitySources) {
+          expect(html, profile.athleteId).toContain(`href="/universities/${universityId}"`);
+        }
       } finally {
         await response.dispose();
       }
@@ -77,13 +80,13 @@ test("Phase 5.7E search and biography preserve the type of their official source
   await expect(match).toHaveCount(1);
   if (output) await page.screenshot({path:`${output}/phase57e-search.png`});
   await match.click();
-  const link = page.getByRole("link", {name:/箱根驿传预选赛官方报名资料/});
+  const facts = page.getByRole("region", { name: "基本档案" });
+  const sources = page.locator('details[aria-label="档案资料来源"]');
+  await sources.locator("summary").click();
+  const link = sources.getByRole("link", {name:/箱根驿传预选赛官方报名资料/});
   await expect(link).toHaveAttribute("href", school.roster_url);
-  const campus = page.getByRole("link", {name:"芝浦工業大学", exact:true});
-  await expect(campus).toHaveCount(3);
-  for (const anchor of await campus.all()) {
-    await expect(anchor).toHaveAttribute("href", `/universities/${school.university_id}`);
-  }
+  const campus = facts.getByRole("link", {name:"芝浦工業大学", exact:true});
+  await expect(campus).toHaveAttribute("href", `/universities/${school.university_id}`);
   const ordinary = page.getByRole("table", {name:"普通比赛成绩"}).locator("tbody tr");
   await expect(ordinary).toHaveCount(3);
   for (const mark of ["1:02:28", "30:15.34", "1:05:11"]) {
@@ -97,15 +100,15 @@ test("Phase 5.7E search and biography preserve the type of their official source
   for (const value of ["2026-10-24", "10000m", "31:31.33", "24（组内）"]) {
     await expect(toyoResult).toContainText(value);
   }
-  await expect(toyoResult.getByRole("link", {name:"東洋大学", exact:true})).toHaveAttribute("href", "/universities/toyo");
+  await expect(facts.getByRole("link", {name:"東洋大", exact:true})).toHaveAttribute("href", "/universities/toyo");
   await toyoResult.getByText("来源详情").click();
   await expect(toyoResult).toContainText("/html/p/99/line/1");
   await expect(toyoResult.getByRole("link", {name:/官方原始成绩/})).toHaveAttribute("href", /^https:\/\/sites\.google\.com\/toyo\.jp\/tetsukon\//);
   const direct = roster.athletes.find(a => a.sourceId.startsWith("roster-nihon-"))!;
   await page.goto(`/athletes/${direct.id}`);
-  const marks = page.getByRole("region", {name:"大学公开成绩"});
-  await expect(marks).toBeVisible();
-  await marks.scrollIntoViewIfNeeded();
+  await expect(page.getByRole("region", {name:"大学公开成绩"})).toHaveCount(0);
+  await expect(facts.getByRole("link", {name:"日本大", exact:true})).toHaveAttribute("href", "/universities/nihon");
+  await facts.scrollIntoViewIfNeeded();
   if (output) await page.screenshot({path:`${output}/phase57e-university-profile.png`});
 });
 test("updated university lists and enriched profiles are visible", async ({page}) => {
@@ -120,7 +123,7 @@ test("updated university lists and enriched profiles are visible", async ({page}
     await section.getByRole("heading").scrollIntoViewIfNeeded();
     if (output) await page.screenshot({path:`${output}/phase57b-${key}.png`});
     await links.first().click();
-    await expect(page.getByText("名册观测年级", {exact:true})).toBeVisible();
+    await expect(page.getByText("年级", {exact:true})).toBeVisible();
     await expect(page.getByText("出身高中", {exact:true})).toBeVisible();
     await page.getByText("出身高中", {exact:true}).scrollIntoViewIfNeeded();
     if (output) await page.screenshot({path:`${output}/phase57b-${key}-profile.png`});
@@ -213,7 +216,7 @@ for (const width of [1440, 390]) {
 
     await items.nth(1).getByRole("link", { name: "近江 周", exact: true }).click();
     await expect(page).toHaveURL(/\/athletes\/athlete-iz25-03-2$/);
-    await expect(page.getByText("尚未收录普通比赛成绩。")).toBeVisible();
+    await expect(page.getByText("暂无赛事记录。")).toBeVisible();
     await page.goBack();
     await expect(items).toHaveCount(3);
 
@@ -267,7 +270,7 @@ for (const width of [1440, 390]) {
   });
 }
 
-test("ordinary results link the race-day university and one athlete card across finishes", async ({page}) => {
+test("ordinary finishes share one university link in the athlete profile", async ({page}) => {
   const id = "athlete-fa3c48b1-0c9d-5d3b-9118-36e1ef8c433a";
   const university = "university-ffeb049a39ab";
   const records = store.results.filter(r => r.athleteId === id && r.universityId === university);
@@ -292,16 +295,15 @@ test("ordinary results link the race-day university and one athlete card across 
   await card.click();
   await expect(page.getByRole("heading", {name: "笹原 裕也", exact: true})).toBeVisible();
   const basics = page.getByRole("region", {name: /基本档案/});
-  await expect(basics).toContainText("普通比赛所属大学 · 比赛当日");
+  await expect(basics.locator("dt")).toContainText(["大学"]);
   await expect(basics.getByRole("link", {name: "大阪学院大学", exact: true})).toHaveAttribute("href", `/universities/${university}`);
-  await expect(basics).toContainText("大学经历 · 已收录驿传参赛关系");
-  await expect(basics.locator("div").filter({hasText: "当前所属大学"})).toContainText("尚未收录");
+  await expect(basics).not.toContainText(/普通比赛所属大学|大学经历|当前所属大学/);
   const table = page.getByRole("table", {name: "普通比赛成绩"});
   for (const record of records) {
     const row = table.locator(`[data-performance-id="${record.id}"]`);
     await expect(row).toContainText(record.timeOriginal);
     expect(["大阪学院大", "大阪学院大学"]).toContain(record.observedAffiliation);
-    await expect(row.getByRole("link", {name: record.observedAffiliation, exact: true})).toHaveAttribute("href", `/universities/${university}`);
+    await expect(row.locator('a[href^="/universities/"]')).toHaveCount(0);
   }
   const sample = records.find(r => r.source.pointer.startsWith("/pdf/"))!;
   const row = table.locator(`[data-performance-id="${sample.id}"]`);
@@ -309,7 +311,7 @@ test("ordinary results link the race-day university and one athlete card across 
   await expect(row).toContainText("PDF 定位");
   await expect(row).toContainText(sample.source.pointer);
   await page.setViewportSize({width:390, height:844});
-  await row.getByRole("link", {name:sample.observedAffiliation, exact:true}).click();
+  await basics.getByRole("link", {name:"大阪学院大学", exact:true}).click();
   await expect(page.getByRole("region", {name:"普通比赛参赛选手"})).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
@@ -322,7 +324,8 @@ test("registered team aliases preserve the actual result and link to the existin
   const table = page.getByRole("table", {name: "普通比赛成绩"});
   const row = table.locator('[data-performance-id="performance-eeb70eb66bed0db5e4eb25fe"]');
   await expect(row).toContainText("2:24:36");
-  const team = row.getByRole("link", {name: "法大II部", exact: true});
+  expect(store.results.find(r => r.id === "performance-eeb70eb66bed0db5e4eb25fe")?.observedAffiliation).toBe("法大II部");
+  const team = page.getByRole("region", {name: "基本档案"}).getByRole("link", {name: "法政大学", exact: true});
   await expect(team).toHaveAttribute("href", `/universities/${university}`);
   await team.click();
   await expect(page.getByRole("heading", {level: 1})).toHaveText("法政大学");
@@ -335,7 +338,7 @@ test("a race before roster collection links to the athlete, school and original 
   const table = page.getByRole("table", {name: "普通比赛成绩"});
   const row = table.locator('[data-performance-id="performance-132eea17a5c219d24fbcdef5"]');
   await expect(row).toContainText("1:03:40");
-  await expect(row.getByRole("link", {name: "帝京大学", exact: true})).toHaveAttribute("href", "/universities/teikyo");
+  await expect(page.getByRole("region", {name: "基本档案"}).getByRole("link", {name: "帝京大", exact: true})).toHaveAttribute("href", "/universities/teikyo");
   await row.getByText("来源详情").click();
   await expect(row).toContainText("/pdf/page/1/line/3");
 });
@@ -350,5 +353,5 @@ test("a new university lists its new card and links back to the printed result",
   await expect(page).toHaveURL(new RegExp("/athletes/" + athlete + "$"));
   const row = page.locator('[data-performance-id="performance-74af57a0c45a9f03be2ef72b"]');
   await expect(row).toContainText("20:22.15");
-  await expect(row.getByRole("link", {name: "学連・小樽商科大"})).toHaveAttribute("href", university);
+  await expect(page.getByRole("region", {name: "基本档案"}).getByRole("link", {name: "小樽商科大学", exact: true})).toHaveAttribute("href", university);
 });

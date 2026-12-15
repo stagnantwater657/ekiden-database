@@ -37,12 +37,12 @@ export default async function Page({
               type="search"
               name="q"
               defaultValue={query}
-              className="mt-2 block h-11 w-full border border-[var(--line)] bg-white px-3 text-base font-normal"
+              className="mt-2 block h-11 w-full border border-[var(--line)] bg-[var(--surface)] px-3 text-base font-normal"
             />
           </label>
           <button type="submit" className="action-link h-11 shrink-0">搜索选手</button>
         </form>
-        <div className="mt-7 flex items-baseline justify-between border-b-2 border-[var(--ink)] pb-3">
+        <div className="mt-7 flex items-baseline justify-between border-b border-[var(--line)] pb-3">
           <h2 className="text-base font-bold">找到 {matches.length} 位选手</h2>
           {pages > 1 && <span className="text-xs tabular-nums text-[var(--muted)]">第 {page} / {pages} 页</span>}
         </div>

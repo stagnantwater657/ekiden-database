@@ -2,7 +2,6 @@ import Link from "next/link";
 import { athleteDirectoryRows, searchAthleteDirectory } from "../../../lib/profiles";
 import { getRepository } from "../../../lib/repository";
 import { Heading } from "../../../components/database";
-import { Results } from "../../../components/results";
 import type { QueryParams } from "../../../lib/query";
 
 export default async function Page({
@@ -89,7 +88,6 @@ export default async function Page({
           </nav>
         )}
       </section>
-      <Results path="/athletes" params={params} />
     </>
   );
 }

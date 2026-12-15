@@ -22,10 +22,7 @@ export async function Results({
 }) {
   const filters = { ...parseFilters(params), ...scope };
   const repository = getRepository();
-  const [catalog, result] = await Promise.all([
-    repository.catalog(),
-    repository.search(filters),
-  ]);
+  const catalog = await repository.catalog();
   const labels: [SortKey, string][] = [
     ["section", "区间"],
     ["rank", "区间顺位"],
@@ -40,14 +37,9 @@ export async function Results({
     ["race", "赛事"],
     ["year", "年份"],
   ];
-  const pageGroups = [
-    ...new Map(
-      result.rows.map((row) => [row.edition.id, row.edition]),
-    ).values(),
-  ].map((edition) => ({
-    edition,
-    rows: result.rows.filter((row) => row.edition.id === edition.id),
-  }));
+  const athlete = filters.athlete
+    ? catalog.athletes.find((a) => a.id === filters.athlete)
+    : undefined;
   const conditions = [
     filters.season && `赛季：${filters.season}`,
     filters.team &&
@@ -60,10 +52,22 @@ export async function Results({
     filters.university &&
       `大学：${catalog.universities.find((u) => u.id === filters.university)?.name ?? filters.university}`,
     filters.section && `区间：${filters.section}区`,
-    filters.athlete &&
-      `选手：${catalog.athletes.find((a) => a.id === filters.athlete)?.name ?? filters.athlete}`,
+    filters.athlete && `选手：${athlete?.name ?? filters.athlete}`,
     filters.q && `姓名包含：${filters.q}`,
   ].filter(Boolean);
+  // The GET form always submits sorting and pagination, even for an explicit
+  // all-results search. A view tab alone is not a search.
+  const requested =
+    conditions.length > 0 || Boolean(params.sort || params.pageSize || params.page);
+  const isTeamPage = Boolean(scope.team);
+  const result = requested ? await repository.search(filters) : null;
+  const rows = result?.rows ?? [];
+  const pageGroups = [
+    ...new Map(rows.map((row) => [row.edition.id, row.edition])).values(),
+  ].map((edition) => ({
+    edition,
+    rows: rows.filter((row) => row.edition.id === edition.id),
+  }));
   const select = (
     name: keyof Filters,
     label: string,
@@ -92,8 +96,8 @@ export async function Results({
         </select>
       </label>
     );
-  return (
-    <section className="mt-8" aria-label="区间成绩查询">
+  const controls = (
+    <>
       <nav aria-label="成绩视图" className="view-tabs">
         {(
           [
@@ -104,7 +108,10 @@ export async function Results({
           <Link
             key={view}
             aria-current={filters.view === view ? "page" : undefined}
-            href={queryHref(path, switchView(filters, view))}
+            href={queryHref(
+              path,
+              requested ? switchView(filters, view) : { view },
+            )}
           >
             {label}
           </Link>
@@ -209,12 +216,12 @@ export async function Results({
           </Link>
         </div>
       </form>
+    </>
+  );
+  const teamContext =
+    isTeamPage && result && (
       <aside aria-label="查询上下文" className="query-context space-y-2">
-        <p>
-          {conditions.length
-            ? conditions.join(" · ")
-            : "筛选范围：全部已收录赛事及年份"}
-        </p>
+        <p>{conditions.join(" · ")}</p>
         <p>
           {filters.sort === "default"
             ? filters.view === "section"
@@ -239,18 +246,30 @@ export async function Results({
           ))}
         </ul>
         {(filters.edition || filters.athlete) && (
-          <Link className="inline-block underline" href="/results">
+          <Link className="inline-block underline" href="/results?page=1">
             查询全部成绩
           </Link>
         )}
       </aside>
-      <div className="my-5 flex flex-wrap justify-between gap-2 text-sm text-[var(--muted)]">
+    );
+  const matches = result && (
+    <>
+      <div className="my-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-[var(--muted)]">
         <p role="status">共 {result.total} 条成绩</p>
-        <p>
-          {filters.sort === "time" && !filters.section
-            ? "正在跨区间按用时排序：不同区间距离不可直接比较。"
-            : "区间距离不同，请结合区间筛选比较成绩。"}
-        </p>
+        {!isTeamPage && athlete && (
+          <Link className="archive-link" href={`/athletes/${athlete.id}`}>
+            {athlete.name}
+          </Link>
+        )}
+        {filters.sort === "time" && !filters.section ? (
+          <p className="ml-auto">
+            正在跨区间按用时排序：不同区间距离不可直接比较。
+          </p>
+        ) : (
+          isTeamPage && (
+            <p className="ml-auto">区间距离不同，请结合区间筛选比较成绩。</p>
+          )
+        )}
       </div>
       {result.total === 0 ? (
         <Empty>
@@ -302,7 +321,7 @@ export async function Results({
             </thead>
             {pageGroups.map((group) => (
               <tbody key={group.edition.id}>
-                {result.editions.length > 1 && (
+                {(!isTeamPage || result.editions.length > 1) && (
                   <tr className="table-group">
                     <th colSpan={5} scope="rowgroup" className="px-4 py-3">
                       <Link
@@ -406,7 +425,14 @@ export async function Results({
           </Link>
         )}
       </nav>
-      <Sources sources={result.sources} />
+      {isTeamPage && <Sources sources={result.sources} />}
+    </>
+  );
+  return (
+    <section className="mt-8" aria-label="区间成绩查询">
+      {controls}
+      {teamContext}
+      {matches}
     </section>
   );
 }

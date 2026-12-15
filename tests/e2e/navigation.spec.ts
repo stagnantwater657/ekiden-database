@@ -1,4 +1,47 @@
-import { test, expect } from "@playwright/test";
+import { test, expect, type Page } from "@playwright/test";
+
+async function expectNoQueryDetails(page: Page) {
+  await expect(
+    page.getByRole("complementary", { name: /查询上下文|数据范围与来源/ }),
+  ).toHaveCount(0);
+}
+
+async function expectFiltersOnly(page: Page) {
+  await expect(page.getByRole("button", { name: "应用筛选" })).toBeVisible();
+  await expect(page.getByRole("table")).toHaveCount(0);
+  await expect(page.getByRole("status")).toHaveCount(0);
+  await expect(page.getByRole("navigation", { name: "成绩分页" })).toHaveCount(0);
+  await expectNoQueryDetails(page);
+}
+
+test("advanced search waits for submission even after switching views", async ({ page }) => {
+  await page.goto("/results");
+  await expectFiltersOnly(page);
+  const university = page.getByRole("link", { name: "大学视图", exact: true });
+  await university.click();
+  await expect(university).toHaveAttribute("aria-current", "page");
+  await expectFiltersOnly(page);
+
+  await page.getByRole("button", { name: "应用筛选" }).click();
+  const rows = page.locator("tr[data-result-id]");
+  await expect(rows.first()).toBeVisible();
+  await expectNoQueryDetails(page);
+  await page.getByRole("link", { name: "下一页", exact: true }).click();
+  await expect(page).toHaveURL(/page=2/);
+  await page.reload();
+  await expect(rows.first()).toBeVisible();
+  await page.getByRole("link", { name: "重置筛选" }).click();
+  await expect(page).toHaveURL("/results");
+  await expectFiltersOnly(page);
+});
+
+test("team pages retain their results and source links", async ({ page }) => {
+  await page.goto("/teams/team-japan-selection");
+  await expect(page.locator("tr[data-result-id]").first()).toBeVisible();
+  const source = page.getByRole("complementary", { name: "数据范围与来源" });
+  await expect(source.getByRole("link").first()).toBeVisible();
+});
+
 test("home → race archive → edition → athlete → university → advanced results", async ({
   page,
 }) => {
@@ -88,8 +131,10 @@ test("empty filters, invalid IDs and mobile table", async ({ page }) => {
   await expect(
     page.getByText("筛选无结果，请调整条件或重置筛选。"),
   ).toBeVisible();
+  await expectNoQueryDetails(page);
   await page.getByRole("link", { name: "重置筛选" }).click();
-  await expect(page.locator("tr[data-result-id]")).toHaveCount(25);
+  await expect(page).toHaveURL("/results");
+  await expectFiltersOnly(page);
   await page.goto("/athletes/unknown");
   await expect(page.getByRole("heading", { name: "暂无此档案" })).toBeVisible();
   await page.getByRole("link", { name: "返回区间成绩查询" }).click();
@@ -102,7 +147,7 @@ test("empty filters, invalid IDs and mobile table", async ({ page }) => {
   ).toBe(true);
 });
 
-test("five columns, query context, view switch resets page and sort, sources follow results", async ({
+test("five columns, time warning and edition link survive the simplified results layout", async ({
   page,
 }) => {
   await page.goto(
@@ -119,12 +164,8 @@ test("five columns, query context, view switch resets page and sort, sources fol
     "成绩 ↓",
   ]);
   await expect(page.locator("table")).not.toContainText("官方 ↗");
-  await expect(
-    page.getByRole("complementary", { name: "查询上下文" }),
-  ).toContainText("全日本大学駅伝 · 2024 · 第 56 届");
-  await expect(
-    page.getByRole("complementary", { name: "查询上下文" }),
-  ).toContainText("2024-11-03");
+  await expectNoQueryDetails(page);
+  await expect(page.locator('a[href="/editions/all-japan-2024"]')).toBeVisible();
   await page.getByRole("link", { name: "大学视图", exact: true }).click();
   await expect(page).toHaveURL(/view=university/);
   await expect(page).toHaveURL(/sort=default/);
@@ -152,13 +193,7 @@ test("five columns, query context, view switch resets page and sort, sources fol
   await expect(page).toHaveURL(/page=2/);
   await page.goForward();
   await expect(page).toHaveURL(/view=section/);
-  const source = page.getByRole("complementary", { name: "数据范围与来源" });
-  await expect(source.getByRole("link")).toHaveCount(4);
-  await expect(source).toContainText("采集时间");
-  await expect(source).toContainText("现共27队216条");
-  await page.goto("/results?year=2022");
-  await expect(source.getByRole("link")).toHaveCount(0);
-  await expect(source).toContainText("当前查询无成绩");
+  await expectNoQueryDetails(page);
 });
 
 test("manual ordering and filtering reset page while retaining view and entity scope", async ({
@@ -182,11 +217,11 @@ test("manual ordering and filtering reset page while retaining view and entity s
   expect(new URL(page.url()).searchParams.get("page")).toBeNull();
   await expect(page.getByRole("status")).toHaveText("共 1 条成绩");
   await expect(
-    page.getByRole("complementary", { name: "查询上下文" }),
-  ).toContainText("区间：6区");
+    page.getByRole("combobox", { name: "区间", exact: true }),
+  ).toHaveValue("6");
   await expect(
-    page.getByRole("complementary", { name: "查询上下文" }),
-  ).toContainText("大学：國學院大");
+    page.getByRole("combobox", { name: "大学", exact: true }),
+  ).toHaveValue("kokugakuin");
 });
 
 test("university header clearly sorts names; official standing is a separate control", async ({
@@ -202,8 +237,8 @@ test("university header clearly sorts names; official standing is a separate con
   await expect(page).toHaveURL(/sort=university/);
   await expect(page).toHaveURL(/page=1/);
   await expect(
-    page.getByRole("complementary", { name: "查询上下文" }),
-  ).toContainText("大学名称升序");
+    page.getByRole("combobox", { name: "排序", exact: true }),
+  ).toHaveValue("university");
   await expect(
     page.getByRole("columnheader", { name: /大学名称/ }),
   ).toHaveAttribute("aria-sort", "ascending");
@@ -213,8 +248,8 @@ test("university header clearly sorts names; official standing is a separate con
   await page.getByRole("button", { name: "应用筛选" }).click();
   await expect(page).toHaveURL(/sort=finalRank/);
   await expect(
-    page.getByRole("complementary", { name: "查询上下文" }),
-  ).toContainText("大学综合排名升序");
+    page.getByRole("combobox", { name: /方向/ }),
+  ).toHaveValue("asc");
   await expect(
     page.getByRole("columnheader", { name: /大学名称/ }),
   ).toHaveAttribute("aria-sort", "none");

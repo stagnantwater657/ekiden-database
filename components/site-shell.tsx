@@ -28,7 +28,7 @@ export function SiteFooter() {
       <div className="site-width flex flex-wrap justify-between gap-3">
         <p className="font-bold tracking-wider">EKIDEN DATABASE</p>
         <p>日本大学驿传资料库 · 以可核验的记录，连接每一程。</p>
-        <Link href="/results">数据查询与来源 ↗</Link>
+        <Link href="/results">成绩检索 ↗</Link>
       </div>
       <div className="site-width mt-5 flex flex-col items-center gap-2 border-t border-[var(--line)] pt-4 text-center text-sm">
         <p>备案网站名称：跑步笔记</p>

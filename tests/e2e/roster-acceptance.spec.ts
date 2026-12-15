@@ -45,8 +45,8 @@ test("roster athletes are searchable and linked from each official university li
   await page.goto("/athletes/athlete-aj25-02-7");
   await expect(page.getByRole("heading", {name:"个人 PB"})).toBeVisible();
   await capture("historical-profile");
-  await page.goto("/results");
-  await expect(page.locator("table").first()).toBeVisible();
+  await page.goto("/results?race=all-japan&year=2025");
+  await expect(page.locator("tr[data-result-id]").first()).toBeVisible();
   await capture("historical-results");
   await page.goto("/editions/all-japan-2025?section=3");
   await expect(page.locator("table").first()).toBeVisible();
@@ -161,6 +161,11 @@ for (const width of [1440, 390]) {
     await page.setViewportSize({ width, height: width === 390 ? 844 : 960 });
     await page.goto("/athletes");
     const directory = page.getByRole("region", { name: "选手名录" });
+    const expectDirectoryOnly = async () => {
+      await expect(directory).toBeVisible();
+      await expect(page.getByRole("region", { name: "区间成绩查询" })).toHaveCount(0);
+      await expect(page.getByRole("button", { name: "应用筛选" })).toHaveCount(0);
+    };
     const search = async (name: string) => {
       await directory.getByLabel("名录姓名").fill(name);
       await directory.getByRole("button", { name: "搜索选手" }).click();
@@ -170,7 +175,9 @@ for (const width of [1440, 390]) {
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     };
 
+    await expectDirectoryOnly();
     await search("近江周");
+    await expectDirectoryOnly();
     const items = directory.getByRole("listitem");
     await expect(items).toHaveCount(3);
     const samples = [
@@ -264,6 +271,7 @@ for (const width of [1440, 390]) {
     await pagination.getByRole("link", { name: "下一页" }).click();
     await expect(page).toHaveURL(url => url.searchParams.get("q") === "田" && url.searchParams.get("directoryPage") === "2");
     await expect(items.first().getByRole("link").first()).not.toHaveAttribute("href", first!);
+    await expectDirectoryOnly();
     await checkLayout();
     await pagination.getByRole("link", { name: "上一页" }).click();
     await expect(items.first().getByRole("link").first()).toHaveAttribute("href", first!);

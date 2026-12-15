@@ -75,7 +75,7 @@ export async function Results({
         <select
           name={name}
           defaultValue={String(filters[name])}
-          className="min-w-0 border border-stone-300 bg-white p-2"
+          className="min-w-0 border border-[var(--line)] bg-[var(--surface)] p-2"
         >
           <option value="">全部</option>
           {filters[name] &&
@@ -158,7 +158,7 @@ export async function Results({
             defaultValue={filters.q}
             maxLength={100}
             placeholder="支持部分姓名"
-            className="min-w-0 border border-stone-300 bg-white p-2"
+            className="min-w-0 border border-[var(--line)] bg-[var(--surface)] p-2"
           />
         </label>
         <label className="grid gap-2 text-sm">
@@ -166,7 +166,7 @@ export async function Results({
           <select
             name="sort"
             defaultValue={filters.sort}
-            className="border border-stone-300 bg-white p-2"
+            className="border border-[var(--line)] bg-[var(--surface)] p-2"
           >
             {sortOptions.map(([key, label]) => (
               <option key={key} value={key}>
@@ -180,7 +180,7 @@ export async function Results({
           <select
             name="direction"
             defaultValue={filters.direction}
-            className="border border-stone-300 bg-white p-2"
+            className="border border-[var(--line)] bg-[var(--surface)] p-2"
           >
             <option value="asc">升序</option>
             <option value="desc">降序</option>
@@ -191,7 +191,7 @@ export async function Results({
           <select
             name="pageSize"
             defaultValue={filters.pageSize}
-            className="border border-stone-300 bg-white p-2"
+            className="border border-[var(--line)] bg-[var(--surface)] p-2"
           >
             {[10, 25, 50].map((n) => (
               <option key={n} value={n}>
@@ -201,7 +201,7 @@ export async function Results({
           </select>
         </label>
         <div className="flex items-center gap-5">
-          <button className="bg-red-900 px-5 py-2 text-white" type="submit">
+          <button className="px-5 py-2" type="submit">
             应用筛选
           </button>
           <Link className="text-sm underline" href={queryHref(path, scope)}>
@@ -264,7 +264,7 @@ export async function Results({
             <caption className="sr-only">
               区间成绩，点击列名手动排序；点击区间、大学或选手继续查询。
             </caption>
-            <thead className="bg-stone-100">
+            <thead>
               <tr>
                 {labels.map(([key, label]) => (
                   <th

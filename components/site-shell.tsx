@@ -8,7 +8,7 @@ export function SiteHeader() {
             駅
           </span>
           <span>
-            <span className="wordmark-title">EKIDEN DATABASE</span>
+            <span className="wordmark-title">EKIDEN <span>DATABASE</span></span>
             <span className="wordmark-caption">日本大学驿传 · 资料档案</span>
           </span>
         </Link>

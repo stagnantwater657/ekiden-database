@@ -13,7 +13,7 @@ async function noGenericProfileForm(page: Page, hasOrdinaryResults = false) {
   await expect(page.locator("main form")).toHaveCount(0);
   await expect(page.getByRole("combobox")).toHaveCount(hasOrdinaryResults ? 2 : 0);
   if (hasOrdinaryResults) {
-    const results = page.getByRole("region", { name: "场地赛及公路赛成绩" });
+    const results = page.getByRole("region", { name: "赛事经历" });
     await expect(results.getByRole("combobox", { name: "比赛项目" })).toBeVisible();
     await expect(results.getByRole("combobox", { name: "日期排序" })).toBeVisible();
   }
@@ -64,16 +64,16 @@ test("athlete archive retains verified cross-year identities and separates missi
   );
   for (const row of await page.locator("tr[data-result-id]").all())
     await expect(row).not.toContainText("野中 恒亨");
-  const pb = page.getByRole("region", { name: /个人最佳/ });
-  for (const event of ["5000m", "10000m", "半程马拉松"])
+  const pb = page.getByRole("region", { name: "个人 PB" });
+  for (const event of ["5000m", "10000m", "半马"])
     await expect(pb).toContainText(event);
   await expect(pb).toContainText("13:28.47");
   await expect(pb).toContainText("27:36.64");
   await expect(pb).toContainText("1:00:51");
   // A runner without a reviewed supplement still shows the unfound state.
   await page.goto("/athletes/athlete-aj24-01-1");
-  const emptyPb = page.getByRole("region", { name: /个人最佳/ });
-  await expect(emptyPb).toContainText("尚未收录");
+  const emptyPb = page.getByRole("region", { name: "个人 PB" });
+  await expect(emptyPb.locator(".pb-time")).toHaveText(Array(6).fill("—"));
   await expect(emptyPb).not.toContainText(/\d+:\d{2}/);
   await page.goBack();
   await page

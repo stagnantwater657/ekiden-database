@@ -69,7 +69,7 @@ export default async function Home() {
                 </div>
               ))}
             </dl>
-            <p className="text-xs leading-6 text-[var(--line)]">
+            <p className="text-xs leading-6 text-[var(--muted)]">
               历史成绩按届次保存，选手跨赛季关联。
               <br />
               每条记录均可追溯至对应资料来源。

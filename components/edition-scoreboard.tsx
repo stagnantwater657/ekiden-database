@@ -305,7 +305,7 @@ export function EditionScoreboard({
           <Link className="eyebrow" href={`/races/${board.race.id}`}>
             RACE ARCHIVE / {board.race.name} ↗
           </Link>
-          <span className="text-[10px] tracking-widest text-[var(--line)]">
+          <span className="text-[10px] tracking-widest text-[var(--muted)]">
             OFFICIAL RESULTS
           </span>
         </div>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" fill="none">
+  <defs>
+    <linearGradient id="lane" x1="0" x2="1">
+      <stop stop-color="#408fff" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#267aff"/>
+      <stop offset=".8" stop-color="#5adfff"/>
+      <stop offset="1" stop-color="#2d80ff"/>
+    </linearGradient>
+    <path id="bend" d="M0 225H235C510 225 446 35 728 35H800"/>
+    <pattern id="ticks" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path stroke="#669fff" opacity=".35" d="M0 0h2"/>
+    </pattern>
+  </defs>
+  <path fill="url(#ticks)" d="M160 0h640v260H160z"/>
+  <g stroke="url(#lane)">
+    <g opacity=".36">
+      <use href="#bend" y="-72"/>
+      <use href="#bend" y="-54"/>
+      <use href="#bend" y="-36"/>
+      <use href="#bend" y="-18"/>
+      <use href="#bend" y="18"/>
+      <use href="#bend" y="36"/>
+      <use href="#bend" y="54"/>
+    </g>
+    <use href="#bend" stroke-width="18" opacity=".14" y="-9"/>
+    <use href="#bend" stroke-width="2"/>
+    <use href="#bend" stroke-width="2" opacity=".9" stroke-dasharray="3 38" y="36"/>
+  </g>
+  <g transform="translate(264 221) skewX(-14)" fill="#7ccfff">
+    <path opacity=".45" d="M0 -67h4v12H0zM10 -49h4v12h-4zM20 -31h4v12h-4zM30 -13h4v12h-4z"/>
+    <path d="M30 -13h4v12h-4z"/>
+  </g>
+</svg>

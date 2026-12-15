@@ -8,64 +8,95 @@ const firstBatch = [
   "athlete-aj24-12-1", // 溜池 一太
 ];
 
-test("selected athletes have independent PB slots and retain their race history", async ({ page }) => {
+const events = ["1500m", "3000m", "5000m", "10000m", "半马", "全马"];
+
+test("selected athletes have six PB slots and retain their race history", async ({ page }) => {
   for (const id of firstBatch) {
     await page.goto(`/athletes/${id}`);
-    const section = page.locator("section").filter({ has: page.getByRole("heading", { name: /个人最佳/ }) });
-    await expect(section.getByRole("heading", { name: "5000m", exact: true })).toBeVisible();
-    await expect(section.getByRole("heading", { name: "10000m", exact: true })).toBeVisible();
-    await expect(section.getByRole("heading", { name: "半程马拉松", exact: true })).toBeVisible();
+    const section = page.getByRole("region", { name: "个人 PB" });
+    await expect(section.locator("dt")).toHaveText(events);
+    await expect(section.locator(".pb-time")).toHaveCount(6);
     await expect(page.getByRole("heading", { name: /三大驿传战绩/ })).toBeVisible();
-    await expect(section).toContainText("不使用驿传区间用时推算");
+    await expect(section).not.toContainText(/不使用驿传区间用时推算|尚未收录|暂无正式成绩/);
   }
 });
 
-test("PB cards stay legible at phone width without horizontal page overflow", async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 844 });
+test("PB rows stack vertically below the profile on desktop and mobile", async ({ page }) => {
   await page.goto("/athletes/athlete-aj24-03-4");
-  await expect(page.getByRole("heading", { name: /个人最佳/ })).toBeVisible();
-  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  const pb = page.getByRole("region", { name: "个人 PB" });
+  await expect(page.locator("main h2")).toHaveText([/基本档案/, /个人 PB/, /三大驿传战绩/, /赛事经历/]);
+  await expect(pb.locator("dt")).toHaveText(events);
+  for (const width of [1280, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    const boxes = await page.locator('#athlete-facts, #athlete-pb, section[aria-labelledby="athlete-pb"] dt, #athlete-history')
+      .evaluateAll(elements => elements.map(e => {
+        const {top, bottom} = e.getBoundingClientRect();
+        return {top, bottom};
+      }));
+    expect(boxes).toHaveLength(events.length + 3);
+    for (let i = 1; i < boxes.length; i++) {
+      expect(boxes[i].top).toBeGreaterThanOrEqual(boxes[i - 1].bottom);
+    }
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  }
+});
+
+test("榅山 一颯 has one school link and no university or sample marks promoted to PB", async ({ page }) => {
+  await page.goto("/athletes/athlete-aj26-03-1");
+  const facts = page.getByRole("region", { name: "基本档案" });
+  const value = (field: string) => facts.getByText(field, { exact: true }).locator("..").locator("dd");
+  await expect(value("日文姓名")).toHaveText("榅山 一颯");
+  await expect(value("年级")).toHaveText("2年");
+  await expect(value("大学").getByRole("link")).toHaveAttribute("href", "/universities/aoyama-gakuin");
+  await expect(value("实业团")).toHaveText("—");
+  await expect(facts).not.toContainText(/姓名假名|名册观测年级|当前所属大学|普通比赛所属大学|大学经历|普通比赛所属取自成绩单/);
+  await expect(page.getByRole("heading", { name: /官方大学名册身份|大学公开成绩|数据库已知最佳/ })).toHaveCount(0);
+  const pb = page.getByRole("region", { name: "个人 PB" });
+  await expect(pb.locator(".pb-time")).toHaveText(events.map(() => "—"));
+  const results = page.getByRole("region", { name: "赛事经历" });
+  await expect(results).toContainText("28:06.23");
+  await expect(results).not.toContainText(/比赛当日所属|室内外未确认/);
 });
 
 test("published first-batch PBs render mark, date, meet and source link", async ({ page }) => {
   await page.goto("/athletes/athlete-aj24-05-2");
-  const section = page.locator("section").filter({ has: page.getByRole("heading", { name: /个人最佳/ }) });
+  const section = page.getByRole("region", { name: "个人 PB" });
   await expect(section).toContainText("13:16.38");
   await expect(section).toContainText("2026-04-11");
   await expect(section).toContainText("金栗記念");
   await expect(section.locator('a[href="https://www.rikujyokyogi.co.jp/archives/204717"]')).toBeVisible();
   await page.goto("/athletes/athlete-aj24-12-1");
-  const half = page.locator("section").filter({ has: page.getByRole("heading", { name: /个人最佳/ }) });
+  const half = page.getByRole("region", { name: "个人 PB" });
   await expect(half).toContainText("1:00:13");
   await expect(half).toContainText("東京レガシーハーフ");
   await page.goto("/athletes/athlete-aj25-02-7");
-  await expect(page.locator("section").filter({ has: page.getByRole("heading", { name: /个人最佳/ }) })).toContainText("27:28.50");
+  await expect(page.getByRole("region", { name: "个人 PB" })).toContainText("27:28.50");
 });
 
 test("PB cells separate a confirmed absence from an unfound record, and indoor marks get a tag", async ({ page }) => {
   await page.goto("/athletes/athlete-aj25-02-7");
-  const section = page.locator("section").filter({ has: page.getByRole("heading", { name: /个人最佳/ }) });
+  const section = page.getByRole("region", { name: "个人 PB" });
   await expect(section).toContainText("13:09.45");
   await expect(section.getByText("室内", { exact: true })).toBeVisible();
-  const half = section.getByRole("heading", { name: "半程马拉松", exact: true }).locator("..");
-  await expect(half).toContainText("暂无正式成绩");
-  await expect(half).not.toContainText("尚未收录");
+  const half = section.getByText("半马", { exact: true }).locator("..").locator(".pb-time");
+  await expect(half).toHaveText("—");
+  await expect(half).toHaveAttribute("aria-label", /暂无正式成绩/);
   await page.goto("/athletes/athlete-aj24-01-1");
-  const empty = page.locator("section").filter({ has: page.getByRole("heading", { name: /个人最佳/ }) });
-  const emptyFive = empty.getByRole("heading", { name: "5000m", exact: true }).locator("..");
-  await expect(emptyFive).toContainText("尚未收录");
-  await expect(emptyFive).not.toContainText("暂无正式成绩");
+  const empty = page.getByRole("region", { name: "个人 PB" });
+  const emptyFive = empty.getByText("5000m", { exact: true }).locator("..").locator(".pb-time");
+  await expect(emptyFive).toHaveText("—");
+  await expect(emptyFive).toHaveAttribute("aria-label", /尚未收录/);
 });
 
-test("batch-2 round 1 renders sourced marks and leaves unresolved events as 尚未收录", async ({ page }) => {
+test("batch-2 round 1 renders sourced marks on desktop and mobile", async ({ page }) => {
   await page.goto("/athletes/athlete-aj24-01-5");
-  const nonaka = page.locator("section").filter({ has: page.getByRole("heading", { name: /个人最佳/ }) });
+  const nonaka = page.getByRole("region", { name: "个人 PB" });
   await expect(nonaka).toContainText("13:28.47");
   await expect(nonaka).toContainText("27:36.64");
   await expect(nonaka).toContainText("1:00:51");
   await expect(nonaka).toContainText("2026-05-04");
   await page.goto("/athletes/athlete-aj24-06-4");
-  const saito = page.locator("section").filter({ has: page.getByRole("heading", { name: /个人最佳/ }) });
+  const saito = page.getByRole("region", { name: "个人 PB" });
   await expect(saito).toContainText("13:33.32");
   await expect(saito).toContainText("27:45.12");
   await expect(saito).toContainText("1:03:18");
@@ -77,18 +108,18 @@ test("batch-2 round 1 renders sourced marks and leaves unresolved events as 尚�
 
 test("round-2 athletes render sourced marks and the missing state where unverified", async ({ page }) => {
   await page.goto("/athletes/athlete-aj24-08-6");
-  const kusuoka = page.locator("section").filter({ has: page.getByRole("heading", { name: /个人最佳/ }) });
+  const kusuoka = page.getByRole("region", { name: "个人 PB" });
   await expect(kusuoka).toContainText("13:26.92");
   await expect(kusuoka).toContainText("27:52.09");
   await expect(kusuoka).toContainText("1:01:43");
   await page.goto("/athletes/athlete-aj24-01-2");
-  const aoki = page.locator("section").filter({ has: page.getByRole("heading", { name: /个人最佳/ }) });
+  const aoki = page.getByRole("region", { name: "个人 PB" });
   await expect(aoki).toContainText("13:25.62");
   await expect(aoki).toContainText("28:02.00");
   await expect(aoki).toContainText("1:00:45");
   await page.goto("/athletes/athlete-aj24-01-1");
-  const empty = page.locator("section").filter({ has: page.getByRole("heading", { name: /个人最佳/ }) });
-  const emptyFive = empty.getByRole("heading", { name: "5000m", exact: true }).locator("..");
-  await expect(emptyFive).toContainText("尚未收录");
-  await expect(emptyFive).not.toContainText("暂无正式成绩");
+  const empty = page.getByRole("region", { name: "个人 PB" });
+  const emptyFive = empty.getByText("5000m", { exact: true }).locator("..").locator(".pb-time");
+  await expect(emptyFive).toHaveText("—");
+  await expect(emptyFive).toHaveAttribute("aria-label", /尚未收录/);
 });

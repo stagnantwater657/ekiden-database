@@ -70,8 +70,8 @@ test("athlete archive retains verified cross-year identities and separates missi
   await expect(pb).toContainText("13:28.47");
   await expect(pb).toContainText("27:36.64");
   await expect(pb).toContainText("1:00:51");
-  // A runner without a reviewed supplement still shows the unfound state.
-  await page.goto("/athletes/athlete-aj24-01-1");
+  // Ordinary finishes alone do not fill an athlete’s PB slots.
+  await page.goto("/athletes/athlete-fa3c48b1-0c9d-5d3b-9118-36e1ef8c433a");
   const emptyPb = page.getByRole("region", { name: "个人 PB" });
   await expect(emptyPb.locator(".pb-time")).toHaveText(Array(6).fill("—"));
   await expect(emptyPb).not.toContainText(/\d+:\d{2}/);

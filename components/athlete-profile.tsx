@@ -8,7 +8,7 @@ import type { Source } from "../lib/model";
 import type { AthleteArchive } from "../lib/profiles";
 import { yearRange } from "../lib/profiles";
 import { formatTime, queryHref } from "../lib/query";
-import { formatPersonalBest } from "../lib/athlete-facts";
+import { profileBests, type ProfileMark } from "../lib/profile-bests";
 import { ResultBadges } from "./result-badges";
 
 export function ProfileSources({
@@ -52,44 +52,66 @@ export function ProfileSources({
   );
 }
 
-const pbEvents = [
-  ["1500m", "1500m"],
-  ["3000m", "3000m"],
-  ["5000m", "5000m"],
-  ["10000m", "10000m"],
-  ["half-marathon", "半马"],
-  ["marathon", "全马"],
-] as const;
+const markLabels = {
+  verified: "已核实 PB",
+  official: "官方声明 PB",
+  recorded: "数据库已知最佳（非 PB）",
+};
 
-function PersonalBests({ supplement, sources }: Pick<AthleteArchive, "supplement" | "sources">) {
+function MarkEvidence({ mark }: { mark: ProfileMark }) {
+  return (
+    <>
+      <p>赛事 {mark.meet ?? "未注明"}</p>
+      {mark.achievedOn && <p>比赛日期 <time dateTime={mark.achievedOn}>{mark.achievedOn}</time></p>}
+      {mark.kind === "official" && mark.asOf && <p>资料日期 <time dateTime={mark.asOf}>{mark.asOf}</time></p>}
+      {mark.observedOn && <p>采集日期 <time dateTime={mark.observedOn}>{mark.observedOn}</time></p>}
+      <p>来源 <a className="archive-link" href={mark.url}>{mark.source} ↗</a></p>
+      {mark.resultUrl && <a className="archive-link" href={mark.resultUrl}>正式赛果 ↗</a>}
+      <p>原文定位 {mark.locator}</p>
+    </>
+  );
+}
+
+function MarkDetails({ label, mark, indoor }: { label: string; mark: ProfileMark; indoor?: boolean }) {
+  return (
+    <details className="pb-mark">
+      <summary>
+        <span className="sr-only">{label} 成绩详情</span>
+        <span className="pb-time">{mark.time}</span>
+        <span>
+          {indoor && <span className="pb-indoor">室内</span>}
+          {markLabels[mark.kind]}
+        </span>
+      </summary>
+      <div className="pb-evidence">
+        <MarkEvidence mark={mark} />
+        {mark.earlier && <p>此前核实 <a className="archive-link" href={mark.earlier.url}>{mark.earlier.time} ↗</a></p>}
+        {mark.faster && (
+          <div className="mt-3 border-t border-[var(--line)] pt-3">
+            <p className="font-semibold text-[var(--gold)]">新增更快成绩 · 待核实 PB　{mark.faster.time}</p>
+            <MarkEvidence mark={mark.faster} />
+          </div>
+        )}
+      </div>
+    </details>
+  );
+}
+
+function PersonalBests({ profile }: { profile: AthleteArchive }) {
   return (
     <section className="archive-section" aria-labelledby="athlete-pb">
       <h2 id="athlete-pb" className="section-heading">个人 PB</h2>
       <dl className="pb-list">
-        {pbEvents.map(([id, label]) => {
-          const pb = supplement?.personalBests.find(item => item.event === id);
-          const source = pb && sources.find(item => item.id === pb.sourceId);
-          const absent = supplement?.absentEvents?.some(item => item.event === id);
+        {profileBests(profile).map(({ event, label, best, indoor, absent }) => {
+          const missing = absent ? "暂无正式成绩" : "尚未收录";
           return (
-            <div key={id}>
+            <div key={event}>
               <dt>{label}</dt>
               <dd>
-                {pb ? (
-                  <>
-                    <span className="pb-time">{formatPersonalBest(pb)}</span>
-                    <span className="pb-meet">
-                      {pb.indoor && <span className="pb-indoor">室内</span>}
-                      <time dateTime={pb.achievedOn}>{pb.achievedOn}</time>
-                      <span>{pb.meet}</span>
-                    </span>
-                    {source && <a className="archive-link" href={source.url}>来源 ↗</a>}
-                  </>
-                ) : (
-                  <span
-                    className="pb-time"
-                    role="group"
-                    aria-label={label + (absent ? " 暂无正式成绩" : " 尚未收录")}
-                  >—</span>
+                {best && <MarkDetails label={label} mark={best} />}
+                {indoor && <MarkDetails label={label} mark={indoor} indoor />}
+                {!best && !indoor && (
+                  <span className="pb-time" role="group" title={missing} aria-label={label + " " + missing}>—</span>
                 )}
               </dd>
             </div>
@@ -159,7 +181,7 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
           {hometown && <div><dt>出身地</dt><dd>{hometown}</dd></div>}
         </dl>
       </section>
-      <PersonalBests supplement={supplement} sources={profile.sources} />
+      <PersonalBests profile={profile} />
       <section className="archive-section" aria-labelledby="athlete-history">
         <h2 id="athlete-history" className="section-heading">
           三大驿传战绩

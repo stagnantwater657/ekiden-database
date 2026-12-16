@@ -17,7 +17,10 @@ type RosterStore = Pick<Registry, "athletes" | "sources"> & {
  snapshots: {key: string; university_id: string; roster_url: string; source_type?: string}[];
 };
 type OfficialObservation = {field: string; date: string; raw: string; source_url: string; locator: string; season?: number | null; verification?: string};
-type OfficialProfile = {athleteId: string; facts: OfficialObservation[]; marks: OfficialObservation[]};
+type SchoolMark = Omit<OfficialObservation, "raw"> & {
+ raw: unknown; label?: string | null; universityId: string; snapshotSha256: string; context?: string | null;
+};
+type OfficialProfile = {athleteId: string; facts: OfficialObservation[]; marks: SchoolMark[]};
 type OfficialRole = {status: string; evidence: {source_url: string; raw: string}};
 const supplements: {profiles: OfficialProfile[]; roles: Record<string, OfficialRole>} = supplementData;
 export const additions: RosterStore = rosterData;

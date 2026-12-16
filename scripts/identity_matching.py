@@ -41,6 +41,7 @@ def canonical_context(registry, merges, editions):
   raise ValueError('Duplicate athlete ID')
  universities = {u['id'] for u in registry['universities']}
  selections = {t['id'] for t in registry['teams'] if t['kind'] == 'association-selection'}
+ guests = {t['id'] for t in registry['teams'] if t['kind'] == 'overseas-selection' and not t.get('universityId')}
  targets, schools = {}, {}
  for group in merges['groups']:
   primary, uid = group['primaryId'], group['universityId']
@@ -100,8 +101,15 @@ def canonical_context(registry, merges, editions):
       raise ValueError(f'Missing independent school evidence: {aid}')
     if uid == schools[aid] or aid in pairs:
      observed.add(aid)
-   history.setdefault(target, []).append(dict(university_id=uid, date=batch['edition']['date'],
-                                              result_id=row['id'], edition_id=batch['edition']['id']))
+   start = dict(university_id=uid, date=batch['edition']['date'],
+                result_id=row['id'], edition_id=batch['edition']['id'])
+   if not uid and entry.get('teamId') in selections:
+    start['selection'] = True
+   if not uid and entry.get('teamId') in guests and row.get('status') == 'finished':
+    start.update(guest_team=entry['teamId'], seconds=row['timeSeconds'])
+   if entry.get('universityId') and entry['universityId'] != uid:
+    start['entry_university_id'] = entry['universityId']
+   history.setdefault(target, []).append(start)
  if observed != set(targets):
   raise ValueError('Missing school or selection evidence for athlete merge')
  active = [a for aid, a in athletes.items() if targets.get(aid, aid) == aid]
@@ -159,6 +167,9 @@ class Matcher:
   # Only the live ordinary-result context opts in. Roster registration and
   # archived rematch fixtures retain their own identity policy.
   self.profiles=registry.get('ordinary_match_profiles')
+  self.reviewed=registry.get('reviewed_names')
+  self.selections={school(t['name']) for t in registry.get('teams',[])
+                   if t.get('kind') in ('association-selection','overseas-selection')}
   for u in registry['universities']:
    for v in [u['id'],u['name']]+u.get('aliases',[]):self.schools.setdefault(school(v),set()).add(u['id'])
   for t in registry.get('teams',[]):
@@ -168,6 +179,7 @@ class Matcher:
    self.schools.setdefault(school(v),set()).add(uid)
  def university(self,value):
   key=school(value)
+  if self.reviewed and key in self.selections:return None
   ids=self.schools.get(key,set())
   # Live ordinary-result affiliation only. Resolve the whole remaining
   # university label, never a prefix of a club, school, hospital or employer.
@@ -193,16 +205,18 @@ class Matcher:
   return min(ids, key=priority)
  def match(self,row):
   key,year=name(row['athlete_name_original']);uid=self.university(row['school_name_original'])
-  candidates=sorted(aid for aid,a in self.athletes.items() if any(variant(n)==variant(key) for n in [a['name']]+a.get('aliases',[])))
+  reviewed,held=self.reviewed.lookup(uid,row) if self.reviewed else (set(),False)
+  candidates=sorted(aid for aid,a in self.athletes.items() if aid in reviewed or any(variant(n)==variant(key) for n in [a['name']]+a.get('aliases',[])))
   # The candidate itself must never serve as corroborating evidence on replay.
   source=(row.get('source_file_sha256'),row.get('source_record_pointer'))
   dated={aid:[h for h in self.history.get(aid,[]) if h.get('date','') <= row['race_date']
               and h.get('source_record_id') != row['record_id'] and h.get('source_row') != source] for aid in candidates}
   same=[aid for aid in candidates if uid and any(h.get('university_id')==uid for h in dated[aid])]
-  exact=[aid for aid in same if any(name(n)[0]==key for n in [self.athletes[aid]['name']]+self.athletes[aid].get('aliases',[]))]
+  exact=[aid for aid in same if aid in reviewed or any(name(n)[0]==key for n in [self.athletes[aid]['name']]+self.athletes[aid].get('aliases',[]))]
   evidence=self.counter.get(row['record_id'],[]) or row.get('counter_evidence',[])
   preferred=None
-  if evidence:status='IDENTITY_CONFLICT'
+  if evidence or held:status='IDENTITY_CONFLICT'
+  elif reviewed and (len(reviewed)!=1 or set(same)!=reviewed):status='POSSIBLE_DUPLICATE_ID'
   elif not candidates:status='UNMATCHED'
   elif not uid:status='SCHOOL_MISSING_OR_UNRESOLVED'
   elif len(same)>1:

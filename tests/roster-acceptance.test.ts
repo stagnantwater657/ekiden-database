@@ -11,6 +11,8 @@ import { athleteArchive, athleteDirectoryRows, searchAthleteDirectory, universit
 import { athletePerformances } from "../lib/performance-results.ts";
 import { knownBests } from "../lib/best-performances.ts";
 import { athleteSupplementFor } from "../lib/athlete-facts.ts";
+import { canonicalAthleteId } from "../lib/athlete-merges.ts";
+import { getRepository } from "../lib/repository.ts";
 
 test("all roster identities resolve through the search, profile, university and performance models", () => {
   const index = searchAthleteDirectory(database, "");
@@ -30,7 +32,7 @@ test("all roster identities resolve through the search, profile, university and 
       assert.equal(schools.get(source.universityId)?.rosterAthletes.filter(a => a.id === id).length, officialRosterRole(id)?.status === "ROLE_UNCONFIRMED" ? 0 : 1, id);
     }
     const rows = athletePerformances(id);
-    assert.deepEqual(rows.map(r => r.id).sort(), performance.results.filter(r => r.athleteId === id).map(r => r.id).sort());
+    assert.deepEqual(rows.map(r => r.id).sort(), performance.results.filter(r => canonicalAthleteId(r.athleteId) === id).map(r => r.id).sort());
     assert.ok(knownBests(rows, meets.meets).every(best => best.results.every(r => r.athleteId === id)));
   }
   assert.ok(roster.athletes.every(a => ids.has(a.id) && roster.profiles.some(p => p.athleteId === a.id)));
@@ -127,14 +129,16 @@ test("count valid ordinary finishes, excluding other IDs, invalid times and non-
   assert.equal(row.finishedCount, 2);
 });
 
-test("page enrichment preserves input order and counts match eligible formal results by ID", () => {
-  const athletes = searchAthleteDirectory(database, "").reverse();
-  const rows = athleteDirectoryRows(database, athletes);
+test("page enrichment preserves input order and counts match eligible formal results by ID", async () => {
+  const catalog = await getRepository().catalog();
+  const athletes = searchAthleteDirectory(catalog, "").reverse();
+  const rows = athleteDirectoryRows(catalog, athletes);
   assert.deepEqual(rows.map(r => r.athlete.id), athletes.map(a => a.id));
   const expected = new Map<string, number>();
   for (const result of performance.results) {
     if (knownBests([result]).length) {
-      expected.set(result.athleteId, (expected.get(result.athleteId) ?? 0) + 1);
+      const id = canonicalAthleteId(result.athleteId);
+      expected.set(id, (expected.get(id) ?? 0) + 1);
     }
   }
   for (const row of rows) {

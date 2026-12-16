@@ -1,5 +1,6 @@
 import { additions as roster, officialRosterFact, officialRosterRole, rosterProfile } from "./roster-registry.ts";
 import ordinary from "../data/performances/results.json" with { type: "json" };
+import { canonicalAthleteId } from "./athlete-merges.ts";
 import type { Performance } from "./best-performances.ts";
 import { allSources } from "./presentation.ts";
 import {
@@ -319,7 +320,7 @@ export function athleteDirectoryRows(
 
   // Match the eligibility used for known bests, but count every valid finish.
   for (const { athleteId, status, timeMilliseconds } of performances) {
-    const row = byId.get(athleteId);
+    const row = byId.get(canonicalAthleteId(athleteId));
     if (row && status === "finished" && timeMilliseconds !== null &&
         Number.isSafeInteger(timeMilliseconds) && timeMilliseconds > 0) {
       row.finishedCount++;

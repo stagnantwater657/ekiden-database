@@ -446,5 +446,1480 @@
       "retiredName": "チェボティビン サイラス キプラガト",
       "universityId": "university-cbd863bd7858"
     }
+  ],
+  "reviewedAfterBatch": "r19-20261215",
+  "reviewedGroups": [
+    {
+      "primaryId": "athlete-aj24-06-3",
+      "name": "ヴィクター キムタイ",
+      "universityId": "josai",
+      "retired": [
+        {
+          "id": "athlete-hk24-03-3",
+          "name": "Ｖ.キムタイ",
+          "sourceId": "ntv-hk24-03",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-04-5",
+      "name": "スティーブン ムチーニ",
+      "universityId": "soka",
+      "retired": [
+        {
+          "id": "athlete-hk24-08-2",
+          "name": "Ｓ.ムチーニ",
+          "sourceId": "ntv-hk24-08",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj25-14-7",
+      "name": "シャドラック キップケメイ",
+      "universityId": "nihon",
+      "retired": [
+        {
+          "id": "athlete-hk24-15-2",
+          "name": "Ｓ.キップケメイ",
+          "sourceId": "ntv-hk24-15",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz25-11-3",
+      "name": "リチャード エティーリ",
+      "universityId": "tokyo-international",
+      "retired": [
+        {
+          "id": "athlete-hk25-08-2",
+          "name": "Ｒ.エティーリ",
+          "sourceId": "ntv-hk25-08",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-11-6",
+      "name": "ピーター ワンジル",
+      "universityId": "daito-bunka",
+      "retired": [
+        {
+          "id": "athlete-hk24-10-8",
+          "name": "Ｐ.ワンジル",
+          "sourceId": "ntv-hk24-10",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj23-17-2",
+      "name": "ピーター カマウ",
+      "universityId": "university-6614e470e921",
+      "retired": [
+        {
+          "id": "athlete-hk24-12-2",
+          "name": "Ｐ.カマウ",
+          "sourceId": "ntv-hk24-12",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj26-17-8",
+      "name": "ブライアン キピエゴ",
+      "universityId": "university-ae98ed970e35",
+      "retired": [
+        {
+          "id": "athlete-hk24-23-2",
+          "name": "Ｂ.キピエゴ",
+          "sourceId": "ntv-hk24-23",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-be6c7104-6b52-4688-b582-d26e6e4547e2",
+      "name": "スティーブン レマイヤン",
+      "universityId": "university-622dc50c7aeb",
+      "retired": [
+        {
+          "id": "athlete-hk24-18-1",
+          "name": "Ｓ.レマイヤン",
+          "sourceId": "ntv-hk24-18",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-362273b4-d837-49c8-9a5c-0dfe328673ad",
+      "name": "エヴァンス・キプロップ",
+      "universityId": "daito-bunka",
+      "retired": [
+        {
+          "id": "athlete-aj26-13-6",
+          "name": "エヴァンス キプロップ",
+          "sourceId": "iuau-aj26-results",
+          "reuse": true
+        },
+        {
+          "id": "athlete-iz24-12-3",
+          "name": "キプロップ エヴァンス",
+          "sourceId": "iuau-iz24-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-3193b627-6727-47d9-85b3-58c28e716799",
+      "name": "サミュエル ガユ",
+      "universityId": "university-3e43790d0363",
+      "retired": [
+        {
+          "id": "athlete-9b21bd78-a4d9-58f5-8834-a62e990b1858",
+          "name": "ガユ サミュエル",
+          "sourceId": "ordinary-identity-0904356df03795aa",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-f09f2da2-4af5-45e7-a057-65cebb8ed535",
+      "name": "ビニアム テスファイ・ゼラツィオン",
+      "universityId": "university-f24e9a41eb0a",
+      "retired": [
+        {
+          "id": "athlete-14d1d9b1-a97e-5aff-921d-f030e7be9da6",
+          "name": "ビニアムテスファイ ゼラツィオ",
+          "sourceId": "ordinary-identity-43d6f0dfd3a79bb1",
+          "reuse": false
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-b6b2a180-d6ab-47e6-a800-4940d9125310",
+      "name": "ブライアン キプトゥーブシューアキットゥ",
+      "universityId": "university-8a7ed3d98b20",
+      "retired": [
+        {
+          "id": "athlete-020c152e-ff28-575f-96a7-3ab66caee629",
+          "name": "ブライアン キプトゥー",
+          "sourceId": "ordinary-identity-b6496b6b3085437e",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-dc8a3c86-0904-4221-b90b-992e4b21984c",
+      "name": "ダウニンク 隆太エイダン",
+      "universityId": "university-fe8765c18964",
+      "retired": [
+        {
+          "id": "athlete-2a51a963-b6e9-5c32-8251-5951b41bf558",
+          "name": "ダウニング 隆太エイダン",
+          "sourceId": "ordinary-identity-ec30ec65f919459c",
+          "reuse": true
+        }
+      ],
+      "displayName": "ダウニング 隆太エイダン"
+    },
+    {
+      "primaryId": "athlete-iz26-13-6",
+      "name": "𣘺本 櫂知",
+      "universityId": "nihon",
+      "retired": [
+        {
+          "id": "athlete-aj26-11-5",
+          "name": "橋本 櫂知",
+          "sourceId": "iuau-aj26-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-d652b60c-d740-40ea-bf7b-7fecdd0bec55",
+      "name": "藤﨑 潤慈",
+      "universityId": "soka",
+      "retired": [
+        {
+          "id": "athlete-3fd407d7-16db-517d-9612-386d000e0c2c",
+          "name": "藤 潤慈",
+          "sourceId": "ordinary-identity-e5d4a12f49731056",
+          "reuse": false
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-d9b26804-1686-4dca-84cb-b679a7ba03d6",
+      "name": "德山 博貴",
+      "universityId": "chuo",
+      "retired": [
+        {
+          "id": "athlete-0871ac55-d6be-5849-a32f-65824e4fc068",
+          "name": "山 博貴",
+          "sourceId": "ordinary-identity-2649716f1b984823",
+          "reuse": false
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-e6757404-3d72-4f5c-964e-60a750c28534",
+      "name": "宫﨑 太陽",
+      "universityId": "university-622dc50c7aeb",
+      "retired": [
+        {
+          "id": "athlete-275f8af9-397c-5e66-a0bc-4e7819fb0ccb",
+          "name": "宮 太陽",
+          "sourceId": "ordinary-identity-a9b42218434fbf34",
+          "reuse": false,
+          "dns": {
+            "sha256": "ea2bcb427a7531718a1b31ff2e2bf7c58e618797c30e44d410b5fa03efc5d295",
+            "locator": "/ResultInfo/1/13/ResultList/41"
+          }
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-f7a32230-3c6b-5f7a-b780-6085bc6b3936",
+      "name": "髙橋 功平",
+      "universityId": "kanagawa",
+      "retired": [
+        {
+          "id": "athlete-814b7907-efae-561a-9672-b8397a9147d1",
+          "name": "橋 功平",
+          "sourceId": "ordinary-identity-010442b1fbea142e",
+          "reuse": false,
+          "dns": {
+            "sha256": "ea2bcb427a7531718a1b31ff2e2bf7c58e618797c30e44d410b5fa03efc5d295",
+            "locator": "/ResultInfo/1/19/ResultList/35"
+          }
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-a88b7479-934d-4f03-9160-5af224de3e4e",
+      "name": "谷田 琥太朗",
+      "universityId": "university-a3923202960f",
+      "retired": [
+        {
+          "id": "athlete-e5377a4a-a6ed-5f2e-b421-1018b104491a",
+          "name": "谷田 琥太郎",
+          "sourceId": "ordinary-identity-b169196c4aa4b2b7",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz26-10-3",
+      "name": "ルト アロン",
+      "universityId": "josai",
+      "retired": [
+        {
+          "id": "athlete-ebe3e37e-4d12-561b-bfad-783f3268d4ae",
+          "name": "アロン キプランガット",
+          "sourceId": "ordinary-identity-299c75e20f7c4d31",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-1174b021-fa2d-4c74-b12d-59562bfe8fbf",
+      "name": "中村 漣",
+      "universityId": "teikyo",
+      "retired": [
+        {
+          "id": "athlete-4070fc0c-b494-53f1-930c-5f19f840556d",
+          "name": "中村 蓮",
+          "sourceId": "ordinary-identity-367f332e93632732",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-23-2",
+      "name": "木戸 颯",
+      "universityId": "okayama",
+      "retired": [
+        {
+          "id": "athlete-a230521a-fc33-5cfa-9a5d-b091cad4f1cc",
+          "name": "木戸 楓",
+          "sourceId": "ordinary-identity-31f402dd7b955fa8",
+          "reuse": true
+        },
+        {
+          "id": "athlete-iz25-22-5",
+          "name": "木戸 颯",
+          "sourceId": "iuau-iz25-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz25-result-22-5",
+              "url": "https://www.joqr.co.jp/qr/article/159782/",
+              "sha256": "afb3ea8baa3489a6ffcdb3ec12cfc2de2588f2d4ba414c2df883f01f6bcf685d",
+              "universityId": "okayama"
+            }
+          ]
+        },
+        {
+          "id": "athlete-iz26-22-1",
+          "name": "木戸 颯",
+          "sourceId": "iuau-iz26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz26-result-22-1",
+              "url": "https://www.joqr.co.jp/news/article/182639/",
+              "sha256": "6deb06b85e2a07ef65acd0f7b3d2f985868d3ce61dacec29befd7ecb2d9b0d8f",
+              "universityId": "okayama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj25-10-1",
+      "name": "吉田 奏斗",
+      "universityId": "tohoku-gakuin",
+      "retired": [
+        {
+          "id": "athlete-iz23-02-4",
+          "name": "吉田 奏斗",
+          "sourceId": "iuau-iz23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz23-result-02-4",
+              "url": "https://iuau.jp/kaiho/kaiho169.pdf#page=5",
+              "sha256": "7c64d402b51329a66501e6410a9dfeee798bbe00a16e671b6aac86699341082d",
+              "universityId": "tohoku-gakuin"
+            }
+          ]
+        },
+        {
+          "id": "athlete-iz25-03-3",
+          "name": "吉田 奏斗",
+          "sourceId": "iuau-iz25-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz25-result-03-3",
+              "url": "https://www.joqr.co.jp/qr/article/159782/",
+              "sha256": "afb3ea8baa3489a6ffcdb3ec12cfc2de2588f2d4ba414c2df883f01f6bcf685d",
+              "universityId": "tohoku-gakuin"
+            }
+          ]
+        },
+        {
+          "id": "athlete-iz26-03-1",
+          "name": "吉田 奏斗",
+          "sourceId": "iuau-iz26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz26-result-03-1",
+              "url": "https://www.joqr.co.jp/news/article/182639/",
+              "sha256": "6deb06b85e2a07ef65acd0f7b3d2f985868d3ce61dacec29befd7ecb2d9b0d8f",
+              "universityId": "tohoku-gakuin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj25-20-8",
+      "name": "中嶋 希",
+      "universityId": "gifu-kyoritsu",
+      "retired": [
+        {
+          "id": "athlete-aj23-27-2",
+          "name": "中嶋 希",
+          "sourceId": "iuau-aj23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj23-result-27-2",
+              "url": "https://4years.asahi.com/article/15048003",
+              "sha256": "c93a83dc5cac76ee72bdb1518c055ad03fdb7e23908c55b5476baaa244557d9e",
+              "universityId": "gifu-kyoritsu"
+            }
+          ]
+        },
+        {
+          "id": "athlete-aj26-27-7",
+          "name": "中嶋 希",
+          "sourceId": "iuau-aj26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj26-result-27-7",
+              "url": "https://www.joqr.co.jp/news/article/184087/",
+              "sha256": "22e5651913f8e126c9904e426c532f6e06753bb785c9fd62081bf788469412ea",
+              "universityId": "gifu-kyoritsu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj23-09-5",
+      "name": "佐藤 匠",
+      "universityId": "sapporo-gakuin",
+      "retired": [
+        {
+          "id": "athlete-iz23-01-4",
+          "name": "佐藤 匠",
+          "sourceId": "iuau-iz23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz23-result-01-4",
+              "url": "https://iuau.jp/kaiho/kaiho169.pdf#page=5",
+              "sha256": "7c64d402b51329a66501e6410a9dfeee798bbe00a16e671b6aac86699341082d",
+              "universityId": "sapporo-gakuin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-hk25-21-5",
+      "name": "佐藤 我駆人",
+      "universityId": "university-622dc50c7aeb",
+      "retired": [
+        {
+          "id": "athlete-aj25-26-5",
+          "name": "佐藤 我駆人",
+          "sourceId": "iuau-aj2025-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj25-result-26-5",
+              "url": "https://4years.asahi.com/article/16128758",
+              "sha256": "68c90729120d5937153d41191587a44e932d03110ead1d5896217abacd08bbc6",
+              "universityId": "university-622dc50c7aeb"
+            }
+          ]
+        },
+        {
+          "id": "athlete-aj26-26-3",
+          "name": "佐藤 我駆人",
+          "sourceId": "iuau-aj26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj26-result-26-3",
+              "url": "https://www.joqr.co.jp/news/article/184087/",
+              "sha256": "22e5651913f8e126c9904e426c532f6e06753bb785c9fd62081bf788469412ea",
+              "universityId": "university-622dc50c7aeb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj25-10-3",
+      "name": "齋藤 颯希",
+      "universityId": "tohoku-gakuin",
+      "retired": [
+        {
+          "id": "athlete-iz23-02-1",
+          "name": "齋藤 颯希",
+          "sourceId": "iuau-iz23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz23-result-02-1",
+              "url": "https://iuau.jp/kaiho/kaiho169.pdf#page=5",
+              "sha256": "7c64d402b51329a66501e6410a9dfeee798bbe00a16e671b6aac86699341082d",
+              "universityId": "tohoku-gakuin"
+            }
+          ]
+        },
+        {
+          "id": "athlete-iz25-03-5",
+          "name": "齋藤 颯希",
+          "sourceId": "iuau-iz25-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz25-result-03-5",
+              "url": "https://www.joqr.co.jp/qr/article/159782/",
+              "sha256": "afb3ea8baa3489a6ffcdb3ec12cfc2de2588f2d4ba414c2df883f01f6bcf685d",
+              "universityId": "tohoku-gakuin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-hk24-20-4",
+      "name": "森下 翔太",
+      "universityId": "university-07830b68b074",
+      "retired": [
+        {
+          "id": "athlete-aj23-26-2",
+          "name": "森下 翔太",
+          "sourceId": "iuau-aj23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj23-result-26-2",
+              "url": "https://4years.asahi.com/article/15048003",
+              "sha256": "c93a83dc5cac76ee72bdb1518c055ad03fdb7e23908c55b5476baaa244557d9e",
+              "universityId": "university-07830b68b074"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj25-10-2",
+      "name": "萩川 晄",
+      "universityId": "tohoku-gakuin",
+      "retired": [
+        {
+          "id": "athlete-iz25-03-1",
+          "name": "萩川 晄",
+          "sourceId": "iuau-iz25-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz25-result-03-1",
+              "url": "https://www.joqr.co.jp/qr/article/159782/",
+              "sha256": "afb3ea8baa3489a6ffcdb3ec12cfc2de2588f2d4ba414c2df883f01f6bcf685d",
+              "universityId": "tohoku-gakuin"
+            }
+          ]
+        },
+        {
+          "id": "athlete-iz26-03-2",
+          "name": "萩川 晄",
+          "sourceId": "iuau-iz26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz26-result-03-2",
+              "url": "https://www.joqr.co.jp/news/article/182639/",
+              "sha256": "6deb06b85e2a07ef65acd0f7b3d2f985868d3ce61dacec29befd7ecb2d9b0d8f",
+              "universityId": "tohoku-gakuin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-23-7",
+      "name": "赤澤 京弥",
+      "universityId": "okayama",
+      "retired": [
+        {
+          "id": "athlete-aj25-26-8",
+          "name": "赤澤 京弥",
+          "sourceId": "iuau-aj2025-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj25-result-26-8",
+              "url": "https://4years.asahi.com/article/16128758",
+              "sha256": "68c90729120d5937153d41191587a44e932d03110ead1d5896217abacd08bbc6",
+              "universityId": "okayama"
+            }
+          ]
+        },
+        {
+          "id": "athlete-iz25-22-3",
+          "name": "赤澤 京弥",
+          "sourceId": "iuau-iz25-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz25-result-22-3",
+              "url": "https://www.joqr.co.jp/qr/article/159782/",
+              "sha256": "afb3ea8baa3489a6ffcdb3ec12cfc2de2588f2d4ba414c2df883f01f6bcf685d",
+              "universityId": "okayama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz24-02-5",
+      "name": "近江 周",
+      "universityId": "university-9c204ad92d5d",
+      "retired": [
+        {
+          "id": "athlete-iz25-03-2",
+          "name": "近江 周",
+          "sourceId": "iuau-iz25-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz25-result-03-2",
+              "url": "https://www.joqr.co.jp/qr/article/159782/",
+              "sha256": "afb3ea8baa3489a6ffcdb3ec12cfc2de2588f2d4ba414c2df883f01f6bcf685d",
+              "universityId": "university-9c204ad92d5d"
+            }
+          ]
+        },
+        {
+          "id": "athlete-iz26-03-3",
+          "name": "近江 周",
+          "sourceId": "iuau-iz26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz26-result-03-3",
+              "url": "https://www.joqr.co.jp/news/article/182639/",
+              "sha256": "6deb06b85e2a07ef65acd0f7b3d2f985868d3ce61dacec29befd7ecb2d9b0d8f",
+              "universityId": "university-9c204ad92d5d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-21-2",
+      "name": "鶴田 寛武",
+      "universityId": "kagoshima",
+      "retired": [
+        {
+          "id": "athlete-aj25-26-4",
+          "name": "鶴田 寛武",
+          "sourceId": "iuau-aj2025-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj25-result-26-4",
+              "url": "https://4years.asahi.com/article/16128758",
+              "sha256": "68c90729120d5937153d41191587a44e932d03110ead1d5896217abacd08bbc6",
+              "universityId": "kagoshima"
+            }
+          ]
+        },
+        {
+          "id": "athlete-aj26-26-7",
+          "name": "鶴田 寛武",
+          "sourceId": "iuau-aj26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj26-result-26-7",
+              "url": "https://www.joqr.co.jp/news/article/184087/",
+              "sha256": "22e5651913f8e126c9904e426c532f6e06753bb785c9fd62081bf788469412ea",
+              "universityId": "kagoshima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz24-01-3",
+      "name": "ムチリ ディラング",
+      "universityId": "university-023cc44e18f1",
+      "retired": [
+        {
+          "id": "athlete-iz23-01-1",
+          "name": "ムチリ ディラング",
+          "sourceId": "iuau-iz23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz23-result-01-1",
+              "url": "https://iuau.jp/kaiho/kaiho169.pdf#page=5",
+              "sha256": "7c64d402b51329a66501e6410a9dfeee798bbe00a16e671b6aac86699341082d",
+              "universityId": "university-023cc44e18f1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-24-7",
+      "name": "中戸 元貴",
+      "universityId": "niigata",
+      "retired": [
+        {
+          "id": "athlete-iz23-13-1",
+          "name": "中戸 元貴",
+          "sourceId": "iuau-iz23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz23-result-13-1",
+              "url": "https://iuau.jp/kaiho/kaiho169.pdf#page=5",
+              "sha256": "7c64d402b51329a66501e6410a9dfeee798bbe00a16e671b6aac86699341082d",
+              "universityId": "niigata"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-16-8",
+      "name": "中村 光稀",
+      "universityId": "kyoto-sangyo",
+      "retired": [
+        {
+          "id": "athlete-aj23-26-5",
+          "name": "中村 光稀",
+          "sourceId": "iuau-aj23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj23-result-26-5",
+              "url": "https://4years.asahi.com/article/15048003",
+              "sha256": "c93a83dc5cac76ee72bdb1518c055ad03fdb7e23908c55b5476baaa244557d9e",
+              "universityId": "kyoto-sangyo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj23-24-4",
+      "name": "佐野 泰斗",
+      "universityId": "university-a26b3cd4582e",
+      "retired": [
+        {
+          "id": "athlete-iz26-22-4",
+          "name": "佐野 泰斗",
+          "sourceId": "iuau-iz26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz26-result-22-4",
+              "url": "https://www.joqr.co.jp/news/article/182639/",
+              "sha256": "6deb06b85e2a07ef65acd0f7b3d2f985868d3ce61dacec29befd7ecb2d9b0d8f",
+              "universityId": "university-a26b3cd4582e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz24-20-5",
+      "name": "兵藤 颯太",
+      "universityId": "university-5ae26e52c2d1",
+      "retired": [
+        {
+          "id": "athlete-aj26-26-6",
+          "name": "兵藤 颯太",
+          "sourceId": "iuau-aj26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj26-result-26-6",
+              "url": "https://www.joqr.co.jp/news/article/184087/",
+              "sha256": "22e5651913f8e126c9904e426c532f6e06753bb785c9fd62081bf788469412ea",
+              "universityId": "university-5ae26e52c2d1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz25-16-3",
+      "name": "前野 皓士",
+      "universityId": "kogakkan",
+      "retired": [
+        {
+          "id": "athlete-aj26-27-2",
+          "name": "前野 皓士",
+          "sourceId": "iuau-aj26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj26-result-27-2",
+              "url": "https://www.joqr.co.jp/news/article/184087/",
+              "sha256": "22e5651913f8e126c9904e426c532f6e06753bb785c9fd62081bf788469412ea",
+              "universityId": "kogakkan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-25-1",
+      "name": "千葉 航太",
+      "universityId": "tohoku",
+      "retired": [
+        {
+          "id": "athlete-iz25-03-4",
+          "name": "千葉 航太",
+          "sourceId": "iuau-iz25-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz25-result-03-4",
+              "url": "https://www.joqr.co.jp/qr/article/159782/",
+              "sha256": "afb3ea8baa3489a6ffcdb3ec12cfc2de2588f2d4ba414c2df883f01f6bcf685d",
+              "universityId": "tohoku"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz24-19-3",
+      "name": "南 凱士",
+      "universityId": "university-c735c704d4d5",
+      "retired": [
+        {
+          "id": "athlete-iz25-22-2",
+          "name": "南 凱士",
+          "sourceId": "iuau-iz25-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz25-result-22-2",
+              "url": "https://www.joqr.co.jp/qr/article/159782/",
+              "sha256": "afb3ea8baa3489a6ffcdb3ec12cfc2de2588f2d4ba414c2df883f01f6bcf685d",
+              "universityId": "university-c735c704d4d5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj25-26-7",
+      "name": "南部 悠陽",
+      "universityId": "doshisha",
+      "retired": [
+        {
+          "id": "athlete-aj26-26-2",
+          "name": "南部 悠陽",
+          "sourceId": "iuau-aj26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj26-result-26-2",
+              "url": "https://www.joqr.co.jp/news/article/184087/",
+              "sha256": "22e5651913f8e126c9904e426c532f6e06753bb785c9fd62081bf788469412ea",
+              "universityId": "doshisha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-hk24-18-3",
+      "name": "古橋 希翁",
+      "universityId": "university-622dc50c7aeb",
+      "retired": [
+        {
+          "id": "athlete-aj25-26-1",
+          "name": "古橋 希翁",
+          "sourceId": "iuau-aj2025-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj25-result-26-1",
+              "url": "https://4years.asahi.com/article/16128758",
+              "sha256": "68c90729120d5937153d41191587a44e932d03110ead1d5896217abacd08bbc6",
+              "universityId": "university-622dc50c7aeb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz24-20-1",
+      "name": "大園 倫太郎",
+      "universityId": "university-5ae26e52c2d1",
+      "retired": [
+        {
+          "id": "athlete-aj23-26-6",
+          "name": "大園 倫太郎",
+          "sourceId": "iuau-aj23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj23-result-26-6",
+              "url": "https://4years.asahi.com/article/15048003",
+              "sha256": "c93a83dc5cac76ee72bdb1518c055ad03fdb7e23908c55b5476baaa244557d9e",
+              "universityId": "university-5ae26e52c2d1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj23-09-4",
+      "name": "大栁 達哉",
+      "universityId": "sapporo-gakuin",
+      "retired": [
+        {
+          "id": "athlete-iz23-01-6",
+          "name": "大栁 達哉",
+          "sourceId": "iuau-iz23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz23-result-01-6",
+              "url": "https://iuau.jp/kaiho/kaiho169.pdf#page=5",
+              "sha256": "7c64d402b51329a66501e6410a9dfeee798bbe00a16e671b6aac86699341082d",
+              "universityId": "sapporo-gakuin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-16-2",
+      "name": "小嶋 郁依斗",
+      "universityId": "kyoto-sangyo",
+      "retired": [
+        {
+          "id": "athlete-aj23-26-4",
+          "name": "小嶋 郁依斗",
+          "sourceId": "iuau-aj23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj23-result-26-4",
+              "url": "https://4years.asahi.com/article/15048003",
+              "sha256": "c93a83dc5cac76ee72bdb1518c055ad03fdb7e23908c55b5476baaa244557d9e",
+              "universityId": "kyoto-sangyo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-hk24-21-2",
+      "name": "小林 篤貴",
+      "universityId": "kanagawa",
+      "retired": [
+        {
+          "id": "athlete-aj23-26-3",
+          "name": "小林 篤貴",
+          "sourceId": "iuau-aj23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj23-result-26-3",
+              "url": "https://4years.asahi.com/article/15048003",
+              "sha256": "c93a83dc5cac76ee72bdb1518c055ad03fdb7e23908c55b5476baaa244557d9e",
+              "universityId": "kanagawa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz25-11-2",
+      "name": "小柴 裕士郎",
+      "universityId": "tokyo-international",
+      "retired": [
+        {
+          "id": "athlete-aj26-26-1",
+          "name": "小柴 裕士郎",
+          "sourceId": "iuau-aj26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj26-result-26-1",
+              "url": "https://www.joqr.co.jp/news/article/184087/",
+              "sha256": "22e5651913f8e126c9904e426c532f6e06753bb785c9fd62081bf788469412ea",
+              "universityId": "tokyo-international"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-20-7",
+      "name": "山﨑 樹羅",
+      "universityId": "sapporo-gakuin",
+      "retired": [
+        {
+          "id": "athlete-iz23-01-2",
+          "name": "山崎 樹羅",
+          "sourceId": "iuau-iz23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz23-result-01-2",
+              "url": "https://iuau.jp/kaiho/kaiho169.pdf#page=5",
+              "sha256": "7c64d402b51329a66501e6410a9dfeee798bbe00a16e671b6aac86699341082d",
+              "universityId": "sapporo-gakuin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj25-21-5",
+      "name": "岡村 和真",
+      "universityId": "kansai",
+      "retired": [
+        {
+          "id": "athlete-aj26-26-5",
+          "name": "岡村 和真",
+          "sourceId": "iuau-aj26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj26-result-26-5",
+              "url": "https://www.joqr.co.jp/news/article/184087/",
+              "sha256": "22e5651913f8e126c9904e426c532f6e06753bb785c9fd62081bf788469412ea",
+              "universityId": "kansai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-17-8",
+      "name": "岩島 昇汰",
+      "universityId": "kogakkan",
+      "retired": [
+        {
+          "id": "athlete-aj23-27-7",
+          "name": "岩島 昇汰",
+          "sourceId": "iuau-aj23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj23-result-27-7",
+              "url": "https://4years.asahi.com/article/15048003",
+              "sha256": "c93a83dc5cac76ee72bdb1518c055ad03fdb7e23908c55b5476baaa244557d9e",
+              "universityId": "kogakkan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj25-10-7",
+      "name": "新美 和哉",
+      "universityId": "tohoku-gakuin",
+      "retired": [
+        {
+          "id": "athlete-iz23-02-3",
+          "name": "新美 和哉",
+          "sourceId": "iuau-iz23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz23-result-02-3",
+              "url": "https://iuau.jp/kaiho/kaiho169.pdf#page=5",
+              "sha256": "7c64d402b51329a66501e6410a9dfeee798bbe00a16e671b6aac86699341082d",
+              "universityId": "tohoku-gakuin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-17-7",
+      "name": "曽越 大成",
+      "universityId": "kogakkan",
+      "retired": [
+        {
+          "id": "athlete-aj23-27-6",
+          "name": "曽越 大成",
+          "sourceId": "iuau-aj23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj23-result-27-6",
+              "url": "https://4years.asahi.com/article/15048003",
+              "sha256": "c93a83dc5cac76ee72bdb1518c055ad03fdb7e23908c55b5476baaa244557d9e",
+              "universityId": "kogakkan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz25-16-1",
+      "name": "曽越 祐志",
+      "universityId": "kogakkan",
+      "retired": [
+        {
+          "id": "athlete-aj25-27-8",
+          "name": "曽越 祐志",
+          "sourceId": "iuau-aj2025-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj25-result-27-8",
+              "url": "https://4years.asahi.com/article/16128758",
+              "sha256": "68c90729120d5937153d41191587a44e932d03110ead1d5896217abacd08bbc6",
+              "universityId": "kogakkan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj25-24-1",
+      "name": "東 秀太",
+      "universityId": "hiroshima-economics",
+      "retired": [
+        {
+          "id": "athlete-iz25-22-1",
+          "name": "東 秀太",
+          "sourceId": "iuau-iz25-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz25-result-22-1",
+              "url": "https://www.joqr.co.jp/qr/article/159782/",
+              "sha256": "afb3ea8baa3489a6ffcdb3ec12cfc2de2588f2d4ba414c2df883f01f6bcf685d",
+              "universityId": "hiroshima-economics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj26-20-1",
+      "name": "松原 幸之助",
+      "universityId": "kyoto-sangyo",
+      "retired": [
+        {
+          "id": "athlete-aj25-26-6",
+          "name": "松原 幸之助",
+          "sourceId": "iuau-aj2025-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj25-result-26-6",
+              "url": "https://4years.asahi.com/article/16128758",
+              "sha256": "68c90729120d5937153d41191587a44e932d03110ead1d5896217abacd08bbc6",
+              "universityId": "kyoto-sangyo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj26-10-1",
+      "name": "松本 諒哉",
+      "universityId": "tohoku",
+      "retired": [
+        {
+          "id": "athlete-iz26-03-4",
+          "name": "松本 諒哉",
+          "sourceId": "iuau-iz26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz26-result-03-4",
+              "url": "https://www.joqr.co.jp/news/article/182639/",
+              "sha256": "6deb06b85e2a07ef65acd0f7b3d2f985868d3ce61dacec29befd7ecb2d9b0d8f",
+              "universityId": "tohoku"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-hk26-21-9",
+      "name": "染谷 雄輝",
+      "universityId": "university-edcffdb6c28e",
+      "retired": [
+        {
+          "id": "athlete-aj25-26-2",
+          "name": "染谷 雄輝",
+          "sourceId": "iuau-aj2025-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj25-result-26-2",
+              "url": "https://4years.asahi.com/article/16128758",
+              "sha256": "68c90729120d5937153d41191587a44e932d03110ead1d5896217abacd08bbc6",
+              "universityId": "university-edcffdb6c28e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz25-16-2",
+      "name": "清水 大斗",
+      "universityId": "kogakkan",
+      "retired": [
+        {
+          "id": "athlete-aj26-27-1",
+          "name": "清水 大斗",
+          "sourceId": "iuau-aj26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj26-result-27-1",
+              "url": "https://www.joqr.co.jp/news/article/184087/",
+              "sha256": "22e5651913f8e126c9904e426c532f6e06753bb785c9fd62081bf788469412ea",
+              "universityId": "kogakkan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-20-2",
+      "name": "渡邊 隼翼",
+      "universityId": "sapporo-gakuin",
+      "retired": [
+        {
+          "id": "athlete-iz23-01-3",
+          "name": "渡邊 隼翼",
+          "sourceId": "iuau-iz23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz23-result-01-3",
+              "url": "https://iuau.jp/kaiho/kaiho169.pdf#page=5",
+              "sha256": "7c64d402b51329a66501e6410a9dfeee798bbe00a16e671b6aac86699341082d",
+              "universityId": "sapporo-gakuin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz24-13-4",
+      "name": "渡部 遼太郎",
+      "universityId": "university-6fe078b38bfe",
+      "retired": [
+        {
+          "id": "athlete-iz23-13-6",
+          "name": "渡部 遼太郎",
+          "sourceId": "iuau-iz23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz23-result-13-6",
+              "url": "https://iuau.jp/kaiho/kaiho169.pdf#page=5",
+              "sha256": "7c64d402b51329a66501e6410a9dfeee798bbe00a16e671b6aac86699341082d",
+              "universityId": "university-6fe078b38bfe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj25-20-3",
+      "name": "田畑 来成",
+      "universityId": "gifu-kyoritsu",
+      "retired": [
+        {
+          "id": "athlete-aj26-27-3",
+          "name": "田畑 来成",
+          "sourceId": "iuau-aj26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj26-result-27-3",
+              "url": "https://www.joqr.co.jp/news/article/184087/",
+              "sha256": "22e5651913f8e126c9904e426c532f6e06753bb785c9fd62081bf788469412ea",
+              "universityId": "gifu-kyoritsu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj24-23-4",
+      "name": "石鍋 颯一",
+      "universityId": "okayama",
+      "retired": [
+        {
+          "id": "athlete-aj23-26-7",
+          "name": "石鍋 颯一",
+          "sourceId": "iuau-aj23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj23-result-26-7",
+              "url": "https://4years.asahi.com/article/15048003",
+              "sha256": "c93a83dc5cac76ee72bdb1518c055ad03fdb7e23908c55b5476baaa244557d9e",
+              "universityId": "okayama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-iz25-19-6",
+      "name": "角南 祐行",
+      "universityId": "university-a26b3cd4582e",
+      "retired": [
+        {
+          "id": "athlete-iz26-22-6",
+          "name": "角南 祐行",
+          "sourceId": "iuau-iz26-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz26-result-22-6",
+              "url": "https://www.joqr.co.jp/news/article/182639/",
+              "sha256": "6deb06b85e2a07ef65acd0f7b3d2f985868d3ce61dacec29befd7ecb2d9b0d8f",
+              "universityId": "university-a26b3cd4582e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj26-19-4",
+      "name": "豊田 雄大",
+      "universityId": "university-96e731540e16",
+      "retired": [
+        {
+          "id": "athlete-aj25-27-1",
+          "name": "豊田 雄大",
+          "sourceId": "iuau-aj2025-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "aj25-result-27-1",
+              "url": "https://4years.asahi.com/article/16128758",
+              "sha256": "68c90729120d5937153d41191587a44e932d03110ead1d5896217abacd08bbc6",
+              "universityId": "university-96e731540e16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj23-10-8",
+      "name": "関 尚輝",
+      "universityId": "tohoku-gakuin",
+      "retired": [
+        {
+          "id": "athlete-iz23-02-6",
+          "name": "関 尚輝",
+          "sourceId": "iuau-iz23-results",
+          "reuse": true,
+          "selection": [
+            {
+              "resultId": "iz23-result-02-6",
+              "url": "https://iuau.jp/kaiho/kaiho169.pdf#page=5",
+              "sha256": "7c64d402b51329a66501e6410a9dfeee798bbe00a16e671b6aac86699341082d",
+              "universityId": "tohoku-gakuin"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "guestReturns": [
+    {
+      "name": "Acer Iverson",
+      "teamId": "team-6d11fce7a336",
+      "proofUrl": "https://www.ivyekiden.com/copy-of-2025-team",
+      "appearances": [
+        {
+          "id": "athlete-iz24-21-4",
+          "resultId": "iz24-result-21-4",
+          "seconds": 1066
+        },
+        {
+          "id": "athlete-iz25-21-2",
+          "resultId": "iz25-result-21-2",
+          "seconds": 985
+        },
+        {
+          "id": "athlete-iz26-21-6",
+          "resultId": "iz26-result-21-6",
+          "seconds": 1777
+        }
+      ]
+    },
+    {
+      "name": "Tyler Berg",
+      "teamId": "team-6d11fce7a336",
+      "proofUrl": "https://www.ivyekiden.com/copy-of-2025-team",
+      "appearances": [
+        {
+          "id": "athlete-iz24-21-3",
+          "resultId": "iz24-result-21-3",
+          "seconds": 1499
+        },
+        {
+          "id": "athlete-iz25-21-4",
+          "resultId": "iz25-result-21-4",
+          "seconds": 1055
+        },
+        {
+          "id": "athlete-iz26-21-4",
+          "resultId": "iz26-result-21-4",
+          "seconds": 1045
+        }
+      ]
+    },
+    {
+      "name": "Derek Amicon",
+      "teamId": "team-6d11fce7a336",
+      "proofUrl": "https://www.ivyekiden.com/copy-of-2025-team",
+      "appearances": [
+        {
+          "id": "athlete-iz25-21-5",
+          "resultId": "iz25-result-21-5",
+          "seconds": 1090
+        },
+        {
+          "id": "athlete-iz26-21-5",
+          "resultId": "iz26-result-21-5",
+          "seconds": 1056
+        }
+      ]
+    },
+    {
+      "name": "Graham Blanks",
+      "teamId": "team-6d11fce7a336",
+      "proofUrl": "https://www.ivyekiden.com/copy-of-2025-team",
+      "appearances": [
+        {
+          "id": "athlete-iz25-21-3",
+          "resultId": "iz25-result-21-3",
+          "seconds": 1439
+        },
+        {
+          "id": "athlete-iz26-21-3",
+          "resultId": "iz26-result-21-3",
+          "seconds": 1430
+        }
+      ]
+    },
+    {
+      "name": "Matthew Pereira",
+      "teamId": "team-6d11fce7a336",
+      "proofUrl": "https://www.ivyekiden.com/2024-team",
+      "appearances": [
+        {
+          "id": "athlete-iz23-21-3",
+          "resultId": "iz23-result-21-3",
+          "seconds": 1589
+        },
+        {
+          "id": "athlete-iz24-21-5",
+          "resultId": "iz24-result-21-5",
+          "seconds": 1147
+        }
+      ]
+    },
+    {
+      "name": "Will Battershill",
+      "teamId": "team-6d11fce7a336",
+      "proofUrl": "https://www.ivyekiden.com/2024-team",
+      "appearances": [
+        {
+          "id": "athlete-iz23-21-2",
+          "resultId": "iz23-result-21-2",
+          "seconds": 1034
+        },
+        {
+          "id": "athlete-iz24-21-2",
+          "resultId": "iz24-result-21-2",
+          "seconds": 978
+        }
+      ]
+    }
   ]
 }

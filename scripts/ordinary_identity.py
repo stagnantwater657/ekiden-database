@@ -90,6 +90,10 @@ class OrdinaryIdentities(BulkIdentities):
                     or host["finish_time_milliseconds"] == other["finish_time_milliseconds"])]
                 if len(same) == 1:
                     secondary.add(k)
+        # Compare finishes under the live ID, without altering an archived row.
+        if self.targets:
+            results = (dict(r, athleteId=self.targets[r["athleteId"]])
+                       if r["athleteId"] in self.targets else r for r in results)
         ready, held = super().screen(rows, results, excluded | secondary)
         held.update({k: "ORGANIZER_PREFERRED" for k in secondary})
         return ready, held
@@ -105,6 +109,7 @@ class OrdinaryIdentities(BulkIdentities):
                            if t.get("kind") in ("association-selection", "overseas-selection")}
         records = tuple(records)
         super().__init__(registry, records)
+        self.targets = registry.get("reviewed_targets", {})
         policy = json.loads(EVIDENCE.read_bytes(), object_pairs_hook=unique_object)
         self.transitions = policy["transitions"]
         self.holds = policy["holds"]
@@ -196,6 +201,13 @@ class OrdinaryIdentities(BulkIdentities):
         if (name, uid) in self.conflicts:
             return None, "CONTRADICTION"
         candidates = self.by_name.get(name, set())
+        if self.matcher.reviewed:
+            reviewed, held = self.matcher.reviewed.lookup(uid, row)
+            if held and not link:
+                return None, "CONTRADICTION"
+            if any(self.known.get(aid) != {uid} for aid in reviewed):
+                return None, "CONTRADICTION"
+            candidates = candidates | reviewed
         same = [aid for aid in candidates if uid in self.known[aid]]
         transition = self.transitions.get(rid)
         if transition:

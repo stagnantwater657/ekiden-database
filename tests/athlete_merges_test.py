@@ -41,6 +41,104 @@ class MergeTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'New ordinary batches'):
                     plan(empty(), {'records': [stale]}, active, 'stale')
 
+    def test_reviewed_names_are_school_specific_and_keep_original_rows(self):
+        docs = load_document_registry(ROOT)
+        original = docs['before_review']
+        ids = OrdinaryIdentities(docs)
+        active = {a['id'] for a in docs['athletes']}
+        names = {u['id']: u['name'] for u in docs['universities']}
+        for group in self.merges['reviewedGroups']:
+            primary = group['primaryId']
+            self.assertIn(primary, active)
+            school = names[group['universityId']]
+            for old in group['retired']:
+                aid = old['id']
+                with self.subTest(aid=aid):
+                    self.assertNotIn(aid, active)
+                    self.assertNotIn(aid, self.history)
+                    self.assertNotIn(aid, docs['registration_rows'])
+                    self.assertNotIn(aid, docs['document_cards'])
+                    for start in original['document_history'].get(aid, []):
+                        self.assertIn(start, self.history[primary])
+                        if 'selection' in old:
+                            self.assertIsNone(start['university_id'])
+                    entry = dict(row(old['name'], school, '2027-01-01'), source_id='new', source_record_pointer='/new')
+                    match, reason = ids.resolve(entry)
+                    if old['reuse']:
+                        self.assertEqual(match['athlete_id'], primary)
+                    else:
+                        self.assertEqual((match, reason), (None, 'CONTRADICTION'))
+                        for start in original['document_history'].get(aid, []):
+                            sha, pointer = start['source_row']
+                            exact = dict(entry, source_file_sha256=sha, source_record_pointer=pointer)
+                            self.assertEqual(ids.decision(exact)['athlete_id'], primary)
+                            self.assertIsNone(ids.decision(dict(exact, source_file_sha256='0' * 64)))
+                    other = dict(entry, school_name_original='名古屋大学' if group['universityId'] != 'nagoya' else '創価大学')
+                    self.assertNotEqual((ids.decision(other) or {}).get('athlete_id'), primary)
+                    self.assertIsNone(ids.decision(dict(entry, school_name_original='関東学生連合')))
+                    self.assertIsNone(ids.decision(dict(entry, counter_evidence=['different runner'])))
+
+    def test_guest_return_is_never_university_evidence(self):
+        docs = load_document_registry(ROOT)
+        ids = OrdinaryIdentities(docs)
+        for group in self.merges['guestReturns']:
+            primary, *others = group['appearances']
+            history = self.history[primary['id']]
+            self.assertEqual({r['result_id'] for r in history}, {r['resultId'] for r in group['appearances']})
+            self.assertTrue(all(r['university_id'] is None for r in history))
+            for old in others:
+                self.assertNotIn(old['id'], self.history)
+                self.assertIn(old['id'], docs['before_review']['document_history'])
+            entry = dict(row(group['name'], '創価大学'), source_id='new', source_record_pointer='/new')
+            self.assertEqual(ids.resolve(entry), (None, 'NEW_CARD'))
+
+    def test_reviewed_roster_reuses_full_name_and_holds_missing_character(self):
+        reg, hist = context(ROOT, self.state)
+        config = dict(self.state['snapshots'][0], key='new', university_id='soka', snapshot_sha256='a' * 64)
+        member = dict(official=True, role='athlete', discipline='long-distance', source_key='new',
+                      source_url=config['roster_url'], university_id='soka', roster_season=2027,
+                      retrieved_at='2027-01-01', locator='row')
+        members = [dict(member, name=name) for name in ('Ｓ.ムチーニ', '藤 潤慈')]
+        out, (valid, held) = register(reg, hist, self.state, members, [config])
+        self.assertEqual((valid['status'], valid['athlete_id']), ('REUSED_EXISTING', 'athlete-aj24-04-5'))
+        self.assertEqual((held['status'], held['athlete_id']), ('IDENTITY_CONFLICT', None))
+        self.assertEqual(out['athletes'], self.state['athletes'])
+
+    def test_reviewed_roster_keeps_existing_namesakes_at_their_own_universities(self):
+        reg, hist = context(ROOT, self.state)
+        expected = {'hosei': 'athlete-232c08d7-fe99-52e4-81f6-40853b4898e9', 'meiji': 'athlete-hk24-20-4'}
+        for key, aid in expected.items():
+            with self.subTest(school=key):
+                previous = next(c for c in self.state['snapshots'] if c['key'] == key)
+                config = dict(previous, roster_season=2027, retrieved_at='2027-01-01', snapshot_sha256='a' * 64)
+                member = dict(name='森下翔太', official=True, role='athlete', discipline='long-distance',
+                              source_key=key, source_url=config['roster_url'], university_id=config['university_id'],
+                              retrieved_at=config['retrieved_at'], roster_season=2027, locator='row')
+                out, (decision,) = register(reg, hist, self.state, [member], [config])
+                self.assertEqual((decision['status'], decision['athlete_id']), ('REUSED_EXISTING', aid))
+                self.assertEqual(decision['candidate_ids'], [aid])
+                self.assertEqual(out['athletes'], self.state['athletes'])
+
+    def test_reviewed_redirect_rejects_missing_or_changed_evidence(self):
+        from reviewed_identity import reviewed_context
+        original = load_document_registry(ROOT)['before_review']
+        groups = self.merges['reviewedGroups']
+        def reject(group, **change):
+            retired = [dict(group['retired'][0], **change), *group['retired'][1:]]
+            with self.assertRaises(ValueError):
+                reviewed_context(original, original['document_history'],
+                                 dict(self.merges, reviewedGroups=[dict(group, retired=retired)]))
+        group = next(g for g in groups if 'selection' in g['retired'][0])
+        proof = group['retired'][0]['selection'][0]
+        reject(group, sourceId='wrong')
+        reject(group, id=group['primaryId'])
+        reject(group, selection=[])
+        for change in [dict(universityId='other'), dict(resultId='other'), dict(sha256='bad'), dict(url='http://x/y')]:
+            reject(group, selection=[dict(proof, **change)])
+        dns = next(g for g in groups if 'dns' in g['retired'][0])
+        reject(dns, reuse=True)
+        reject(dns, dns=dict(dns['retired'][0]['dns'], locator='/wrong'))
+
     def test_reviewed_ordinary_spelling_resolves_only_the_registered_card(self):
         primary = 'athlete-f3106c8f-3be6-41aa-8cb4-d943b9cc3cf1'
         retired = 'athlete-d02309f5-7aef-5c1e-8529-f560504510f3'

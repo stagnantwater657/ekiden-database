@@ -3,26 +3,57 @@ The supplemental registry is atomic and append-only; original registry objects r
 """
 import copy,json,pathlib,uuid
 from identity_matching import Matcher,name,ordinary_context
+from ordinary_identity import name_key
 from performance_import import active_context,atomic,load,digest,apply,rollback
+from reviewed_identity import reviewed_context
 
 def context(repo,state,*,historical_results=False):
+ reg,history,merges=_input_context(repo,state,historical_results=historical_results)
+ return reviewed_context(reg,history,merges)
+
+def _input_context(repo,state,*,historical_results):
  base=load(repo/'data/registry/entities.json');reg=copy.deepcopy(base)
  for key in ['athletes','sources','universities']:
   reg[key].extend(state.get(key,[]))
  reg,history=active_context(repo,reg)
- if historical_results:
+ merges=load(repo/'data/registry/athlete-merges.json')
+ reviewed={aid for group in merges.get('reviewedGroups',[])
+           for aid in [group['primaryId'], *(o['id'] for o in group['retired'])]}
+ reviewed.update(a['id'] for g in merges.get('guestReturns',[]) for a in g['appearances'])
+ if historical_results or reviewed:
   # The distinct ID for an approved namesake can live only in the ordinary
   # registry. Use actual race dates, not a later roster, for its affiliation.
   ordinary=load(repo/'data/registry/ordinary-athletes.json')
-  reg['athletes'].extend(ordinary['athletes'])
+  roster_ids=reviewed
+  if not historical_results:
+   # Include independent cards matching a reviewed name or alias. Their
+   # own dated results establish affiliation, never the reviewed school.
+   names={name_key(r['name']) for g in merges.get('reviewedGroups',[]) for r in [g,*g['retired']]}
+   names.update(name_key(g['name']) for g in merges.get('guestReturns',[]))
+   retired_ids={r['retiredId'] for r in merges.get('ordinaryRedirects',[])}
+   roster_ids=reviewed | {a['id'] for a in ordinary['athletes'] if a['id'] not in retired_ids
+                          and any(name_key(n) in names for n in [a['name'],*a.get('aliases',[])])}
+  reg['athletes'].extend(a for a in ordinary['athletes'] if historical_results or a['id'] in roster_ids)
   reg['sources'].extend(ordinary['sources'])
-  profiles=state['profiles']+load(repo/'data/presentation/athlete-profiles.json')['profiles']
-  reg['ordinary_match_profiles']=[p['athleteId'] for p in profiles]
-  results=load(repo/'data/performances/results.json')['results']
-  reg=ordinary_context(reg,load(repo/'data/registry/athlete-merges.json'),state['profiles'],results)
+  store=load(repo/'data/performances/results.json')
+  results=store['results']
+  if reviewed:
+   retired={o['id'] for group in merges.get('reviewedGroups',[]) for o in group['retired']}
+   batches=[b['id'] for b in store['batches']]
+   if batches.count(merges.get('reviewedAfterBatch'))!=1:raise ValueError('Unknown review boundary')
+   cutoff=batches.index(merges['reviewedAfterBatch'])+1
+   sealed={rid for b in store['batches'][:cutoff] for rid in b['recordIds']}
+   if any(r['athleteId'] in retired and r['id'] not in sealed for r in results):
+    raise ValueError('Retired card on a new performance')
+  if historical_results:
+   profiles=state['profiles']+load(repo/'data/presentation/athlete-profiles.json')['profiles']
+   reg['ordinary_match_profiles']=[p['athleteId'] for p in profiles]
+   reg=ordinary_context(reg,merges,state['profiles'],results)
+   reg['ordinary_corrections']=merges.get('ordinaryCorrections',[])
   active={a['id'] for a in reg['athletes']}
   for result in results:
    aid=result['athleteId']
+   if not historical_results and aid not in roster_ids:continue
    if aid not in active:raise ValueError(f'Inactive ordinary result identity: {aid}')
    history.setdefault(aid,[]).append(dict(university_id=result['universityId'],date=result['date'],
                                          source_record_id=result['identity']['sourceRecordId'],
@@ -34,7 +65,7 @@ def context(repo,state,*,historical_results=False):
    observed=evidence.get('retrievedAt')
    if historical_results and not observed:continue
    history.setdefault(profile['athleteId'],[]).append({'university_id':evidence['universityId'],'date':observed if historical_results else '', 'source_id':evidence['sourceId'],'effective_dates':'unknown; official roster affiliation'})
- return reg,history
+ return reg,history,merges
 
 def register(registry,history,state,members,configs):
  state=copy.deepcopy(state);reg=copy.deepcopy(registry);history=copy.deepcopy(history);decisions=[]

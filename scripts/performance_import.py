@@ -205,7 +205,7 @@ def plan(store,manifest,registry,batch_id,verify_sources=True,imported_on=None,*
   # A sealed legacy manifest can name a now retired card. Verify it in the
   # original view only; the current store is never replaced by that view.
   snapshot,original=legacy_view(store,registry,prior)
-  if snapshot is not store:
+  if snapshot is not store or original is not registry:
    if catalog:original=dict(original,live_results=store['results'])
    _,report=_reconstruct(snapshot,manifest,original,batch_id,verify_sources,imported_on,
                          catalog=catalog,catalog_sha256=catalog_sha256)
@@ -216,6 +216,10 @@ def plan(store,manifest,registry,batch_id,verify_sources=True,imported_on=None,*
 
 
 def legacy_view(store,registry,prior):
+ if 'before_review' in registry:
+  ids=[b['id'] for b in store['batches']]
+  if ids.index(prior['id'])<=ids.index(registry['reviewed_after_batch']):
+   registry=dict(registry['before_review'],ordinary_corrections=registry.get('ordinary_corrections',[]))
  later={b['id'] for b in store['batches'][store['batches'].index(prior)+1:]}
  changes={c['id']:c for c in registry.get('ordinary_corrections',[])
           if c['effectiveBatch'] in later and c['id'] in prior['recordIds']}
@@ -268,7 +272,8 @@ def _reconstruct(store,manifest,registry,batch_id,verify_sources=True,imported_o
  finishes={}
  if documents:
   for row in store['results']:
-   finishes.setdefault((row['athleteId'],row['event']),[]).append(row)
+   aid=registry.get('reviewed_targets',{}).get(row['athleteId'],row['athleteId'])
+   finishes.setdefault((aid,row['event']),[]).append(row)
  for r in incoming:
   existing=ids.get(r['id']) or keys.get(natural(r))
   if existing:
@@ -342,6 +347,10 @@ def active_context(repo, registry):
  return canonical_context(registry,merges,editions)
 
 def load_registry(repo):
+ merges=load(repo/'data/registry/athlete-merges.json')
+ if merges.get('reviewedGroups') or merges.get('guestReturns'):
+  from roster_registration import context
+  return context(repo,load(repo/'data/registry/university-rosters.json'),historical_results=True)[0]
  reg=load(repo/'data/registry/entities.json')
  for extra in (repo/'data/registry/university-rosters.json', repo/'data/registry/ordinary-athletes.json'):
   if not extra.exists():continue
@@ -353,7 +362,6 @@ def load_registry(repo):
     if entity['id'] not in ids:reg[key].append(entity)
  # A stale manifest targeting a redirected ID must fail convert() before writing.
  active=active_context(repo,reg)[0]
- merges=load(repo/'data/registry/athlete-merges.json')
  if not merges.get('ordinaryRedirects'):return active
  active=ordinary_context(active,merges,load(repo/'data/registry/university-rosters.json')['profiles'],
                          load(repo/'data/performances/results.json')['results'])
@@ -361,9 +369,10 @@ def load_registry(repo):
 
 def load_document_registry(repo):
  # Reuse the ordinary registration path and the same snapshot dates as rematch.
- from roster_registration import context
+ from roster_registration import _input_context
+ from reviewed_identity import reviewed_context
  roster=load(repo/'data/registry/university-rosters.json')
- reg,history=context(repo,roster,historical_results=True)
+ reg,history,redirects=_input_context(repo,roster,historical_results=True)
  # A basic card has an immutable name + school key from its registration
  # result. It is not a roster or an assertion of an enrollment interval.
  ordinary=load(repo/'data/registry/ordinary-athletes.json')
@@ -383,7 +392,6 @@ def load_document_registry(repo):
  else:from race_day_identity import evidence_index
  editions=(load(repo/'data/editions'/f'{eid}.json') for eid in load(repo/'data/manifest.json'))
  evidence=evidence_index(load(repo/'data/performances/results.json')['results'], editions)
- redirects=load(repo/'data/registry/athlete-merges.json')
  retired={r['retiredId']:r['primaryId'] for r in
           redirects.get('ordinaryRedirects',[])+redirects.get('editionRedirects',[])}
  entities=load(repo/'data/registry/entities.json')
@@ -393,11 +401,12 @@ def load_document_registry(repo):
    for result in load(repo/'data/editions'/f'{eid}.json')['results']:
     if result['athleteId'] in retired:
      starts.setdefault(result['athleteId'],set()).add(result['id'])
- return dict(reg,ordinary_corrections=redirects.get('ordinaryCorrections',[]),retired_to_primary=retired,
+ documents=dict(reg,retired_to_primary=retired,
              retired_starts=starts,retired_cards={a['id']:a for a in ordinary['athletes']+entities['athletes'] if a['id'] in retired},
              original_roster={a['id']:a for a in roster.get('athletes',[])+entities['athletes']
                               if a['id'] in retired.values()},
              document_scoped_aliases=load(repo/'scripts/identity-school-aliases.json').get('scoped',{}),registration_rows=registration_rows,competition_evidence=evidence,document_cards=cards,document_history=history,document_aliases=load(repo/'scripts/identity-school-aliases.json')['aliases'])
+ return reviewed_context(documents,history,redirects)[0]
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('--repo',type=pathlib.Path,default=pathlib.Path(__file__).resolve().parents[1]);p.add_argument('--input');p.add_argument('--batch');p.add_argument('--backup',required=True);p.add_argument('--write',action='store_true');p.add_argument('--rollback',action='store_true')

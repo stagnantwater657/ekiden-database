@@ -351,6 +351,50 @@ class DocumentTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Document identity"):
                 self.plan(changed)
 
+    def test_reviewed_identity_replays_both_sides_of_the_boundary(self):
+        import ordinary_identity as oi
+        from reviewed_identity import reviewed_context
+        old = dict(self.reg['athletes'][0], sourceId='old')
+        primary = dict(id='p', name='試験 壱郎')
+        history = {a['id']: [dict(university_id='u', date='2026-01-01')] for a in (old, primary)}
+        original = dict(self.reg, athletes=[old, primary], document_history=history)
+        group = dict(primaryId='p', name=primary['name'], universityId='u', retired=[dict(old, reuse=True)])
+        rules = dict(reviewedAfterBatch='old', reviewedGroups=[group])
+
+        def batch(registry, row):
+            decision = oi.OrdinaryIdentities(registry).decision(row)
+            return dict(rule_version=oi.VERSION, records=[dict(decision, source_record=row)])
+
+        def run(store, request, registry, key):
+            return imp.plan(store, request, registry, key, catalog=self.cat, catalog_sha256=self.pin)
+
+        first = batch(original, self.row)
+        store, _ = run(imp.empty(), first, original, 'old')
+        active, _ = reviewed_context(original, history, rules)
+        self.assertEqual(run(store, first, active, 'old')[0], store)
+        with self.assertRaisesRegex(ValueError, 'Unconfirmed identity'):
+            run(store, first, active, 'stale')
+        second_source = self.original.read_bytes() + b' '
+        self.original.write_bytes(second_source)
+        self.entry['sha256'] = imp.filehash(self.original)
+
+        def current_row():
+            save(self.cat, {'A': self.entry})
+            self.pin = imp.filehash(self.cat)
+            return next(iter(docs.Catalogue(self.cat, self.pin).records('A').values()))
+
+        duplicate = current_row()
+        self.assertEqual(oi.OrdinaryIdentities(active).screen({'a': duplicate}, store['results'])[1],
+                         {'a': 'SAME_DAY'})
+        with self.assertRaisesRegex(ValueError, 'duplicate finish'):
+            run(store, batch(active, duplicate), active, 'dup')
+        self.entry['date'] = '2026-08-16'
+        second = batch(active, current_row())
+        out, report = run(store, second, active, 'new')
+        self.assertEqual(report['inserted'], 1)
+        self.assertEqual([r['athleteId'] for r in out['results']], ['a', 'p'])
+        self.assertEqual(run(out, second, active, 'new')[0], out)
+
     def test_duplicate_across_publications(self):
         store, _ = self.plan()
         store["results"][0].update(id="other", meetId="also-listed")

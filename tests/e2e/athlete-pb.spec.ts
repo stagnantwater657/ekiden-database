@@ -15,7 +15,7 @@ test("selected athletes have six PB slots and retain their race history", async 
     await page.goto(`/athletes/${id}`);
     const section = page.getByRole("region", { name: "个人 PB" });
     await expect(section.locator("dt")).toHaveText(events);
-    await expect(section.locator(".pb-time")).toHaveCount(6);
+    await expect(section.locator("dd").filter({ has: page.locator(".pb-time") })).toHaveCount(6);
     await expect(page.getByRole("heading", { name: /三大驿传战绩/ })).toBeVisible();
     await expect(section).not.toContainText(/不使用驿传区间用时推算|尚未收录|暂无正式成绩/);
   }
@@ -41,7 +41,7 @@ test("PB rows stack vertically below the profile on desktop and mobile", async (
   }
 });
 
-test("榅山 一颯 has one school link and no university or sample marks promoted to PB", async ({ page }) => {
+test("榅山 一颯 has one school link and separate evidence for an official PB and an ordinary result", async ({ page }) => {
   await page.goto("/athletes/athlete-aj26-03-1");
   const facts = page.getByRole("region", { name: "基本档案" });
   const value = (field: string) => facts.getByText(field, { exact: true }).locator("..").locator("dd");
@@ -52,7 +52,12 @@ test("榅山 一颯 has one school link and no university or sample marks promot
   await expect(facts).not.toContainText(/姓名假名|名册观测年级|当前所属大学|普通比赛所属大学|大学经历|普通比赛所属取自成绩单/);
   await expect(page.getByRole("heading", { name: /官方大学名册身份|大学公开成绩|数据库已知最佳/ })).toHaveCount(0);
   const pb = page.getByRole("region", { name: "个人 PB" });
-  await expect(pb.locator(".pb-time")).toHaveText(events.map(() => "—"));
+  await expect(pb.locator(".pb-time")).toHaveText(["3:47.96", "—", "13:47.73", "28:06.23", "1:01:23", "—"]);
+  await expect(pb.locator("summary")).toHaveText(Array(4).fill(/官方声明 PB/));
+  const ten = pb.getByText("10000m", { exact: true }).locator("..");
+  await ten.locator("summary").click();
+  await expect(ten.getByRole("link")).toHaveAttribute("href", "https://aogaku-tf.com/member-364baada-911e-8125-8083-fc35e565cfdf.html");
+  await expect(pb).not.toContainText(/已核实 PB|数据库已知最佳/);
   const results = page.getByRole("region", { name: "赛事经历" });
   await expect(results).toContainText("28:06.23");
   await expect(results).not.toContainText(/比赛当日所属|室内外未确认/);
@@ -61,10 +66,14 @@ test("榅山 一颯 has one school link and no university or sample marks promot
 test("published first-batch PBs render mark, date, meet and source link", async ({ page }) => {
   await page.goto("/athletes/athlete-aj24-05-2");
   const section = page.getByRole("region", { name: "个人 PB" });
-  await expect(section).toContainText("13:16.38");
-  await expect(section).toContainText("2026-04-11");
-  await expect(section).toContainText("金栗記念");
-  await expect(section.locator('a[href="https://www.rikujyokyogi.co.jp/archives/204717"]')).toBeVisible();
+  const five = section.getByText("5000m", { exact: true }).locator("..");
+  await expect(five.locator(".pb-time")).toHaveText("13:16.38");
+  await expect(five.locator("summary")).toContainText("已核实 PB");
+  await expect(five.locator("a")).toBeHidden();
+  await five.locator("summary").click();
+  await expect(five.getByText("比赛日期 2026-04-11")).toBeVisible();
+  await expect(five.getByText(/^赛事 .*金栗記念/)).toBeVisible();
+  await expect(five.locator('a[href="https://www.rikujyokyogi.co.jp/archives/204717"]')).toBeVisible();
   await page.goto("/athletes/athlete-aj24-12-1");
   const half = page.getByRole("region", { name: "个人 PB" });
   await expect(half).toContainText("1:00:13");
@@ -76,12 +85,17 @@ test("published first-batch PBs render mark, date, meet and source link", async 
 test("PB cells separate a confirmed absence from an unfound record, and indoor marks get a tag", async ({ page }) => {
   await page.goto("/athletes/athlete-aj25-02-7");
   const section = page.getByRole("region", { name: "个人 PB" });
-  await expect(section).toContainText("13:09.45");
-  await expect(section.getByText("室内", { exact: true })).toBeVisible();
+  const five = section.getByText("5000m", { exact: true }).locator("..");
+  // The entry form repeats the known indoor 13:09.45 without a surface flag.
+  await expect(five.locator("summary")).toHaveCount(1);
+  await expect(section.locator("summary").filter({ hasText: "7:42.56" })).toContainText("室内");
+  const indoor = five.locator("summary").filter({ hasText: "13:09.45" });
+  await expect(indoor.getByText("室内", { exact: true })).toBeVisible();
+  await expect(indoor).toContainText("已核实 PB");
   const half = section.getByText("半马", { exact: true }).locator("..").locator(".pb-time");
   await expect(half).toHaveText("—");
   await expect(half).toHaveAttribute("aria-label", /暂无正式成绩/);
-  await page.goto("/athletes/athlete-aj24-01-1");
+  await page.goto("/athletes/athlete-fa3c48b1-0c9d-5d3b-9118-36e1ef8c433a");
   const empty = page.getByRole("region", { name: "个人 PB" });
   const emptyFive = empty.getByText("5000m", { exact: true }).locator("..").locator(".pb-time");
   await expect(emptyFive).toHaveText("—");
@@ -110,14 +124,19 @@ test("round-2 athletes render sourced marks and the missing state where unverifi
   await page.goto("/athletes/athlete-aj24-08-6");
   const kusuoka = page.getByRole("region", { name: "个人 PB" });
   await expect(kusuoka).toContainText("13:26.92");
-  await expect(kusuoka).toContainText("27:52.09");
+  const ten = kusuoka.getByText("10000m", { exact: true }).locator("..");
+  await expect(ten.locator("summary")).toContainText("27:30.33");
+  await expect(ten.locator("summary")).toContainText("官方声明 PB");
+  await ten.locator("summary").click();
+  await expect(ten).toContainText("此前核实 27:52.09");
+  await expect(ten).toContainText("比赛日期 2026-11-21");
   await expect(kusuoka).toContainText("1:01:43");
   await page.goto("/athletes/athlete-aj24-01-2");
   const aoki = page.getByRole("region", { name: "个人 PB" });
   await expect(aoki).toContainText("13:25.62");
   await expect(aoki).toContainText("28:02.00");
   await expect(aoki).toContainText("1:00:45");
-  await page.goto("/athletes/athlete-aj24-01-1");
+  await page.goto("/athletes/athlete-fa3c48b1-0c9d-5d3b-9118-36e1ef8c433a");
   const empty = page.getByRole("region", { name: "个人 PB" });
   const emptyFive = empty.getByText("5000m", { exact: true }).locator("..").locator(".pb-time");
   await expect(emptyFive).toHaveText("—");

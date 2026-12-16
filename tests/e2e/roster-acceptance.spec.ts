@@ -52,6 +52,43 @@ test("roster athletes are searchable and linked from each official university li
   await expect(page.locator("table").first()).toBeVisible();
   await capture("historical-edition");
 });
+
+test("official PB claims keep their own source and collection date beside verified PBs", async ({ page }) => {
+  await page.goto("/athletes/athlete-aj24-05-8");
+  const pb = page.getByRole("region", { name: "个人 PB" });
+  const row = (label: string) => pb.getByText(label, { exact: true }).locator("..");
+  const claim = row("1500m");
+  await expect(claim.locator(".pb-time")).toHaveText("3:55.08");
+  await expect(claim.locator("summary")).toContainText("官方声明 PB");
+  await expect(claim.locator("a")).toBeHidden();
+  await claim.locator("summary").click();
+  await expect(claim.getByRole("link")).toHaveAttribute("href", "https://waseda-ac.jp/team/member/detail/168");
+  await expect(claim.getByText("采集日期 2026-12-07")).toBeVisible();
+  await expect(claim.getByText(/原文定位.*自己最高記録/)).toBeVisible();
+  await expect(claim).not.toContainText(/比赛日期|已核实 PB/);
+  await expect(row("5000m").locator(".pb-time")).toHaveText("13:38.67");
+  await expect(row("全马").locator(".pb-time")).toHaveText("2:07:34");
+  await expect(row("全马").locator("summary")).toContainText("官方声明 PB");
+
+  const half = row("半马");
+  await expect(half.locator(".pb-time")).toHaveText("1:00:06");
+  await expect(half.locator("summary")).toContainText("已核实 PB");
+  await half.locator("summary").click();
+  await expect(half.getByText("比赛日期 2025-02-02")).toBeVisible();
+  await expect(half.getByText(/赛事 第77回香川丸亀/)).toBeVisible();
+  await expect(half.getByRole("link")).toHaveAttribute("href", "https://waseda-ac.jp/competition/detail/464");
+  for (const width of [1280, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    if (process.env.EKIDEN_SCREENSHOT_DIR) {
+      await pb.screenshot({ path: `${process.env.EKIDEN_SCREENSHOT_DIR}/profile-pb-${width}.png` });
+    }
+  }
+  await claim.locator("summary").click();
+  await expect(claim.locator("a")).toBeHidden();
+  await expect(half.getByRole("link")).toBeVisible();
+});
+
 test("all official roster profile routes return their canonical page", async ({request}) => {
   test.setTimeout(120_000);
   for (let offset = 0; offset < roster.profiles.length; offset += 8) {
@@ -306,6 +343,9 @@ test("ordinary finishes share one university link in the athlete profile", async
   await expect(basics.locator("dt")).toContainText(["大学"]);
   await expect(basics.getByRole("link", {name: "大阪学院大学", exact: true})).toHaveAttribute("href", `/universities/${university}`);
   await expect(basics).not.toContainText(/普通比赛所属大学|大学经历|当前所属大学/);
+  const pb = page.getByRole("region", { name: "个人 PB" });
+  await expect(pb.locator(".pb-time")).toHaveText(Array(6).fill("—"));
+  await expect(pb).not.toContainText(/\d+:\d{2}/);
   const table = page.getByRole("table", {name: "普通比赛成绩"});
   for (const record of records) {
     const row = table.locator(`[data-performance-id="${record.id}"]`);

@@ -144,10 +144,80 @@ class ReceiveTests(unittest.TestCase):
 
 
 class LogTests(unittest.TestCase):
+    timing = b"EKIDEN probe step=layers elapsed_ms=12 total_ms=34"
+    summary = (b"EKIDEN probe result=timeout last=layers total_ms=45 observed=1 marker=0 "
+               b"growing=3 repeated=2 receipt=saved")
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.report = Path(self.temp.name) / "report.json"
+
+    def consume(self, data, phase):
+        with contextlib.redirect_stdout(io.StringIO()) as printed:
+            logger.consume(io.BytesIO(data), self.report, 100, phase)
+        return printed.getvalue().splitlines(), json.loads(self.report.read_text())
+
+    def test_probe_lines_only_describe_source_builds(self):
+        data = self.timing + b"\r\n" + self.summary + b"\n"
+        expected = [
+            "Resource probe layers took 12 ms (34 ms total)",
+            "Resource probe timeout after 45 ms, last step layers, "
+            "observed=1 marker=0 growing=3 repeated=2 receipt=saved",
+        ]
+        for phase in ("source", "build-source", "deploy", "upload"):
+            with self.subTest(phase=phase):
+                output, report = self.consume(data, phase)
+                self.assertEqual(output, expected if phase in {"source", "build-source"} else [])
+                self.assertEqual(report, self.consume(b"", phase)[1])
+
+    def test_probe_boundaries_and_unknown_repeat_count(self):
+        data = (
+            b"EKIDEN probe step=preflight elapsed_ms=0 total_ms=0\n"
+            b"EKIDEN probe step=finish elapsed_ms=9999999 total_ms=9999999\n"
+            b"EKIDEN probe result=ok last=finish total_ms=9999999 observed=1 marker=1 "
+            b"growing=64 repeated=64 receipt=none\n"
+            b"EKIDEN probe result=failed last=startup total_ms=0 observed=0 marker=0 "
+            b"growing=0 repeated=unknown receipt=unavailable\n"
+        )
+        output, _ = self.consume(data, "source")
+        self.assertEqual(len(output), 4)
+        self.assertIn("growing=64 repeated=64 receipt=none", output[2])
+        self.assertIn("growing=0 repeated=unknown receipt=unavailable", output[3])
+
+    def test_malformed_probe_lines_are_silent(self):
+        invalid = [
+            self.timing.replace(b"layers", b"secret"),
+            self.timing.replace(b"12", b"-1"),
+            self.timing.replace(b"12", b"35"),
+            self.timing.replace(b"34", b"10000000"),
+            self.summary.replace(b"timeout", b"secret"),
+            self.summary.replace(b"layers", b"secret"),
+            self.summary.replace(b"45", b"10000000"),
+            self.summary.replace(b"observed=1", b"observed=2"),
+            self.summary.replace(b"marker=0", b"marker=10"),
+            self.summary.replace(b"growing=3", b"growing=65"),
+            self.summary.replace(b"repeated=2", b"repeated=4"),
+            self.summary.replace(b"saved", b"secret"),
+            b"\xff" + self.timing, b"x" * 513 + self.timing,
+            self.timing + b"\r::error::secret", self.summary + b" token=secret",
+        ]
+        output, report = self.consume(b"\n".join(invalid + [self.summary]), "source")
+        self.assertEqual(output, [])
+        self.assertEqual(report, self.consume(b"", "source")[1])
+
+    def test_probe_summary_cannot_replace_ack_or_override_server_error(self):
+        ok = self.summary.replace(b"timeout", b"ok") + b"\n"
+        self.consume(ok, "source")
+        with contextlib.redirect_stdout(io.StringIO()) as printed:
+            self.assertEqual(logger.check_result(self.report, 0, 0, 0), 1)
+        self.assertIn("[ACK_MISSING]", printed.getvalue())
+        self.consume(b"EKIDEN stage name=source_build_complete\n" + self.summary + b"\n", "build-source")
+        self.assertEqual(logger.check_result(self.report, 0, 0, 0), 0)
+        self.consume(b"EKIDEN error code=BUILD_LIMITS_INVALID\n" + ok, "source")
+        with contextlib.redirect_stdout(io.StringIO()) as printed:
+            self.assertEqual(logger.check_result(self.report, 124, 0, 0), 1)
+        self.assertIn("[BUILD_LIMITS_INVALID]", printed.getvalue())
 
     def test_only_allowlisted_structured_data_is_printed(self):
         stream = io.BytesIO((

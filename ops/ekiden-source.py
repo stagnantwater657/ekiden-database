@@ -287,7 +287,7 @@ def verify_builder(api, config):
         raise SourceError("BUILD_IMAGE_UNAVAILABLE") from None
 
 
-def build_command(api, args, logfile, timeout, observer=None):
+def build_command(api, args, logfile, timeout, observer=None, on_exit=None):
     env = {"PATH": "/usr/bin:/bin", "HOME": "/root"}
     command = [api.DOCKER, "--host", DOCKER_SOCKET, "--config", DOCKER_CONFIG,
                "buildx", "build", "--builder", BUILDER, "--progress=plain", *args]
@@ -312,6 +312,10 @@ def build_command(api, args, logfile, timeout, observer=None):
                         process.kill()
                         process.wait()
                         raise
+                    finally:
+                        # Capture the last Buildx progress before any stop/inspect calls.
+                        if on_exit:
+                            on_exit()
     except subprocess.TimeoutExpired:
         # Cancel only this dedicated builder, not Docker Engine or applications.
         with contextlib.suppress(Exception):
@@ -367,7 +371,186 @@ def process_cgroup(pid):
     return paths[0].rstrip("/")
 
 
+PROBE_SECONDS = 120
+PROBE_SCAN_LIMIT = 1024**2
+# Only a real intermediate offset followed by growth counts as transfer evidence.
+# BuildKit can synthesize a final X / X line from the local content store.
+LAYER_PROGRESS = re.compile(
+    r"sha256:([0-9a-f]{64}) ([0-9]{1,12}(?:\.[0-9]{1,6})?) ?([kMGT]?B) / "
+    r"([0-9]{1,12}(?:\.[0-9]{1,6})?) ?([kMGT]?B)(?: [0-9.]+s)?(?: done)?"
+)
+
+
+def probe_record(path, record):
+    # STATE is private, admin-owned and serialized by the existing deployment lock.
+    try:
+        if path.is_symlink() or (path.exists() and not path.is_file()):
+            return False
+        stream = tempfile.NamedTemporaryFile(dir=path.parent, mode="w", delete=False)
+        try:
+            with stream:
+                json.dump(record, stream, separators=(",", ":"))
+                stream.flush()
+                os.fsync(stream.fileno())
+            os.replace(stream.name, path)
+        finally:
+            Path(stream.name).unlink(missing_ok=True)
+        return True
+    except OSError:
+        return False
+
+
+def repeated_layers(path, key, growing):
+    if not growing:
+        return "unknown"
+    try:
+        info = path.lstat()
+        if not stat.S_ISREG(info.st_mode) or info.st_size > 16384 or info.st_mode & 0o077:
+            return "unknown"
+        previous = json.loads(path.read_bytes())
+        if not isinstance(previous, dict) or previous.get("key") != key:
+            return "unknown"
+        layers = previous.get("growing")
+        if (isinstance(layers, list) and 0 < len(layers) <= 64
+                and all(isinstance(s, str) and re.fullmatch("[0-9a-f]{64}", s) for s in layers)):
+            return len(growing.intersection(layers))
+    except (OSError, ValueError, RecursionError):
+        pass
+    return "unknown"
+
+
+class ProbeTrace:
+    """Monotonic, sampled time at the last recognizable Buildx plain-progress step."""
+
+    def __init__(self, path):
+        self.path = path
+        self.started = time.monotonic()
+        self.step = "preflight"
+        self.since = self.offset = 0
+        self.stopped = None
+        self.times = {}
+        self.key = self.run_vertex = self.base_vertex = None
+        self.observed = self.marker = self.cached = False
+        self.layer_lines = 0
+        self.truncated = False
+        self.partial = {}
+        self.growing = set()
+        self.signal = "none"
+
+    def advance(self, step):
+        now = int(1000 * ((self.stopped or time.monotonic()) - self.started))
+        self.times[self.step] = self.times.get(self.step, 0) + now - self.since
+        self.since, self.step = now, step
+
+    def line(self, text):
+        match = re.fullmatch(r"#([0-9]{1,6}) (.*)", text)
+        if not match:
+            return
+        vertex, body = match.groups()
+        if body.startswith("ERROR:"):
+            for hint, code in (("timeout", "timeout"), ("deadline exceeded", "deadline"),
+                               ("failed to resolve", "resolve"), ("failed to fetch", "fetch"),
+                               ("no space left", "disk"), ("out of memory", "memory")):
+                if hint in body.lower():
+                    self.signal = code
+                    break
+        if body.startswith("[internal] load metadata for "):
+            self.advance("metadata")
+        elif re.match(r"\[[^]]+\] FROM ", body):
+            self.base_vertex = vertex
+            self.advance("resolve")
+        elif re.match(r"\[[^]]+\] RUN ", body):
+            self.run_vertex = vertex
+            self.advance("node")
+        elif vertex == self.run_vertex and re.fullmatch(r"[0-9]+(?:\.[0-9]+)? EKIDEN_LIMITS_OK", body):
+            self.marker = True
+        elif vertex == self.base_vertex and not self.run_vertex:
+            if body == "CACHED":
+                self.cached = True
+            elif body.startswith("extracting sha256:"):
+                self.advance("extract")
+            elif body.startswith("resolve "):
+                self.advance("resolve")
+            elif layer := LAYER_PROGRESS.fullmatch(body):
+                self.advance("layers")
+                self.layer_lines += 1
+                digest, current, unit, total, size = layer.groups()
+                units = {"B": 1, "kB": 1000, "MB": 10**6, "GB": 10**9, "TB": 10**12}
+                value, limit = float(current)*units[unit], float(total)*units[size]
+                if digest in self.partial and self.partial[digest] < value <= limit:
+                    self.growing.add(digest)
+                if 0 < value < limit and len(self.partial) < 64:
+                    self.partial.setdefault(digest, value)
+
+    def sample(self):
+        # Never replay an incomplete line or scan more than 1 MiB of probe output.
+        if self.truncated:
+            return
+        with self.path.open("rb") as log:
+            log.seek(self.offset)
+            while self.offset < PROBE_SCAN_LIMIT:
+                raw = log.readline(min(8193, PROBE_SCAN_LIMIT - self.offset))
+                if len(raw) > 8192:
+                    self.truncated = True
+                    return
+                if not raw.endswith(b"\n"):
+                    break
+                self.offset += len(raw)
+                self.line(raw.rstrip(b"\r\n").decode("ascii", errors="replace"))
+
+    def finish_sample(self):
+        self.stopped = time.monotonic()
+        try:
+            self.sample()
+            if self.offset != self.path.stat().st_size:
+                self.truncated = True
+        except OSError:
+            self.truncated = True
+
+    def report(self, state, error):
+        self.advance(self.step)
+        status = "ok" if not error else "timeout" if error == "SOURCE_BUILD_TIMEOUT" else "failed"
+        last = state / "probe-last.json"
+        repeated = repeated_layers(last, self.key, self.growing)
+        evidence = {"key": self.key, "growing": sorted(self.growing), "base_cached": self.cached,
+                    "step_ms": self.times, "last": self.step, "total_ms": self.since,
+                    "observed": self.observed, "marker": self.marker, "repeated": repeated,
+                    "layer_lines": self.layer_lines, "from_seen": self.base_vertex is not None,
+                    "signal": self.signal, "result": status, "epoch": int(time.time()),
+                    "limit_s": PROBE_SECONDS, "parse_limit": self.truncated}
+        receipt = "none"
+        if error:
+            codes = {"BUILD_LIMITS_INVALID", "SOURCE_BUILD_FAILED", "SOURCE_BUILD_OOM",
+                     "SOURCE_BUILD_TIMEOUT", "BUILD_IMAGE_UNAVAILABLE", "NPM_CI_FAILED"}
+            evidence["error"] = error if error in codes else "OTHER"
+            receipt = "saved" if probe_record(state / "probe-failure.json", evidence) else "unavailable"
+        if self.key:
+            probe_record(last, evidence)
+        total = 0
+        for step, elapsed in self.times.items():
+            total += elapsed
+            print(f"EKIDEN probe step={step} elapsed_ms={elapsed} total_ms={total}", flush=True)
+        print(f"EKIDEN probe result={status} last={self.step} total_ms={self.since} "
+              f"observed={int(self.observed)} marker={int(self.marker)} growing={len(self.growing)} "
+              f"repeated={repeated} receipt={receipt}", flush=True)
+
+
 def resource_probe(api, config, directory):
+    trace = ProbeTrace(directory / "resource-probe.log")
+    error = "OTHER"
+    try:
+        run_probe(api, config, directory, trace)
+        error = None
+    except SourceError as exc:
+        error = exc.code
+        raise
+    finally:
+        # Loss of diagnostics must never replace an error or create an acknowledgement.
+        with contextlib.suppress(OSError):
+            trace.report(api.STATE, error)
+
+
+def run_probe(api, config, directory, trace):
     # A leaf may show 'max' while an ancestor enforces the real limit. Prove
     # the actual worker PID is inside the already verified builder cgroup.
     builder = json.loads(api.engine("container", "inspect", CONTAINER))[0]
@@ -375,8 +558,10 @@ def resource_probe(api, config, directory):
     fail(read_limits(group) == [str(MEMORY), "125000 100000", "0"], "BUILD_LIMITS_INVALID")
     parent = "/" + str(group.relative_to("/sys/fs/cgroup"))
     marker = "EKIDEN_PROBE_" + secrets.token_hex(8)
-    observed = [False]
+    trace.key = hashlib.sha256((builder["Id"] + ":" + config["node_image"]).encode()).hexdigest()
     def observe():
+        with contextlib.suppress(OSError):
+            trace.sample()
         listing = api.engine("top", CONTAINER, "-eo", "pid,args").decode()
         for line in listing.splitlines():
             match = re.match(r"\s*([0-9]+)\s+", line)
@@ -385,16 +570,18 @@ def resource_probe(api, config, directory):
                     child = process_cgroup(match[1])
                     (directory / "resource-ancestry.json").write_text(json.dumps({"worker_pid": match[1], "worker_cgroup": child, "expected_parent": parent}))
                     fail(child == parent or child.startswith(parent + "/"), "BUILD_LIMITS_INVALID")
-                    observed[0] = True
+                    trace.observed = True
                 except OSError:
                     continue  # Process exited between ps and proc read; require another observation.
     probe = directory / "probe"
     probe.mkdir()
     js = "process.title=" + json.dumps(marker) + ";" + PROBE_JS.replace("\n", " ")
     (probe / "Dockerfile").write_text("ARG NODE_IMAGE=node:24-bookworm-slim\nFROM ${NODE_IMAGE}\nRUN " + json.dumps(["node", "-e", js]) + "\n")
+    trace.advance("startup")
     build_command(api, ["--build-arg", "NODE_IMAGE=" + config["node_image"], str(probe)],
-                  directory / "resource-probe.log", 120, observer=observe)
-    fail(observed[0] and b"EKIDEN_LIMITS_OK" in (directory / "resource-probe.log").read_bytes(), "BUILD_LIMITS_INVALID")
+                  trace.path, PROBE_SECONDS, observer=observe, on_exit=trace.finish_sample)
+    fail(trace.observed and trace.marker and not trace.truncated, "BUILD_LIMITS_INVALID")
+    trace.advance("finish")
 
 
 def image_config_digest(api, tag, sha, directory):

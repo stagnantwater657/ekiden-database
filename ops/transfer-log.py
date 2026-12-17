@@ -15,7 +15,7 @@ ERRORS = {
     "CI_CHECK_FAILED": "GitHub CI admission query failed; no deployment permitted.",
     "CI_NOT_APPROVED": "Current main commit has not passed every required CI job.",
     "MAIN_SHA_MISMATCH": "Requested SHA is no longer the current main HEAD.",
-    "SOURCE_FETCH_FAILED": "Fixed-SHA Codeload source download failed.",
+    "SOURCE_FETCH_FAILED": "Fixed-SHA source download or runtime package verification, download or reconstruction failed.",
     "SOURCE_FETCH_TIMEOUT": "Codeload source download stalled or exceeded its deadline.",
     "SOURCE_ARCHIVE_INVALID": "Codeload archive integrity or structure is invalid or excessive.",
     "DOCKERFILE_APPROVAL_REQUIRED": "Dockerfile differs from the root-approved template.",
@@ -81,6 +81,11 @@ def consume(stream, destination, expected_size, phase):
             print(f"Receiver {event}: {received}/{total} bytes ({100*received/total:.1f}%), "
                   f"avg={rate/1024:.1f} KiB/s window={window/1024:.1f} KiB/s "
                   f"idle={idle}s elapsed={elapsed}s", flush=True)
+            continue
+        match = re.fullmatch(r"EKIDEN runtime source=(cache|full|delta) bytes=([0-9]{1,8})", line)
+        if match and phase in {"source", "build-source"}:
+            if int(match[2]) <= 64 * 1024 * 1024:
+                print(f"Verified runtime {match[1]} ({int(match[2])} bytes)", flush=True)
             continue
         match = re.fullmatch(r"EKIDEN stage name=([a-z_]+)", line)
         if match and match[1] in STAGES:

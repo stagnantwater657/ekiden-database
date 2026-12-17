@@ -1,0 +1,68 @@
+name: Incremental Linux rehearsal
+on:
+  push:
+    branches: [codex/incremental-deploy-20261217]
+    paths:
+      - .github/workflows/incremental-proof.yml
+      - ops/runtime_delta.py
+      - tests/runtime_delta*.py
+permissions:
+  contents: read
+
+jobs:
+  rehearse:
+    if: >-
+      github.repository == 'stagnantwater657/ekiden-database' &&
+      github.actor == 'stagnantwater657' && github.triggering_actor == 'stagnantwater657' &&
+      !github.event.deleted && !github.event.forced && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          path: proof
+      - run: python3 -B proof/tests/runtime_delta_test.py
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          ref: 53f8f8b7d5ebcc98bfef90336879e0ae0472b781
+          path: old
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          ref: 99315b4873a94c0ed6df06a698e6c68fd5cf7818
+          path: new
+      - name: Build both releases and verify restoration, 384 MiB runtime and rollback
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 022
+          test "$(git -C old rev-parse HEAD)" = 53f8f8b7d5ebcc98bfef90336879e0ae0472b781
+          test "$(git -C new rev-parse HEAD)" = 99315b4873a94c0ed6df06a698e6c68fd5cf7818
+          docker pull node:24-bookworm-slim
+          base=$(docker image inspect node:24-bookworm-slim --format '{{index .RepoDigests 0}}')
+          base="node@${base##*@}"
+          echo "Runtime $base"
+          for release in old new; do
+            docker build --build-arg "NODE_IMAGE=$base" -t "ekiden-proof:$release" "$release"
+          done
+          python3 -B proof/tests/runtime_delta_linux.py "$base"
+
+  download-sample:
+    needs: rehearse
+    permissions: {}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Generate only synthetic data on a fresh runner
+        run: |
+          dd if=/dev/urandom of=probe.bin bs=1M count=8 status=none
+          sha256sum probe.bin
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: synthetic-8m-${{ github.run_id }}
+          path: probe.bin
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1

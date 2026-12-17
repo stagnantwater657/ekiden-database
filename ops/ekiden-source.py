@@ -184,7 +184,8 @@ def runtime_checks():
         raise
     except Exception:
         # Network and metadata exceptions can contain one-use storage URLs.
-        raise SourceError("RUNTIME_RELEASE_FAILED") from None
+        # The installed dispatcher accepts only its existing transport codes.
+        raise SourceError("SOURCE_FETCH_FAILED") from None
 
 
 def checkout(archive_path, sha, directory):

@@ -1,6 +1,8 @@
 """Test the opt-in path using the existing offline deploy harness or a disposable CI daemon."""
 import base64
+import contextlib
 import hashlib
+import io
 import json
 from pathlib import Path
 import shutil
@@ -46,7 +48,7 @@ def smoke(archive, original, node_digest):
             site.memory(cid)
         finally:
             site.docker("rm", "-f", cid)
-        print("PACKAGED_RUNTIME_OK")
+        print(f"PACKAGED_RUNTIME_OK full_bytes={archive.stat().st_size}")
 
 
 class ReleaseTests(unittest.TestCase):
@@ -122,7 +124,7 @@ class ReleaseTests(unittest.TestCase):
         source.run(self.h.api, SHA, build_only=True)
         self.choose(self.new)
         (self.root / "update").write_bytes(b"damaged")
-        with self.assertRaisesRegex(source.SourceError, "RUNTIME_RELEASE_FAILED"):
+        with self.assertRaisesRegex(source.SourceError, "SOURCE_FETCH_FAILED"):
             source.run(self.h.api, SHA)
         self.assertEqual(self.helper.download.call_count, 2)
         self.assertEqual(fingerprint(self.root / "runtime-cache-v1/tree"), fingerprint(self.old))
@@ -143,11 +145,42 @@ class ReleaseTests(unittest.TestCase):
         for swap in ({"attempt": 2}, {"run_id": 2},
                      {"full": dict(self.chosen["full"], id=99)}):
             self.helper.select_release.side_effect = [self.chosen, dict(self.chosen, **swap)]
-            with self.assertRaisesRegex(source.SourceError, "RUNTIME_RELEASE_FAILED"):
+            with self.assertRaisesRegex(source.SourceError, "SOURCE_FETCH_FAILED"):
                 source.run(self.h.api, SHA)
             self.assertFalse((self.root / "runtime-cache-v1").exists())
             self.assertFalse((self.root / "ready" / (SHA + ".json")).exists())
             self.assertEqual(self.h.api.read_record("current"), self.before)
+
+    def test_dispatcher_reports_package_failure_without_leaking_the_url(self):
+        # Use the deployed dispatcher's actual error allowlist and the runner's parser.
+        api = self.h.api
+        logger = fixtures.load("transfer", "ops/transfer-log.py")
+        self.helper.download.side_effect = OSError("private-signed-url")
+        capture = io.StringIO()
+        with contextlib.ExitStack() as stack:
+            stack.enter_context(mock.patch.dict(sys.modules, {api.__name__: api}))
+            stack.enter_context(mock.patch.object(api, "signal"))
+            stack.enter_context(mock.patch.object(api, "deployment_lock", contextlib.nullcontext))
+            stack.enter_context(mock.patch.object(api, "os")).geteuid.return_value = 0
+            path = stack.enter_context(mock.patch.object(api, "Path")).return_value
+            path.stat.return_value = mock.Mock(st_uid=0, st_mode=0o600)
+            path.is_symlink.return_value = False
+            loader = stack.enter_context(mock.patch.object(api, "importlib"))
+            loader.util.module_from_spec.return_value = source
+            with contextlib.redirect_stdout(capture), self.assertRaises(api.TransferRejected) as rejected:
+                api.main(["build-source", SHA])
+        self.assertEqual(rejected.exception.code, "SOURCE_FETCH_FAILED")
+        self.assertNotIn("private-signed-url", capture.getvalue() + str(rejected.exception))
+        report = self.root / "receipt.json"
+        stream = capture.getvalue() + f"EKIDEN error code={rejected.exception.code}\n"
+        with contextlib.redirect_stdout(capture):
+            logger.consume(io.BytesIO(stream.encode()), report, 0, "build-source")
+        status = json.loads(report.read_text())
+        self.assertEqual(status["error"], "SOURCE_FETCH_FAILED")
+        self.assertFalse(status["complete"])
+        self.assertIn("runtime package", capture.getvalue())
+        self.h.build.assert_not_called()
+        self.assertEqual(self.h.api.read_record("current"), self.before)
 
     def test_source_checks_preserved(self):
         for key in self.files:

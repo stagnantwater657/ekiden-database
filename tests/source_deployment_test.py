@@ -361,6 +361,21 @@ class ProbeTests(unittest.TestCase):
             self.simulate([self.base, self.ok])
         self.assertFalse(json.loads(self.failure.read_bytes())["observed"])
 
+    def test_log_boundary_rejects_crossing_marker_and_truncated_suffix(self):
+        marker = "#5 0.1 EKIDEN_LIMITS_OK\n"
+        def pad(size):
+            return ("x"*4095 + "\n") * (size//4096) + "x"*(size%4096 - 1) + "\n"
+        remaining = source.PROBE_SCAN_LIMIT - len(self.run_line)
+        self.simulate([self.run_line, pad(remaining - len(marker)), marker])
+        self.assertFalse(json.loads(self.last.read_bytes())["parse_limit"])
+        for log, seen in [(self.run_line + pad(remaining - 1) + marker, False),
+                          (self.ok + "z"*8192 + "\n", True), (self.ok + "partial", True)]:
+            with self.assertRaisesRegex(source.SourceError, "BUILD_LIMITS_INVALID"):
+                self.simulate([log])
+            record = json.loads(self.failure.read_bytes())
+            self.assertEqual(record["marker"], seen)
+            self.assertTrue(record["parse_limit"])
+
     def test_growth_not_full_size_snapshot_or_cache_or_extraction(self):
         for body in ("CACHED", f"extracting {self.layer}", f"{self.layer} 1.05MB / 1.05MB 0.3s done",
                      f"{self.layer} 125.00kB / 1.05MB"):

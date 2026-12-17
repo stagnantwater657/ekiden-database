@@ -372,6 +372,7 @@ def process_cgroup(pid):
 
 
 PROBE_SECONDS = 120
+PROBE_SCAN_LIMIT = 1024**2
 # Only a real intermediate offset followed by growth counts as transfer evidence.
 # BuildKit can synthesize a final X / X line from the local content store.
 LAYER_PROGRESS = re.compile(
@@ -431,6 +432,7 @@ class ProbeTrace:
         self.key = self.run_vertex = self.base_vertex = None
         self.observed = self.marker = self.cached = False
         self.layer_lines = 0
+        self.truncated = False
         self.partial = {}
         self.growing = set()
         self.signal = "none"
@@ -482,14 +484,14 @@ class ProbeTrace:
 
     def sample(self):
         # Never replay an incomplete line or scan more than 1 MiB of probe output.
-        if self.offset >= 1024**2:
+        if self.truncated:
             return
         with self.path.open("rb") as log:
             log.seek(self.offset)
-            while self.offset < 1024**2:
-                raw = log.readline(8193)
+            while self.offset < PROBE_SCAN_LIMIT:
+                raw = log.readline(min(8193, PROBE_SCAN_LIMIT - self.offset))
                 if len(raw) > 8192:
-                    self.offset = 1024**2
+                    self.truncated = True
                     return
                 if not raw.endswith(b"\n"):
                     break
@@ -498,8 +500,12 @@ class ProbeTrace:
 
     def finish_sample(self):
         self.stopped = time.monotonic()
-        with contextlib.suppress(OSError):
+        try:
             self.sample()
+            if self.offset != self.path.stat().st_size:
+                self.truncated = True
+        except OSError:
+            self.truncated = True
 
     def report(self, state, error):
         self.advance(self.step)
@@ -511,7 +517,7 @@ class ProbeTrace:
                     "observed": self.observed, "marker": self.marker, "repeated": repeated,
                     "layer_lines": self.layer_lines, "from_seen": self.base_vertex is not None,
                     "signal": self.signal, "result": status, "epoch": int(time.time()),
-                    "limit_s": PROBE_SECONDS, "parse_limit": self.offset >= 1024**2}
+                    "limit_s": PROBE_SECONDS, "parse_limit": self.truncated}
         receipt = "none"
         if error:
             codes = {"BUILD_LIMITS_INVALID", "SOURCE_BUILD_FAILED", "SOURCE_BUILD_OOM",
@@ -574,7 +580,7 @@ def run_probe(api, config, directory, trace):
     trace.advance("startup")
     build_command(api, ["--build-arg", "NODE_IMAGE=" + config["node_image"], str(probe)],
                   trace.path, PROBE_SECONDS, observer=observe, on_exit=trace.finish_sample)
-    fail(trace.observed and trace.marker, "BUILD_LIMITS_INVALID")
+    fail(trace.observed and trace.marker and not trace.truncated, "BUILD_LIMITS_INVALID")
     trace.advance("finish")
 
 

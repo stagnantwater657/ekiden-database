@@ -25,6 +25,7 @@ ERRORS = {
     "SOURCE_BUILD_TIMEOUT": "Local containerized build exceeded deadline; dedicated builder stopped.",
     "SOURCE_BUILD_OOM": "Local build hit container or Node heap memory limit; old website retained.",
     "NPM_CI_FAILED": "Containerized npm ci failed; old website retained.",
+    "RUNTIME_RELEASE_FAILED": "Runtime artifact verification, download or reconstruction failed; old site retained.",
     "SOURCE_BUILD_FAILED": "Containerized image build failed; old website retained.",
     "SOURCE_IMAGE_IDENTITY_FAILED": "Built image revision does not match requested main SHA.",
     "SOURCE_MIGRATION_REQUIRED": "Administrator must migrate legacy deployment state first.",
@@ -81,6 +82,11 @@ def consume(stream, destination, expected_size, phase):
             print(f"Receiver {event}: {received}/{total} bytes ({100*received/total:.1f}%), "
                   f"avg={rate/1024:.1f} KiB/s window={window/1024:.1f} KiB/s "
                   f"idle={idle}s elapsed={elapsed}s", flush=True)
+            continue
+        match = re.fullmatch(r"EKIDEN runtime source=(cache|full|delta) bytes=([0-9]{1,8})", line)
+        if match and phase in {"source", "build-source"}:
+            if int(match[2]) <= 64 * 1024 * 1024:
+                print(f"Verified runtime {match[1]} ({int(match[2])} bytes)", flush=True)
             continue
         match = re.fullmatch(r"EKIDEN stage name=([a-z_]+)", line)
         if match and match[1] in STAGES:

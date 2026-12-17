@@ -11,6 +11,7 @@ import re
 import resource
 import shutil
 import secrets
+import stat
 import time
 import subprocess
 import tarfile
@@ -25,6 +26,7 @@ CONFIG = Path("/etc/ekiden/source-builder.json")
 TRUSTED_DOCKERFILE = Path("/etc/ekiden/source-Dockerfile")
 TOKEN = Path("/etc/ekiden/github-read-token")
 POLICY = Path("/usr/local/libexec/ekiden-source-policy.py")
+RUNTIME_MODE = Path("/etc/ekiden/runtime-v1.enabled")
 BUILDER = "ekiden-source"
 CONTAINER = "buildx_buildkit_ekiden-source0"
 MEMORY = 1536 * 1024 * 1024
@@ -143,6 +145,48 @@ def download_source(sha, directory, token=None):
         header.unlink(missing_ok=True)
 
 
+def validate_lock(raw):
+    lock = json.loads(raw)
+    fail(lock.get("lockfileVersion") == 3, "LOCKFILE_SOURCE_INVALID")
+    for item in lock["packages"].values():
+        fail(not item.get("link"), "LOCKFILE_SOURCE_INVALID")
+        if "resolved" in item:
+            fail(re.fullmatch(r"https://registry\.npmjs\.org/[^?#\s]+", item["resolved"])
+                 and item.get("integrity"), "LOCKFILE_SOURCE_INVALID")
+
+
+def use_runtime():
+    try:
+        info = RUNTIME_MODE.lstat()
+    except FileNotFoundError:
+        return False
+    protected(RUNTIME_MODE)
+    fail(stat.S_ISREG(info.st_mode) and info.st_size == 3 and RUNTIME_MODE.read_bytes() == b"v1\n",
+         "SOURCE_CONFIG_INVALID")
+    return True
+
+
+def runtime_module(name):
+    path = Path("/usr/local/libexec") / (name + ".py")
+    protected(path)
+    fail(stat.S_ISREG(path.stat().st_mode), "SOURCE_CONFIG_INVALID")
+    spec = importlib.util.spec_from_file_location(name, path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@contextlib.contextmanager
+def runtime_checks():
+    try:
+        yield
+    except SourceError:
+        raise
+    except Exception:
+        # Network and metadata exceptions can contain one-use storage URLs.
+        raise SourceError("RUNTIME_RELEASE_FAILED") from None
+
+
 def checkout(archive_path, sha, directory):
     """Validate gzip to EOF, bound tar bytes, then extract regular files only."""
     fail(re.fullmatch(r"[0-9a-f]{40}", sha), "INVALID_SOURCE_SHA")
@@ -197,13 +241,7 @@ def checkout(archive_path, sha, directory):
         archive_path.unlink(missing_ok=True)
     try:
         fail((context / "Dockerfile").read_bytes() == TRUSTED_DOCKERFILE.read_bytes(), "DOCKERFILE_APPROVAL_REQUIRED")
-        lock = json.loads((context / "package-lock.json").read_text())
-        fail(lock.get("lockfileVersion") == 3, "LOCKFILE_SOURCE_INVALID")
-        for item in lock["packages"].values():
-            fail(not item.get("link"), "LOCKFILE_SOURCE_INVALID")
-            if "resolved" in item:
-                fail(re.fullmatch(r"https://registry\.npmjs\.org/[^?#\s]+", item["resolved"])
-                     and item.get("integrity"), "LOCKFILE_SOURCE_INVALID")
+        validate_lock((context / "package-lock.json").read_bytes())
         return context
     except BaseException:
         shutil.rmtree(context, ignore_errors=True)
@@ -401,8 +439,17 @@ def run(api, sha, build_only=False):
     verify_builder(api, config)
     with tempfile.TemporaryDirectory(prefix="source-", dir=api.STATE / "source-builds") as temporary:
         directory = Path(temporary)
-        archive = download_source(sha, directory, token)
-        context = checkout(archive, sha, directory)
+        release = None
+        if use_runtime():
+            with runtime_checks():
+                release = runtime_module("runtime_release").Release(
+                    runtime_module("runtime_artifact"), runtime_module("runtime_delta"),
+                    lambda path: policy.github_json(path, token), token, sha,
+                    config["node_image"], TRUSTED_DOCKERFILE.read_bytes(), validate_lock)
+                context = release.prepare(api.STATE, directory)
+        else:
+            archive = download_source(sha, directory, token)
+            context = checkout(archive, sha, directory)
         api.stage("source_resource_probe")
         try:
             resource_probe(api, config, directory)
@@ -426,10 +473,15 @@ def run(api, sha, build_only=False):
         digest = image_config_digest(api, tag, sha, directory)
         record = api.image_record(sha, info["Id"], digest)
         api.engine("image", "tag", info["Id"], record["ref"])
+        # Never publish or activate a superseded build, even if another run succeeded.
+        admit()
+        if release:
+            with runtime_checks():
+                fail(use_runtime(), "SOURCE_CONFIG_INVALID")
+                release.recheck()
+                release.remember()
         api.write_record(api.STATE / "ready" / (sha + ".json"), record)
         api.stage("source_build_complete")
-        # Never activate a SHA that ceased to be main HEAD while compiling.
-        admit()
         if not build_only:
             api.stage("source_health_check")
             try:

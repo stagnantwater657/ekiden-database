@@ -1,5 +1,7 @@
 """Offline source admission/build failure tests; no production daemon/network."""
+import contextlib
 import importlib.util
+import io
 import json
 from pathlib import Path
 import subprocess
@@ -270,6 +272,169 @@ class LocalIdentityTests(unittest.TestCase):
             with mock.patch.object(source.subprocess, "run", side_effect=subprocess.TimeoutExpired("save", 180)), self.assertRaises(source.SourceError):
                 source.image_config_digest(api, tag, SHA, root)
             self.assertFalse((root/"identity.tar").exists())
+
+
+class ProbeTests(unittest.TestCase):
+    layer = "sha256:" + "a"*64
+    base = "#2 [internal] load metadata for node\n#4 [1/2] FROM node@sha256:123\n"
+    run_line = "#5 [2/2] RUN node -e console.log('EKIDEN_LIMITS_OK')\n"
+    ok = run_line + "#5 0.116 EKIDEN_LIMITS_OK\n#5 DONE 5.2s\n"
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.api = mock.Mock(STATE=self.root)
+        self.builder = "1"*64
+        self.pid = b"  42 EKIDEN_PROBE_0123456789abcdef\n"
+        self.api.engine.side_effect = lambda op, *a: self.pid if op == "top" else json.dumps([{"Id": self.builder}])
+        self.failure = self.root/"probe-failure.json"
+        self.last = self.root/"probe-last.json"
+        self.clock = 100.0
+        stack = contextlib.ExitStack()
+        self.addCleanup(stack.close)
+        for owner, name, value in [
+            (source, "builder_group", Path("/sys/fs/cgroup/worker")),
+            (source, "read_limits", [str(source.MEMORY), "125000 100000", "0"]),
+            (source, "process_cgroup", "/worker/child"),
+            (source.secrets, "token_hex", "0123456789abcdef"),
+        ]:
+            stack.enter_context(mock.patch.object(owner, name, return_value=value))
+        stack.enter_context(mock.patch.object(source.time, "monotonic", side_effect=lambda: self.clock))
+        self.output = stack.enter_context(contextlib.redirect_stdout(io.StringIO()))
+
+    def simulate(self, lines, error=None):
+        def build(api, args, logfile, timeout, observer, on_exit):
+            self.assertEqual(timeout, 120)
+            with logfile.open("wb") as out:
+                for fragment in lines:
+                    self.clock += 1
+                    out.write(fragment.encode())
+                    out.flush()
+                    observer()
+                self.clock += 1
+            on_exit()
+            self.clock += 10  # post-command diagnostics/cleanup must not count
+            if error:
+                raise source.SourceError(error)
+        with mock.patch.object(source, "build_command", side_effect=build):
+            with tempfile.TemporaryDirectory(dir=self.root) as work:
+                source.resource_probe(self.api, CONFIG, Path(work))
+
+    def growth(self):
+        return [self.base, f"#4 {self.layer} 123.00kB / 1.05MB 0.1s\n",
+                f"#4 {self.layer} 0.62MB / 1.05MB 0.2s\n", f"#4 extracting {self.layer} 0.3s done\n"]
+
+    def test_sampled_timings_and_split_output(self):
+        self.simulate(["#2 [internal] load meta", "data for node\n", "#4 [1/2] FROM node\n",
+                       *self.growth()[1:], self.run_line, "#5 0.11 EKIDEN_LIM", "ITS_OK\n"])
+        trace = json.loads(self.last.read_bytes())
+        self.assertTrue(trace["observed"] and trace["marker"])
+        self.assertEqual(trace["step_ms"], {"preflight": 0, "startup": 2000, "metadata": 1000,
+                                          "resolve": 1000, "layers": 2000, "extract": 1000,
+                                          "node": 3000, "finish": 0})
+        self.assertEqual(trace["total_ms"], 10000)
+        self.assertIn("result=ok last=finish total_ms=10000", self.output.getvalue())
+        self.assertFalse(self.failure.exists())
+
+    def test_timeout_evidence_survives_cleanup_and_success_without_raw_output(self):
+        with self.assertRaisesRegex(source.SourceError, "SOURCE_BUILD_TIMEOUT"):
+            self.simulate([*self.growth()[:-1], "#4 ERROR: timeout /private TOKEN123\n"], "SOURCE_BUILD_TIMEOUT")
+        receipt = self.failure.read_bytes()
+        info = json.loads(receipt)
+        self.assertEqual((info["result"], info["last"], info["signal"]), ("timeout", "layers", "timeout"))
+        self.assertIn("receipt=saved", self.output.getvalue())
+        self.assertEqual(self.failure.stat().st_mode & 0o777, 0o600)
+        self.assertLess(len(receipt), 16384)
+        self.simulate([self.base, self.ok])
+        self.assertEqual(receipt, self.failure.read_bytes())
+        for text in [receipt.decode(), self.output.getvalue()]:
+            for secret in ["TOKEN123", "/private", "node -e", "0123456789abcdef", "worker/child", CONFIG["node_image"]]:
+                self.assertNotIn(secret, text)
+
+    def test_missing_pid_and_echoed_or_wrong_vertex_marker_do_not_pass(self):
+        for log in (self.run_line, self.run_line + "#3 0.1 EKIDEN_LIMITS_OK\n"):
+            with self.assertRaisesRegex(source.SourceError, "BUILD_LIMITS_INVALID"):
+                self.simulate([self.base, log])
+        self.pid = b""
+        with self.assertRaisesRegex(source.SourceError, "BUILD_LIMITS_INVALID"):
+            self.simulate([self.base, self.ok])
+        self.assertFalse(json.loads(self.failure.read_bytes())["observed"])
+
+    def test_growth_not_full_size_snapshot_or_cache_or_extraction(self):
+        for body in ("CACHED", f"extracting {self.layer}", f"{self.layer} 1.05MB / 1.05MB 0.3s done",
+                     f"{self.layer} 125.00kB / 1.05MB"):
+            self.simulate([self.base, f"#4 {body}\n"*2, self.ok])
+            record = json.loads(self.last.read_bytes())
+            self.assertEqual(record["growing"], [])
+            self.assertEqual(record["repeated"], "unknown")
+            self.assertEqual(record["base_cached"], body == "CACHED")
+
+    def test_compare_across_runs_only_for_same_builder_and_pinned_image(self):
+        def compare(expected):
+            self.simulate([*self.growth(), self.ok])
+            record = json.loads(self.last.read_bytes())
+            self.assertEqual(record["repeated"], expected)
+            self.assertEqual(record["layer_lines"], 2)
+        compare("unknown")
+        compare(1)
+        self.builder = "2"*64
+        compare("unknown")
+        with mock.patch.dict(CONFIG, node_image="another-pin"):
+            compare("unknown")
+            compare(1)
+            self.last.write_text("invalid")
+            compare("unknown")
+
+    def test_distinct_layers_across_probes(self):
+        self.simulate([*self.growth(), self.ok])
+        self.layer = "sha256:" + "c"*64
+        self.simulate([*self.growth(), self.ok])
+        self.assertEqual(json.loads(self.last.read_bytes())["repeated"], 0)
+
+    def test_invalid_baseline_and_unwritable_receipt_do_not_mask_failure(self):
+        victim = self.root/"victim"
+        victim.write_text("keep")
+        self.failure.symlink_to(victim)
+        self.last.symlink_to(victim)
+        with self.assertRaisesRegex(source.SourceError, "BUILD_IMAGE_UNAVAILABLE"):
+            self.simulate(self.growth(), "BUILD_IMAGE_UNAVAILABLE")
+        self.assertIn("receipt=unavailable", self.output.getvalue())
+        self.assertEqual(victim.read_text(), "keep")
+
+    def test_preflight_failure_emits_only_fixed_codes(self):
+        with mock.patch.object(source, "read_limits", side_effect=source.SourceError("private-detail")):
+            with self.assertRaisesRegex(source.SourceError, "private-detail"):
+                self.simulate([])
+        record = json.loads(self.failure.read_bytes())
+        self.assertEqual((record["last"], record["error"]), ("preflight", "OTHER"))
+        self.assertNotIn("private-detail", self.output.getvalue())
+
+    def test_compare_deadlines_with_simulated_buildx(self):
+        # Exercise the real poll, kill and dedicated-builder stop paths with a virtual clock.
+        self.assertEqual((source.PROBE_SECONDS, source.BUILD_SECONDS), (120, 1200))
+        for duration, limit in [(30, 120), (175, 120), (175, 300), (320, 300)]:
+            with self.subTest(duration=duration, limit=limit):
+                self.clock = 0
+                self.api.engine.reset_mock()
+                def advance(seconds):
+                    self.clock += seconds
+                with mock.patch.object(source.time, "sleep", side_effect=advance), \
+                        mock.patch.object(source.subprocess, "Popen") as start:
+                    process = start.return_value.__enter__.return_value
+                    process.poll.side_effect = lambda: None if self.clock < duration else 0
+                    process.returncode = 0
+                    expectation = (self.assertRaisesRegex(source.SourceError, "SOURCE_BUILD_TIMEOUT")
+                                   if duration > limit else contextlib.nullcontext())
+                    with expectation:
+                        source.build_command(self.api, [], self.root/"log", limit, observer=lambda: None)
+                    self.assertEqual(self.clock, min(duration, limit))
+                    if duration > limit:
+                        process.kill.assert_called_once()
+                        self.api.engine.assert_called_once_with("container", "stop", "--time", "10", source.CONTAINER)
+                    else:
+                        process.kill.assert_not_called()
+                        self.api.engine.assert_not_called()
 
 
 class AncestorTests(unittest.TestCase):

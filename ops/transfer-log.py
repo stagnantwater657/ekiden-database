@@ -54,6 +54,33 @@ PROGRESS = re.compile(
     r"total=([0-9]{1,10}) elapsed_s=([0-9]{1,6}) idle_s=([0-9]{1,6}) "
     r"rate_bps=([0-9]{1,15}) window_bps=([0-9]{1,15})"
 )
+PROBE_STEP = r"(preflight|startup|metadata|resolve|layers|extract|node|finish)"
+PROBE_TIMING = re.compile(
+    rf"EKIDEN probe step={PROBE_STEP} "
+    r"elapsed_ms=([0-9]{1,7}) total_ms=([0-9]{1,7})"
+)
+PROBE_RESULT = re.compile(
+    rf"EKIDEN probe result=(ok|timeout|failed) last={PROBE_STEP} "
+    r"total_ms=([0-9]{1,7}) observed=([01]) marker=([01]) growing=([0-9]{1,2}) "
+    r"repeated=([0-9]{1,2}|unknown) receipt=(saved|unavailable|none)"
+)
+
+
+def print_probe(line):
+    match = PROBE_TIMING.fullmatch(line)
+    if match:
+        step, elapsed, total = match.groups()
+        if int(elapsed) <= int(total):
+            print(f"Resource probe {step} took {int(elapsed)} ms ({int(total)} ms total)", flush=True)
+        return
+    match = PROBE_RESULT.fullmatch(line)
+    if match:
+        status, last, total, observed, marker, growing, repeated, receipt = match.groups()
+        if int(growing) > 64 or (repeated != "unknown" and int(repeated) > int(growing)):
+            return
+        print(f"Resource probe {status} after {int(total)} ms, last step {last}, "
+              f"observed={observed} marker={marker} growing={int(growing)} "
+              f"repeated={repeated} receipt={receipt}", flush=True)
 
 
 def consume(stream, destination, expected_size, phase):
@@ -81,6 +108,9 @@ def consume(stream, destination, expected_size, phase):
             print(f"Receiver {event}: {received}/{total} bytes ({100*received/total:.1f}%), "
                   f"avg={rate/1024:.1f} KiB/s window={window/1024:.1f} KiB/s "
                   f"idle={idle}s elapsed={elapsed}s", flush=True)
+            continue
+        if phase in {"source", "build-source"} and line.startswith("EKIDEN probe "):
+            print_probe(line)
             continue
         match = re.fullmatch(r"EKIDEN runtime source=(cache|full|delta) bytes=([0-9]{1,8})", line)
         if match and phase in {"source", "build-source"}:

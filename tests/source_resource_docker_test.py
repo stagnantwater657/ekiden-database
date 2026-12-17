@@ -1,8 +1,11 @@
 """Only disposable CI Unix daemon: test actual BuildKit cgroups, OOM, and image build."""
+from contextlib import redirect_stderr, redirect_stdout
 import importlib.util
+import io
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -13,6 +16,56 @@ ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("source_resource", ROOT / "ops/ekiden-source.py")
 source = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(source)
+
+
+STAGE = r"(?:preflight|startup|metadata|resolve|layers|extract|node|finish)"
+STEP = re.compile(rf"EKIDEN probe step={STAGE} elapsed_ms=[0-9]+ total_ms=[0-9]+")
+SUMMARY = re.compile(
+    rf"EKIDEN probe result=(ok|timeout|failed) last=({STAGE}) total_ms=[0-9]+ "
+    r"observed=([01]) marker=([01]) growing=([0-9]{1,2}) repeated=(unknown|[0-9]{1,2}) receipt=(saved|unavailable|none)"
+)
+
+
+def builder_rx(api):
+    # Disposable CI only. Count all non-loopback traffic, not just registry data.
+    data = api.engine("exec", source.CONTAINER, "cat", "/proc/net/dev")
+    return sum(int(row.split(b":")[1].split()[0]) for row in data.splitlines()
+               if b":" in row and row.split(b":")[0].strip() != b"lo")
+
+
+def checked_probe(api, config, label, previous=None):
+    work = api.STATE / label
+    work.mkdir()
+    print(f"CI resource probe {label}", flush=True)
+    before = builder_rx(api)
+    output = io.StringIO()
+    try:
+        with redirect_stdout(output), redirect_stderr(output):
+            source.resource_probe(api, config, work)
+    except Exception:
+        raise AssertionError(f"{label} resource probe failed") from None
+    finally:
+        lines = output.getvalue().splitlines()
+        for line in lines:
+            if STEP.fullmatch(line) or SUMMARY.fullmatch(line):
+                print(line, flush=True)
+    assert len(lines) >= 2 and all(STEP.fullmatch(line) for line in lines[:-1])
+    assert lines[-2].startswith("EKIDEN probe step=finish ")
+    summary = SUMMARY.fullmatch(lines[-1])
+    assert summary, "Missing probe summary"
+    result, last, observed, marker, growing, repeated, receipt = summary.groups()
+    assert (result, last, observed, marker, receipt) == ("ok", "finish", "1", "1", "none")
+    record = json.loads((api.STATE / "probe-last.json").read_bytes())
+    assert record["from_seen"] and not record["parse_limit"]
+    layers = set(record["growing"])
+    assert int(growing) == len(layers) <= 64
+    expected = str(len(previous & layers)) if previous and layers else "unknown"
+    assert repeated == expected
+    rx = builder_rx(api) - before
+    assert rx >= 0
+    print(f"CI {label} builder_rx_bytes={rx} layer_lines={record['layer_lines']} "
+          f"base_cached={record['base_cached']}", flush=True)
+    return layers
 
 
 def main():
@@ -27,7 +80,7 @@ def main():
     command = [executable, "--host", source.DOCKER_SOCKET, "--config", source.DOCKER_CONFIG]
     env = {key: value for key, value in os.environ.items() if key not in {"DOCKER_HOST", "DOCKER_CONTEXT", "DOCKER_TLS_VERIFY", "DOCKER_CERT_PATH"}}
     def engine(*args, **_kwargs):
-        return subprocess.check_output([*command, *args], env=env, timeout=1200)
+        return subprocess.check_output([*command, *args], env=env, stderr=subprocess.PIPE, timeout=1200)
     api = types.SimpleNamespace(DOCKER=executable, engine=engine)
     engine("pull", "node:24-bookworm-slim")
     engine("pull", "moby/buildkit:v0.26.2")
@@ -46,16 +99,13 @@ def main():
                                           [node.get("Endpoint") for node in item.get("Nodes", [])]) for item in records], flush=True)
         daemon = json.loads(engine("container", "inspect", source.CONTAINER))[0]
         daemon_group = source.builder_group(daemon)
-        print("CI daemon actual limits:", str(daemon_group), source.read_limits(daemon_group), flush=True)
+        print("CI daemon actual limits:", source.read_limits(daemon_group), flush=True)
         source.verify_builder(api, config)
         with tempfile.TemporaryDirectory(dir=os.environ.get("RUNNER_TEMP")) as directory:
             root = Path(directory)
-            try:
-                source.resource_probe(api, config, root)
-            except Exception:
-                print((root/"resource-probe.log").read_text()[-12000:])
-                if (root/"resource-ancestry.json").exists(): print((root/"resource-ancestry.json").read_text())
-                raise
+            api.STATE = root
+            first = checked_probe(api, config, "cold-candidate")
+            checked_probe(api, config, "warm-candidate", first)
             print("PASS actual builder and worker memory/CPU/swap limits")
             oom = root / "oom"
             oom.mkdir()
@@ -82,7 +132,6 @@ def main():
                 print((root/"app.log").read_text()[-12000:])
                 raise
             digest = source.image_config_digest(api, "ekiden-source-ci:checked", os.environ["GITHUB_SHA"], root)
-            import re
             assert re.fullmatch(r"sha256:[0-9a-f]{64}", digest)
             image = json.loads(engine("image", "inspect", "ekiden-source-ci:checked"))[0]
             assert image["Config"]["Labels"]["org.opencontainers.image.revision"] == os.environ["GITHUB_SHA"]
@@ -93,12 +142,6 @@ def main():
             finally:
                 engine("container", "rm", "-f", "ekiden-source-identity")
             print("PASS application Docker build under 1536 MiB / 1.25 CPU limits")
-    except Exception:
-        # CI has no production credentials; logs are confined to these disposable builds.
-        if 'root' in locals():
-            for log in root.glob('*.log'):
-                print(log.read_text()[-12000:])
-        raise
     finally:
         engine("buildx", "rm", source.BUILDER)
 

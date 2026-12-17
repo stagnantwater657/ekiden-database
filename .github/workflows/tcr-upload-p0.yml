@@ -10,7 +10,9 @@ jobs:
       github.actor == 'stagnantwater657' &&
       github.triggering_actor == 'stagnantwater657' &&
       github.ref == 'refs/heads/codex/tcr-upload-p0-20261217' &&
-      github.event.created && !github.event.deleted && github.run_attempt == 1
+      github.event.before == '82d9b704ed4b009e938bad339a870f9d8675f74c' &&
+      !github.event.created && !github.event.deleted && !github.event.forced &&
+      github.run_attempt == 1
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     environment:
@@ -18,7 +20,7 @@ jobs:
       deployment: false
     steps:
       # No checkout, third-party actions, project data, base image, or production access.
-      - name: Push three synthetic layers and verify each remote manifest
+      - name: Check previous receipt and measure 1 MiB then 10 MiB
         shell: python
         env:
           P0_USER: ${{ secrets.TCR_P0_USERNAME }}
@@ -29,7 +31,6 @@ jobs:
           import os
           from pathlib import Path
           import re
-          import statistics
           import subprocess
           import tempfile
           import time
@@ -43,26 +44,51 @@ jobs:
               raise SystemExit("Missing benchmark login or run ID")
           os.umask(0o077)
 
-          def docker(stage, *args, stdin=None, deadline=40):
+          def command(stage, *args, stdin=None, deadline=30):
+              start = time.monotonic()
               try:
                   proc = subprocess.run(
                       ["docker", *args], input=stdin, stdout=subprocess.PIPE,
                       stderr=subprocess.PIPE, env=child_env, timeout=deadline,
                   )
-              except subprocess.TimeoutExpired:
-                  raise SystemExit(f"{stage}: timeout after {deadline}s") from None
-              if proc.returncode:
-                  # Never expose the original registry response or signed URLs.
-                  lower = (proc.stdout + proc.stderr).lower()
-                  hints = ("unauthorized", "denied", "timeout", "no such host",
-                           "connection reset", "toomanyrequests", "certificate", "forbidden")
-                  hint = next((h for h in hints if h.encode() in lower), "command failed")
-                  raise SystemExit(f"{stage}: {hint} (exit {proc.returncode})")
-              return proc.stdout if stage == "verify" else proc.stdout + proc.stderr
+                  out, err, code = proc.stdout, proc.stderr, proc.returncode
+              except subprocess.TimeoutExpired as exc:
+                  out, err, code = exc.stdout or b"", exc.stderr or b"", -1
+              elapsed = time.monotonic() - start
+              # Only publish fixed categories; no command output, URLs or identifiers from Docker.
+              data = (out + err).lower()
+              hints = ("unauthorized", "denied", "forbidden", "certificate", "no such host",
+                       "connection reset", "unexpected eof", "i/o timeout", "timeout",
+                       "toomanyrequests", "manifest unknown", "no such manifest", "not found")
+              status = "ok" if code == 0 else "client_timeout" if code == -1 else next(
+                  (h.replace(" ", "_") for h in hints if h.encode() in data), "other_error")
+              if status == "not_found" and stage in ("prior", "readback"):
+                  if not data.rstrip().endswith(args[-1].encode() + b": not found"):
+                      status = "other_error"
+              print(f"P0_STAGE {stage} result={status} seconds={elapsed:.3f} "
+                    f"retry_seen={b'retrying' in data} pushed_seen={b'pushed' in data}", flush=True)
+              if code and stage not in ("prior", "push", "readback"):
+                  raise SystemExit("Stopped at " + stage)
+              return status, (out + err if stage == "push" else out), elapsed
+
+          def inspect(stage, ref):
+              return command(stage, "buildx", "imagetools", "inspect", "--raw", ref)
 
           def check(condition, message):
               if not condition:
                   raise SystemExit(message)
+
+          def layer_size(raw, expected):
+              try:
+                  layers = json.loads(raw)["layers"]
+                  if (isinstance(layers, list) and len(layers) == 1
+                          and re.fullmatch(r"sha256:[a-f0-9]{64}", layers[0]["digest"])
+                          and type(layers[0]["size"]) is int
+                          and expected * 0.98 <= layers[0]["size"] <= expected * 1.02):
+                      return layers[0]["size"]
+              except (KeyError, TypeError, ValueError):
+                  pass
+              raise SystemExit("Unexpected remote manifest or layer size")
 
           with tempfile.TemporaryDirectory() as tmp:
               root = Path(tmp)
@@ -72,35 +98,38 @@ jobs:
               context.mkdir()
               child_env = dict(PATH=os.environ["PATH"], HOME=tmp, DOCKER_CONFIG=str(config))
               (context / "Dockerfile").write_text("FROM scratch\nCOPY sample.bin /sample.bin\n")
-              docker("login", "login", host, "--username", user, "--password-stdin",
-                     stdin=(password + "\n").encode())
+              command("login", "login", host, "--username", user, "--password-stdin",
+                      stdin=(password + "\n").encode())
               del password, user
-              print("TCR login OK. Measuring docker push only.", flush=True)
-              speeds = []
-              for n in range(1, 4):
+              # A timeout may have occurred after the previous registry accepted the tag.
+              prior = f"{repo}:p0-bench-49957164752-1"
+              status, raw, _ = inspect("prior", prior)
+              if status == "ok":
+                  layer_size(raw, 10 * 1048576)
+                  print("P0_PRIOR tag_present_no_verified_duration", flush=True)
+              elif status not in ("not_found", "no_such_manifest", "manifest_unknown"):
+                  raise SystemExit("Could not check the previous tag; no new uploads")
+
+              for n, mib in ((2, 1), (3, 10)):
                   tag = f"p0-bench-{run}-{n}"
                   ref = f"{repo}:{tag}"
-                  (context / "sample.bin").write_bytes(os.urandom(10 * 1024 * 1024))
-                  docker("build", "build", "--network=none", "--provenance=false",
-                         "--no-cache", "-t", ref, str(context), deadline=60)
-                  print(f"{tag} starting", flush=True)
-                  start = time.monotonic()
-                  receipt = docker("push", "push", ref, deadline=150)
-                  elapsed = time.monotonic() - start
+                  size = mib * 1048576
+                  (context / "sample.bin").write_bytes(os.urandom(size))
+                  command("build", "build", "--network=none", "--provenance=false",
+                          "--no-cache", "-t", ref, str(context), deadline=50)
+                  print(f"P0_START tag={tag} payload_MiB={mib}", flush=True)
+                  pushed, receipt, elapsed = command("push", "push", ref,
+                                                     deadline=90 if mib == 1 else 300)
+                  seen, raw, _ = inspect("readback", ref)
+                  check(pushed == "ok", "No completed push; stopping after readback")
+                  check(seen == "ok", "No manifest readback")
                   found = re.findall(rb"digest:\s*(sha256:[a-f0-9]{64})\b", receipt)
                   check(len(found) == 1, "Missing or ambiguous push digest")
                   digest = found[0].decode("ascii")
-                  raw = docker("verify", "buildx", "imagetools", "inspect", "--raw", ref)
                   check(any("sha256:" + hashlib.sha256(x).hexdigest() == digest
                             for x in (raw, raw.rstrip(b"\r\n"))), "Remote digest mismatch")
-                  doc = json.loads(raw)
-                  layers = doc.get("layers", [])
-                  check(len(layers) == 1 and re.fullmatch(r"sha256:[a-f0-9]{64}", layers[0]["digest"]),
-                        "Unexpected remote manifest")
-                  size = layers[0]["size"]
-                  check(10_000_000 < size < 11_000_000, "Unexpected layer size")
-                  rate = size / 1048576 / elapsed
-                  speeds.append(rate)
-                  print(f"P0_OK tag={tag} bytes={size} seconds={elapsed:.3f} "
+                  transferred = layer_size(raw, size)
+                  rate = transferred / 1048576 / elapsed
+                  print(f"P0_OK tag={tag} bytes={transferred} seconds={elapsed:.3f} "
                         f"MiB_s={rate:.3f} digest={digest}", flush=True)
-              print(f"P0_COMPLETE verified=3 median_MiB_s={statistics.median(speeds):.3f}")
+              print("P0_COMPLETE verified=2")

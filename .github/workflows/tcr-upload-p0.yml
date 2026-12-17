@@ -1,0 +1,106 @@
+name: TCR upload benchmark (one time)
+on:
+  push:
+    branches: ['codex/tcr-upload-p0-20261217']
+permissions: {}
+jobs:
+  measure:
+    if: >-
+      github.repository == 'stagnantwater657/ekiden-database' &&
+      github.actor == 'stagnantwater657' &&
+      github.triggering_actor == 'stagnantwater657' &&
+      github.ref == 'refs/heads/codex/tcr-upload-p0-20261217' &&
+      github.event.created && !github.event.deleted && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    environment:
+      name: tcr-upload-p0-20261217
+      deployment: false
+    steps:
+      # No checkout, third-party actions, project data, base image, or production access.
+      - name: Push three synthetic layers and verify each remote manifest
+        shell: python
+        env:
+          P0_USER: ${{ secrets.TCR_P0_USERNAME }}
+          P0_PASSWORD: ${{ secrets.TCR_P0_PASSWORD }}
+        run: |
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          import re
+          import statistics
+          import subprocess
+          import tempfile
+          import time
+
+          host = "ccr.ccs.tencentyun.com"
+          repo = host + "/ekiden-657/ekiden-database"
+          run = os.environ["GITHUB_RUN_ID"]
+          user = os.environ.pop("P0_USER", "")
+          password = os.environ.pop("P0_PASSWORD", "")
+          if not (user and password and re.fullmatch(r"[0-9]+", run)):
+              raise SystemExit("Missing benchmark login or run ID")
+          os.umask(0o077)
+
+          def docker(stage, *args, stdin=None, deadline=40):
+              try:
+                  proc = subprocess.run(
+                      ["docker", *args], input=stdin, stdout=subprocess.PIPE,
+                      stderr=subprocess.STDOUT, env=child_env, timeout=deadline,
+                  )
+              except subprocess.TimeoutExpired:
+                  raise SystemExit(f"{stage}: timeout after {deadline}s") from None
+              if proc.returncode:
+                  # Never expose the original registry response or signed URLs.
+                  lower = proc.stdout.lower()
+                  hints = ("unauthorized", "denied", "timeout", "no such host",
+                           "connection reset", "toomanyrequests", "certificate", "forbidden")
+                  hint = next((h for h in hints if h.encode() in lower), "command failed")
+                  raise SystemExit(f"{stage}: {hint} (exit {proc.returncode})")
+              return proc.stdout
+
+          def check(condition, message):
+              if not condition:
+                  raise SystemExit(message)
+
+          with tempfile.TemporaryDirectory() as tmp:
+              root = Path(tmp)
+              config = root / "auth"
+              context = root / "context"
+              config.mkdir()
+              context.mkdir()
+              child_env = dict(PATH=os.environ["PATH"], HOME=tmp, DOCKER_CONFIG=str(config))
+              (context / "Dockerfile").write_text("FROM scratch\nCOPY sample.bin /sample.bin\n")
+              docker("login", "login", host, "--username", user, "--password-stdin",
+                     stdin=(password + "\n").encode())
+              del password, user
+              print("TCR login OK. Measuring docker push only.", flush=True)
+              speeds = []
+              for n in range(1, 4):
+                  tag = f"p0-bench-{run}-{n}"
+                  ref = f"{repo}:{tag}"
+                  (context / "sample.bin").write_bytes(os.urandom(10 * 1024 * 1024))
+                  docker("build", "build", "--network=none", "--provenance=false",
+                         "--no-cache", "-t", ref, str(context), deadline=60)
+                  print(f"{tag} starting", flush=True)
+                  start = time.monotonic()
+                  receipt = docker("push", "push", ref, deadline=150)
+                  elapsed = time.monotonic() - start
+                  found = re.findall(rb"digest:\s*(sha256:[a-f0-9]{64})\b", receipt)
+                  check(len(found) == 1, "Missing or ambiguous push digest")
+                  digest = found[0].decode("ascii")
+                  raw = docker("verify", "buildx", "imagetools", "inspect", "--raw", ref)
+                  check(any("sha256:" + hashlib.sha256(x).hexdigest() == digest
+                            for x in (raw, raw.rstrip(b"\r\n"))), "Remote digest mismatch")
+                  doc = json.loads(raw)
+                  layers = doc.get("layers", [])
+                  check(len(layers) == 1 and re.fullmatch(r"sha256:[a-f0-9]{64}", layers[0]["digest"]),
+                        "Unexpected remote manifest")
+                  size = layers[0]["size"]
+                  check(10_000_000 < size < 11_000_000, "Unexpected layer size")
+                  rate = size / 1048576 / elapsed
+                  speeds.append(rate)
+                  print(f"P0_OK tag={tag} bytes={size} seconds={elapsed:.3f} "
+                        f"MiB_s={rate:.3f} digest={digest}", flush=True)
+              print(f"P0_COMPLETE verified=3 median_MiB_s={statistics.median(speeds):.3f}")

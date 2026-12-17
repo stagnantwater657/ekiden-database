@@ -47,18 +47,18 @@ jobs:
               try:
                   proc = subprocess.run(
                       ["docker", *args], input=stdin, stdout=subprocess.PIPE,
-                      stderr=subprocess.STDOUT, env=child_env, timeout=deadline,
+                      stderr=subprocess.PIPE, env=child_env, timeout=deadline,
                   )
               except subprocess.TimeoutExpired:
                   raise SystemExit(f"{stage}: timeout after {deadline}s") from None
               if proc.returncode:
                   # Never expose the original registry response or signed URLs.
-                  lower = proc.stdout.lower()
+                  lower = (proc.stdout + proc.stderr).lower()
                   hints = ("unauthorized", "denied", "timeout", "no such host",
                            "connection reset", "toomanyrequests", "certificate", "forbidden")
                   hint = next((h for h in hints if h.encode() in lower), "command failed")
                   raise SystemExit(f"{stage}: {hint} (exit {proc.returncode})")
-              return proc.stdout
+              return proc.stdout if stage == "verify" else proc.stdout + proc.stderr
 
           def check(condition, message):
               if not condition:

@@ -46,6 +46,8 @@ test("the published catalog resolves the approved IDs without changing the archi
     assert.ok(!athleteSupplementFor(id) && !rosterProfile(id) && !officialProfile(id), id);
   }
   assert.deepEqual(db.athletes, before.athletes.filter(a => !aliases.has(a.id)).map(a => {
+    const recovered = recoveredNames.get(a.id);
+    if (recovered) return { ...a, name: recovered, aliases: [a.name] };
     const alias = spellings.get(a.id);
     const g = reviewed.get(a.id);
     if (g) {
@@ -251,10 +253,14 @@ test("ordinary redirects require non-overlapping IDs, matching roster and origin
 test("ordinary finishes are on the right cards and selection starts retain their own team and status", async () => {
   const db = await getRepository().catalog();
   for (const [name, id, starts, marks, team] of [
-    ["小川海里", "athlete-aj23-19-1", 3, [["2026-11-08", "14:20.18"], ["2026-10-03", "14:24.91"], ["2026-06-20", "31:34.95"], ["2026-05-09", "14:52.10"]], null],
-    ["阿部祥典", "athlete-aj23-19-3", 4, [["2026-11-08", "14:35.53"], ["2026-09-26", "14:50.47"], ["2026-06-20", "30:36.49"], ["2026-05-09", "14:42.43"]], "東海学連選抜"],
-    ["吉原諒", "athlete-aj23-19-4", 4, [["2026-11-29", "29:40.22"], ["2026-11-08", "14:06.68"], ["2026-10-17", "14:17.06"], ["2026-10-03", "14:27.64"], ["2026-06-20", "30:53.54"], ["2026-05-07", "30:17.30"], ["2026-04-18", "14:28.66"], ["2026-02-14", "30:46.41"], ["2026-02-14", "15:24.65"]], "東海学連選抜"],
-    ["藤本悠太郎", "athlete-aj23-25-1", 3, [["2026-11-07", "29:32.75"], ["2026-09-26", "29:47.09"], ["2026-06-06", "31:06.83"], ["2026-05-08", "30:50.85"], ["2026-05-04", "14:47.72"]], "日本学連選抜"],
+    ["小川海里", "athlete-aj23-19-1", 3, [["2026-11-08", "14:20.18"], ["2026-10-03", "14:24.91"], ["2026-06-20", "31:34.95"], ["2026-05-09", "14:52.10"],
+      ["2025-06-21", "32:38.23"], ["2025-02-02", "1:04:19"]], null],
+    ["阿部祥典", "athlete-aj23-19-3", 4, [["2026-11-08", "14:35.53"], ["2026-09-26", "14:50.47"], ["2026-06-20", "30:36.49"], ["2026-05-09", "14:42.43"],
+      ["2025-06-21", "31:08.37"], ["2025-04-18", "30:39.75"]], "東海学連選抜"],
+    ["吉原諒", "athlete-aj23-19-4", 4, [["2026-11-29", "29:40.22"], ["2026-11-08", "14:06.68"], ["2026-10-17", "14:17.06"], ["2026-10-03", "14:27.64"], ["2026-06-20", "30:53.54"], ["2026-05-07", "30:17.30"], ["2026-04-18", "14:28.66"], ["2026-02-14", "30:46.41"], ["2026-02-14", "15:24.65"],
+      ["2025-11-15", "29:31.03"], ["2025-09-14", "15:13.59"], ["2025-06-21", "30:43.81"], ["2025-04-20", "15:04.41"]], "東海学連選抜"],
+    ["藤本悠太郎", "athlete-aj23-25-1", 3, [["2026-11-07", "29:32.75"], ["2026-09-26", "29:47.09"], ["2026-06-06", "31:06.83"], ["2026-05-08", "30:50.85"], ["2026-05-04", "14:47.72"],
+      ["2025-08-19", "33:02.09"], ["2025-06-05", "30:51.67"], ["2025-05-18", "30:06.78"], ["2025-05-04", "14:27.24"]], "日本学連選抜"],
   ] as const) {
     const [row] = athleteDirectoryRows(db, searchAthleteDirectory(db, name));
     assert.equal(row.athlete.id, id);
@@ -308,5 +314,48 @@ test("Kimura results are separated by printed university including the corrected
     const rows = athletePerformances(id).filter(r => reviewed.has(r.id));
     assert.equal(rows.length, count);
     assert.ok(rows.every(r => r.universityId === uid));
+  }
+});
+
+const risshoRunner = "athlete-646fa882-4f39-5d8c-be99-2ef9bd88ccf6";
+const recoveredNames = new Map([
+  [risshoRunner, "ディビッド・グレ"],
+  ["athlete-04e3c0e4-4737-50af-8c3a-353e6f29d882", "岩渕 琉已"],
+  ["athlete-da72789c-8056-5ab0-8820-23dd9a3f8018", "西村 昂琉"],
+  ["athlete-f4c7a58d-437a-5a8c-98c3-74ffb6b8eb2d", "大田 陸斗"],
+  ["athlete-548e3ad4-1f3d-5890-b324-4c997adf629f", "栁沼 大輝"],
+  ["athlete-e1982987-890a-5473-932f-145cf94351db", "斉藤 圭祐"],
+  ["athlete-144960ce-ee06-5187-89ca-f385f18e4b6a", "梅田 流磨"],
+  ["athlete-9fd9fd2b-96bb-583d-8642-3e05f097f364", "澤井 昂希"],
+  ["athlete-a42500b4-f6ea-5ab5-94e7-3c2aa005b5d8", "前濵 快"],
+  ["athlete-5f1e0951-aa8d-5908-a592-d0457b0ef1c5", "髙田 雄河"],
+  ["athlete-7fc30b8d-649b-50c9-a3dd-49b4a43f1f25", "髙橋 希良"],
+  ["athlete-1521281a-500d-5842-9a51-eecbaae259a0", "山﨑 亮汰"],
+]);
+
+test("recovered full names use the old ID and leave source names unchanged", async () => {
+  const db = await getRepository().catalog();
+  for (const [id, name] of recoveredNames) {
+    const raw = performances.results.filter(r => r.athleteId === id);
+    const card = db.athletes.find(a => a.id === id)!;
+    assert.equal(card.name, name);
+    assert.ok(card.aliases?.includes(raw[0].registeredName));
+    if (id === risshoRunner) {
+      const finishes = raw.filter(r => r.date === "2025-10-04" || r.date === "2025-12-20");
+      assert.deepEqual(finishes.map(r => [r.observedName, r.timeOriginal]), [
+        ["ディビッド　グレ", "30:50.83"],
+        ["ディビッド グレ", "14:38.86"],
+      ]);
+      assert.equal(new Set(finishes.map(r => r.source.sha256)).size, 2);
+      assert.ok(finishes.every(r => r.observedName.replace(/[ 　]/u, "・") === name));
+    } else {
+      assert.ok(raw.some(r => r.observedName === name));
+    }
+    assert.ok(raw.every(r => r.registeredName !== name));
+    const projected = athletePerformances(id);
+    assert.equal(projected.length, raw.length);
+    assert.ok(projected.every(r => r.registeredName === name && r.athleteId === id &&
+      raw.find(o => o.id === r.id)?.observedName === r.observedName));
+    assert.ok(universityFinishers(raw[0].universityId).some(r => r.id === id && r.name === name));
   }
 });

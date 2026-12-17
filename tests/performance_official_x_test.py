@@ -84,6 +84,29 @@ class OfficialSheetTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.read()
 
+    def test_supplement_is_bound_to_one_image_and_preserves_prior_transcript(self):
+        extra = dict(self.row, row=12, name="試験 二郎", time="14:07.03")
+        digest = save(self.rows, [extra])
+        self.review(supplement_sha256=digest)
+        old = self.read()
+        save(self.rows, [extra])
+        new = self.read()
+        self.assertNotEqual(docs.record_id(old), docs.record_id(new))
+        with self.assertRaises(ValueError):
+            self.read(layout="x-photo-3")
+        for invalid in ([extra, self.row], [dict(extra, row=13)], [dict(extra, time="14:05.30")]):
+            save(self.rows, invalid)
+            with self.assertRaisesRegex(ValueError, "transcript"):
+                self.read()
+        save(self.rows, [self.row])
+        self.assertEqual(self.read(), old)
+
+    def test_invalid_supplement_cannot_extend_approval(self):
+        for invalid in (None, "", 1, "g" * 64, "1" * 63, save(self.rows, [self.row])):
+            self.review(supplement_sha256=invalid)
+            with self.assertRaisesRegex(ValueError, "Invalid X review"):
+                self.read()
+
     def test_account_original_image_and_partition_are_bound(self):
         for change in [dict(url="https://x.com/Copy/status/123456"), dict(layout="x-photo-1"),
                        dict(url=self.meta["url"] + "?t=value"), dict(event="10000m"),

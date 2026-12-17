@@ -152,6 +152,30 @@
         "izumo25",
         "tohoku25"
       ]
+    },
+    "athlete-87fa6d3d-973a-5c0a-874b-505b8e8e3a11": {
+      "name": "小黒 慧",
+      "university": "nippon-sport-science",
+      "revision": "ea2bcb427a7531718a1b31ff2e2bf7c58e618797c30e44d410b5fa03efc5d295",
+      "locator": "/ResultInfo/1/2/ResultList/43"
+    },
+    "athlete-08f780dc-f6b9-5c51-8cdf-9465e160ecf8": {
+      "name": "皆川 和範",
+      "university": "university-5fce171fb5bb",
+      "revision": "ea2bcb427a7531718a1b31ff2e2bf7c58e618797c30e44d410b5fa03efc5d295",
+      "locator": "/ResultInfo/1/12/ResultList/36"
+    },
+    "athlete-efd787bb-e054-5937-b103-4b05cb9d130e": {
+      "name": "吉本 聖志",
+      "university": "soka",
+      "revision": "ea2bcb427a7531718a1b31ff2e2bf7c58e618797c30e44d410b5fa03efc5d295",
+      "locator": "/ResultInfo/1/15/ResultList/36"
+    },
+    "athlete-6e10bb43-df62-538f-bb71-1a438fe5eb7f": {
+      "name": "矢谷 正斗",
+      "university": "university-3e43790d0363",
+      "revision": "9c29381ef70c64485a72fcf9705bf9474e0fdfda8f4a3b09fc096eccb49352c0",
+      "locator": "/ResultInfo/1/3/ResultList/32"
     }
   },
   "references": {
@@ -1185,6 +1209,1796 @@
       "athlete": "athlete-aj26-01-2",
       "university": "komazawa",
       "reviewed": true
+    },
+    "candidate-b3a3e7f65860ef5e045c685c": {
+      "observed": "マイナ ダンカン",
+      "registered": "Ｄ.マイナ",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-hk25-17-2"
+    },
+    "candidate-c0fa2b636204f2404dfacd8d": {
+      "observed": "ダンカン マイナ",
+      "registered": "Ｄ.マイナ",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-hk25-17-2"
+    },
+    "candidate-6b025b388b8b789ff3a84e14": {
+      "observed": "ジェームス ムトゥク",
+      "registered": "Ｊ.ムトゥク",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-hk25-18-2"
+    },
+    "candidate-762112f5af3e1281779ff9a5": {
+      "observed": "ジェームス ムトゥク",
+      "registered": "Ｊ.ムトゥク",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-hk25-18-2"
+    },
+    "candidate-aaafae5bfe77021628823213": {
+      "observed": "ジェームス ムトゥク",
+      "registered": "Ｊ.ムトゥク",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-hk25-18-2"
+    },
+    "candidate-e559bc740e0add67f8985ba0": {
+      "observed": "ジェームス ムトゥク",
+      "registered": "Ｊ.ムトゥク",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-hk25-18-2"
+    },
+    "candidate-1740f7b5ea6e0955389416b3": {
+      "observed": "ジェームス ムトゥク",
+      "registered": "Ｊ.ムトゥク",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-hk25-18-2"
+    },
+    "candidate-14060d65970243ada519b460": {
+      "observed": "ジェームス・ムトゥク",
+      "registered": "Ｊ.ムトゥク",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-hk25-18-2"
+    },
+    "candidate-f147c6d9243ead6a5cfd409f": {
+      "observed": "AmosBett",
+      "registered": "アモス ベット",
+      "university": "tokyo-international",
+      "athlete": "athlete-aj24-09-2"
+    },
+    "candidate-02e59e7ee3d623d9ad72b980": {
+      "observed": "AMOS Bett",
+      "registered": "アモス ベット",
+      "university": "tokyo-international",
+      "athlete": "athlete-aj24-09-2"
+    },
+    "candidate-0e62f86731293d61b0250173": {
+      "observed": "KIPNGENOKenneth",
+      "registered": "キプゲノ ケネス",
+      "university": "sapporo-gakuin",
+      "athlete": "athlete-aj25-09-8"
+    },
+    "candidate-19bb7693ec6a4183c5facd5c": {
+      "observed": "KIPNGENO Kenneth",
+      "registered": "キプゲノ ケネス",
+      "university": "sapporo-gakuin",
+      "athlete": "athlete-aj25-09-8"
+    },
+    "candidate-e635907acdb2636cb2ec8bd2": {
+      "observed": "Ｓｔｅｐｈｅｎ Ｍｕｔｈｉｎｉ",
+      "registered": "スティーブン ムチーニ",
+      "university": "soka",
+      "athlete": "athlete-aj24-04-5"
+    },
+    "candidate-dea3d21675d1bed83191f3a5": {
+      "observed": "STEPHEN Muthini",
+      "registered": "スティーブン ムチーニ",
+      "university": "soka",
+      "athlete": "athlete-aj24-04-5"
+    },
+    "candidate-90d093470db5ffbda710571b": {
+      "observed": "STEPHEN Lemayan",
+      "registered": "スティーブン レマイヤン",
+      "university": "university-622dc50c7aeb",
+      "athlete": "athlete-be6c7104-6b52-4688-b582-d26e6e4547e2"
+    },
+    "candidate-f1f3c7cf84e796c80084e12e": {
+      "observed": "Ｓｏｌｏｍｏｎ Ｍｕｔｕｋｕ",
+      "registered": "ソロモン ムトゥク",
+      "university": "soka",
+      "athlete": "athlete-f339db39-56f0-4b45-a0d9-dfd01de38883"
+    },
+    "candidate-964b334091468a8b52800ef5": {
+      "observed": "ラタナメタノン タナキット",
+      "registered": "タナキット",
+      "university": "university-07bec7aeab22",
+      "athlete": "athlete-2c082f5d-6fc2-52e5-852e-2918bd726ff1"
+    },
+    "candidate-4105415475eacaf925623cbc": {
+      "observed": "C・S・キプラガット",
+      "registered": "チェボティビン サイラスキプラガット",
+      "university": "university-cbd863bd7858",
+      "athlete": "athlete-iz26-20-1"
+    },
+    "candidate-d8b5489dc59f45120e3576a8": {
+      "observed": "デイビッドグレ ムンガイ",
+      "registered": "デイビッド グレ",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-646fa882-4f39-5d8c-be99-2ef9bd88ccf6"
+    },
+    "candidate-2721dbdc4d86f9b7e5e41b66": {
+      "observed": "デイビッドグレ ムンガイ",
+      "registered": "デイビッド グレ",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-646fa882-4f39-5d8c-be99-2ef9bd88ccf6"
+    },
+    "candidate-cb89fa5156a05988b0b2fc36": {
+      "observed": "DENNIS Kipruto",
+      "registered": "デニス キプルト",
+      "university": "university-edcffdb6c28e",
+      "athlete": "athlete-c1e3d75a-4f6a-5bc8-8784-587f3cc30d55"
+    },
+    "candidate-e714f6ebf69c90ab54aa973a": {
+      "observed": "BRIAN Kipyegon",
+      "registered": "ブライアン キピエゴ",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-aj26-17-8"
+    },
+    "candidate-7c6cd86744b6e7b3d28be97e": {
+      "observed": "BRIAN Kipyegon",
+      "registered": "ブライアン キピエゴ",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-aj26-17-8"
+    },
+    "candidate-9ad717d34ee8991c9e62106a": {
+      "observed": "ブライアン キプトゥーブシュー",
+      "registered": "ブライアン キプトゥーブシューアキットゥ",
+      "university": "university-8a7ed3d98b20",
+      "athlete": "athlete-b6b2a180-d6ab-47e6-a800-4940d9125310"
+    },
+    "candidate-66e50dbf39406e3c999bfb87": {
+      "observed": "ブライアン キプトゥーブシューアキ",
+      "registered": "ブライアン キプトゥーブシューアキットゥ",
+      "university": "university-8a7ed3d98b20",
+      "athlete": "athlete-b6b2a180-d6ab-47e6-a800-4940d9125310"
+    },
+    "candidate-328083907ea5c85776538c28": {
+      "observed": "ネルソン マンデランビティ",
+      "registered": "マンデラ ネルソン",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-41cfc334-191d-52ab-af65-bb22c1687440"
+    },
+    "candidate-176e06ee744016952bacc939": {
+      "observed": "NelsonMandela",
+      "registered": "マンデラ ネルソン",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-41cfc334-191d-52ab-af65-bb22c1687440"
+    },
+    "candidate-26e891e1fb23b223bba87e7d": {
+      "observed": "ネルソン マンデランビティ",
+      "registered": "マンデラ ネルソン",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-41cfc334-191d-52ab-af65-bb22c1687440"
+    },
+    "candidate-5d433367769a91d3e78a9d6f": {
+      "observed": "ネルソン マンデランビティ",
+      "registered": "マンデラ ネルソン",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-41cfc334-191d-52ab-af65-bb22c1687440"
+    },
+    "candidate-5f2150c0d3797fd83e2452fd": {
+      "observed": "ネルソン マンデランビティ",
+      "registered": "マンデラ ネルソン",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-41cfc334-191d-52ab-af65-bb22c1687440"
+    },
+    "candidate-618b96a68451d927a067d82d": {
+      "observed": "ネルソン マンデランビティ",
+      "registered": "マンデラ ネルソン",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-41cfc334-191d-52ab-af65-bb22c1687440"
+    },
+    "candidate-e8aab5c835f6db1c809490ca": {
+      "observed": "ネルソン マンデランビティ",
+      "registered": "マンデラ ネルソン",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-41cfc334-191d-52ab-af65-bb22c1687440"
+    },
+    "candidate-fbf84933246c581e3264abfe": {
+      "observed": "mbithi nelson mandela",
+      "registered": "マンデラ ネルソン",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-41cfc334-191d-52ab-af65-bb22c1687440"
+    },
+    "candidate-77188c1b139f031796731723": {
+      "observed": "RAPHAEL Longisa",
+      "registered": "ラファエル ロンギサ",
+      "university": "university-73596fa0a655",
+      "athlete": "athlete-111e45b3-7f27-46be-95d7-a299f8e2d136"
+    },
+    "candidate-d1602e77b9a95074390a7963": {
+      "observed": "RAPHAEL Longisa",
+      "registered": "ラファエル ロンギサ",
+      "university": "university-73596fa0a655",
+      "athlete": "athlete-111e45b3-7f27-46be-95d7-a299f8e2d136"
+    },
+    "candidate-cf31fcab22ebdb7eeffcf995": {
+      "observed": "RichardEtir",
+      "registered": "リチャード エティーリ",
+      "university": "tokyo-international",
+      "athlete": "athlete-iz25-11-3"
+    },
+    "candidate-e9aba87a3c245de40bfe4116": {
+      "observed": "RICHARD Etir",
+      "registered": "リチャード エティーリ",
+      "university": "tokyo-international",
+      "athlete": "athlete-iz25-11-3"
+    },
+    "candidate-8f7c3a369ebba9719f939335": {
+      "observed": "KimutaiVictor",
+      "registered": "ヴィクター キムタイ",
+      "university": "josai",
+      "athlete": "athlete-aj24-06-3"
+    },
+    "candidate-84f1f5da50654522b7ea9ddf": {
+      "observed": "JonsonMugeni",
+      "registered": "ジョンソン モゲニ",
+      "university": "university-a3923202960f",
+      "athlete": "athlete-82f01462-258d-5665-9e9c-0dc3b8f02304"
+    },
+    "candidate-d7316b9b2737065b2706c709": {
+      "observed": "デイビット シュンゲヤ",
+      "registered": "デイビッド シュンゲヤネイヤイ",
+      "university": "university-8a7ed3d98b20",
+      "athlete": "athlete-a3002409-54e4-5775-9ddd-a0537abd4725"
+    },
+    "candidate-03ccbdad82a0fb56842fd1ea": {
+      "observed": "デイビッド　シュンゲヤ",
+      "registered": "デイビッド シュンゲヤネイヤイ",
+      "university": "university-8a7ed3d98b20",
+      "athlete": "athlete-a3002409-54e4-5775-9ddd-a0537abd4725"
+    },
+    "candidate-5b5f0d6e2b569ff20ab41f38": {
+      "observed": "デイビッド シュンゲヤ",
+      "registered": "デイビッド シュンゲヤネイヤイ",
+      "university": "university-8a7ed3d98b20",
+      "athlete": "athlete-a3002409-54e4-5775-9ddd-a0537abd4725"
+    },
+    "candidate-3df00a89856c63ccba124984": {
+      "observed": "黑岩 依央",
+      "registered": "黒岩 依央",
+      "university": "university-c34d04cf986b",
+      "athlete": "athlete-77cd1b74-5d85-5021-89c0-3ef32a22f981"
+    },
+    "candidate-3a31bc36c207472bc748a47d": {
+      "observed": "戶井 隆太郎",
+      "registered": "戸井 隆太郎",
+      "university": "university-cf97408b5381",
+      "athlete": "athlete-e55a26c5-b819-5914-a17b-35a9a71c7850"
+    },
+    "candidate-5c723ae6f826a9e76343677c": {
+      "observed": "藤本 雄大",
+      "registered": "藤本 雄大",
+      "university": "teikyo",
+      "athlete": "athlete-1bf91d1b-198b-5a72-85fa-cfaeb37aadd3"
+    },
+    "candidate-1afb891eb7e806fbd6d4ae00": {
+      "observed": "樋本 雄大",
+      "registered": "樋本 雄大",
+      "university": "teikyo",
+      "athlete": "athlete-2602377b-dc75-5a4d-b7bb-19f7b08a0ab8"
+    },
+    "candidate-86668becf7012566f741e9de": {
+      "observed": "戸井 隆太郎",
+      "registered": "戸井 隆太郎",
+      "university": "university-cf97408b5381",
+      "athlete": "athlete-e55a26c5-b819-5914-a17b-35a9a71c7850"
+    },
+    "candidate-eff9ca46048a43a4ebc9668c": {
+      "observed": "藤本 雄大",
+      "registered": "藤本 雄大",
+      "university": "teikyo",
+      "athlete": "athlete-1bf91d1b-198b-5a72-85fa-cfaeb37aadd3"
+    },
+    "candidate-96e8dfc4141f61f8a6932ec2": {
+      "observed": "黒岩 依央",
+      "registered": "黒岩 依央",
+      "university": "university-c34d04cf986b",
+      "athlete": "athlete-77cd1b74-5d85-5021-89c0-3ef32a22f981"
+    },
+    "candidate-3fc0c5e2faccbb0f229f610b": {
+      "observed": "山田 皓亮",
+      "registered": "山田 晧亮",
+      "university": "kanagawa",
+      "athlete": "athlete-c8590051-fe2d-5e06-99ac-34490ce905ed"
+    },
+    "candidate-56beff620b9b4cffa3f91cfb": {
+      "observed": "仲川 拓駈",
+      "registered": "仲川 拓駆",
+      "university": "university-03a08317e829",
+      "athlete": "athlete-67769810-b54c-5ef6-991e-b9c849cb52c0"
+    },
+    "candidate-78bbf6a6c1e043791c0ac96e": {
+      "observed": "山口 凜",
+      "registered": "山口 凛",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-4097e1b7-ba0b-5c30-a65b-966577da7bd2"
+    },
+    "candidate-5cca63095e515ec2864daf15": {
+      "observed": "藤本 雄大",
+      "registered": "藤本 雄大",
+      "university": "teikyo",
+      "athlete": "athlete-1bf91d1b-198b-5a72-85fa-cfaeb37aadd3"
+    },
+    "candidate-14028c370a152aa9e501a1fa": {
+      "observed": "前濵 快",
+      "registered": "前 快",
+      "university": "kagoshima",
+      "athlete": "athlete-a42500b4-f6ea-5ab5-94e7-3c2aa005b5d8"
+    },
+    "candidate-dc460ffef52e9fad2e5e74aa": {
+      "observed": "高田 雄河",
+      "registered": "田 雄河",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-5f1e0951-aa8d-5908-a592-d0457b0ef1c5"
+    },
+    "candidate-a4ee5db4cac4f8c0cbcf9e59": {
+      "observed": "藤本 雄大",
+      "registered": "藤本 雄大",
+      "university": "teikyo",
+      "athlete": "athlete-1bf91d1b-198b-5a72-85fa-cfaeb37aadd3"
+    },
+    "candidate-c0351da239bdae532bb1d0c1": {
+      "observed": "大六野 凛",
+      "registered": "大六野 凜",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-f7979a32-aee8-520e-81bb-c0216a329749"
+    },
+    "candidate-bfdf06f3d7e18fae2e35af9f": {
+      "observed": "高橋 希良",
+      "registered": "橋 希良",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-7fc30b8d-649b-50c9-a3dd-49b4a43f1f25"
+    },
+    "candidate-15d70553446bf0a53d56a03e": {
+      "observed": "馬渕 陽貴",
+      "registered": "馬渕 陽貴",
+      "university": "university-dfbc7ad54b3f",
+      "athlete": "athlete-6adc5512-c760-5805-be85-eee6ebf674aa"
+    },
+    "candidate-47ec76300546d4bd0d8f4970": {
+      "observed": "柳澤 碧泉",
+      "registered": "栁澤 碧泉",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-e8093f80-b611-5c2f-ac69-64de5db65507"
+    },
+    "candidate-3d5aa3f6158a37305f8d598e": {
+      "observed": "広瀬 賢之介",
+      "registered": "廣瀬 賢之介",
+      "university": "university-6614e470e921",
+      "athlete": "athlete-1b96d656-c340-572c-b1d9-20f49755eea4"
+    },
+    "candidate-c10f70e3e2a92de12f5d11b9": {
+      "observed": "高田 雄河",
+      "registered": "田 雄河",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-5f1e0951-aa8d-5908-a592-d0457b0ef1c5"
+    },
+    "candidate-3ae4c1c977696ec90d9bfb9e": {
+      "observed": "高橋 希良",
+      "registered": "橋 希良",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-7fc30b8d-649b-50c9-a3dd-49b4a43f1f25"
+    },
+    "candidate-00aeff272741a89a0b96ed6d": {
+      "observed": "馬渕 陽貴",
+      "registered": "馬渕 陽貴",
+      "university": "university-dfbc7ad54b3f",
+      "athlete": "athlete-6adc5512-c760-5805-be85-eee6ebf674aa"
+    },
+    "candidate-b9f4aa3833eab56bb69a64cd": {
+      "observed": "髙田 雄河",
+      "registered": "田 雄河",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-5f1e0951-aa8d-5908-a592-d0457b0ef1c5"
+    },
+    "candidate-3ca4cce6fcc329db1ab3093e": {
+      "observed": "高 橋 希 良",
+      "registered": "橋 希良",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-7fc30b8d-649b-50c9-a3dd-49b4a43f1f25"
+    },
+    "candidate-3212885821e8205e89f9fdf2": {
+      "observed": "大六野 凛",
+      "registered": "大六野 凜",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-f7979a32-aee8-520e-81bb-c0216a329749"
+    },
+    "candidate-06c647dab5949b2ef511a533": {
+      "observed": "高橋 希良",
+      "registered": "橋 希良",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-7fc30b8d-649b-50c9-a3dd-49b4a43f1f25"
+    },
+    "candidate-bff19c03a0dd1549a64c0e60": {
+      "observed": "黒岩 依央",
+      "registered": "黒岩 依央",
+      "university": "university-c34d04cf986b",
+      "athlete": "athlete-77cd1b74-5d85-5021-89c0-3ef32a22f981"
+    },
+    "candidate-7ebe4081ee732d0f2247313c": {
+      "observed": "黒岩 依央",
+      "registered": "黒岩 依央",
+      "university": "university-c34d04cf986b",
+      "athlete": "athlete-77cd1b74-5d85-5021-89c0-3ef32a22f981"
+    },
+    "candidate-d2a673784811222180f67844": {
+      "observed": "荒 巻 朋 煕",
+      "registered": "荒巻 朋熙",
+      "university": "aoyama-gakuin",
+      "athlete": "athlete-aj25-03-2"
+    },
+    "candidate-016fd4eb81a89fdaeb49434e": {
+      "observed": "前濵 快",
+      "registered": "前 快",
+      "university": "kagoshima",
+      "athlete": "athlete-a42500b4-f6ea-5ab5-94e7-3c2aa005b5d8"
+    },
+    "candidate-36cf20bf6ba605738d06f176": {
+      "observed": "前濵 快",
+      "registered": "前 快",
+      "university": "kagoshima",
+      "athlete": "athlete-a42500b4-f6ea-5ab5-94e7-3c2aa005b5d8"
+    },
+    "candidate-dbd87dc0308a5637951e11c6": {
+      "observed": "馬渕　陽貴",
+      "registered": "馬渕 陽貴",
+      "university": "university-dfbc7ad54b3f",
+      "athlete": "athlete-6adc5512-c760-5805-be85-eee6ebf674aa"
+    },
+    "candidate-768a439d73d6937d224defd7": {
+      "observed": "山口　凛",
+      "registered": "山口 凛",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-4097e1b7-ba0b-5c30-a65b-966577da7bd2"
+    },
+    "candidate-c549e18e15a676bfa97753bc": {
+      "observed": "山田 皓亮",
+      "registered": "山田 晧亮",
+      "university": "kanagawa",
+      "athlete": "athlete-c8590051-fe2d-5e06-99ac-34490ce905ed"
+    },
+    "candidate-d80f18cc844dc83de7ccffaa": {
+      "observed": "高橋 希良",
+      "registered": "橋 希良",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-7fc30b8d-649b-50c9-a3dd-49b4a43f1f25"
+    },
+    "candidate-cb93670b38b27fdb9babc577": {
+      "observed": "大六野 凜",
+      "registered": "大六野 凜",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-f7979a32-aee8-520e-81bb-c0216a329749"
+    },
+    "candidate-b9ba6ec29c63580391f084f3": {
+      "observed": "樋本 雄大",
+      "registered": "樋本 雄大",
+      "university": "teikyo",
+      "athlete": "athlete-2602377b-dc75-5a4d-b7bb-19f7b08a0ab8"
+    },
+    "candidate-f8d7700056e1488a772f91e1": {
+      "observed": "山口 凛",
+      "registered": "山口 凛",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-4097e1b7-ba0b-5c30-a65b-966577da7bd2"
+    },
+    "candidate-58464e24dc9610ba60274b77": {
+      "observed": "仲川 拓駈",
+      "registered": "仲川 拓駆",
+      "university": "university-03a08317e829",
+      "athlete": "athlete-67769810-b54c-5ef6-991e-b9c849cb52c0"
+    },
+    "candidate-d8dbfac165621901c548a3ee": {
+      "observed": "髙田 雄河",
+      "registered": "田 雄河",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-5f1e0951-aa8d-5908-a592-d0457b0ef1c5"
+    },
+    "candidate-952d3571954d9575ed60a7d2": {
+      "observed": "小木曾 律",
+      "registered": "小木曽 律",
+      "university": "tokai",
+      "athlete": "athlete-e7b833ab-0599-4b9c-93b1-5e9ff7f33969"
+    },
+    "candidate-fa1d4c52d1fc95ec58976591": {
+      "observed": "小木曾 律",
+      "registered": "小木曽 律",
+      "university": "tokai",
+      "athlete": "athlete-e7b833ab-0599-4b9c-93b1-5e9ff7f33969"
+    },
+    "candidate-1d51f7c53ca885d00844b9a7": {
+      "observed": "小木曾 律",
+      "registered": "小木曽 律",
+      "university": "tokai",
+      "athlete": "athlete-e7b833ab-0599-4b9c-93b1-5e9ff7f33969"
+    },
+    "candidate-4c704b5081c035b2589e9b2d": {
+      "observed": "山田 皓亮",
+      "registered": "山田 晧亮",
+      "university": "kanagawa",
+      "athlete": "athlete-c8590051-fe2d-5e06-99ac-34490ce905ed"
+    },
+    "candidate-56dec5167920ca6971bfe18b": {
+      "observed": "馬渕 陽貴",
+      "registered": "馬渕 陽貴",
+      "university": "university-dfbc7ad54b3f",
+      "athlete": "athlete-6adc5512-c760-5805-be85-eee6ebf674aa"
+    },
+    "candidate-11eae8a6a55222350a91e9dc": {
+      "observed": "池宮 俊祐",
+      "registered": "池宮 俊佑",
+      "university": "university-6614e470e921",
+      "athlete": "athlete-c2990a37-2e03-59fe-b634-fdb764aedcd5"
+    },
+    "candidate-dd0aad4cf993290349f1b3b8": {
+      "observed": "藤本 雄大",
+      "registered": "藤本 雄大",
+      "university": "teikyo",
+      "athlete": "athlete-1bf91d1b-198b-5a72-85fa-cfaeb37aadd3"
+    },
+    "candidate-c9795d729adbd7000bd4a047": {
+      "observed": "樋本 雄大",
+      "registered": "樋本 雄大",
+      "university": "teikyo",
+      "athlete": "athlete-2602377b-dc75-5a4d-b7bb-19f7b08a0ab8"
+    },
+    "candidate-fc6cd1a6aa6c1c4b52d11d48": {
+      "observed": "大六野 凛",
+      "registered": "大六野 凜",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-f7979a32-aee8-520e-81bb-c0216a329749"
+    },
+    "candidate-f0d9fdb43b9ec5c2a8ae1fe4": {
+      "observed": "山崎 亮汰",
+      "registered": "山 亮汰",
+      "university": "university-5ae26e52c2d1",
+      "athlete": "athlete-1521281a-500d-5842-9a51-eecbaae259a0"
+    },
+    "candidate-ee82cde184c41699e71198d3": {
+      "observed": "高橋 希良",
+      "registered": "橋 希良",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-7fc30b8d-649b-50c9-a3dd-49b4a43f1f25"
+    },
+    "candidate-1fac8603501adf5be625dd12": {
+      "observed": "馬渕 陽貴",
+      "registered": "馬渕 陽貴",
+      "university": "university-dfbc7ad54b3f",
+      "athlete": "athlete-6adc5512-c760-5805-be85-eee6ebf674aa"
+    },
+    "candidate-f8c0cedd0150b6d1c8641c94": {
+      "observed": "高橋 希良",
+      "registered": "橋 希良",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-7fc30b8d-649b-50c9-a3dd-49b4a43f1f25"
+    },
+    "candidate-9a6c332b9ffdcd79f7ebf13c": {
+      "observed": "仲川 拓駈",
+      "registered": "仲川 拓駆",
+      "university": "university-03a08317e829",
+      "athlete": "athlete-67769810-b54c-5ef6-991e-b9c849cb52c0"
+    },
+    "candidate-48e4351173a4254fd628e1d3": {
+      "observed": "大六野 凛",
+      "registered": "大六野 凜",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-f7979a32-aee8-520e-81bb-c0216a329749"
+    },
+    "candidate-d793f05c54e0139deb285848": {
+      "observed": "樋本 雄大",
+      "registered": "樋本 雄大",
+      "university": "teikyo",
+      "athlete": "athlete-2602377b-dc75-5a4d-b7bb-19f7b08a0ab8"
+    },
+    "candidate-7bb1e67af3f4fe93b1ab0bca": {
+      "observed": "藪上 凛音",
+      "registered": "藪上 凜音",
+      "university": "university-c34d04cf986b",
+      "athlete": "athlete-3688323d-7803-5237-8149-2bfa6f7221e7"
+    },
+    "candidate-c3a0449e7543a17bf6d5e35d": {
+      "observed": "広瀬 賢之介",
+      "registered": "廣瀬 賢之介",
+      "university": "university-6614e470e921",
+      "athlete": "athlete-1b96d656-c340-572c-b1d9-20f49755eea4"
+    },
+    "candidate-dc08d8b0f498c0346b7fbe42": {
+      "observed": "広瀬 賢之介",
+      "registered": "廣瀬 賢之介",
+      "university": "university-6614e470e921",
+      "athlete": "athlete-1b96d656-c340-572c-b1d9-20f49755eea4"
+    },
+    "candidate-fbd9b28c29faba90bdcaf936": {
+      "observed": "栁澤 碧泉",
+      "registered": "栁澤 碧泉",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-e8093f80-b611-5c2f-ac69-64de5db65507"
+    },
+    "candidate-38fded82ff5738033865dd94": {
+      "observed": "髙田 雄河",
+      "registered": "田 雄河",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-5f1e0951-aa8d-5908-a592-d0457b0ef1c5"
+    },
+    "candidate-093f4982444cd3ae51fa5af0": {
+      "observed": "高橋 希良",
+      "registered": "橋 希良",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-7fc30b8d-649b-50c9-a3dd-49b4a43f1f25"
+    },
+    "candidate-72760703799363f7eb98d6de": {
+      "observed": "馬淵 陽貴",
+      "registered": "馬渕 陽貴",
+      "university": "university-dfbc7ad54b3f",
+      "athlete": "athlete-6adc5512-c760-5805-be85-eee6ebf674aa"
+    },
+    "candidate-ebaa68daec4184e226a45e26": {
+      "observed": "樋本 雄大",
+      "registered": "樋本 雄大",
+      "university": "teikyo",
+      "athlete": "athlete-2602377b-dc75-5a4d-b7bb-19f7b08a0ab8"
+    },
+    "candidate-b97cd87ed31ad20665d7c801": {
+      "observed": "ＭＵＣＨＩＲＩ ＥＬＩＵＤ　ＫＡＨＩＧＡ",
+      "registered": "ムチリ エリウドカヒガ",
+      "university": "university-f24e9a41eb0a",
+      "athlete": "athlete-ce566a28-7bed-5f1f-9a94-af0d7e8a2665"
+    },
+    "candidate-7d1f14137c17a293daca053d": {
+      "observed": "ビニアムテスファイゼラツイ",
+      "registered": "ビニアム テスファイ・ゼラツィオン",
+      "university": "university-f24e9a41eb0a",
+      "athlete": "athlete-f09f2da2-4af5-45e7-a057-65cebb8ed535"
+    },
+    "candidate-8b748555e5b2b60985fc3457": {
+      "observed": "ビニアムテスファイゼラツイ",
+      "registered": "ビニアム テスファイ・ゼラツィオン",
+      "university": "university-f24e9a41eb0a",
+      "athlete": "athlete-f09f2da2-4af5-45e7-a057-65cebb8ed535"
+    },
+    "candidate-5fc60ff952a89527d9f2870d": {
+      "observed": "ビニアム テスファイ・ゼラツィ",
+      "registered": "ビニアム テスファイ・ゼラツィオン",
+      "university": "university-f24e9a41eb0a",
+      "athlete": "athlete-f09f2da2-4af5-45e7-a057-65cebb8ed535"
+    },
+    "candidate-f290dd2eaf9bcd4643076f08": {
+      "observed": "ダンカン マイナ",
+      "registered": "Ｄ.マイナ",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-hk25-17-2"
+    },
+    "candidate-1fc65211fc190789a6966ae1": {
+      "observed": "ジェームス ムトゥク",
+      "registered": "Ｊ.ムトゥク",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-hk25-18-2"
+    },
+    "candidate-5413b2cc30180c94accb9144": {
+      "observed": "ジェームス ムトゥク",
+      "registered": "Ｊ.ムトゥク",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-hk25-18-2"
+    },
+    "candidate-7247ca940e20d339ea5d5536": {
+      "observed": "柴田 虹朗",
+      "registered": "柴田 虹郎",
+      "university": "university-abe9ddb6fd9d",
+      "athlete": "athlete-e69fe6aa-0a4c-5848-ab8b-bb7efe249a4a"
+    },
+    "candidate-552e46e3300765515b229bed": {
+      "observed": "辻 昴介",
+      "registered": "辻 昂介",
+      "university": "juntendo",
+      "athlete": "athlete-51ea72fe-7452-4eca-813b-b5188f4a3934"
+    },
+    "candidate-bd3003c864a52da187d55409": {
+      "observed": "小西 壮太朗",
+      "registered": "小西 壮太郎",
+      "university": "university-a25d5ab444d1",
+      "athlete": "athlete-434aa440-9343-5c34-b58f-6724427547b6",
+      "nameSource": "https://club.nbu.ac.jp/club/news/detail.php?14313334582706=168742224712120",
+      "reviewed": true
+    },
+    "candidate-3a14794a748de6cb56b6d87e": {
+      "observed": "佐藤 凛",
+      "registered": "佐藤 凜",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-8eea2ce5-a9a0-5d8c-a1be-e1b958a91cbf",
+      "reviewed": true
+    },
+    "candidate-e9be12e4fc17257517c24abc": {
+      "observed": "須崎 康聖",
+      "registered": "須崎 康聖",
+      "university": "chuo-gakuin",
+      "athlete": "athlete-361540b8-125c-5d77-90d7-8158c76caa5a",
+      "reviewed": true
+    },
+    "candidate-1ba1e56621977958eed71e60": {
+      "observed": "須崎 康聖",
+      "registered": "須崎 康聖",
+      "university": "chuo-gakuin",
+      "athlete": "athlete-361540b8-125c-5d77-90d7-8158c76caa5a",
+      "reviewed": true
+    },
+    "candidate-d79cf97aed9cd9a205e0f8a4": {
+      "observed": "須崎 康聖",
+      "registered": "須崎 康聖",
+      "university": "chuo-gakuin",
+      "athlete": "athlete-361540b8-125c-5d77-90d7-8158c76caa5a",
+      "reviewed": true
+    },
+    "candidate-1a571847dc9e872f08bf5108": {
+      "observed": "須 康聖",
+      "registered": "須崎 康聖",
+      "university": "chuo-gakuin",
+      "athlete": "athlete-361540b8-125c-5d77-90d7-8158c76caa5a",
+      "reviewed": true
+    },
+    "candidate-3678fb8a4b641498c89786cc": {
+      "observed": "小野 亨",
+      "registered": "小野崎 亨",
+      "university": "chuo-gakuin",
+      "athlete": "athlete-39eab34a-01a9-4c15-897d-cbe7bb78c45e",
+      "reviewed": true
+    },
+    "candidate-0b10acbe2d21ad116ed2aee8": {
+      "observed": "小野 亨",
+      "registered": "小野崎 亨",
+      "university": "chuo-gakuin",
+      "athlete": "athlete-39eab34a-01a9-4c15-897d-cbe7bb78c45e",
+      "reviewed": true
+    },
+    "candidate-d242bf78ca122f426523fc07": {
+      "observed": "保高 連皇",
+      "registered": "保高 連皇",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-5731a2fc-a5e6-5a00-ab9b-e45b11ac201b",
+      "reviewed": true
+    },
+    "candidate-46b609e5d53fc7928d245459": {
+      "observed": "保 連皇",
+      "registered": "保高 連皇",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-5731a2fc-a5e6-5a00-ab9b-e45b11ac201b",
+      "reviewed": true
+    },
+    "candidate-7fc36141093694f6d173eb8b": {
+      "observed": "栁沼 大輝",
+      "registered": "沼 大輝",
+      "university": "university-130016b2599b",
+      "athlete": "athlete-548e3ad4-1f3d-5890-b324-4c997adf629f",
+      "reviewed": true
+    },
+    "candidate-2aa39e1a07c3c8443dd235ef": {
+      "observed": "栁沼 大輝",
+      "registered": "沼 大輝",
+      "university": "university-130016b2599b",
+      "athlete": "athlete-548e3ad4-1f3d-5890-b324-4c997adf629f",
+      "reviewed": true
+    },
+    "candidate-8f9bd28d2f5ed2c7e70b29ed": {
+      "observed": "ムチリ エリウッド カヒガ",
+      "registered": "ムチリ エリウドカヒガ",
+      "university": "university-f24e9a41eb0a",
+      "athlete": "athlete-ce566a28-7bed-5f1f-9a94-af0d7e8a2665",
+      "reviewed": true
+    },
+    "candidate-a6fdfa112b8b42605f485d9c": {
+      "observed": "ムチリ エリウッド カヒガ",
+      "registered": "ムチリ エリウドカヒガ",
+      "university": "university-f24e9a41eb0a",
+      "athlete": "athlete-ce566a28-7bed-5f1f-9a94-af0d7e8a2665",
+      "reviewed": true
+    },
+    "candidate-a38954a8a98b3a1ff9af2a34": {
+      "observed": "角南 祐",
+      "registered": "角南 祐行",
+      "university": "university-a26b3cd4582e",
+      "athlete": "athlete-iz25-19-6",
+      "reviewed": true
+    },
+    "candidate-3c57f2052947766bd676ff60": {
+      "observed": "山口 陽",
+      "registered": "山口 陽士",
+      "university": "kogakkan",
+      "athlete": "athlete-9b5c0207-57af-5a5e-815d-5a9374b2f7ac",
+      "reviewed": true
+    },
+    "candidate-5153518af950d503ca2c3a42": {
+      "observed": "三宅 史哉",
+      "registered": "三宅 史哉",
+      "university": "university-dbc44274f34b",
+      "athlete": "athlete-c84da1ce-075e-53a2-8c5e-6c7248f2ab56",
+      "reviewed": true
+    },
+    "candidate-95ebdcb8fdaafe7c870b7f95": {
+      "observed": "三宅 史哉",
+      "registered": "三宅 史哉",
+      "university": "university-dbc44274f34b",
+      "athlete": "athlete-c84da1ce-075e-53a2-8c5e-6c7248f2ab56",
+      "reviewed": true
+    },
+    "candidate-f1860b176d4478e36fd9516d": {
+      "observed": "三宅 史哉",
+      "registered": "三宅 史哉",
+      "university": "university-dbc44274f34b",
+      "athlete": "athlete-c84da1ce-075e-53a2-8c5e-6c7248f2ab56",
+      "reviewed": true
+    },
+    "candidate-ee0d47f0d606649f215d0313": {
+      "observed": "三宅 史哉",
+      "registered": "三宅 史哉",
+      "university": "university-dbc44274f34b",
+      "athlete": "athlete-c84da1ce-075e-53a2-8c5e-6c7248f2ab56",
+      "reviewed": true
+    },
+    "candidate-eb1eb48ddcb15dc5bdf79156": {
+      "observed": "三宅 文哉",
+      "registered": "三宅 史哉",
+      "university": "university-dbc44274f34b",
+      "athlete": "athlete-c84da1ce-075e-53a2-8c5e-6c7248f2ab56",
+      "reviewed": true
+    },
+    "candidate-0cd7491e427e1534a3ff2023": {
+      "observed": "三宅 史哉",
+      "registered": "三宅 史哉",
+      "university": "university-dbc44274f34b",
+      "athlete": "athlete-c84da1ce-075e-53a2-8c5e-6c7248f2ab56",
+      "reviewed": true
+    },
+    "candidate-8963b2f7bc5ec6059d86d00c": {
+      "observed": "斉藤 圭祐",
+      "registered": "斎藤 圭祐",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-e1982987-890a-5473-932f-145cf94351db",
+      "reviewed": true
+    },
+    "candidate-e3d28bbcf163c0ad4706cd6e": {
+      "observed": "斉藤 圭祐",
+      "registered": "斎藤 圭祐",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-e1982987-890a-5473-932f-145cf94351db",
+      "reviewed": true
+    },
+    "candidate-7f66d04be4b56325865e6a20": {
+      "observed": "斉藤 圭祐",
+      "registered": "斎藤 圭祐",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-e1982987-890a-5473-932f-145cf94351db",
+      "reviewed": true
+    },
+    "candidate-cca27d2bbe2363302806807b": {
+      "observed": "斉藤 圭祐",
+      "registered": "斎藤 圭祐",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-e1982987-890a-5473-932f-145cf94351db",
+      "reviewed": true
+    },
+    "candidate-f90914bc39abbc1e74f17b44": {
+      "observed": "斉藤 圭祐",
+      "registered": "斎藤 圭祐",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-e1982987-890a-5473-932f-145cf94351db",
+      "reviewed": true
+    },
+    "candidate-c645ee9be2888c8b0e69561c": {
+      "observed": "石橋 昴生",
+      "registered": "石橋 昂生",
+      "university": "university-dbc44274f34b",
+      "athlete": "athlete-e26b9970-0067-5b10-82c8-0da00b8973d1",
+      "reviewed": true
+    },
+    "candidate-011a98d550a5a5b742a35474": {
+      "observed": "石橋 昂生",
+      "registered": "石橋 昂生",
+      "university": "university-dbc44274f34b",
+      "athlete": "athlete-e26b9970-0067-5b10-82c8-0da00b8973d1",
+      "reviewed": true
+    },
+    "candidate-1be8dc0a58f95eef24054463": {
+      "observed": "石橋 昂生",
+      "registered": "石橋 昂生",
+      "university": "university-dbc44274f34b",
+      "athlete": "athlete-e26b9970-0067-5b10-82c8-0da00b8973d1",
+      "reviewed": true
+    },
+    "candidate-e90d02f664846af9e040070c": {
+      "observed": "石橋 昂生",
+      "registered": "石橋 昂生",
+      "university": "university-dbc44274f34b",
+      "athlete": "athlete-e26b9970-0067-5b10-82c8-0da00b8973d1",
+      "reviewed": true
+    },
+    "candidate-3edcfdd352b30697c113662e": {
+      "observed": "石橋 昂生",
+      "registered": "石橋 昂生",
+      "university": "university-dbc44274f34b",
+      "athlete": "athlete-e26b9970-0067-5b10-82c8-0da00b8973d1",
+      "reviewed": true
+    },
+    "candidate-3e28e562eb8b70da54abe367": {
+      "observed": "西坂 侑",
+      "registered": "西坂 侑",
+      "university": "nippon-sport-science",
+      "athlete": "athlete-73d68c12-b397-5ff5-81ef-29c0b949f345",
+      "reviewed": true
+    },
+    "candidate-5379e0aff758b94f704e113e": {
+      "observed": "西坂 侑",
+      "registered": "西坂 侑",
+      "university": "nippon-sport-science",
+      "athlete": "athlete-73d68c12-b397-5ff5-81ef-29c0b949f345",
+      "reviewed": true
+    },
+    "candidate-bbc40343f39c127895e2e763": {
+      "observed": "西坂 侑",
+      "registered": "西坂 侑",
+      "university": "nippon-sport-science",
+      "athlete": "athlete-73d68c12-b397-5ff5-81ef-29c0b949f345",
+      "reviewed": true
+    },
+    "candidate-e9996817034b771c1a1159df": {
+      "observed": "西坂 侑",
+      "registered": "西坂 侑",
+      "university": "nippon-sport-science",
+      "athlete": "athlete-73d68c12-b397-5ff5-81ef-29c0b949f345",
+      "reviewed": true
+    },
+    "candidate-3ea30129b3db593c8baad586": {
+      "observed": "西坂佑",
+      "registered": "西坂 侑",
+      "university": "nippon-sport-science",
+      "athlete": "athlete-73d68c12-b397-5ff5-81ef-29c0b949f345",
+      "reviewed": true
+    },
+    "candidate-0231980d074b82df482b3725": {
+      "observed": "鈴木 尚登",
+      "registered": "鈴木 尚登",
+      "university": "chukyo",
+      "athlete": "athlete-e56f15f3-4944-59e2-9ffc-816698b76653",
+      "reviewed": true
+    },
+    "candidate-d76d4903932aea229545c2e8": {
+      "observed": "鈴木 尚登",
+      "registered": "鈴木 尚登",
+      "university": "chukyo",
+      "athlete": "athlete-e56f15f3-4944-59e2-9ffc-816698b76653",
+      "reviewed": true
+    },
+    "candidate-a41bcc6c1e76e51762ed86d6": {
+      "observed": "鈴木 尚登",
+      "registered": "鈴木 尚登",
+      "university": "chukyo",
+      "athlete": "athlete-e56f15f3-4944-59e2-9ffc-816698b76653",
+      "reviewed": true
+    },
+    "candidate-dcd3d8a63d77c3754e2737b5": {
+      "observed": "鈴木 尚登",
+      "registered": "鈴木 尚登",
+      "university": "chukyo",
+      "athlete": "athlete-e56f15f3-4944-59e2-9ffc-816698b76653",
+      "reviewed": true
+    },
+    "candidate-59e3803b919e770c68f7aae6": {
+      "observed": "今村 愁",
+      "registered": "今村 愁",
+      "university": "university-edcffdb6c28e",
+      "athlete": "athlete-30ca1e16-a553-553e-88d5-cfe010379037",
+      "reviewed": true
+    },
+    "candidate-fee928ac3bb3e83170e520ce": {
+      "observed": "今村 愁",
+      "registered": "今村 愁",
+      "university": "university-edcffdb6c28e",
+      "athlete": "athlete-30ca1e16-a553-553e-88d5-cfe010379037",
+      "reviewed": true
+    },
+    "candidate-7726d7eeeaa01f7ffb1906bf": {
+      "observed": "今村 愁",
+      "registered": "今村 愁",
+      "university": "university-edcffdb6c28e",
+      "athlete": "athlete-30ca1e16-a553-553e-88d5-cfe010379037",
+      "reviewed": true
+    },
+    "candidate-51848410700c85bb7da9a29e": {
+      "observed": "今村 蓮",
+      "registered": "今村 蓮",
+      "university": "university-edcffdb6c28e",
+      "athlete": "athlete-2143ef02-0d41-5c1d-ae1e-8e05ac36509d",
+      "reviewed": true
+    },
+    "candidate-e338a86e12928d868ee49624": {
+      "observed": "菊地 一輝",
+      "registered": "菊地 一輝",
+      "university": "university-2c4bae91e088",
+      "athlete": "athlete-c1477af9-bbd2-5068-baa5-96131da6598a",
+      "reviewed": true
+    },
+    "candidate-c9ec582deb78189656441a97": {
+      "observed": "菊地 一輝",
+      "registered": "菊地 一輝",
+      "university": "university-2c4bae91e088",
+      "athlete": "athlete-c1477af9-bbd2-5068-baa5-96131da6598a",
+      "reviewed": true
+    },
+    "candidate-d51c5969e62d51d4c2ee7b52": {
+      "observed": "菊池 一輝",
+      "registered": "菊地 一輝",
+      "university": "university-2c4bae91e088",
+      "athlete": "athlete-c1477af9-bbd2-5068-baa5-96131da6598a",
+      "reviewed": true
+    },
+    "candidate-e74c7cbf9933676dbc0b8937": {
+      "observed": "菊地 一輝",
+      "registered": "菊地 一輝",
+      "university": "university-2c4bae91e088",
+      "athlete": "athlete-c1477af9-bbd2-5068-baa5-96131da6598a",
+      "reviewed": true
+    },
+    "candidate-1bbc80ccd3ff65585ee5ff6f": {
+      "observed": "長田 拓己",
+      "registered": "長田 拓巳",
+      "university": "university-622dc50c7aeb",
+      "athlete": "athlete-hk24-18-9",
+      "reviewed": true
+    },
+    "candidate-00debc67297c0cdc402ad7e9": {
+      "observed": "長田 拓己",
+      "registered": "長田 拓巳",
+      "university": "university-622dc50c7aeb",
+      "athlete": "athlete-hk24-18-9",
+      "reviewed": true
+    },
+    "candidate-b33fadde481c0d4c6ea70510": {
+      "observed": "長田 拓己",
+      "registered": "長田 拓巳",
+      "university": "university-622dc50c7aeb",
+      "athlete": "athlete-hk24-18-9",
+      "reviewed": true
+    },
+    "candidate-545444ce5e427d3bca3728bc": {
+      "observed": "長田 拓己",
+      "registered": "長田 拓巳",
+      "university": "university-622dc50c7aeb",
+      "athlete": "athlete-hk24-18-9",
+      "reviewed": true
+    },
+    "candidate-519440be8d22ca7c95280fae": {
+      "observed": "金木 健次郎",
+      "registered": "金木 健次朗",
+      "university": "university-a3923202960f",
+      "athlete": "athlete-cc3f5f6c-954e-5438-81ef-fd42d90ffb91",
+      "reviewed": true
+    },
+    "candidate-58044558c6dd33168574d11d": {
+      "observed": "金木 健次朗",
+      "registered": "金木 健次朗",
+      "university": "university-a3923202960f",
+      "athlete": "athlete-cc3f5f6c-954e-5438-81ef-fd42d90ffb91",
+      "reviewed": true
+    },
+    "candidate-5feae4c8c9f6f048d7143080": {
+      "observed": "金木 健次朗",
+      "registered": "金木 健次朗",
+      "university": "university-a3923202960f",
+      "athlete": "athlete-cc3f5f6c-954e-5438-81ef-fd42d90ffb91",
+      "reviewed": true
+    },
+    "candidate-9850fec5d70434a6d6e3bde9": {
+      "observed": "江端 康汰",
+      "registered": "江端 康汰",
+      "university": "university-89f1b5f4f8e1",
+      "athlete": "athlete-d10b7d97-266d-53f4-b042-11381c6f5793",
+      "reviewed": true
+    },
+    "candidate-c3f640353bc1c737d872d9ee": {
+      "observed": "江端 康太",
+      "registered": "江端 康汰",
+      "university": "university-89f1b5f4f8e1",
+      "athlete": "athlete-d10b7d97-266d-53f4-b042-11381c6f5793",
+      "reviewed": true
+    },
+    "candidate-dfd0323fcb6be3cc6f584296": {
+      "observed": "江端 康汰",
+      "registered": "江端 康汰",
+      "university": "university-89f1b5f4f8e1",
+      "athlete": "athlete-d10b7d97-266d-53f4-b042-11381c6f5793",
+      "reviewed": true
+    },
+    "candidate-4f9366f649f91a4f9d3d3528": {
+      "observed": "梅田 流磨",
+      "registered": "梅田 流魔",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-144960ce-ee06-5187-89ca-f385f18e4b6a",
+      "reviewed": true
+    },
+    "candidate-58c37fa59b0ace122c14bcc9": {
+      "observed": "梅田 流磨",
+      "registered": "梅田 流魔",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-144960ce-ee06-5187-89ca-f385f18e4b6a",
+      "reviewed": true
+    },
+    "candidate-39d6b916218057d10fa8e6a4": {
+      "observed": "梅田 流磨",
+      "registered": "梅田 流魔",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-144960ce-ee06-5187-89ca-f385f18e4b6a",
+      "reviewed": true
+    },
+    "candidate-7a0f25f1b1c5708266e00371": {
+      "observed": "澤井 昂希",
+      "registered": "澤井 昴希",
+      "university": "university-96e731540e16",
+      "athlete": "athlete-9fd9fd2b-96bb-583d-8642-3e05f097f364",
+      "reviewed": true
+    },
+    "candidate-60b8cd16f76cefa5cf6b53f8": {
+      "observed": "澤井 昂希",
+      "registered": "澤井 昴希",
+      "university": "university-96e731540e16",
+      "athlete": "athlete-9fd9fd2b-96bb-583d-8642-3e05f097f364",
+      "reviewed": true
+    },
+    "candidate-452d312ca551b6b9d1293a9f": {
+      "observed": "澤井 昂希",
+      "registered": "澤井 昴希",
+      "university": "university-96e731540e16",
+      "athlete": "athlete-9fd9fd2b-96bb-583d-8642-3e05f097f364",
+      "reviewed": true
+    },
+    "candidate-98fb49b81d3e60970d29aef8": {
+      "observed": "山内 孝之",
+      "registered": "山内 孝将",
+      "university": "tokyo-international",
+      "athlete": "athlete-d368c769-763e-5bbd-8f83-b3398c16310d",
+      "reviewed": true
+    },
+    "candidate-fb7c36fee1577ff237bed76a": {
+      "observed": "山内 孝将",
+      "registered": "山内 孝将",
+      "university": "tokyo-international",
+      "athlete": "athlete-d368c769-763e-5bbd-8f83-b3398c16310d",
+      "reviewed": true
+    },
+    "candidate-e375ac77550f3b4ce56b2984": {
+      "observed": "山 内 孝 将",
+      "registered": "山内 孝将",
+      "university": "tokyo-international",
+      "athlete": "athlete-d368c769-763e-5bbd-8f83-b3398c16310d",
+      "reviewed": true
+    },
+    "candidate-a89ca9b04c56ce7aba9cbb0d": {
+      "observed": "渡邊 颯太",
+      "registered": "渡邊 颯汰",
+      "university": "tokyo-international",
+      "athlete": "athlete-4dff85d8-f1bf-4479-b9e8-300b4fe57d99",
+      "reviewed": true
+    },
+    "candidate-2518dd510a8919a9360e160e": {
+      "observed": "渡邊 颯太",
+      "registered": "渡邊 颯汰",
+      "university": "tokyo-international",
+      "athlete": "athlete-4dff85d8-f1bf-4479-b9e8-300b4fe57d99",
+      "reviewed": true
+    },
+    "candidate-eee2a7c3b119f91ab1b55ad1": {
+      "observed": "渡 邊 颯 太",
+      "registered": "渡邊 颯汰",
+      "university": "tokyo-international",
+      "athlete": "athlete-4dff85d8-f1bf-4479-b9e8-300b4fe57d99",
+      "reviewed": true
+    },
+    "candidate-dd592b3164a4ac02bf956fb1": {
+      "observed": "齊藤 陽翔",
+      "registered": "齊藤 陽翔",
+      "university": "university-06d3dd5eac44",
+      "athlete": "athlete-9448d270-237b-56c7-87a3-1b8260c26197",
+      "reviewed": true
+    },
+    "candidate-7edbc23d70d42abf31c63f77": {
+      "observed": "齋藤 陽翔",
+      "registered": "齊藤 陽翔",
+      "university": "university-06d3dd5eac44",
+      "athlete": "athlete-9448d270-237b-56c7-87a3-1b8260c26197",
+      "reviewed": true
+    },
+    "candidate-a3aeeab0c2e71a5addbe0e12": {
+      "observed": "齊藤 陽翔",
+      "registered": "齊藤 陽翔",
+      "university": "university-06d3dd5eac44",
+      "athlete": "athlete-9448d270-237b-56c7-87a3-1b8260c26197",
+      "reviewed": true
+    },
+    "candidate-5928fbd27304ed7e00f599dd": {
+      "observed": "森 啓志郎",
+      "registered": "森 啓志朗",
+      "university": "university-f24e9a41eb0a",
+      "athlete": "athlete-5664d4db-e021-4bc5-bd2e-49e0b28cc238",
+      "reviewed": true
+    },
+    "candidate-c1df43e7397c3bfa7ab65577": {
+      "observed": "森 啓志郎",
+      "registered": "森 啓志朗",
+      "university": "university-f24e9a41eb0a",
+      "athlete": "athlete-5664d4db-e021-4bc5-bd2e-49e0b28cc238",
+      "reviewed": true
+    },
+    "candidate-8e4079b19d517a0779d331eb": {
+      "observed": "森 啓志郎",
+      "registered": "森 啓志朗",
+      "university": "university-f24e9a41eb0a",
+      "athlete": "athlete-5664d4db-e021-4bc5-bd2e-49e0b28cc238",
+      "reviewed": true
+    },
+    "candidate-f9e24d8a6289b9560c0c1b25": {
+      "observed": "南方 隼斗",
+      "registered": "南方 隼斗",
+      "university": "kogakkan",
+      "athlete": "athlete-5aaa0af8-7ca1-57b1-9f54-86df94550ad3",
+      "reviewed": true
+    },
+    "candidate-6f8306cbb3a1bd8b40e5799c": {
+      "observed": "南方 隼斗",
+      "registered": "南方 隼斗",
+      "university": "kogakkan",
+      "athlete": "athlete-5aaa0af8-7ca1-57b1-9f54-86df94550ad3",
+      "reviewed": true
+    },
+    "candidate-80262b4df10b634cd6e54fcd": {
+      "observed": "南方 隼人",
+      "registered": "南方 隼斗",
+      "university": "kogakkan",
+      "athlete": "athlete-5aaa0af8-7ca1-57b1-9f54-86df94550ad3",
+      "reviewed": true
+    },
+    "candidate-f983ac6310ef95b4723d3200": {
+      "observed": "岩渕 琉已",
+      "registered": "岩渕 琉巳",
+      "university": "university-249e1bdbf861",
+      "athlete": "athlete-04e3c0e4-4737-50af-8c3a-353e6f29d882",
+      "reviewed": true
+    },
+    "candidate-1f80a935c708b3524344ff60": {
+      "observed": "岩渕 琉已",
+      "registered": "岩渕 琉巳",
+      "university": "university-249e1bdbf861",
+      "athlete": "athlete-04e3c0e4-4737-50af-8c3a-353e6f29d882",
+      "reviewed": true
+    },
+    "candidate-4ccb83d140e7fc835b962f5a": {
+      "observed": "岩渕 琉已",
+      "registered": "岩渕 琉巳",
+      "university": "university-249e1bdbf861",
+      "athlete": "athlete-04e3c0e4-4737-50af-8c3a-353e6f29d882",
+      "reviewed": true
+    },
+    "candidate-db4ea57f0daedcc0bf1df9df": {
+      "observed": "西村 昂琉",
+      "registered": "西村 昴琉",
+      "university": "university-249e1bdbf861",
+      "athlete": "athlete-da72789c-8056-5ab0-8820-23dd9a3f8018",
+      "reviewed": true
+    },
+    "candidate-ba33748bf293af35b6448b0d": {
+      "observed": "西村 昂琉",
+      "registered": "西村 昴琉",
+      "university": "university-249e1bdbf861",
+      "athlete": "athlete-da72789c-8056-5ab0-8820-23dd9a3f8018",
+      "reviewed": true
+    },
+    "candidate-e03a606673f90ec2e95a2a4a": {
+      "observed": "西村 昂琉",
+      "registered": "西村 昴琉",
+      "university": "university-249e1bdbf861",
+      "athlete": "athlete-da72789c-8056-5ab0-8820-23dd9a3f8018",
+      "reviewed": true
+    },
+    "candidate-e71746f366769c943b94be60": {
+      "observed": "今野 柚耀",
+      "registered": "今野 柚輝",
+      "university": "university-7d80fb41aaf9",
+      "athlete": "athlete-e6d77c3a-eabb-5148-b981-47f2579c377c",
+      "reviewed": true
+    },
+    "candidate-a0ec01792901ee747068b3c6": {
+      "observed": "今野 柚耀",
+      "registered": "今野 柚輝",
+      "university": "university-7d80fb41aaf9",
+      "athlete": "athlete-e6d77c3a-eabb-5148-b981-47f2579c377c",
+      "reviewed": true
+    },
+    "candidate-e4675b6db4be0cddf5b778be": {
+      "observed": "竹内 大輝",
+      "registered": "竹内 大暉",
+      "university": "university-f83b34339714",
+      "athlete": "athlete-71c812cb-a231-5b41-ae34-eb641941f935",
+      "reviewed": true
+    },
+    "candidate-1ea0e5dfbda55d604d57de49": {
+      "observed": "竹内 大暉",
+      "registered": "竹内 大暉",
+      "university": "university-f83b34339714",
+      "athlete": "athlete-71c812cb-a231-5b41-ae34-eb641941f935",
+      "reviewed": true
+    },
+    "candidate-01427b0912ca53b2948a6748": {
+      "observed": "日當 羽流",
+      "registered": "日當 羽琉",
+      "university": "university-6614e470e921",
+      "athlete": "athlete-9c910d69-d64b-5126-9b48-03e77a44a199",
+      "reviewed": true
+    },
+    "candidate-2fdc27eac71c875985f7b428": {
+      "observed": "日當 羽流",
+      "registered": "日當 羽琉",
+      "university": "university-6614e470e921",
+      "athlete": "athlete-9c910d69-d64b-5126-9b48-03e77a44a199",
+      "reviewed": true
+    },
+    "candidate-08ff819a3bbdf7aaafe890b5": {
+      "observed": "村越 柊斗",
+      "registered": "村越 柊哉",
+      "university": "university-6614e470e921",
+      "athlete": "athlete-07e13639-79b9-5859-b61c-e4deb3808f50",
+      "reviewed": true
+    },
+    "candidate-68a80bcc8768e52a74d7b325": {
+      "observed": "村越 柊斗",
+      "registered": "村越 柊哉",
+      "university": "university-6614e470e921",
+      "athlete": "athlete-07e13639-79b9-5859-b61c-e4deb3808f50",
+      "reviewed": true
+    },
+    "candidate-91539608b92972a5a303a2f8": {
+      "observed": "矢嶋 大梧",
+      "registered": "矢嶋 大悟",
+      "university": "daito-bunka",
+      "athlete": "athlete-6dd42bbc-8c89-4734-a32a-b9259a8fc0c4",
+      "reviewed": true
+    },
+    "candidate-b9e382d67bef6b950f06d0d8": {
+      "observed": "矢嶋 大梧",
+      "registered": "矢嶋 大悟",
+      "university": "daito-bunka",
+      "athlete": "athlete-6dd42bbc-8c89-4734-a32a-b9259a8fc0c4",
+      "reviewed": true
+    },
+    "candidate-fb560b1567974a8ecfb23060": {
+      "observed": "永井 太晟",
+      "registered": "永井 大晟",
+      "university": "tokyo-international",
+      "athlete": "athlete-34346945-8e32-4208-8fa9-63e3a09e2aaa",
+      "reviewed": true
+    },
+    "candidate-a3d0688d593abc652da4ed7a": {
+      "observed": "永井 太晟",
+      "registered": "永井 大晟",
+      "university": "tokyo-international",
+      "athlete": "athlete-34346945-8e32-4208-8fa9-63e3a09e2aaa",
+      "reviewed": true
+    },
+    "candidate-2b9edbf27076bd6d02cf73dc": {
+      "observed": "藤井 心太郎",
+      "registered": "藤井 心太朗",
+      "university": "university-130016b2599b",
+      "athlete": "athlete-7baf3ca8-5920-5536-a99b-6e86d731728a",
+      "reviewed": true
+    },
+    "candidate-30a0b1b5fc31b3556cdce28a": {
+      "observed": "藤井 心太郎",
+      "registered": "藤井 心太朗",
+      "university": "university-130016b2599b",
+      "athlete": "athlete-7baf3ca8-5920-5536-a99b-6e86d731728a",
+      "reviewed": true
+    },
+    "candidate-09c5d50dd1d885eebaed1b30": {
+      "observed": "立川 諒太",
+      "registered": "立川 諒太",
+      "university": "university-ca711c65572b",
+      "athlete": "athlete-00e11bc8-71f5-5b31-b557-0d4c3d16e628",
+      "reviewed": true
+    },
+    "candidate-72ec75c5f1e5b519a01b080d": {
+      "observed": "立川 涼太",
+      "registered": "立川 諒太",
+      "university": "university-ca711c65572b",
+      "athlete": "athlete-00e11bc8-71f5-5b31-b557-0d4c3d16e628",
+      "reviewed": true
+    },
+    "candidate-181b65d83c7fae7cef9069a7": {
+      "observed": "中山 洸士郎",
+      "registered": "中山 洸士朗",
+      "university": "university-f24e9a41eb0a",
+      "athlete": "athlete-1f51cc62-a807-46aa-8ddc-bf45e74368ad",
+      "reviewed": true
+    },
+    "candidate-f0e02398fe5fa5714e664519": {
+      "observed": "中山 洸士郎",
+      "registered": "中山 洸士朗",
+      "university": "university-f24e9a41eb0a",
+      "athlete": "athlete-1f51cc62-a807-46aa-8ddc-bf45e74368ad",
+      "reviewed": true
+    },
+    "candidate-8b55ff4e83dbcf90ec334cff": {
+      "observed": "大田 陸斗",
+      "registered": "太田 陸斗",
+      "university": "university-29abf9102602",
+      "athlete": "athlete-f4c7a58d-437a-5a8c-98c3-74ffb6b8eb2d",
+      "reviewed": true
+    },
+    "candidate-493f496c9d52d997393f86af": {
+      "observed": "大田 陸斗",
+      "registered": "太田 陸斗",
+      "university": "university-29abf9102602",
+      "athlete": "athlete-f4c7a58d-437a-5a8c-98c3-74ffb6b8eb2d",
+      "reviewed": true
+    },
+    "candidate-7d6a8103b39a8eb5c23bf71c": {
+      "observed": "眞下 浩成",
+      "registered": "眞下 皓成",
+      "university": "university-278fd973a6a5",
+      "athlete": "athlete-193eaaa2-fdc6-5545-b1c4-9816b355b3a7",
+      "reviewed": true
+    },
+    "candidate-a13ba8912a3e632bced662f1": {
+      "observed": "眞下 皓成",
+      "registered": "眞下 皓成",
+      "university": "university-278fd973a6a5",
+      "athlete": "athlete-193eaaa2-fdc6-5545-b1c4-9816b355b3a7",
+      "reviewed": true
+    },
+    "candidate-404db9e7afab5e30e9c0d619": {
+      "observed": "高橋 孝樹",
+      "registered": "高橋 孝樹",
+      "university": "university-278fd973a6a5",
+      "athlete": "athlete-ed40110e-19d5-5875-ab85-b15dad29dbc0",
+      "reviewed": true
+    },
+    "candidate-4898c788d3722383032b39f2": {
+      "observed": "高橋 考樹",
+      "registered": "高橋 孝樹",
+      "university": "university-278fd973a6a5",
+      "athlete": "athlete-ed40110e-19d5-5875-ab85-b15dad29dbc0",
+      "reviewed": true
+    },
+    "candidate-6203aadc907d503f1eb89371": {
+      "observed": "阿部 浩太",
+      "registered": "阿部 皓太",
+      "university": "university-4dae2fe40e8e",
+      "athlete": "athlete-9d7c9820-a616-50e0-8351-74bcdf4aee84",
+      "reviewed": true
+    },
+    "candidate-a6fea304b9fa9a0f0bccf255": {
+      "observed": "阿部 浩太",
+      "registered": "阿部 皓太",
+      "university": "university-4dae2fe40e8e",
+      "athlete": "athlete-9d7c9820-a616-50e0-8351-74bcdf4aee84",
+      "reviewed": true
+    },
+    "candidate-f3c8a937774f22c8cc66b895": {
+      "observed": "牛嶋 勇人",
+      "registered": "牛嶋 勇斗",
+      "university": "kanagawa",
+      "athlete": "athlete-d2c2fb26-e8ed-458c-af8f-82c35f24be86",
+      "reviewed": true
+    },
+    "candidate-b461786bf1d901d0da4549e5": {
+      "observed": "牛嶋 勇人",
+      "registered": "牛嶋 勇斗",
+      "university": "kanagawa",
+      "athlete": "athlete-d2c2fb26-e8ed-458c-af8f-82c35f24be86",
+      "reviewed": true
+    },
+    "candidate-c83ac9906098d695c18a8102": {
+      "observed": "ディビッド　グレ",
+      "registered": "デイビッド グレ",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-646fa882-4f39-5d8c-be99-2ef9bd88ccf6",
+      "reviewed": true
+    },
+    "candidate-2cc6a9b5664b0903c11b31b4": {
+      "observed": "ディビッド グレ",
+      "registered": "デイビッド グレ",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-646fa882-4f39-5d8c-be99-2ef9bd88ccf6",
+      "reviewed": true
+    },
+    "candidate-3eb50ed65aeb0068afb9dea3": {
+      "observed": "高井　昂紀",
+      "registered": "髙井 昴紀",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-cdf8a3d5-a5f9-5311-a5a6-8674d21287d7",
+      "reviewed": true
+    },
+    "candidate-d44df8980952318ccad132be": {
+      "observed": "高井 昂紀",
+      "registered": "髙井 昴紀",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-cdf8a3d5-a5f9-5311-a5a6-8674d21287d7",
+      "reviewed": true
+    },
+    "candidate-676f553056a3f1fbbede2360": {
+      "observed": "山本 聖流",
+      "registered": "山本 聖琉",
+      "university": "kwansei-gakuin",
+      "athlete": "athlete-90a548a8-1bbf-51a9-85ea-a6cbf143b22e",
+      "reviewed": true
+    },
+    "candidate-56bd6b4ab166bbe5764f97d9": {
+      "observed": "山本 聖流",
+      "registered": "山本 聖琉",
+      "university": "kwansei-gakuin",
+      "athlete": "athlete-90a548a8-1bbf-51a9-85ea-a6cbf143b22e",
+      "reviewed": true
+    },
+    "candidate-ab2842f82a9a467578f5a935": {
+      "observed": "丹羽 朋希",
+      "registered": "丹羽 朋樹",
+      "university": "chukyo",
+      "athlete": "athlete-7bdac132-1bb5-586d-8fa5-a0070e446452",
+      "reviewed": true
+    },
+    "candidate-075cd7eaaa11690c846aaa37": {
+      "observed": "東田 大樹",
+      "registered": "東田 大輝",
+      "university": "university-a3923202960f",
+      "athlete": "athlete-b8ef30b7-c13a-4154-928f-5e297c213ad8",
+      "reviewed": true
+    },
+    "candidate-70cb9b64fa634e905abba8d3": {
+      "observed": "梅原 祐介",
+      "registered": "梅原 佑介",
+      "university": "university-89f1b5f4f8e1",
+      "athlete": "athlete-a9b04537-deaf-5420-b5b2-d3d7394a97e5",
+      "reviewed": true
+    },
+    "candidate-e9e87ff73ca146bbe81767c8": {
+      "observed": "有馬 寛太",
+      "registered": "有馬 貫太",
+      "university": "soka",
+      "athlete": "athlete-66f23f5f-793f-4e4c-806e-bdbf2ec5a2a4",
+      "reviewed": true
+    },
+    "candidate-3775d6406127cd8684b93f3c": {
+      "observed": "大杉 亮太郎",
+      "registered": "大杉 亮太朗",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-hk25-18-7",
+      "reviewed": true
+    },
+    "candidate-2ec40ca3fbb123a32df5774e": {
+      "observed": "日比 建仁",
+      "registered": "日比 健仁",
+      "university": "gifu-kyoritsu",
+      "athlete": "athlete-aj25-20-2",
+      "reviewed": true
+    },
+    "candidate-a48845d5a94c04381b2fc5a3": {
+      "observed": "永田 太志",
+      "registered": "永田 大志",
+      "university": "gifu-kyoritsu",
+      "athlete": "athlete-1c403dc9-6ab3-5f83-9498-d5c857016040",
+      "reviewed": true
+    },
+    "candidate-5644e2e222571c49fb3a3b39": {
+      "observed": "日下 稜久",
+      "registered": "日下 稜空",
+      "university": "university-13d0f5d5778d",
+      "athlete": "athlete-06f75b9c-a386-4b29-a3bb-c81acdb0218b",
+      "reviewed": true
+    },
+    "candidate-bcf297b832faf41abee34601": {
+      "observed": "長嶋 大城",
+      "registered": "長嶋 太城",
+      "university": "university-13d0f5d5778d",
+      "athlete": "athlete-445e608e-2e68-54f7-9759-0e51410957b9",
+      "reviewed": true
+    },
+    "candidate-a29fe8f394d611004f4a938f": {
+      "observed": "藤田 悠祐",
+      "registered": "藤田 悠佑",
+      "university": "university-c735c704d4d5",
+      "athlete": "athlete-597689e4-3ef4-5681-955d-d264310879a9",
+      "reviewed": true
+    },
+    "candidate-ac3ef6f5f4bf66765f145242": {
+      "observed": "宮碕 颯来",
+      "registered": "宮崎 颯来",
+      "university": "university-96e731540e16",
+      "athlete": "athlete-8abcdfdd-4259-5d74-9439-ea48e17cb862",
+      "reviewed": true
+    },
+    "candidate-ee33c99205d9fa3af44b2b31": {
+      "observed": "只隅 昂大",
+      "registered": "只隈 昂大",
+      "university": "nippon-sport-science",
+      "athlete": "athlete-b99724d2-5fb9-433d-8425-a30298345e87",
+      "reviewed": true
+    },
+    "candidate-b097b1603069a3d4cdbf17fc": {
+      "observed": "渡邊暁月",
+      "registered": "渡邉 晄月",
+      "university": "nippon-sport-science",
+      "athlete": "athlete-0e47fcc8-31f3-405f-b88b-cba37e94679c",
+      "reviewed": true
+    },
+    "candidate-9052a404bb33c4105bde78df": {
+      "observed": "仲地 晃輝",
+      "registered": "仲地 昊輝",
+      "university": "university-843f2c403f49",
+      "athlete": "athlete-e988bfad-0e17-52e9-971d-b8c8d44d65e1",
+      "reviewed": true
+    },
+    "candidate-d9c46b32cc9a1520058bd990": {
+      "observed": "燠 彰 吾",
+      "registered": "澳 彰吾",
+      "university": "tokyo-international",
+      "athlete": "athlete-c89a3a66-b277-42fa-8271-a8b45517eb8e",
+      "reviewed": true
+    },
+    "candidate-c5105b0f3328b55f52b5a25e": {
+      "observed": "小笠原 倫太",
+      "registered": "小笠原倫汰",
+      "university": "university-130016b2599b",
+      "athlete": "athlete-db134e20-6094-57b7-98d0-c706757ec0a3",
+      "reviewed": true
+    },
+    "candidate-6c59d27a16607a26c86bda6a": {
+      "observed": "小島 崇倖",
+      "registered": "小島 嵩倖",
+      "university": "university-dfbc7ad54b3f",
+      "athlete": "athlete-56cc3b4b-5248-41e9-a0cf-5459643cf960",
+      "reviewed": true
+    },
+    "candidate-1f306e584ffe6989c19f172b": {
+      "observed": "齋藤 太軌",
+      "registered": "齊藤 太軌",
+      "university": "university-f6b33330f835",
+      "athlete": "athlete-40f5891a-a283-5b9e-9bbc-5667c46a34d7",
+      "reviewed": true
+    },
+    "candidate-0afc5951ceaacbcf0fb2edd7": {
+      "observed": "中西 旺生",
+      "registered": "仲西 旺生",
+      "university": "tohoku",
+      "athlete": "athlete-72157e85-3e9c-5202-b66e-318d31799279",
+      "reviewed": true
+    },
+    "candidate-ab669ce4f87b26f9dfbb5a16": {
+      "observed": "松本　修哉",
+      "registered": "松本 修哉",
+      "university": "tohoku",
+      "athlete": "athlete-48091a3b-e538-5e5e-b322-230fb176ee40",
+      "reviewed": true
+    },
+    "candidate-010dcf206536d4201d632657": {
+      "observed": "八百原 隼人",
+      "registered": "八百原 隼大",
+      "university": "tokai",
+      "athlete": "athlete-8ac73a81-826e-41ac-84ad-31a67079e926",
+      "reviewed": true
+    },
+    "candidate-de59761197ae2f46ae0b3f5c": {
+      "observed": "穂積 弘紀",
+      "registered": "穂積 弘紀",
+      "university": "university-c2e5b41a2234",
+      "athlete": "athlete-2fcd39aa-7b9f-5be3-b3c0-12702f3edeee",
+      "reviewed": true
+    },
+    "candidate-f0df695b3dcd8b5cc12bce79": {
+      "observed": "小松 幹太",
+      "registered": "小松 幹汰",
+      "university": "university-a26b3cd4582e",
+      "athlete": "athlete-9a710a31-9cb4-590b-9aa1-0004260b46aa",
+      "reviewed": true
+    },
+    "candidate-b0890146d9723938216937b4": {
+      "observed": "前野 晧士",
+      "registered": "前野 皓士",
+      "university": "kogakkan",
+      "athlete": "athlete-iz25-16-3",
+      "reviewed": true
+    },
+    "candidate-21d36ae80cb073f7e28654e3": {
+      "observed": "ジュレミア カマウ",
+      "registered": "ジェレミア カマウ",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-446f024d-5f53-5d32-b695-693a55433359",
+      "reviewed": true
+    },
+    "candidate-84b9d2b15c06ab9f58fcfd65": {
+      "observed": "デイビット グレ",
+      "registered": "デイビッド グレ",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-646fa882-4f39-5d8c-be99-2ef9bd88ccf6",
+      "reviewed": true
+    },
+    "candidate-42713066006d11f54da69493": {
+      "observed": "石堂 瑠偉",
+      "registered": "石堂 留偉",
+      "university": "university-249e1bdbf861",
+      "athlete": "athlete-ceba5d12-7dbf-569c-a5b0-abbd54d96820",
+      "reviewed": true
+    },
+    "candidate-745add7118302945d4892a5d": {
+      "observed": "柴田 虹朗",
+      "registered": "柴田 虹郎",
+      "university": "university-abe9ddb6fd9d",
+      "athlete": "athlete-e69fe6aa-0a4c-5848-ab8b-bb7efe249a4a",
+      "reviewed": true
+    },
+    "candidate-9feb51e42bbc0d5b43335f4e": {
+      "observed": "林龍生",
+      "registered": "林 龍正",
+      "university": "juntendo",
+      "athlete": "athlete-hk25-11-6",
+      "reviewed": true
+    },
+    "candidate-0bb00c008fead6c8f1e02e00": {
+      "observed": "木下 瑛人",
+      "registered": "木下 瑛仁",
+      "university": "university-622dc50c7aeb",
+      "athlete": "athlete-62016af3-04f1-468a-896c-d52d03c46385",
+      "reviewed": true
+    },
+    "candidate-dea67e840ab324f1dbb0cab4": {
+      "observed": "永戸 敢太郎",
+      "registered": "永戸敢太朗",
+      "university": "university-8a7ed3d98b20",
+      "athlete": "athlete-5ca3fde4-d102-4fd0-a68e-067f9e6c142f",
+      "reviewed": true
+    },
+    "candidate-864a54568b508143edd54128": {
+      "observed": "若林隼社",
+      "registered": "若林 隼杜",
+      "university": "university-73596fa0a655",
+      "athlete": "athlete-97a23276-14ed-455e-aa62-19964963b593",
+      "reviewed": true
+    },
+    "candidate-8a7c16f9f55986b5a374127c": {
+      "observed": "近野 良碧",
+      "registered": "近野 碧良",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-87dc3b17-1934-5f53-8387-8250a8672cfe",
+      "reviewed": true
+    },
+    "candidate-494d161fe5d7ee9f2f85918e": {
+      "observed": "福嶋 魁留",
+      "registered": "福嶋 留魁",
+      "university": "josai",
+      "athlete": "athlete-86ec6a6f-a71c-5e54-ac3e-064e445be71f",
+      "reviewed": true
+    },
+    "candidate-09261aad7e5f30cb8c9d234e": {
+      "observed": "本 櫂知",
+      "registered": "𣘺本 櫂知",
+      "university": "nihon",
+      "athlete": "athlete-iz26-13-6",
+      "reviewed": true
+    },
+    "candidate-2f32a9f3db50260cfc4e34f0": {
+      "observed": "田 黎大",
+      "registered": "吉田 黎大",
+      "university": "nippon-sport-science",
+      "athlete": "athlete-aj25-17-5",
+      "reviewed": true
+    },
+    "candidate-ce104e494f638dec365500e7": {
+      "observed": "箕輪 行太郎",
+      "registered": "蓑輪 行太朗",
+      "university": "university-86d71c57f185",
+      "athlete": "athlete-04970123-fc88-51a8-b8b7-a67b03f99d37",
+      "reviewed": true
     }
   },
   "holds": {},
@@ -1337,9 +3151,399 @@
       "athlete": "athlete-f574cfca-420b-40d4-bad8-b0197db1e9be",
       "university": "nippon-sport-science",
       "evidence": "candidate-f513c8de64217f30362e1096"
+    },
+    {
+      "observed": "黑岩 依央",
+      "registered": "黒岩 依央",
+      "university": "university-c34d04cf986b",
+      "athlete": "athlete-77cd1b74-5d85-5021-89c0-3ef32a22f981",
+      "evidence": "candidate-3df00a89856c63ccba124984"
+    },
+    {
+      "observed": "戶井 隆太郎",
+      "registered": "戸井 隆太郎",
+      "university": "university-cf97408b5381",
+      "athlete": "athlete-e55a26c5-b819-5914-a17b-35a9a71c7850",
+      "evidence": "candidate-3a31bc36c207472bc748a47d"
+    },
+    {
+      "observed": "山田 皓亮",
+      "registered": "山田 晧亮",
+      "university": "kanagawa",
+      "athlete": "athlete-c8590051-fe2d-5e06-99ac-34490ce905ed",
+      "evidence": "candidate-3fc0c5e2faccbb0f229f610b"
+    },
+    {
+      "observed": "仲川 拓駈",
+      "registered": "仲川 拓駆",
+      "university": "university-03a08317e829",
+      "athlete": "athlete-67769810-b54c-5ef6-991e-b9c849cb52c0",
+      "evidence": "candidate-56beff620b9b4cffa3f91cfb"
+    },
+    {
+      "observed": "山口 凜",
+      "registered": "山口 凛",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-4097e1b7-ba0b-5c30-a65b-966577da7bd2",
+      "evidence": "candidate-78bbf6a6c1e043791c0ac96e"
+    },
+    {
+      "observed": "前濵 快",
+      "registered": "前 快",
+      "university": "kagoshima",
+      "athlete": "athlete-a42500b4-f6ea-5ab5-94e7-3c2aa005b5d8",
+      "evidence": "candidate-14028c370a152aa9e501a1fa"
+    },
+    {
+      "observed": "高田 雄河",
+      "registered": "田 雄河",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-5f1e0951-aa8d-5908-a592-d0457b0ef1c5",
+      "evidence": "candidate-dc460ffef52e9fad2e5e74aa"
+    },
+    {
+      "observed": "大六野 凛",
+      "registered": "大六野 凜",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-f7979a32-aee8-520e-81bb-c0216a329749",
+      "evidence": "candidate-c0351da239bdae532bb1d0c1"
+    },
+    {
+      "observed": "高橋 希良",
+      "registered": "橋 希良",
+      "university": "university-fe8765c18964",
+      "athlete": "athlete-7fc30b8d-649b-50c9-a3dd-49b4a43f1f25",
+      "evidence": "candidate-bfdf06f3d7e18fae2e35af9f"
+    },
+    {
+      "observed": "柳澤 碧泉",
+      "registered": "栁澤 碧泉",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-e8093f80-b611-5c2f-ac69-64de5db65507",
+      "evidence": "candidate-47ec76300546d4bd0d8f4970"
+    },
+    {
+      "observed": "広瀬 賢之介",
+      "registered": "廣瀬 賢之介",
+      "university": "university-6614e470e921",
+      "athlete": "athlete-1b96d656-c340-572c-b1d9-20f49755eea4",
+      "evidence": "candidate-3d5aa3f6158a37305f8d598e"
+    },
+    {
+      "observed": "荒 巻 朋 煕",
+      "registered": "荒巻 朋熙",
+      "university": "aoyama-gakuin",
+      "athlete": "athlete-aj25-03-2",
+      "evidence": "candidate-d2a673784811222180f67844"
+    },
+    {
+      "observed": "小木曾 律",
+      "registered": "小木曽 律",
+      "university": "tokai",
+      "athlete": "athlete-e7b833ab-0599-4b9c-93b1-5e9ff7f33969",
+      "evidence": "candidate-952d3571954d9575ed60a7d2"
+    },
+    {
+      "observed": "池宮 俊祐",
+      "registered": "池宮 俊佑",
+      "university": "university-6614e470e921",
+      "athlete": "athlete-c2990a37-2e03-59fe-b634-fdb764aedcd5",
+      "evidence": "candidate-11eae8a6a55222350a91e9dc"
+    },
+    {
+      "observed": "山崎 亮汰",
+      "registered": "山 亮汰",
+      "university": "university-5ae26e52c2d1",
+      "athlete": "athlete-1521281a-500d-5842-9a51-eecbaae259a0",
+      "evidence": "candidate-f0d9fdb43b9ec5c2a8ae1fe4"
+    },
+    {
+      "observed": "藪上 凛音",
+      "registered": "藪上 凜音",
+      "university": "university-c34d04cf986b",
+      "athlete": "athlete-3688323d-7803-5237-8149-2bfa6f7221e7",
+      "evidence": "candidate-7bb1e67af3f4fe93b1ab0bca"
+    },
+    {
+      "observed": "馬淵 陽貴",
+      "registered": "馬渕 陽貴",
+      "university": "university-dfbc7ad54b3f",
+      "athlete": "athlete-6adc5512-c760-5805-be85-eee6ebf674aa",
+      "evidence": "candidate-72760703799363f7eb98d6de"
+    },
+    {
+      "observed": "辻 昴介",
+      "registered": "辻 昂介",
+      "university": "juntendo",
+      "athlete": "athlete-51ea72fe-7452-4eca-813b-b5188f4a3934",
+      "evidence": "candidate-552e46e3300765515b229bed"
+    },
+    {
+      "observed": "栁沼 大輝",
+      "registered": "沼 大輝",
+      "university": "university-130016b2599b",
+      "athlete": "athlete-548e3ad4-1f3d-5890-b324-4c997adf629f",
+      "evidence": "candidate-7fc36141093694f6d173eb8b"
+    },
+    {
+      "observed": "斉藤 圭祐",
+      "registered": "斎藤 圭祐",
+      "university": "university-3e43790d0363",
+      "athlete": "athlete-e1982987-890a-5473-932f-145cf94351db",
+      "evidence": "candidate-8963b2f7bc5ec6059d86d00c"
+    },
+    {
+      "observed": "梅田 流磨",
+      "registered": "梅田 流魔",
+      "university": "university-ae98ed970e35",
+      "athlete": "athlete-144960ce-ee06-5187-89ca-f385f18e4b6a",
+      "evidence": "candidate-4f9366f649f91a4f9d3d3528"
+    },
+    {
+      "observed": "澤井 昂希",
+      "registered": "澤井 昴希",
+      "university": "university-96e731540e16",
+      "athlete": "athlete-9fd9fd2b-96bb-583d-8642-3e05f097f364",
+      "evidence": "candidate-7a0f25f1b1c5708266e00371"
+    },
+    {
+      "observed": "岩渕 琉已",
+      "registered": "岩渕 琉巳",
+      "university": "university-249e1bdbf861",
+      "athlete": "athlete-04e3c0e4-4737-50af-8c3a-353e6f29d882",
+      "evidence": "candidate-f983ac6310ef95b4723d3200"
+    },
+    {
+      "observed": "西村 昂琉",
+      "registered": "西村 昴琉",
+      "university": "university-249e1bdbf861",
+      "athlete": "athlete-da72789c-8056-5ab0-8820-23dd9a3f8018",
+      "evidence": "candidate-db4ea57f0daedcc0bf1df9df"
+    },
+    {
+      "observed": "大田 陸斗",
+      "registered": "太田 陸斗",
+      "university": "university-29abf9102602",
+      "athlete": "athlete-f4c7a58d-437a-5a8c-98c3-74ffb6b8eb2d",
+      "evidence": "candidate-8b55ff4e83dbcf90ec334cff"
+    },
+    {
+      "observed": "ディビッド グレ",
+      "registered": "デイビッド グレ",
+      "university": "university-09be2d7c35bd",
+      "athlete": "athlete-646fa882-4f39-5d8c-be99-2ef9bd88ccf6",
+      "evidence": "candidate-2cc6a9b5664b0903c11b31b4"
     }
   ],
   "excludedRows": {
-    "candidate-17618679cb83b2a2fa2a5efa": "大学教职工，非学生参赛记录"
-  }
+    "candidate-17618679cb83b2a2fa2a5efa": "大学教职工，非学生参赛记录",
+    "candidate-79d686a329a8035c0949cb35": "2025年公路赛人工复核排除，仅限本次来源行。",
+    "candidate-d2e54b469dc8075a5f8a0a1e": "2025年公路赛人工复核排除，仅限本次来源行。",
+    "candidate-d6d55eb513be226e972f4132": "2025年公路赛人工复核排除，仅限本次来源行。",
+    "candidate-f8fb40dd2ee008294b9e24c8": "2025年公路赛人工复核排除，仅限本次来源行。",
+    "candidate-0f0cd1927264f91669d5c517": "2025年公路赛人工复核排除，仅限本次来源行。",
+    "candidate-226ef8e478e6b0420826d1ea": "2025年公路赛人工复核排除，仅限本次来源行。",
+    "candidate-018b7a6257aee0b8690549c7": "2025年公路赛人工复核排除，仅限本次来源行。",
+    "candidate-403822ddb2826b1ff34ff8cc": "2025年公路赛人工复核排除，仅限本次来源行。",
+    "candidate-15e948bc96b17e81f3c5b74f": "京都工芸繊維大学特任助教，2025年4月1日已任职。仅排除此场教职工参赛记录。"
+  },
+  "recoveredNames": [
+    {
+      "athlete": "athlete-a42500b4-f6ea-5ab5-94e7-3c2aa005b5d8",
+      "registered": "前 快",
+      "university": "kagoshima",
+      "name": "前濵 快",
+      "results": [
+        "performance-c58850297bfe75c5cd59fed0",
+        "performance-755bff52cc6d8b566394d625"
+      ],
+      "priorRows": [
+        "candidate-69c1bb9b4c1a177862434886",
+        "candidate-32f738f83b455c263e7f9cd3",
+        "candidate-56d173567c2d773c072685d6",
+        "candidate-6bb7fb3d577ab74be4129dbf",
+        "candidate-ef3601fb50d9bd0aca87d3c0"
+      ]
+    },
+    {
+      "athlete": "athlete-5f1e0951-aa8d-5908-a592-d0457b0ef1c5",
+      "registered": "田 雄河",
+      "university": "university-09be2d7c35bd",
+      "name": "髙田 雄河",
+      "results": [
+        "performance-3b270c6a4289c5cfd0ecf14b",
+        "performance-611c2f27f02aa4abffd24146"
+      ],
+      "priorRows": [
+        "candidate-1f555015b616a8886ce8ce23",
+        "candidate-0f1fe263323a4a077a9748fc",
+        "candidate-d1a6f8ca98db2acaf232cfbd",
+        "candidate-c55d50a968b8d1abce4c7115",
+        "candidate-d013d757c124809c66cf2216",
+        "candidate-dbf9bd1d1f2ecd0599f1e9e8"
+      ]
+    },
+    {
+      "athlete": "athlete-7fc30b8d-649b-50c9-a3dd-49b4a43f1f25",
+      "registered": "橋 希良",
+      "university": "university-fe8765c18964",
+      "name": "髙橋 希良",
+      "results": [
+        "performance-9516ca7e9047a4051cd448b6",
+        "performance-885032a4206d547a3f53ffe7"
+      ],
+      "priorRows": [
+        "candidate-85838bc975935bd0bf1f7a84",
+        "candidate-f9f39b3bfdaa43983e77d768",
+        "candidate-0e33626650e9b5641297f4fa",
+        "candidate-b4ab1f2bd559fa5b1bc8dc1a",
+        "candidate-bec092b9e966a0aa4d6a973d"
+      ]
+    },
+    {
+      "athlete": "athlete-1521281a-500d-5842-9a51-eecbaae259a0",
+      "registered": "山 亮汰",
+      "university": "university-5ae26e52c2d1",
+      "name": "山﨑 亮汰",
+      "results": [
+        "performance-7eb02e7d66220fb7a654ef74",
+        "performance-0ccddfd7a7a211b62d109b20"
+      ],
+      "priorRows": [
+        "candidate-c6187fc37fe0cacaf077cb7c",
+        "candidate-66e09327ed81feb0de6ceaa3",
+        "candidate-c1e825b6cae094a4ca661747",
+        "candidate-9e2403e265b10a6f6d2a4bc3"
+      ]
+    },
+    {
+      "athlete": "athlete-548e3ad4-1f3d-5890-b324-4c997adf629f",
+      "registered": "沼 大輝",
+      "university": "university-130016b2599b",
+      "name": "栁沼 大輝",
+      "results": [
+        "performance-914bfa255ffca3fd41394d5b",
+        "performance-5be54ee428c11aad64f46cd9"
+      ],
+      "priorRows": [
+        "candidate-3c8917cb9dff412d1f114433"
+      ]
+    },
+    {
+      "athlete": "athlete-e1982987-890a-5473-932f-145cf94351db",
+      "registered": "斎藤 圭祐",
+      "university": "university-3e43790d0363",
+      "name": "斉藤 圭祐",
+      "results": [
+        "performance-a69d4e8dabbf5d0eb3ce3593",
+        "performance-97a2a1a7f6692215d5ca60dc"
+      ],
+      "priorRows": [
+        "candidate-a8fbce61034560dfe0b904ae"
+      ]
+    },
+    {
+      "athlete": "athlete-144960ce-ee06-5187-89ca-f385f18e4b6a",
+      "registered": "梅田 流魔",
+      "university": "university-ae98ed970e35",
+      "name": "梅田 流磨",
+      "results": [
+        "performance-c19ff6bde5ea409f8e58e4e8",
+        "performance-d0923d6dbfaf46edc43ef315"
+      ],
+      "priorRows": [
+        "candidate-8a3c56ea9c0a729eb3ac70fc"
+      ]
+    },
+    {
+      "athlete": "athlete-9fd9fd2b-96bb-583d-8642-3e05f097f364",
+      "registered": "澤井 昴希",
+      "university": "university-96e731540e16",
+      "name": "澤井 昂希",
+      "results": [
+        "performance-20b330ef7522e71a5de9ceb9",
+        "performance-01545217925082893fdc8bfc"
+      ],
+      "priorRows": [
+        "candidate-95c2b6734b77e66f802f9bc1",
+        "candidate-f4a0b16077aa49e6ab4ba18c",
+        "candidate-60b0161a152d59b7bcd726c7",
+        "candidate-4c8eef0a20e74823e8d6fa0a",
+        "candidate-f73bf48c43a47f3e2c14bec7",
+        "candidate-ea3a5528f86766c6be231c34",
+        "candidate-a3bb4befb9fab3f461c2db02"
+      ]
+    },
+    {
+      "athlete": "athlete-04e3c0e4-4737-50af-8c3a-353e6f29d882",
+      "registered": "岩渕 琉巳",
+      "university": "university-249e1bdbf861",
+      "name": "岩渕 琉已",
+      "results": [
+        "performance-9dda5444eb44e815e7bb6bb0",
+        "performance-69cc45b9a71075f4c69858f3"
+      ],
+      "priorRows": [
+        "candidate-f68d107c78f4af093dd33d66"
+      ]
+    },
+    {
+      "athlete": "athlete-da72789c-8056-5ab0-8820-23dd9a3f8018",
+      "registered": "西村 昴琉",
+      "university": "university-249e1bdbf861",
+      "name": "西村 昂琉",
+      "results": [
+        "performance-09527a7b8b7973682fc47d36",
+        "performance-32a678f463b0f4a5bcc8298a"
+      ],
+      "priorRows": [
+        "candidate-7781969523c3821e8c4e1fc2"
+      ]
+    },
+    {
+      "athlete": "athlete-f4c7a58d-437a-5a8c-98c3-74ffb6b8eb2d",
+      "registered": "太田 陸斗",
+      "university": "university-29abf9102602",
+      "name": "大田 陸斗",
+      "results": [
+        "performance-7d377ab8ded5d894c8e47fb6",
+        "performance-753cc94344dcbf1f3982fa3a"
+      ],
+      "priorRows": [
+        "candidate-8eb4b295623bf2338cff7c59",
+        "candidate-3928b54c395161c7b2175668"
+      ]
+    },
+    {
+      "athlete": "athlete-646fa882-4f39-5d8c-be99-2ef9bd88ccf6",
+      "registered": "デイビッド グレ",
+      "university": "university-09be2d7c35bd",
+      "name": "ディビッド・グレ",
+      "results": [
+        "performance-dea41bd93345f91e641032e2",
+        "performance-85095accb431e04df0862f72"
+      ],
+      "priorRows": [
+        "candidate-ab1ffe27c5abc117fef90439",
+        "candidate-4db30dceb7c4227dae5864ef",
+        "candidate-d8b5489dc59f45120e3576a8",
+        "candidate-2721dbdc4d86f9b7e5e41b66"
+      ],
+      "sourceNames": [
+        "ディビッド　グレ",
+        "ディビッド グレ"
+      ]
+    }
+  ],
+  "studyPeriods": [
+    {
+      "athlete": "athlete-66d8f730-4d44-5d61-9017-79b203b2077a",
+      "registered": "中山 輝",
+      "university": "university-e7927b05501a",
+      "from": "2025-01-01",
+      "through": "2025-12-31",
+      "source": "https://uttfinsei.wordpress.com/2026/08/03/%E3%80%90%E4%B8%AD%E5%B1%B1%E9%95%B7m1%E3%80%91%E6%84%8F%E5%A4%96%E3%81%A8%E6%84%9F%E8%A6%9A%E6%B4%BE/",
+      "reviewed": true
+    }
+  ]
 }

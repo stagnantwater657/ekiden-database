@@ -58,7 +58,10 @@ def unique_object(pairs):
     return result
 
 
-def public_url(url, *, team_report=False):
+_TAMANA_2025 = "https://www.city.tamana.lg.jp/dl?q=151633_filelib_ade6aeb5639d21e0dff8cd15be5898ad.pdf"
+
+
+def public_url(url, *, team_report=False, tamana_half=False):
     require(isinstance(url, str) and url.startswith("https://") and len(url) <= 2048,
             "Expected public HTTPS source")
     parsed = urlsplit(url)
@@ -75,6 +78,7 @@ def public_url(url, *, team_report=False):
     for key, value in parse_qsl(parsed.query, keep_blank_values=True, strict_parsing=True):
         require((key in {"id", "gid", "t", "v", "year", "export", "raceId", "page"}
                  or (timer and key == "a")
+                 or (tamana_half and url == _TAMANA_2025 and key == "q")
                  or (team_report and key == "p" and value.isdecimal()))
                 and re.fullmatch(r"[A-Za-z0-9_.-]{1,96}", value), "Unsupported source parameter")
 
@@ -99,8 +103,15 @@ def x_review(entry):
             and re.fullmatch(r"https://x\.com/[A-Za-z0-9_]{1,15}/status/[1-9][0-9]{0,19}", entry["url"]),
             "Unapproved X result sheet")
     review = matched[0]
-    require(set(review) == {"entry", "account_source", "publisher", "school", "rows_sha256"}
-            and HASH.fullmatch(review["rows_sha256"])
+    # Some archived sheets gained a second, independently reviewed set of
+    # rows. Keep the first transcript replayable; never accept a merged file.
+    fields = {"entry", "account_source", "publisher", "school", "rows_sha256"}
+    require(set(review) in (fields, fields | {"supplement_sha256"})
+            and isinstance(review["rows_sha256"], str) and HASH.fullmatch(review["rows_sha256"])
+            and ("supplement_sha256" not in review
+                 or (isinstance(review["supplement_sha256"], str)
+                     and HASH.fullmatch(review["supplement_sha256"])
+                     and review["supplement_sha256"] != review["rows_sha256"]))
             and ((review["publisher"] == "organizer" and review["school"] is None)
                  or (review["publisher"] == "team" and isinstance(review["school"], str)
                      and review["school"].strip())), "Invalid X review")
@@ -115,7 +126,8 @@ def x_rows(path, data, entry):
     require(proof and data.startswith((b"\xff\xd8\xff", b"\x89PNG\r\n\x1a\n"))
             and sha256(data) == entry["sha256"], "Invalid X sheet bytes")
     transcript = path.with_name(path.name + ".rows.json").read_bytes()
-    require(sha256(transcript) == proof["rows_sha256"], "X transcript digest mismatch")
+    require(sha256(transcript) in (proof["rows_sha256"], proof.get("supplement_sha256")),
+            "X transcript digest mismatch")
     rows = json.loads(transcript, object_pairs_hook=unique_object)
     require(isinstance(rows, list) and rows, "Missing X results")
     for item in rows:
@@ -152,7 +164,12 @@ def validate(entry):
         require(is_team and entry["url"].startswith("https://") and metadata in teams,
                 "Unapproved university team report")
     if not entry["url"].startswith("http://"):
-        public_url(entry["url"], team_report=is_team)
+        tamana = entry["layout"] == "tamana-2025-half"
+        if tamana:
+            require(entry["url"] == _TAMANA_2025 and entry["sha256"] ==
+                    "13df874020eccca2d02268fa25e7b985b11405ae0fd42a6273d2a5157ff46133",
+                    "Unapproved Tamana document")
+        public_url(entry["url"], team_report=is_team, tamana_half=tamana)
     require(datetime.date.fromisoformat(entry["date"]).isoformat() == entry["date"],
             "Expected YYYY-MM-DD")
     if "date_end" in entry:
@@ -289,6 +306,76 @@ def track_json(data, entry):
 
 def parse_bytes(data, e):
     require(e["kind"] != "x-image", "Use Catalogue to verify X image and transcript")
+    if e["layout"] in {
+        "team-2025-school",
+        "meets-2025-review",
+        "nssu-2025-review",
+        "nssu-2025-single",
+        "nssu-2025-grouped",
+        "tamana-2025-half",
+        "rku-2025-finals",
+        "team-2025-track",
+        "archive-2025",
+        "road-2025-review",
+        "team-2025-review",
+        "track-2025-review",
+        "html-2025-review"
+    }:
+        # The adapter only covers reviewed partitions, not arbitrary documents
+        # using the same domain or a similar table heading.
+        approved = json.loads(pathlib.Path(__file__).with_name("season25-partitions.json").read_bytes(),
+                              object_pairs_hook=unique_object)
+        require(sha256(data) == e["sha256"] and
+                {k: v for k, v in e.items() if k != "path"} in approved,
+                "Unapproved 2025 result partition")
+        if e["layout"] in {"team-2025-school"}:
+            if __package__:
+                from . import season25_school
+            else:
+                import season25_school
+            return season25_school.parse(data, e)
+        if e["layout"] in {"meets-2025-review"}:
+            if __package__:
+                from . import season25_meets
+            else:
+                import season25_meets
+            return season25_meets.parse(data, e)
+        if e["layout"] in {"tamana-2025-half", "rku-2025-finals", "nssu-2025-single", "nssu-2025-grouped"}:
+            if __package__:
+                from . import season25_finals
+            else:
+                import season25_finals
+            return season25_finals.parse(data, e)
+        if e["layout"] in {"nssu-2025-review"}:
+            if __package__:
+                from . import season25_nssu
+            else:
+                import season25_nssu
+            return season25_nssu.parse(data, e)
+        if e["layout"] in {"team-2025-track", "track-2025-review"}:
+            if __package__:
+                from . import season25_track
+            else:
+                import season25_track
+            return season25_track.parse(data, e)
+        if e["layout"] in {"archive-2025"}:
+            if __package__:
+                from . import performance_season25
+            else:
+                import performance_season25
+            return performance_season25.parse(data, e)
+        if e["layout"] in {"road-2025-review", "team-2025-review"}:
+            if __package__:
+                from . import season25_road
+            else:
+                import season25_road
+            return season25_road.parse(data, e)
+        if e["layout"] in {"html-2025-review"}:
+            if __package__:
+                from . import season25_html
+            else:
+                import season25_html
+            return season25_html.parse(data, e)
     if e["layout"].startswith("team-"):
         if __package__:
             from . import team_road, team_track, team_other
@@ -488,7 +575,11 @@ class Catalogue:
                     continue
                 if variant is not None:
                     require(row.get("variant") == variant, "HTTP result heading mismatch")
-                    if row.get("heat") is None:
+                    if entry["layout"] == "nssu-2025-single":
+                        require(row["heat"] is None and row["round"] == "final" and
+                                row["rank_scope"] == "overall" and row["rank"] > 0,
+                                "Invalid NSSU single final")
+                    elif row.get("heat") is None:
                         # Preserve the full-page pointer and every original field.
                         clipped = column_rows.get(row["locator"])
                         if clipped is None or dict(clipped, heat=None) != row:

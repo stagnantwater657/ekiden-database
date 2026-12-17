@@ -94,6 +94,24 @@ function indexMerges(plan: MergePlan) {
 
 const redirects = indexMerges(manifest);
 const reviewedNames = new Map((manifest.reviewedGroups as ReviewedGroup[]).map(g => [g.primaryId, g.displayName ?? g.name]));
+// A recovery changes the read model only. Source names, archived registrations
+// and IDs must remain reproducible even when a result omitted a surname glyph.
+for (const entry of policy.recoveredNames) {
+  const proof = performances.results.filter(r => entry.results.includes(r.id));
+  // Explicitly bind each printed separator to its result. The school may use
+  // a middle dot between kana names where the results use a space.
+  const printed = entry.sourceNames;
+  if (printed && (printed.length !== 2 || printed.some(text =>
+    !/^[ァ-ヺー]+[ 　][ァ-ヺー]+$/u.test(text) || text.replace(/[ 　]/u, "・") !== entry.name)))
+    throw new Error(`Invalid school name separator: ${entry.athlete}`);
+  if (reviewedNames.has(entry.athlete) || redirects.has(entry.athlete) ||
+      entry.results.length !== 2 || new Set(proof.map(r => r.source.sha256)).size !== 2 ||
+      proof.some(r => r.athleteId !== entry.athlete || r.universityId !== entry.university ||
+        r.registeredName !== entry.registered ||
+        r.observedName !== (printed ? printed[entry.results.indexOf(r.id)] : entry.name)))
+    throw new Error(`Invalid full-name evidence: ${entry.athlete}`);
+  reviewedNames.set(entry.athlete, entry.name);
+}
 export function canonicalRegistration(id: string, registeredName: string) {
   const athleteId = canonicalAthleteId(id);
   return { athleteId, registeredName: reviewedNames.get(athleteId) ?? registeredName };
@@ -108,6 +126,14 @@ export function mergedCatalog(db: Database, plan: MergePlan = manifest): Databas
   const resolve = (id: string) => aliases.get(id) ?? id;
   const athletes = new Map(db.athletes.map(a => [a.id, a]));
   if (athletes.size !== db.athletes.length) throw new Error("Duplicate athlete ID");
+  for (const entry of policy.recoveredNames) {
+    const card = athletes.get(entry.athlete);
+    if (!card) continue;
+    if (card.name !== entry.registered || rosterProfile(card.id) || officialProfile(card.id))
+      throw new Error(`Recheck full-name recovery: ${card.id}`);
+    athletes.set(card.id, { ...card, name: entry.name,
+      aliases: [...new Set([...(card.aliases ?? []), card.name])] });
+  }
   const entries = new Map(db.entries.map(e => [e.id, e]));
   const teams = new Map(db.teams.map(t => [t.id, t]));
   for (const group of plan.groups) {

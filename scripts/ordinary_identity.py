@@ -1,14 +1,17 @@
 """R19 ordinary results. Bind identity to a documented university, never to a selection."""
+from datetime import date
 import json
 from pathlib import Path
 import re
 
 if __package__:
+    from .bulk_identity import registration as bulk_registration
     from .bulk_identity import BulkIdentities, school, _official_finish, DAMAGED, NON_TEAM, key, near_name, spelling
     from .performance_documents import record_id, require, unique_object
     from .race_day_identity import REVIEW_HOLDS, REVIEWED_HEATS
     from . import performance_documents as docs
 else:
+    from bulk_identity import registration as bulk_registration
     from bulk_identity import BulkIdentities, school, _official_finish, DAMAGED, NON_TEAM, key, near_name, spelling
     from performance_documents import record_id, require, unique_object
     from race_day_identity import REVIEW_HOLDS, REVIEWED_HEATS
@@ -19,9 +22,33 @@ EVIDENCE = Path(__file__).with_name("ordinary-evidence.json")
 # Only interchangeable glyphs. A reading, edit distance or surname is never an ID.
 FORMS = str.maketrans({"眞": "真", "遙": "遥", "\U00020bb7": "吉", "宫": "宮", "ヶ": "ケ"})
 
+PDF_RADICALS = str.maketrans("⻄⻑⻘⺒", "西長青巳")
+# Unmapped radicals and supplementary private-use characters need source review.
+UNREADABLE = re.compile(r"[\u2e80-\u2eff\u2f00-\u2fd5\U000f0000-\U000ffffd\U00100000-\U0010fffd]")
+
+
+def normalize_radicals(text):
+    return (text or "").translate(PDF_RADICALS)
+
+
+def registration(row, day, digest):
+    """Propose a legible ordinary card without altering the source record or its ID."""
+    title = normalize_radicals(row["athlete_name_original"])
+    require(not UNREADABLE.search(title), "Unresolved character in registration")
+    return bulk_registration(dict(row, athlete_name_original=title), day, digest)
+
+
+def _date(value):
+    if isinstance(value, str) and re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
+        try:
+            return date.fromisoformat(value)
+        except ValueError:
+            pass
+    return None
+
 
 def name_key(value):
-    return re.sub("[\ufe00-\ufe0f\U000e0100-\U000e01ef]", "", key(value)).translate(FORMS)
+    return re.sub("[\ufe00-\ufe0f\U000e0100-\U000e01ef]", "", key(normalize_radicals(value))).translate(FORMS)
 
 
 class OrdinaryIdentities(BulkIdentities):
@@ -98,25 +125,46 @@ class OrdinaryIdentities(BulkIdentities):
         held.update({k: "ORGANIZER_PREFERRED" for k in secondary})
         return ready, held
 
+    def university(self, raw):
+        # BulkIdentities.affiliation still binds scoped exceptions to the original label.
+        return super().university(normalize_radicals(raw))
+
     def affiliation(self, row):
-        label = self.school(row["school_name_original"])
+        label = self.school(normalize_radicals(row["school_name_original"]))
         if label in self.selections or re.search(r"選抜|学生連合|学連連合|学連$|選考チーム", label):
             return None
         return super().affiliation(row)
 
     def __init__(self, registry, records=()):
-        self.selections = {school(t["name"]) for t in registry.get("teams", [])
+        self.selections = {school(normalize_radicals(t["name"])) for t in registry.get("teams", [])
                            if t.get("kind") in ("association-selection", "overseas-selection")}
         records = tuple(records)
         super().__init__(registry, records)
         self.targets = registry.get("reviewed_targets", {})
         policy = json.loads(EVIDENCE.read_bytes(), object_pairs_hook=unique_object)
         self.transitions = policy["transitions"]
+        self.study_periods = policy.get("studyPeriods", [])
         self.holds = policy["holds"]
         self.links = policy["links"]
         self.conflicts = {(name_key(name), uid) for name, uid in policy["conflicts"]}
+        # A recovered surname does not license future matches on the truncated
+        # registration. Only replay the already archived exact source rows.
+        self.truncated = {
+            (item["university"], name_key(item["registered"])): set(item["priorRows"])
+            for item in policy.get("recoveredNames", [])
+        }
         self.known = {}
         self.exclusions = policy.get("excludedRows", {})
+        # Bind a card with a normalized PDF name to its exact original registration.
+        origins = {(r["source_file_sha256"], r["source_record_pointer"]): r for r in records}
+        for aid, loc in registry.get("registration_rows", {}).items():
+            row = origins.get(loc)
+            if row is None or aid in self.origins:
+                continue
+            raw = row["athlete_name_original"]
+            if (normalize_radicals(raw) != raw
+                    and spelling(normalize_radicals(raw)) == self.matcher.athletes[aid]["name"]):
+                self.origins[aid] = self.affiliation(row)
         # A university spelling may repair a truncated name on the result
         # used to open a new card. Never extend that repair to other schools.
         for row in records:
@@ -180,6 +228,61 @@ class OrdinaryIdentities(BulkIdentities):
             self.by_name[norm].add(aid)
             self.school_names[uid].add((norm, aid))
 
+    def _verified_period(self, row, aid, uid, candidates):
+        """Extend a documented move only inside an explicitly reviewed school period."""
+        if candidates != {aid} or aid in self.evidence[1]:
+            return False
+        registered = self.matcher.athletes[aid]["name"]
+        printed = spelling(normalize_radicals(row["athlete_name_original"]))
+        if self.name(printed)[0] != self.name(registered)[0]:
+            return False
+        start = _date(row.get("race_date"))
+        end = _date(row.get("race_date_end", row.get("race_date")))
+        if not start or not end or end < start:
+            return False
+        periods = []
+        for period in self.study_periods:
+            if period.get("athlete") != aid:
+                continue
+            first, last = _date(period.get("from")), _date(period.get("through"))
+            if not first or not last or last < first:
+                return False
+            if start <= last and first <= end:
+                if (period.get("reviewed") is not True or period.get("university") != uid
+                        or period.get("registered") != registered or start < first or end > last):
+                    return False
+                periods.append(period)
+        if len(periods) != 1:
+            return False
+        period = periods[0]
+        source = period.get("source")
+        if not isinstance(source, str) or not source.startswith("https://"):
+            return False
+        # The period alone cannot establish an identity. Recheck the previously
+        # approved transition rows against dated facts for both universities.
+        anchors = set()
+        for fact in self.matcher.history.get(aid, ()):
+            school_id, day = fact.get("university_id"), _date(fact.get("date"))
+            if not school_id or not day:
+                continue
+            if period["from"] <= fact["date"] <= period["through"] and school_id != uid:
+                return False
+            rid = fact.get("source_record_id")
+            step = self.transitions.get(rid)
+            if not step:
+                continue
+            proof = self.evidence[0].get((aid, rid))
+            if (not proof or not fact.get("source_row")
+                    or proof[1:5] != (school_id, fact["date"], step.get("observed"), fact["source_row"])
+                    or step.get("athlete") != aid or step.get("registered") != registered
+                    or step.get("source") != source or step.get("date") != fact["date"]
+                    or step.get("university") != school_id):
+                return False
+            anchors.add((step.get("origin"), school_id))
+        origins = {origin for origin, _ in anchors}
+        return (len(origins) == 1 and origins <= self.known[aid]
+                and len(self.known[aid]) > 1 and {school_id for _, school_id in anchors} == self.known[aid])
+
     def resolve(self, row):
         rid = record_id(row)
         uid = self.affiliation(row)
@@ -196,9 +299,13 @@ class OrdinaryIdentities(BulkIdentities):
             return None, "CONTRADICTION"
         if not uid:
             return None, "NON_TEAM" if NON_TEAM.search(self.school(row["school_name_original"])) else "SCHOOL"
-        if not name or (DAMAGED.search(title) and not (link and link.get("reviewed"))):
+        if not name or ((DAMAGED.search(title) or UNREADABLE.search(normalize_radicals(raw)))
+                        and not (link and link.get("reviewed"))):
             return None, "INCOMPLETE"
         if (name, uid) in self.conflicts:
+            return None, "CONTRADICTION"
+        prior = self.truncated.get((uid, name))
+        if prior is not None and rid not in prior and not link:
             return None, "CONTRADICTION"
         candidates = self.by_name.get(name, set())
         if self.matcher.reviewed:
@@ -248,7 +355,8 @@ class OrdinaryIdentities(BulkIdentities):
         if not same:
             return None, "NEW_CARD"
         aid = same[0]
-        if not transition and self.known[aid] != {uid}:
+        if (not transition and self.known[aid] != {uid}
+                and not self._verified_period(row, aid, uid, candidates)):
             return None, "CONTRADICTION"
         athlete = self.matcher.athletes[aid]
         year = self.name(raw)[1]

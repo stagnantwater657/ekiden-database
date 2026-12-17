@@ -24,11 +24,11 @@ class ReviewedSources(unittest.TestCase):
         for rule in rules:
             reviewed = docs._REVIEWED_COLUMN_LINES.get(rule["sha256"], {})
             counts.append(sum(len(set(reviewed.get(p, ()))) for p in rule["pages"]))
-        self.assertEqual(counts, [10, 17, 1, 0, 6, 4, 15])
+        self.assertEqual(counts, [10, 17, 1, 0, 6, 4, 15] + [0] * 37)
         self.assertEqual(sum(len(lines) for pages in docs._REVIEWED_COLUMN_LINES.values()
                              for lines in pages.values()), 53)
 
-    def test_only_seven_reviewed_partitions(self):
+    def test_only_reviewed_partitions(self):
         rules = json.loads(docs.OFFICIAL_HTTP.read_bytes())
         files = {
             "05-30": "8a1bc9f22cb8a6ac39540d72f7ef92ace0a3ee4a889b25b5c5890526379e95ea",
@@ -44,7 +44,20 @@ class ReviewedSources(unittest.TestCase):
             ("11-28", "11-28", "5000m", "ncg-27", 12, 12),
             ("11-28", "11-29", "10000m", "nssu-334", 13, 18),
         ]
-        self.assertEqual(len(rules), len(expected))
+        self.assertEqual(len(rules), len(expected) + 37)
+        # The 2025 supplement is a separate, exact allowlist. It cannot
+        # grant new single-mark exceptions to the 2026 column parser.
+        extra = rules[len(expected):]
+        self.assertEqual(docs.sha256(json.dumps(extra[:28], sort_keys=True).encode()),
+                         "52e8013b6300a1375d41e12159f99008c40230ba1a46d909f597f4b99912b073")
+        self.assertEqual(docs.sha256(json.dumps(extra[28:], sort_keys=True).encode()),
+                         "037ad897a64082c7cafab06603e902c47bb84f00101703bee09188eed97df58d")
+        for rule in extra:
+            self.assertTrue(rule["date"].startswith("2025-"))
+            self.assertEqual(docs.validate(entry(rule)), rule["variant"])
+            with self.assertRaises(ValueError):
+                docs.validate(dict(entry(rule), pages=[4999]))
+        rules = rules[:len(expected)]
         for pdf, day, event, meet, first, last in expected:
             prefix, number = meet.split("-")
             title = "NITTAIDAI Challenge Games" if prefix == "ncg" else "日本体育大学長距離競技会"

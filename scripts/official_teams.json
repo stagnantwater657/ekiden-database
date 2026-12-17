@@ -389,5 +389,271 @@
     "event": "half-marathon",
     "meet_id": "shibetsu-half-39-2026",
     "meet_name": "第39回サフォークランド士別ハーフマラソン"
+  },
+  {
+    "sha256": "5d7305e812581294d6d6cbb098c33d1f029a352e2fea6639e0463aeaf6b1cf76",
+    "url": "https://www.hue.ac.jp/circle/taiku/rikujo/result/2025%28R07%29/20250923%E5%85%A8%E6%97%A5%E6%9C%AC%E5%A4%A7%E5%AD%A6%E9%A7%85%E4%BC%9D%E4%B8%AD%E5%9B%9B%E5%9B%BD%E4%BA%88%E9%81%B8%E4%BC%9A.pdf",
+    "kind": "track-pdf",
+    "layout": "team-2025-track",
+    "pages": [
+      1
+    ],
+    "event": "10000m",
+    "meet_id": "E25-c19edbfe652078b5db",
+    "meet_name": "第57回全日本大学駅伝対校選手権大会 中国四国地区予選会",
+    "date": "2025-09-23"
+  },
+  {
+    "sha256": "d45bacaeee767c10cb17d9ee9bc137e462d8c7a1826bfa5bc6761cb6ab72206d",
+    "url": "https://www.cgu.ac.jp/club/sports/ekiden/result/result2024.html",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-2eb92c981fdb20aa21",
+    "meet_name": "第41回守谷ハーフマラソン大会",
+    "date": "2025-02-02"
+  },
+  {
+    "sha256": "2f086b333684372863d67a52bb74f7872c592da57bc950d28e0f3ff2368e83ad",
+    "url": "https://juntendo-longdistance.com/result/%E7%AC%AC41%E5%9B%9E%E5%AE%88%E8%B0%B7%E3%83%8F%E3%83%BC%E3%83%95%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B3/",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-2eb92c981fdb20aa21",
+    "meet_name": "第41回守谷ハーフマラソン大会",
+    "date": "2025-02-02"
+  },
+  {
+    "sha256": "5f96c0c6bb13ed9da1bfee6b3b1e7c2c5397f0f805253bc4c592a546fb8464c5",
+    "url": "https://www.rikkyo-ekiden.jp/2025-02-02-%e7%ac%ac47%e5%9b%9e%e7%a5%9e%e5%a5%88%e5%b7%9d%e3%83%9e%e3%83%a9%e3%82%bd%e3%83%b3/",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-a72e96d3425dbc7770",
+    "meet_name": "第47回神奈川マラソン",
+    "date": "2025-02-02"
+  },
+  {
+    "sha256": "ffbb376ce765c3e315a0c1f60155db6e58f7a8f031fff4b75b2bedf6340bda91",
+    "url": "https://juntendo-longdistance.com/result/%E7%AC%AC47%E5%9B%9E%E7%A5%9E%E5%A5%88%E5%B7%9D%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B3/",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-a72e96d3425dbc7770",
+    "meet_name": "第47回神奈川マラソン",
+    "date": "2025-02-02"
+  },
+  {
+    "sha256": "d45bacaeee767c10cb17d9ee9bc137e462d8c7a1826bfa5bc6761cb6ab72206d",
+    "url": "https://www.cgu.ac.jp/club/sports/ekiden/result/result2024.html",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-b0a99abb8c6fa53a48",
+    "meet_name": "立川シティハーフマラソン2025",
+    "date": "2025-03-09"
+  },
+  {
+    "sha256": "86815ecda9346789d0a7b9b4ca892b82c23ffe0a6aaef2c79cd80c4c3dc2ba68",
+    "url": "https://www.kokugakuin.com/result/2705/",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-b0a99abb8c6fa53a48",
+    "meet_name": "立川シティハーフマラソン2025",
+    "date": "2025-03-09"
+  },
+  {
+    "sha256": "d917cb067b14c3db9d1a0efa4cdeb76bdb29c0e823677fcce662d794e8f6f12b",
+    "url": "https://juntendo-longdistance.com/result/%E7%AB%8B%E5%B7%9D%E3%82%B7%E3%83%86%E3%82%A3%E3%83%8F%E3%83%BC%E3%83%95%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B32025/",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-b0a99abb8c6fa53a48",
+    "meet_name": "立川シティハーフマラソン2025",
+    "date": "2025-03-09"
+  },
+  {
+    "sha256": "58d06d9cba81d211c680c0a3d51c24d3de1442e920b66c7dc01afeef2c234cfb",
+    "url": "https://www.cgu.ac.jp/club/sports/ekiden/result/index_.html",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-2e1b16df72b76210d0",
+    "meet_name": "第37回焼津大学対校ペアマラソン",
+    "date": "2025-04-06"
+  },
+  {
+    "sha256": "31ec4962b31e55c2b8315d56c438e41084f57d63a63ff945dc61b58f47d41af6",
+    "url": "https://ekiden.kanagawa-u.ac.jp/record/2025.html",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-b4b9f44d3054ba9381",
+    "meet_name": "第36回西湖ロードレース",
+    "date": "2025-06-15"
+  },
+  {
+    "sha256": "31ec4962b31e55c2b8315d56c438e41084f57d63a63ff945dc61b58f47d41af6",
+    "url": "https://ekiden.kanagawa-u.ac.jp/record/2025.html",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-cd94025ccd0cfb0d83",
+    "meet_name": "マラソンフェスティバルIN国営昭和記念公園EARLYSUMMER",
+    "date": "2025-06-21"
+  },
+  {
+    "sha256": "58d06d9cba81d211c680c0a3d51c24d3de1442e920b66c7dc01afeef2c234cfb",
+    "url": "https://www.cgu.ac.jp/club/sports/ekiden/result/index_.html",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-2b41e233a6d4cf1f13",
+    "meet_name": "2025函館マラソン",
+    "date": "2025-06-29"
+  },
+  {
+    "sha256": "2e20e5a9c92799a30a8c1a1c7b1e2f0ca2d2cd9162a2be1cb7dcc2ae01865018",
+    "url": "https://juntendo-longdistance.com/result/2025%E5%87%BD%E9%A4%A8%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B3%EF%BC%88%E5%8D%83%E4%BB%A3%E5%8F%B0%E5%85%AC%E5%9C%92%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4-%E7%99%BA%E7%9D%80%EF%BC%89/",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-2b41e233a6d4cf1f13",
+    "meet_name": "2025函館マラソン",
+    "date": "2025-06-29"
+  },
+  {
+    "sha256": "58d06d9cba81d211c680c0a3d51c24d3de1442e920b66c7dc01afeef2c234cfb",
+    "url": "https://www.cgu.ac.jp/club/sports/ekiden/result/index_.html",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-7d229e42769d7f8879",
+    "meet_name": "第38回サフォークランド士別ハーフマラソン大会",
+    "date": "2025-07-13"
+  },
+  {
+    "sha256": "612e7cbd78c0985b8118a8713d223cec1ea810cc8ec43000bd99798844fcbae0",
+    "url": "https://juntendo-longdistance.com/result/%E7%AC%AC38%E5%9B%9E%E3%82%B5%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%89%E5%A3%AB%E5%88%A5%E3%83%8F%E3%83%BC%E3%83%95%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B3%E5%A4%A7%E4%BC%9A/",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-7d229e42769d7f8879",
+    "meet_name": "第38回サフォークランド士別ハーフマラソン大会",
+    "date": "2025-07-13"
+  },
+  {
+    "sha256": "76552df04b528d8af48b89a2d8144eafa20e5cb2e34c7a526a025681ce65a255",
+    "url": "https://www.rikkyo-ekiden.jp/2025-11-30%e6%97%a5-%e5%b0%8f%e6%b1%9f%e6%88%b8%e5%b7%9d%e8%b6%8a%e3%83%8f%e3%83%bc%e3%83%95%e3%83%9e%e3%83%a9%e3%82%bd%e3%83%b32025-2/",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-924f30c9e9c5442efd",
+    "meet_name": "小江戸川越ハーフマラソン2025",
+    "date": "2025-11-30"
+  },
+  {
+    "sha256": "45ff25943bef085bec4a63f4524f97d324abe7ddf9337de617ac4f27c5783dd4",
+    "url": "https://www.rikkyo-ekiden.jp/2025-4-5-%e7%ac%ac58%e5%9b%9e%e6%9d%b1%e4%ba%ac%e5%85%ad%e5%a4%a7%e5%ad%a6%e5%af%be%e6%a0%a1%e9%99%b8%e4%b8%8a%e7%ab%b6%e6%8a%80%e5%a4%a7%e4%bc%9a/",
+    "kind": "html",
+    "layout": "team-2025-school",
+    "pages": [],
+    "event": "5000m",
+    "meet_id": "E25-bb32dde1d0c38dd64b",
+    "meet_name": "第58回東京六大学対校陸上競技大会",
+    "date": "2025-04-05"
+  },
+  {
+    "sha256": "5c2ed02b54d792a5de844779fb814c6e3d823e2003d42c64e9e70aa8a0527b8a",
+    "url": "https://www.rikkyo-ekiden.jp/2025-4-19%e5%9c%9f-%e7%ac%ac86%e5%9b%9e%e6%b3%95%e6%94%bf%e5%a4%a7%e5%ad%a6%e7%ab%b6%e6%8a%80%e4%bc%9a/",
+    "kind": "html",
+    "layout": "team-2025-school",
+    "pages": [],
+    "event": "5000m",
+    "meet_id": "E25-97ea932cf26ffcb5c2",
+    "meet_name": "第86回法政大学競技会",
+    "date": "2025-04-19"
+  },
+  {
+    "sha256": "9d0a70dc31952d2cb0556fcf7f98380769413e26630c248a713e8367698c8c47",
+    "url": "https://www.rikkyo-ekiden.jp/2025-4-20-%e7%ac%ac1%e5%9b%9e%e5%9b%bd%e5%a3%ab%e8%88%98%e5%a4%a7%e5%ad%a6%e5%ad%a6%e5%86%85%e7%ab%b6%e6%8a%80%e4%bc%9a%e3%83%bb%e5%a4%9a%e6%91%a9%e5%b7%9d%e4%bc%9a/",
+    "kind": "html",
+    "layout": "team-2025-school",
+    "pages": [],
+    "event": "10000m",
+    "meet_id": "E25-7ed687b18ef5f9e6bb",
+    "meet_name": "第1回国士舘大学学内競技会・多摩川会",
+    "date": "2025-04-20"
+  },
+  {
+    "sha256": "19a2ced0965eece2830117bdc9b48602323c7fe1e9d7e9835d07ce566ed4ab3b",
+    "url": "https://www.rikkyo-ekiden.jp/2025-6-22%e6%97%a5-%e3%81%82%e3%81%8a%e3%82%82%e3%82%8a%e3%83%87%e3%82%a3%e3%82%b9%e3%82%bf%e3%83%b3%e3%82%b9%e3%83%81%e3%83%a3%e3%83%ac%e3%83%b3%e3%82%b8%e8%a8%98%e9%8c%b2%e4%bc%9a/",
+    "kind": "html",
+    "layout": "team-2025-school",
+    "pages": [],
+    "event": "10000m",
+    "meet_id": "E25-8d6cafa8245ea50dd7",
+    "meet_name": "あおもりディスタンスチャレンジ記録会",
+    "date": "2025-06-22"
+  },
+  {
+    "sha256": "c195144cc81a8eb41a3ca7360159e8884e0bdf308ae478fd9cb6664aca361325",
+    "url": "https://www.kokugakuin.com/result/3609/",
+    "kind": "html",
+    "layout": "team-2025-school",
+    "pages": [],
+    "event": "10000m",
+    "meet_id": "E25-4c735a0b524dcc2400",
+    "meet_name": "2025八王子ロングディスタンス",
+    "date": "2025-11-22"
+  },
+  {
+    "sha256": "e1778f756aa17666b89d165f8b602a2b1e7f97dafab5421852185403968e94ed",
+    "url": "https://soka-ekiden.com/play/?p=20825",
+    "kind": "html",
+    "layout": "team-2025-school",
+    "pages": [],
+    "event": "10000m",
+    "meet_id": "E25-4c735a0b524dcc2400",
+    "meet_name": "2025八王子ロングディスタンス",
+    "date": "2025-11-22"
+  },
+  {
+    "sha256": "7669dedf0b0c00eb709deac1b108ffe0c1c32c9cdcc6fc968ea9bc8b3145a408",
+    "url": "https://www.rikkyo-ekiden.jp/2025-12-13%e5%9c%9f-%e4%bb%a4%e5%92%8c7%e5%b9%b4%e5%ba%a6%e6%96%b0%e5%ba%a7%e5%b8%82%e5%86%ac%e5%ad%a3%e8%a8%98%e9%8c%b2%e4%bc%9a/",
+    "kind": "html",
+    "layout": "team-2025-school",
+    "pages": [],
+    "event": "5000m",
+    "meet_id": "E25-50e6b3e817ba656107",
+    "meet_name": "令和7年度新座市冬季記録会",
+    "date": "2025-12-13"
+  },
+  {
+    "sha256": "31ec4962b31e55c2b8315d56c438e41084f57d63a63ff945dc61b58f47d41af6",
+    "url": "https://ekiden.kanagawa-u.ac.jp/record/2025.html",
+    "kind": "html",
+    "layout": "team-2025-review",
+    "pages": [],
+    "event": "half-marathon",
+    "meet_id": "E25-7d229e42769d7f8879",
+    "meet_name": "第38回サフォークランド士別ハーフマラソン大会",
+    "date": "2025-07-13"
   }
 ]

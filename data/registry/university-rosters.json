@@ -8519,6 +8519,510 @@
       "revision": "a063e156baa8fb0fb49b6794f9e94c549fdd344d2eed90d695484f5f0f3722ba",
       "locator": "/html/table/2/row/10",
       "coverage": "Official affiliation 滋賀県立大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-3da5472e6a787bf2",
+      "title": "2024年度関東学連春季オープン競技会",
+      "url": "https://www.kgrr.org/event/event/2024/StaRt/rel119.html",
+      "collectedAt": "2026-12-16",
+      "revision": "1c27293eb48550fc5cdaf65f1f667170a57bc1e40d8a3285e34743277c665a0d",
+      "locator": "/html/table/2/row/18",
+      "coverage": "Official affiliation 玉川大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-c2d73f84fa446e18",
+      "title": "大阪マラソン2025",
+      "url": "https://www.jaaf.or.jp/files/competition/document/1915-7.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "5d06c643ee511ae405a1e753e1ea83d70ddeb0d5dc8223ec5e5fc4ff663f6bc6",
+      "locator": "/pdf/page/7/line/767",
+      "coverage": "Official affiliation 都留文科大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-81550e30d3f528db",
+      "title": "2024年度第2回学連競技会",
+      "url": "https://gold.jaic.org/jaic/icaak/record/2024/20_GK2/rel093.html",
+      "collectedAt": "2026-12-16",
+      "revision": "4012accb7a7c62b9331966a76c019cd8b621b9d672a7c8582f3ef9dd45a7dd9b",
+      "locator": "/html/table/2/row/12",
+      "coverage": "Official affiliation 大阪工業大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-42da108052968dc4",
+      "title": "第120回平成国際大学長距離競技会",
+      "url": "https://drive.google.com/file/d/1mZGdnkyZ6XbmYG9Lvhxek_1QcWyNLPvJ/view",
+      "collectedAt": "2026-12-16",
+      "revision": "452f145725fc07a49932a936035392407a1a1fbab64440dc4d82cbc6a4fdc6c0",
+      "locator": "/pdf/page/9/line/59/slot/1",
+      "coverage": "Official affiliation 文教大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-a15869ce3e878993",
+      "title": "第77回北海道学生陸上競技対校選手権大会",
+      "url": "https://games.athleteranking.com/gamedata.php?gid=aa512025011",
+      "collectedAt": "2026-12-16",
+      "revision": "32f490b12128412495b1db5d860238595f902f749e2f86018bf35b0096c2adba",
+      "locator": "/html/table/1/row/23",
+      "coverage": "Official affiliation 学連・釧路公立大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-1755cc83738a0401",
+      "title": "第238回東海大学長距離競技会",
+      "url": "https://www.go-tokai-ekiden.com/file/238_result.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "488e73e86a3f28d548b7f6f62c4669ec78d9b455cbc9c8f61642dc1196381b7a",
+      "locator": "/pdf/page/9/line/38",
+      "coverage": "Official affiliation 北里大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-d825f57aecbe3edf",
+      "title": "第71回岡山県陸上競技選手権大会",
+      "url": "https://gold.jaic.org/jaic/member/okayama/2025/kensen/rel045.html",
+      "collectedAt": "2026-12-16",
+      "revision": "109449bfe298903900c5f9fbdb3fb0377fd3b9c8b60d6891d7669d44b7402d1b",
+      "locator": "/html/table/2/row/7",
+      "coverage": "Official affiliation 工学院大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-8b58670cff6acec8",
+      "title": "第239回東海大学長距離競技会",
+      "url": "https://www.go-tokai-ekiden.com/file/239_result.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "23681e56dc339989569664d10ef028a2dedabd3ba4fad48195c1ca3bbb5962e8",
+      "locator": "/pdf/page/14/line/23",
+      "coverage": "Official affiliation 成城大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-84b52546d274bd67",
+      "title": "2025第1回長距離強化記録会",
+      "url": "https://gold.jaic.org/jaic/icaak/record/2025/7_1stLONG/rel011.html",
+      "collectedAt": "2026-12-16",
+      "revision": "259b7202a7bd436bcbab28a06173952978915aef0bd1dfa891a16d7252e1d186",
+      "locator": "/html/table/2/row/22",
+      "coverage": "Official affiliation 四国大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-a4006b12f5d3586f",
+      "title": "第77回西日本医科学生総合体育大会陸上競技部門",
+      "url": "https://gold.jaic.org/jaic/member/kagosima/2025/result/ishigaku2/rel051.html",
+      "collectedAt": "2026-12-16",
+      "revision": "94e9a631fce9557150c438244a2db35f23d5029e5c471c3bd5a99b978707499c",
+      "locator": "/html/table/2/row/14",
+      "coverage": "Official affiliation 奈良県立医大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-fc6b609efd9c12bf",
+      "title": "第77回西日本医科学生総合体育大会陸上競技部門",
+      "url": "https://gold.jaic.org/jaic/member/kagosima/2025/result/ishigaku2/rel050.html",
+      "collectedAt": "2026-12-16",
+      "revision": "2d9e1ca661c22b680ec5842a700f9da1dd93259ae659f0338dc604cf1f5cc2fc",
+      "locator": "/html/table/2/row/15",
+      "coverage": "Official affiliation 金沢医科大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-d2aa1b510da103fb",
+      "title": "第241回東海大学長距離競技会",
+      "url": "https://www.go-tokai-ekiden.com/file/result.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "fc1c62ae342cfc468472d0a5b430299040638f459e6f9be9a6538bbb6d12600a",
+      "locator": "/pdf/page/11/line/28",
+      "coverage": "Official affiliation 神奈川工科大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-8d312ea364768f78",
+      "title": "第241回東海大学長距離競技会",
+      "url": "https://www.go-tokai-ekiden.com/file/result.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "fc1c62ae342cfc468472d0a5b430299040638f459e6f9be9a6538bbb6d12600a",
+      "locator": "/pdf/page/12/line/92",
+      "coverage": "Official affiliation 星槎大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-3d9c051179cfd696",
+      "title": "第38回上尾シティハーフマラソン",
+      "url": "https://ageocity-marathon.com/result/img/2025/half-m-daigaku.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "f8fe2f3f0fca0d6e3a500d02eb2fa0face3a6923b04bbc8384bb3ead53176879",
+      "locator": "/pdf/page/17/line/17",
+      "coverage": "Official affiliation 宇都宮大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-4c98ac0c332a888b",
+      "title": "第35回大田原マラソン大会",
+      "url": "https://www.ohtawara-marathon.com/2025/wp-content/uploads/2025/12/35th_marathon_men-1.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "f5eba6772edf1ec2bb42f4f152b7225d5c7b5e11ba8a029866d0801936508eba",
+      "locator": "/pdf/page/29/line/66",
+      "coverage": "Official affiliation 麻布大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-23694a2df6f430f4",
+      "title": "第127回平成国際大学長距離競技会",
+      "url": "https://drive.google.com/file/d/12cQgdIkRa9T9HeGp9IO867-s2eilduPb/view",
+      "collectedAt": "2026-12-16",
+      "revision": "2c478f6906deec6e35f3ddeda19d22da686021c932b587e1e179d9372e1e8872",
+      "locator": "/pdf/page/25/line/47/slot/1",
+      "coverage": "Official affiliation 聖学院大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-225977eba671a76d",
+      "title": "第324回日本体育大学長距離競技会兼第18回NITTAIDAI Challenge Games",
+      "url": "http://ld.nssu-athletic.com/uploads/2025/2025-11-15_result.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "354150a37e2cd703e2ae7ac2fb5caafff39e6ef0984012641008b3404a371e74",
+      "locator": "/pdf/page/1/line/53/slot/2",
+      "coverage": "Official affiliation 沖縄国際大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-176e81e7b5c91d79",
+      "title": "第72回勝田全国マラソン",
+      "url": "https://www.katsutamarathon.jp/wp-content/uploads/2025/02/result-men-marathon.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "1a03aa02fdf0d9fc156f81ff19d1a49388e863a8abc61e2cd3329ecc43429a82",
+      "locator": "/pdf/page/7/line/38/finish/38",
+      "coverage": "Official affiliation 産業能率大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-75805a087f0cdb21",
+      "title": "2025大阪ハーフマラソン",
+      "url": "https://gold.jaic.org/icaak/convention/2024/%E8%B3%87%E6%96%99/18_HALF/Results%202025%20Osaka%20Half%20Marathon%2020250126-173-181.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "4dd2943fc1194a707a9dfd5f5198005bf390fa069b645fd6599da3a5022142bb",
+      "locator": "/pdf/page/4/line/29",
+      "coverage": "Official affiliation 奈良県立大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-288a1b9bba2f3dbb",
+      "title": "びわ湖マラソン2025",
+      "url": "https://srkshiga.com/wp-content/themes/srkshiga_res/data/2025/m03/biwako_marathon2025_01_men_sogo.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "08cc0a06db3df87585e2926b1385d5837086ebf4782138d0cd6800df05aced39",
+      "locator": "/pdf/page/25/line/10/finish/10",
+      "coverage": "Official affiliation 名古屋学院大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-71c485ea79830fae",
+      "title": "びわ湖マラソン2025",
+      "url": "https://srkshiga.com/wp-content/themes/srkshiga_res/data/2025/m03/biwako_marathon2025_01_men_sogo.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "08cc0a06db3df87585e2926b1385d5837086ebf4782138d0cd6800df05aced39",
+      "locator": "/pdf/page/39/line/26/finish/26",
+      "coverage": "Official affiliation 京都橘大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-9494e80bd53aa7f7",
+      "title": "びわ湖マラソン2025",
+      "url": "https://srkshiga.com/wp-content/themes/srkshiga_res/data/2025/m03/biwako_marathon2025_01_men_sogo.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "08cc0a06db3df87585e2926b1385d5837086ebf4782138d0cd6800df05aced39",
+      "locator": "/pdf/page/59/line/11/finish/11",
+      "coverage": "Official affiliation 藍野大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-fabed1b88329975a",
+      "title": "びわ湖マラソン2025",
+      "url": "https://srkshiga.com/wp-content/themes/srkshiga_res/data/2025/m03/biwako_marathon2025_01_men_sogo.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "08cc0a06db3df87585e2926b1385d5837086ebf4782138d0cd6800df05aced39",
+      "locator": "/pdf/page/84/line/34/finish/34",
+      "coverage": "Official affiliation 羽衣国際大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-c957f807f316fca7",
+      "title": "びわ湖マラソン2025",
+      "url": "https://srkshiga.com/wp-content/themes/srkshiga_res/data/2025/m03/biwako_marathon2025_01_men_sogo.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "08cc0a06db3df87585e2926b1385d5837086ebf4782138d0cd6800df05aced39",
+      "locator": "/pdf/page/85/line/40/finish/40",
+      "coverage": "Official affiliation 長浜バイオ大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-a3c5906ffa12b045",
+      "title": "びわ湖マラソン2025",
+      "url": "https://srkshiga.com/wp-content/themes/srkshiga_res/data/2025/m03/biwako_marathon2025_01_men_sogo.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "08cc0a06db3df87585e2926b1385d5837086ebf4782138d0cd6800df05aced39",
+      "locator": "/pdf/page/98/line/46/finish/46",
+      "coverage": "Official affiliation 京都精華大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-8e20b9b176ebd8a9",
+      "title": "びわ湖マラソン2025",
+      "url": "https://srkshiga.com/wp-content/themes/srkshiga_res/data/2025/m03/biwako_marathon2025_01_men_sogo.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "08cc0a06db3df87585e2926b1385d5837086ebf4782138d0cd6800df05aced39",
+      "locator": "/pdf/page/117/line/48/finish/48",
+      "coverage": "Official affiliation 福井県立大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-cdffdd585dfaa1d0",
+      "title": "第27回長野マラソン",
+      "url": "https://www.naganomarathon.gr.jp/2025/wp/wp-content/themes/naganomarathon27th/img/result/2025/result01.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "d83a7d73eb6789d87b9152bdf244113bdfaa5ddb6a7b28e801503e2a4eef3ae2",
+      "locator": "/pdf/page/9/line/41/finish/41",
+      "coverage": "Official affiliation 佐久大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-cd66f8053bf33267",
+      "title": "第27回長野マラソン",
+      "url": "https://www.naganomarathon.gr.jp/2025/wp/wp-content/themes/naganomarathon27th/img/result/2025/result01.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "d83a7d73eb6789d87b9152bdf244113bdfaa5ddb6a7b28e801503e2a4eef3ae2",
+      "locator": "/pdf/page/10/line/33/finish/33",
+      "coverage": "Official affiliation 公立諏訪東京理科大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-53532f7e44062eae",
+      "title": "第27回長野マラソン",
+      "url": "https://www.naganomarathon.gr.jp/2025/wp/wp-content/themes/naganomarathon27th/img/result/2025/result01.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "d83a7d73eb6789d87b9152bdf244113bdfaa5ddb6a7b28e801503e2a4eef3ae2",
+      "locator": "/pdf/page/11/line/33/finish/33",
+      "coverage": "Official affiliation 公立小松大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-03a83e151e686bea",
+      "title": "第27回長野マラソン",
+      "url": "https://www.naganomarathon.gr.jp/2025/wp/wp-content/themes/naganomarathon27th/img/result/2025/result01.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "d83a7d73eb6789d87b9152bdf244113bdfaa5ddb6a7b28e801503e2a4eef3ae2",
+      "locator": "/pdf/page/33/line/44/finish/44",
+      "coverage": "Official affiliation 愛知県立大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-fc1afc9b35c48c9f",
+      "title": "第27回長野マラソン",
+      "url": "https://www.naganomarathon.gr.jp/2025/wp/wp-content/themes/naganomarathon27th/img/result/2025/result01.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "d83a7d73eb6789d87b9152bdf244113bdfaa5ddb6a7b28e801503e2a4eef3ae2",
+      "locator": "/pdf/page/39/line/10/finish/10",
+      "coverage": "Official affiliation 福岡国際医療福祉大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-962487f233cefcb9",
+      "title": "第27回長野マラソン",
+      "url": "https://www.naganomarathon.gr.jp/2025/wp/wp-content/themes/naganomarathon27th/img/result/2025/result01.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "d83a7d73eb6789d87b9152bdf244113bdfaa5ddb6a7b28e801503e2a4eef3ae2",
+      "locator": "/pdf/page/76/line/37/finish/37",
+      "coverage": "Official affiliation 長野保健医療大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-2e6a7f1ca6fce2cd",
+      "title": "第27回長野マラソン",
+      "url": "https://www.naganomarathon.gr.jp/2025/wp/wp-content/themes/naganomarathon27th/img/result/2025/result01.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "d83a7d73eb6789d87b9152bdf244113bdfaa5ddb6a7b28e801503e2a4eef3ae2",
+      "locator": "/pdf/page/108/line/29/finish/29",
+      "coverage": "Official affiliation 浦和大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-dfbaa58cfb571152",
+      "title": "第42回黒部名水マラソン",
+      "url": "https://www.kurobe-taikyo.jp/road/results/42nd/fullman.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "c59a1a7d31ebd60137108b5c71a2baa71af3ce8324332473eff3992f55693b79",
+      "locator": "/pdf/page/4/line/7/finish/7",
+      "coverage": "Official affiliation 富山県立大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-0124a1fb0e8ef418",
+      "title": "第42回黒部名水マラソン",
+      "url": "https://www.kurobe-taikyo.jp/road/results/42nd/fullman.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "c59a1a7d31ebd60137108b5c71a2baa71af3ce8324332473eff3992f55693b79",
+      "locator": "/pdf/page/9/line/22/finish/22",
+      "coverage": "Official affiliation 北陸大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-5fba2eaa696825a2",
+      "title": "第42回黒部名水マラソン",
+      "url": "https://www.kurobe-taikyo.jp/road/results/42nd/fullman.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "c59a1a7d31ebd60137108b5c71a2baa71af3ce8324332473eff3992f55693b79",
+      "locator": "/pdf/page/46/line/45/finish/45",
+      "coverage": "Official affiliation 上越教育大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-65655fd1df7b1d2a",
+      "title": "第45回千歳JAL国際マラソン",
+      "url": "https://chitose-jal-marathon.jp/2025/wp-content/uploads/2025/06/1_%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B3%E7%94%B7%E5%AD%90.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "53b962c308e153d1bdf9917a0ba110b81eb236714c8905e2abf8ee6c53525f77",
+      "locator": "/pdf/page/45/line/13/finish/13",
+      "coverage": "Official affiliation 京都芸術大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-047b6553f9c297ae",
+      "title": "Fビレッジハーフマラソン2025",
+      "url": "https://result.one.runnet.jp/races/371715/race-top",
+      "collectedAt": "2026-12-16",
+      "revision": "2bd67f01c2830ea1828958e5ba0010e51f2572063250c54e1bd5e8fca4311b39",
+      "locator": "/html/table/1/row/5",
+      "coverage": "Official affiliation 公立千歳科学技術大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-3b636b3e76dfece0",
+      "title": "第79回中国四国学生陸上競技対校選手権大会",
+      "url": "https://gold.jaic.org/jaic/icalcs/info/2025/79chushiIC/79%20result.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "67c6cafbc5885715eb83957cb2be78d74f3db3a93ae48db0fd421085e150085f",
+      "locator": "/pdf/page/16/line/50/slot/1",
+      "coverage": "Official affiliation 鳴門教育大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-2e18cea034e2723a",
+      "title": "第95回九州学生陸上競技対校選手権大会",
+      "url": "https://kyu-athi.sakura.ne.jp/download/R7_%E4%B9%9D%E5%B7%9EIC_%E5%85%A8%E7%B5%90%E6%9E%9C.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "b9880371a1fc6e102edc03711b39ca4643f630d835a4c4c7754a18b6ce41c350",
+      "locator": "/pdf/page/13/line/19/slot/1",
+      "coverage": "Official affiliation 沖縄大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-7f55123eaca72091",
+      "title": "第95回九州学生陸上競技対校選手権大会",
+      "url": "https://kyu-athi.sakura.ne.jp/download/R7_%E4%B9%9D%E5%B7%9EIC_%E5%85%A8%E7%B5%90%E6%9E%9C.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "b9880371a1fc6e102edc03711b39ca4643f630d835a4c4c7754a18b6ce41c350",
+      "locator": "/pdf/page/13/line/41/slot/1",
+      "coverage": "Official affiliation 九州産業大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-a8b0e78635d53b06",
+      "title": "2025年度第4回京都産業大学競技会",
+      "url": "https://trackfield.kkse.jp/app/uploads/2025/06/8fc96d8a8ae3ad030c09b8f60e1c4992.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "4595a0e7a19df98d2fbaba42931a2d6fc8713fc0cff9875746e64a4e4bccfd6f",
+      "locator": "/pdf/page/17/line/39/slot/1",
+      "coverage": "Official affiliation 兵庫大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-7800dd517492954b",
+      "title": "第68回東日本医科学生総合体育大会陸上競技部門",
+      "url": "https://www.jaaf-chiba.jp/pages/main/taikai/2025/68th/result.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "9297536acd1f85cee0d5ed269ac806c7b28a5141b8198a956ce861204d7adc85",
+      "locator": "/pdf/page/16/line/19/slot/1",
+      "coverage": "Official affiliation 獨協医科大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-3d7f4f9f759fdf59",
+      "title": "第68回東日本医科学生総合体育大会陸上競技部門",
+      "url": "https://www.jaaf-chiba.jp/pages/main/taikai/2025/68th/result.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "9297536acd1f85cee0d5ed269ac806c7b28a5141b8198a956ce861204d7adc85",
+      "locator": "/pdf/page/16/line/27/slot/1",
+      "coverage": "Official affiliation 自治医科大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-c39e6427b0e164b3",
+      "title": "第68回東日本医科学生総合体育大会陸上競技部門",
+      "url": "https://www.jaaf-chiba.jp/pages/main/taikai/2025/68th/result.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "9297536acd1f85cee0d5ed269ac806c7b28a5141b8198a956ce861204d7adc85",
+      "locator": "/pdf/page/16/line/31/slot/1",
+      "coverage": "Official affiliation 国際医療福祉大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-c99b0713e7d21ab7",
+      "title": "第52回東海学生陸上競技秋季選手権大会",
+      "url": "https://gold.jaic.org/jaic/tgrr/kiroku/2025/aki2.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "fe65285fc7770d195ca5102a01c5ae3827718b0ee2c8e03d3bdfd5c889e953e5",
+      "locator": "/pdf/page/22/line/55/slot/1",
+      "coverage": "Official affiliation 岐阜聖徳学園大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-1baebf4ce266d0f3",
+      "title": "第16回東京・赤羽ハーフマラソン",
+      "url": "https://akabane-hm.tokyo/16th/result_16th_tokyoakabanehalf.htm",
+      "collectedAt": "2026-12-16",
+      "revision": "0ed1b44d1adfb634831084fe17cd4d1cc506dfa17a799f37d2c2c9eaf8627361",
+      "locator": "/html/table/1/row/202",
+      "coverage": "Official affiliation 東京海洋大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-fee66cad31e2224a",
+      "title": "軽井沢ハーフマラソン2025",
+      "url": "https://karuizawa-marathon.com/wp-content/uploads/2025/05/2025_%E3%83%8F%E3%83%BC%E3%83%95%E7%94%B7%E5%AD%90%E7%B7%8F%E5%90%88_ALL.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "6de08c173d07134f00550db78d7569b4e843a54c3ed137bdf4a5e6ac4424a546",
+      "locator": "/pdf/page/5/pdfium-line/50",
+      "coverage": "Official affiliation 大正大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-f123e348266c48a4",
+      "title": "軽井沢ハーフマラソン2025",
+      "url": "https://karuizawa-marathon.com/wp-content/uploads/2025/05/2025_%E3%83%8F%E3%83%BC%E3%83%95%E7%94%B7%E5%AD%90%E7%B7%8F%E5%90%88_ALL.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "6de08c173d07134f00550db78d7569b4e843a54c3ed137bdf4a5e6ac4424a546",
+      "locator": "/pdf/page/16/pdfium-line/38",
+      "coverage": "Official affiliation 埼玉医科大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-1a5d178bcc8e34bc",
+      "title": "軽井沢ハーフマラソン2025",
+      "url": "https://karuizawa-marathon.com/wp-content/uploads/2025/05/2025_%E3%83%8F%E3%83%BC%E3%83%95%E7%94%B7%E5%AD%90%E7%B7%8F%E5%90%88_ALL.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "6de08c173d07134f00550db78d7569b4e843a54c3ed137bdf4a5e6ac4424a546",
+      "locator": "/pdf/page/33/pdfium-line/16",
+      "coverage": "Official affiliation 横浜市立大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-67ccf5cb524f122b",
+      "title": "第45回千歳JAL国際マラソン",
+      "url": "https://chitose-jal-marathon.jp/2025/wp-content/uploads/2025/06/3_%E3%83%8F%E3%83%BC%E3%83%95%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B3%E7%94%B7%E5%AD%90.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "3bc8b78ce4b840fc95019b33040be5b70a91dd2be8f3551e4feeebe5676a7ee0",
+      "locator": "/pdf/page/29/pdfium-line/28",
+      "coverage": "Official affiliation 北海道情報大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-fb50ecb69ad2ff44",
+      "title": "第45回千歳JAL国際マラソン",
+      "url": "https://chitose-jal-marathon.jp/2025/wp-content/uploads/2025/06/3_%E3%83%8F%E3%83%BC%E3%83%95%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B3%E7%94%B7%E5%AD%90.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "3bc8b78ce4b840fc95019b33040be5b70a91dd2be8f3551e4feeebe5676a7ee0",
+      "locator": "/pdf/page/35/pdfium-line/14",
+      "coverage": "Official affiliation 札幌国際大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-efbdb9b01ed31f84",
+      "title": "第44回一関国際ハーフマラソン大会",
+      "url": "https://ichinoseki-half.jp/2025/wp-content/uploads/2025/10/%E3%80%90%E6%9C%80%E6%96%B0%E3%80%9125%E4%B8%80%E9%96%A2_%E5%B9%B4%E4%BB%A3%E5%88%A5%E3%83%95%E3%82%A3%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A5%E9%81%B8%E6%89%8B%E4%B8%80%E8%A6%A7.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "444fbfa7c87c06333d45adb6fadd75fb7d9943e60bff860118b734168213df89",
+      "locator": "/pdf/page/1/pdfium-line/25",
+      "coverage": "Official affiliation 石巻専修大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-b1529d50c38b1b90",
+      "title": "第44回一関国際ハーフマラソン大会",
+      "url": "https://ichinoseki-half.jp/2025/wp-content/uploads/2025/10/%E3%80%90%E6%9C%80%E6%96%B0%E3%80%9125%E4%B8%80%E9%96%A2_%E5%B9%B4%E4%BB%A3%E5%88%A5%E3%83%95%E3%82%A3%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A5%E9%81%B8%E6%89%8B%E4%B8%80%E8%A6%A7.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "444fbfa7c87c06333d45adb6fadd75fb7d9943e60bff860118b734168213df89",
+      "locator": "/pdf/page/1/pdfium-line/41",
+      "coverage": "Official affiliation 青森公立大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-acbf3f945866d00f",
+      "title": "第56回防府読売マラソン大会",
+      "url": "https://www.jaaf.or.jp/files/competition/document/1986-7.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "fe727f9214cdea5602061c68c777a56a9c4c48a835704d46db4b0f93d3c817f5",
+      "locator": "/pdf/page/66/line/98/finish/102",
+      "coverage": "Official affiliation *宇部ﾌﾛﾝﾃｨｱ大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-b12ae08b16192d63",
+      "title": "第72回勝田全国マラソン",
+      "url": "https://www.katsutamarathon.jp/wp-content/uploads/2025/02/result-men-marathon.pdf",
+      "collectedAt": "2026-12-16",
+      "revision": "1a03aa02fdf0d9fc156f81ff19d1a49388e863a8abc61e2cd3329ecc43429a82",
+      "locator": "/pdf/page/113/line/53/finish/53",
+      "coverage": "Official affiliation 昭和大学, checked against the university directory."
     }
   ],
   "profiles": [
@@ -39031,6 +39535,286 @@
       "id": "university-ff224dd91dec",
       "name": "滋賀県立大学",
       "sourceId": "ordinary-university-fadf84be156317d8"
+    },
+    {
+      "id": "university-278fd973a6a5",
+      "name": "玉川大学",
+      "sourceId": "ordinary-university-3da5472e6a787bf2"
+    },
+    {
+      "id": "university-1044154ad615",
+      "name": "都留文科大学",
+      "sourceId": "ordinary-university-c2d73f84fa446e18"
+    },
+    {
+      "id": "university-e5b6d53b3c8f",
+      "name": "大阪工業大学",
+      "sourceId": "ordinary-university-81550e30d3f528db"
+    },
+    {
+      "id": "university-b7226aa71741",
+      "name": "文教大学",
+      "sourceId": "ordinary-university-42da108052968dc4"
+    },
+    {
+      "id": "university-65c487570d5a",
+      "name": "釧路公立大学",
+      "sourceId": "ordinary-university-a15869ce3e878993"
+    },
+    {
+      "id": "university-c541a5363fe2",
+      "name": "北里大学",
+      "sourceId": "ordinary-university-1755cc83738a0401"
+    },
+    {
+      "id": "university-f2c26647efa2",
+      "name": "工学院大学",
+      "sourceId": "ordinary-university-d825f57aecbe3edf"
+    },
+    {
+      "id": "university-f6f39ae31375",
+      "name": "成城大学",
+      "sourceId": "ordinary-university-8b58670cff6acec8"
+    },
+    {
+      "id": "university-e6bd68be6cd6",
+      "name": "四国大学",
+      "sourceId": "ordinary-university-84b52546d274bd67"
+    },
+    {
+      "id": "university-4b636cb39a62",
+      "name": "奈良県立医科大学",
+      "sourceId": "ordinary-university-a4006b12f5d3586f"
+    },
+    {
+      "id": "university-6340c1a1cca0",
+      "name": "金沢医科大学",
+      "sourceId": "ordinary-university-fc6b609efd9c12bf"
+    },
+    {
+      "id": "university-f080c5caf326",
+      "name": "神奈川工科大学",
+      "sourceId": "ordinary-university-d2aa1b510da103fb"
+    },
+    {
+      "id": "university-36026f9f7f7b",
+      "name": "星槎大学",
+      "sourceId": "ordinary-university-8d312ea364768f78"
+    },
+    {
+      "id": "university-c572140dbb25",
+      "name": "宇都宮大学",
+      "sourceId": "ordinary-university-3d9c051179cfd696"
+    },
+    {
+      "id": "university-c3924774d5c1",
+      "name": "麻布大学",
+      "sourceId": "ordinary-university-4c98ac0c332a888b"
+    },
+    {
+      "id": "university-273dff3c4064",
+      "name": "聖学院大学",
+      "sourceId": "ordinary-university-23694a2df6f430f4"
+    },
+    {
+      "id": "university-c72c2c3053a1",
+      "name": "沖縄国際大学",
+      "sourceId": "ordinary-university-225977eba671a76d"
+    },
+    {
+      "id": "university-cfab7e7158ee",
+      "name": "産業能率大学",
+      "sourceId": "ordinary-university-176e81e7b5c91d79"
+    },
+    {
+      "id": "university-c1308eaee693",
+      "name": "奈良県立大学",
+      "sourceId": "ordinary-university-75805a087f0cdb21"
+    },
+    {
+      "id": "university-558cab3a2536",
+      "name": "名古屋学院大学",
+      "sourceId": "ordinary-university-288a1b9bba2f3dbb"
+    },
+    {
+      "id": "university-f7bbd3f7e7cb",
+      "name": "京都橘大学",
+      "sourceId": "ordinary-university-71c485ea79830fae"
+    },
+    {
+      "id": "university-f528e8b60d72",
+      "name": "藍野大学",
+      "sourceId": "ordinary-university-9494e80bd53aa7f7"
+    },
+    {
+      "id": "university-256bb60119fa",
+      "name": "羽衣国際大学",
+      "sourceId": "ordinary-university-fabed1b88329975a"
+    },
+    {
+      "id": "university-106e9c782f2f",
+      "name": "長浜バイオ大学",
+      "sourceId": "ordinary-university-c957f807f316fca7"
+    },
+    {
+      "id": "university-5bde81b6e273",
+      "name": "京都精華大学",
+      "sourceId": "ordinary-university-a3c5906ffa12b045"
+    },
+    {
+      "id": "university-4351219caac2",
+      "name": "福井県立大学",
+      "sourceId": "ordinary-university-8e20b9b176ebd8a9"
+    },
+    {
+      "id": "university-7980437fd642",
+      "name": "佐久大学",
+      "sourceId": "ordinary-university-cdffdd585dfaa1d0"
+    },
+    {
+      "id": "university-428c10579b6b",
+      "name": "公立諏訪東京理科大学",
+      "sourceId": "ordinary-university-cd66f8053bf33267"
+    },
+    {
+      "id": "university-1be77b2dac1a",
+      "name": "公立小松大学",
+      "sourceId": "ordinary-university-53532f7e44062eae"
+    },
+    {
+      "id": "university-6c271ecb50fe",
+      "name": "愛知県立大学",
+      "sourceId": "ordinary-university-03a83e151e686bea"
+    },
+    {
+      "id": "university-784385064d27",
+      "name": "福岡国際医療福祉大学",
+      "sourceId": "ordinary-university-fc1afc9b35c48c9f"
+    },
+    {
+      "id": "university-d09edfa751a8",
+      "name": "長野保健医療大学",
+      "sourceId": "ordinary-university-962487f233cefcb9"
+    },
+    {
+      "id": "university-478fe3ccc997",
+      "name": "浦和大学",
+      "sourceId": "ordinary-university-2e6a7f1ca6fce2cd"
+    },
+    {
+      "id": "university-8f2cc8add0c2",
+      "name": "富山県立大学",
+      "sourceId": "ordinary-university-dfbaa58cfb571152"
+    },
+    {
+      "id": "university-01cf8353e382",
+      "name": "北陸大学",
+      "sourceId": "ordinary-university-0124a1fb0e8ef418"
+    },
+    {
+      "id": "university-f6c3ea0d632e",
+      "name": "上越教育大学",
+      "sourceId": "ordinary-university-5fba2eaa696825a2"
+    },
+    {
+      "id": "university-40b283625a4d",
+      "name": "京都芸術大学",
+      "sourceId": "ordinary-university-65655fd1df7b1d2a"
+    },
+    {
+      "id": "university-4b9734455cc1",
+      "name": "公立千歳科学技術大学",
+      "sourceId": "ordinary-university-047b6553f9c297ae"
+    },
+    {
+      "id": "university-ef1e48b8db86",
+      "name": "鳴門教育大学",
+      "sourceId": "ordinary-university-3b636b3e76dfece0"
+    },
+    {
+      "id": "university-8daa9f995f3d",
+      "name": "沖縄大学",
+      "sourceId": "ordinary-university-2e18cea034e2723a"
+    },
+    {
+      "id": "university-521ecdde5ff1",
+      "name": "九州産業大学",
+      "sourceId": "ordinary-university-7f55123eaca72091"
+    },
+    {
+      "id": "university-c83d660efba5",
+      "name": "兵庫大学",
+      "sourceId": "ordinary-university-a8b0e78635d53b06"
+    },
+    {
+      "id": "university-a64145cf7505",
+      "name": "獨協医科大学",
+      "sourceId": "ordinary-university-7800dd517492954b"
+    },
+    {
+      "id": "university-800a4fbe676c",
+      "name": "自治医科大学",
+      "sourceId": "ordinary-university-3d7f4f9f759fdf59"
+    },
+    {
+      "id": "university-5a95eb41f500",
+      "name": "国際医療福祉大学",
+      "sourceId": "ordinary-university-c39e6427b0e164b3"
+    },
+    {
+      "id": "university-fdbb1d67052e",
+      "name": "岐阜聖徳学園大学",
+      "sourceId": "ordinary-university-c99b0713e7d21ab7"
+    },
+    {
+      "id": "university-832186a0b4ef",
+      "name": "東京海洋大学",
+      "sourceId": "ordinary-university-1baebf4ce266d0f3"
+    },
+    {
+      "id": "university-9d93fce098a7",
+      "name": "大正大学",
+      "sourceId": "ordinary-university-fee66cad31e2224a"
+    },
+    {
+      "id": "university-c617e9dc5293",
+      "name": "埼玉医科大学",
+      "sourceId": "ordinary-university-f123e348266c48a4"
+    },
+    {
+      "id": "university-89c16fb813f1",
+      "name": "横浜市立大学",
+      "sourceId": "ordinary-university-1a5d178bcc8e34bc"
+    },
+    {
+      "id": "university-0e9f1ff42dc3",
+      "name": "北海道情報大学",
+      "sourceId": "ordinary-university-67ccf5cb524f122b"
+    },
+    {
+      "id": "university-0d5820eea301",
+      "name": "札幌国際大学",
+      "sourceId": "ordinary-university-fb50ecb69ad2ff44"
+    },
+    {
+      "id": "university-abd90c67527a",
+      "name": "石巻専修大学",
+      "sourceId": "ordinary-university-efbdb9b01ed31f84"
+    },
+    {
+      "id": "university-edd26050c989",
+      "name": "青森公立大学",
+      "sourceId": "ordinary-university-b1529d50c38b1b90"
+    },
+    {
+      "id": "university-ae007f67929d",
+      "name": "宇部フロンティア大学",
+      "sourceId": "ordinary-university-acbf3f945866d00f"
+    },
+    {
+      "id": "university-91fc56f8cda4",
+      "name": "昭和医科大学",
+      "sourceId": "ordinary-university-b12ae08b16192d63"
     }
   ]
 }

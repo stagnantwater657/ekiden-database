@@ -125,8 +125,9 @@ test("Phase 5.7E search and biography preserve the type of their official source
   const campus = facts.getByRole("link", {name:"芝浦工業大学", exact:true});
   await expect(campus).toHaveAttribute("href", `/universities/${school.university_id}`);
   const ordinary = page.getByRole("table", {name:"普通比赛成绩"}).locator("tbody tr");
-  await expect(ordinary).toHaveCount(3);
-  for (const mark of ["1:02:28", "30:15.34", "1:05:11"]) {
+  await expect(ordinary).toHaveCount(11);
+  for (const mark of ["1:02:28", "30:15.34", "1:05:11",
+    "14:16.56", "14:41.11", "30:23.59", "1:04:31", "29:09.80", "14:14.73", "28:49.98", "14:26.76"]) {
     await expect(ordinary.filter({hasText:mark})).toHaveCount(1);
   }
   await link.scrollIntoViewIfNeeded();
@@ -224,11 +225,11 @@ for (const width of [1440, 390]) {
     await expect(items).toContainText("山形大");
     await checkLayout();
     if (output) await page.screenshot({ path: `${output}/after-omi-${width}.png` });
-    await directory.getByRole("link", { name: "普通成绩 4 条" }).click();
+    await directory.getByRole("link", { name: "普通成绩 6 条" }).click();
     await expect(page).toHaveURL(/\/athletes\/athlete-iz24-02-5#ordinary-results$/);
     const performances = page.getByRole("table", { name: "普通比赛成绩" }).locator("tbody tr");
-    await expect(performances).toHaveCount(4);
-    for (const mark of ["15:09.38", "15:01.98", "30:26.06"]) {
+    await expect(performances).toHaveCount(6);
+    for (const mark of ["15:09.38", "15:01.98", "30:26.06", "14:39.00", "32:10.09"]) {
       await expect(performances.filter({hasText: mark})).toHaveCount(1);
     }
     const result = performances.filter({hasText: "14:27.81"});
@@ -249,7 +250,7 @@ for (const width of [1440, 390]) {
     for (const legacyId of ["athlete-iz25-03-2", "athlete-iz26-03-3"]) {
       await page.goto(`/athletes/${legacyId}`);
       await expect(page).toHaveURL(/\/athletes\/athlete-iz24-02-5$/);
-      await expect(performances).toHaveCount(4);
+      await expect(performances).toHaveCount(6);
       await page.goBack();
       await expect(items).toHaveCount(1);
     }
@@ -270,21 +271,23 @@ for (const width of [1440, 390]) {
     await expect(items).toContainText("官方名册");
     await expect(items).toContainText("年度未标注");
     const achiwaId = "athlete-2dbd63a1-97c7-4c30-ab7f-30199a15a976";
-    await expect(items.getByRole("link", { name: "普通成绩 2 条", exact: true }))
+    await expect(items.getByRole("link", { name: "普通成绩 4 条", exact: true }))
       .toHaveAttribute("href", `/athletes/${achiwaId}#ordinary-results`);
     await checkLayout();
     if (output) await page.screenshot({ path: `${output}/after-achiwa-${width}.png` });
     await items.getByRole("link", { name: "阿知和 優汰" }).click();
     await expect(page.getByRole("heading", { name: "阿知和 優汰", exact: true })).toBeVisible();
     const races = page.getByRole("table", { name: "普通比赛成绩" }).locator("tbody tr");
-    await expect(races).toHaveCount(2);
-    for (const [date, time, pointer] of [
-      ["2026-04-26", "14:56.20", "/ResultInfo/1/6/ResultList/6"],
-      ["2026-11-28", "14:58.76", "/pdf/page/5/line/15/slot/1"],
+    await expect(races).toHaveCount(4);
+    for (const [date, event, time, pointer] of [
+      ["2026-04-26", "5000m", "14:56.20", "/ResultInfo/1/6/ResultList/6"],
+      ["2026-11-28", "5000m", "14:58.76", "/pdf/page/5/line/15/slot/1"],
+      ["2025-12-31", "10000m", "31:26.60", "/image/photo/2/row/12"],
+      ["2025-11-30", "5000m", "15:04.62", "/pdf/page/17/line/41/slot/2"],
     ]) {
       const result = races.filter({ hasText: date });
       await expect(result).toHaveCount(1);
-      await expect(result).toContainText("5000m");
+      await expect(result).toContainText(event);
       await expect(result).toContainText(time);
       await result.getByText("来源详情").click();
       const source = store.results.find(row => row.athleteId === achiwaId && row.date === date)!.source;

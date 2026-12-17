@@ -70,9 +70,14 @@ def convert(m,athletes,universities,verify_sources=True,*,documents=None):
  if not r['source_url'].startswith('https://'):
   if __package__:from .performance_documents import Catalogue,FORMAT
   else:from performance_documents import Catalogue,FORMAT
+  # Explicitly reviewed single finals omit the heat. Catalogue.verify still
+  # re-reads the pinned document, physical column, heading and finish line.
+  single=(type(documents) is Catalogue and r.get('heat') is None
+          and documents.entries.get(r.get('source_entry'),{}).get('layout')=='nssu-2025-single'
+          and r.get('round')=='final' and r.get('rank_scope')=='overall')
   if (not r['source_url'].startswith('http://') or not is_document or type(documents) is not Catalogue
       or r.get('source_format')!=FORMAT or not r['source_record_pointer'].startswith('/pdf/')
-      or type(r.get('heat')) is not int or r['heat']<=0):raise ValueError('Unverified HTTP result')
+      or (not single and (type(r.get('heat')) is not int or r['heat']<=0))):raise ValueError('Unverified HTTP result')
  if is_document:
   if not verify_sources or documents is None:raise ValueError('Verified document catalogue required')
   documents.verify(m)

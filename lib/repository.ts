@@ -21,6 +21,7 @@ function reviewedRegistration(source: Database["sources"][number]): boolean {
       case "rescan-track-nssu":
       case "rescan-track-nssu-single":
       case "rescan-track-nssu-align-2023":
+      case "rescan-track20-nssu":
       case "rescan-track21-nssu":
       case "rescan-track-2022-nssu":
         return /^column\/[12]\/line\/[1-9]\d*$/.test(position);

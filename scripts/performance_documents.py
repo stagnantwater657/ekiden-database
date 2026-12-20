@@ -326,7 +326,42 @@ def _rescan(data, entry):
     require(sha256(data) == entry["sha256"] and metadata in pins,
             "Unapproved result partition")
     layout = entry["layout"]
-    if layout.startswith("rescan-road-2122-"):
+    if layout.startswith('rescan-2020-r2-'):
+        if __package__:
+            from .rescan_r2_20 import parse
+        else:
+            from rescan_r2_20 import parse
+    elif layout.startswith('rescan-track20-hachioji'):
+        if __package__:
+            from .rescan_hachioji20 import parse
+        else:
+            from rescan_hachioji20 import parse
+    elif layout.startswith('team-rescan-tokai20-'):
+        if __package__:
+            from .rescan_tokai20 import parse
+        else:
+            from rescan_tokai20 import parse
+    elif layout.startswith(('team-rescan-html-major20-', 'rescan-major20-')):
+        if __package__:
+            from .rescan_major20 import parse
+        else:
+            from rescan_major20 import parse
+    elif layout.startswith("rescan-track20-national-"):
+        if __package__:
+            from .rescan_national20 import parse
+        else:
+            from rescan_national20 import parse
+    elif layout.startswith("rescan-track20-"):
+        if __package__:
+            from .rescan_track20 import parse
+        else:
+            from rescan_track20 import parse
+    elif layout.startswith("rescan-road-2020-"):
+        if __package__:
+            from .rescan_road20 import parse
+        else:
+            from rescan_road20 import parse
+    elif layout.startswith("rescan-road-2122-"):
         if __package__:
             from .rescan_road2122 import parse
         else:

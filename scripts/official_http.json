@@ -2807,5 +2807,141 @@
     "url": "http://hnj.jita-trackfield.jp/jita/wp-content/uploads/2021/10/2021hachioji-results.pdf",
     "sha256": "ed1e037b641cb9a47c5a52ff8917802a94dd580b017401c7fb799a264b138d53",
     "variant": "regular"
+  },
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2020/2020-09-22_result.pdf",
+    "date": "2020-09-22",
+    "event": "5000m",
+    "meet_name": "第280回日本体育大学長距離競技会",
+    "sha256": "a23c580af8eccc706402843728b13724cd3a7e2b33abe55fa89f777f08acccce",
+    "meet_id": "meet-2020-49dafa71b00e8e2a",
+    "kind": "track-pdf",
+    "pages": [
+      2,
+      3,
+      4
+    ],
+    "layout": "rescan-track20-nssu",
+    "variant": "regular"
+  },
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2020/2020-09-22_result.pdf",
+    "date": "2020-09-22",
+    "event": "10000m",
+    "meet_name": "第280回日本体育大学長距離競技会",
+    "sha256": "a23c580af8eccc706402843728b13724cd3a7e2b33abe55fa89f777f08acccce",
+    "meet_id": "meet-2020-49dafa71b00e8e2a",
+    "kind": "track-pdf",
+    "pages": [
+      5,
+      6
+    ],
+    "layout": "rescan-track20-nssu",
+    "variant": "regular"
+  },
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2020/2020-11-14_result.pdf",
+    "date": "2020-11-15",
+    "event": "5000m",
+    "meet_name": "第281回日本体育大学長距離競技会",
+    "sha256": "42ebc74f4fda78e1fcb62524ed3bf3cd54729549e6454590da894efcfaa7700e",
+    "meet_id": "meet-2020-6ea15ab7378d7257",
+    "kind": "track-pdf",
+    "pages": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "layout": "rescan-track20-nssu",
+    "variant": "regular"
+  },
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2020/2020-11-14_result.pdf",
+    "date": "2020-11-14",
+    "event": "10000m",
+    "meet_name": "第281回日本体育大学長距離競技会",
+    "sha256": "42ebc74f4fda78e1fcb62524ed3bf3cd54729549e6454590da894efcfaa7700e",
+    "meet_id": "meet-2020-6ea15ab7378d7257",
+    "kind": "track-pdf",
+    "pages": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "layout": "rescan-track20-nssu",
+    "variant": "regular"
+  },
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2020/2020-12-05_result.pdf",
+    "date": "2020-12-06",
+    "event": "5000m",
+    "meet_name": "第282回日本体育大学長距離競技会",
+    "sha256": "c7a77d0dd47f6760ba0acc68131e44dca21b06cbc66f2b82436d210b4d1bd680",
+    "meet_id": "meet-2020-29433c855d6732bd",
+    "kind": "track-pdf",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "layout": "rescan-track20-nssu",
+    "variant": "regular"
+  },
+  {
+    "url": "http://ld.nssu-athletic.com/uploads/2020/2020-12-05_result.pdf",
+    "date": "2020-12-05",
+    "event": "10000m",
+    "meet_name": "第282回日本体育大学長距離競技会",
+    "sha256": "c7a77d0dd47f6760ba0acc68131e44dca21b06cbc66f2b82436d210b4d1bd680",
+    "meet_id": "meet-2020-29433c855d6732bd",
+    "kind": "track-pdf",
+    "pages": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "layout": "rescan-track20-nssu",
+    "variant": "regular"
   }
 ]

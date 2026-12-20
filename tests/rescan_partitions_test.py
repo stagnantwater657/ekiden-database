@@ -23,7 +23,17 @@ class Partitions(unittest.TestCase):
             if name == "partitions":
                 legacy, season, followup = data[:size], data[size:size+125], data[size+125:size+171]
                 season2122 = data[size+171:926]
-                priority = data[926:]
+                season2020 = data[927:994]
+                rescan2020 = data[994:]
+                self.assertEqual(len(rescan2020), 45)
+                self.assertTrue(all(row["date"].startswith("2020-") for row in rescan2020))
+                self.assertEqual(hashlib.sha256(json.dumps(rescan2020, sort_keys=True).encode()).hexdigest(),
+                                 "1df17b8cb2fd46f91ac5bfd5129710770a501fdd16538e5ffa237e6b45d6c1a4")
+                self.assertEqual(len(season2020), 67)
+                self.assertTrue(all(row["date"].startswith("2020-") for row in season2020))
+                self.assertEqual(hashlib.sha256(json.dumps(season2020, sort_keys=True).encode()).hexdigest(),
+                                 "ed2340c7251025c380ad1af11a3166a312e0a283bc8409101f1b7046e8c413d1")
+                priority = data[926:927]
                 self.assertEqual(len(priority), 1)
                 self.assertTrue(all(row["date"][:4] in ("2021", "2022") for row in priority))
                 self.assertEqual(hashlib.sha256(json.dumps(priority, sort_keys=True).encode()).hexdigest(),

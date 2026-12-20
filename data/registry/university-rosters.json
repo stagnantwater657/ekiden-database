@@ -9275,6 +9275,24 @@
       "revision": "626cf87bbd24ba1dee55b8911b199eb3cdb647e87b6c238a46318090e3d0f311",
       "locator": "/pdf/page/7/line/8",
       "coverage": "Official affiliation 帝京科学大学, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-813696005c66fd45",
+      "title": "2020大阪ハーフマラソン",
+      "url": "https://half.osaka-marathon.jp/wp-content/uploads/rikuren_danshi_20200126.pdf",
+      "collectedAt": "2026-12-20",
+      "revision": "316b2b5cce6f689e4aadcf8b1632577e234d572a0da265a7721e4debe0c0c5bb",
+      "locator": "/pdf/page/5/line/37",
+      "coverage": "Official affiliation 富山国際大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-965dd73c03ce1ef7",
+      "title": "2020大阪ハーフマラソン",
+      "url": "https://half.osaka-marathon.jp/wp-content/uploads/rikuren_danshi_20200126.pdf",
+      "collectedAt": "2026-12-20",
+      "revision": "316b2b5cce6f689e4aadcf8b1632577e234d572a0da265a7721e4debe0c0c5bb",
+      "locator": "/pdf/page/6/line/40",
+      "coverage": "Official affiliation 奈良学園大, checked against the university directory."
     }
   ],
   "profiles": [
@@ -40207,6 +40225,16 @@
       "id": "university-4d5b8c091f57",
       "name": "帝京科学大学",
       "sourceId": "ordinary-university-2e7576ca643e5538"
+    },
+    {
+      "id": "university-e223c90295eb",
+      "name": "富山国際大学",
+      "sourceId": "ordinary-university-813696005c66fd45"
+    },
+    {
+      "id": "university-efdbb7fb8fd3",
+      "name": "奈良学園大学",
+      "sourceId": "ordinary-university-965dd73c03ce1ef7"
     }
   ]
 }

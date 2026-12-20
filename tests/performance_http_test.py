@@ -46,7 +46,12 @@ class ReviewedSources(unittest.TestCase):
             ("11-28", "11-29", "10000m", "nssu-334", 13, 18),
         ]
         season2122 = rules[104:151]
-        priority = rules[151:]
+        season2020 = rules[152:]
+        self.assertEqual(len(season2020), 6)
+        self.assertTrue(all(row["date"].startswith("2020-") for row in season2020))
+        self.assertEqual(docs.sha256(json.dumps(season2020, sort_keys=True).encode()),
+                         "ca7ae5ccc043e90d41c5f40e152119b8332ad1246fa775be179e55ce99309b01")
+        priority = rules[151:152]
         self.assertEqual(len(priority), 1)
         self.assertTrue(all(row["date"][:4] in ("2021", "2022") for row in priority))
         self.assertEqual(docs.sha256(json.dumps(priority, sort_keys=True).encode()),

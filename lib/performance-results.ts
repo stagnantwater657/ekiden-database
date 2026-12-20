@@ -1,5 +1,5 @@
 /** Ordinary race results are independent of ekiden SectionResult and declared PBs. */
-import store from "../data/performances/results.json" with { type: "json" };
+import { ordinaryResultsStore as store } from "./ordinary-data.ts";
 import { canonicalAthleteId, canonicalRegistration } from "./athlete-merges.ts";
 export type PerformanceResult = (typeof store.results)[number];
 export function athletePerformances(athleteId: string): PerformanceResult[] {

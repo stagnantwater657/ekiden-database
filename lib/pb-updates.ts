@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import results from "../data/performances/results.json" with { type: "json" };
+import { ordinaryResultsStore as results } from "./ordinary-data.ts";
 import metadata from "../data/performances/meet-specifications.json" with { type: "json" };
 import httpReviews from "../scripts/official_http.json" with { type: "json" };
 import teamReviews from "../scripts/official_teams.json" with { type: "json" };

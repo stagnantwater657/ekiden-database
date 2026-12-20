@@ -237,7 +237,7 @@ test("mobile archives keep cross-race athlete links, reference identities and ad
   await expect(page.locator('a[href="/editions/hakone-2025"]')).toBeVisible();
   await noGenericProfileForm(page, true);
   const finishes = page.getByRole("region", { name: "赛事经历" });
-  await expect(finishes.locator("tbody tr")).toHaveCount(7);
+  await expect(finishes.locator("tbody tr")).toHaveCount(34);
   for (const mark of ["1:05:31", "13:48.11", "13:53.80", "28:34.10", "28:11.20", "01:04:01", "1:02:06"]) {
     await expect(finishes.getByRole("cell", { name: mark, exact: true })).toBeVisible();
   }

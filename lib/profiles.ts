@@ -1,5 +1,5 @@
 import { additions as roster, officialRosterFact, officialRosterRole, rosterProfile } from "./roster-registry.ts";
-import ordinary from "../data/performances/results.json" with { type: "json" };
+import { ordinaryResultsStore as ordinary } from "./ordinary-data.ts";
 import { canonicalAthleteId } from "./athlete-merges.ts";
 import type { Performance } from "./best-performances.ts";
 import { allSources } from "./presentation.ts";

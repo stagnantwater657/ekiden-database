@@ -1,4 +1,4 @@
-import ordinaryAthletes from "../data/registry/ordinary-athletes.json" with {type:"json"};
+import { ordinaryAthleteStore as ordinaryAthletes } from "./ordinary-data.ts";
 import supplementData from "../data/rosters/profile-supplements.json" with {type:"json"};
 import rosterData from "../data/registry/university-rosters.json" with {type:"json"};
 import type { Registry } from "./model.ts";

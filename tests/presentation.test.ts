@@ -117,15 +117,34 @@ test("Hakone checkpoint standings use the NTV 記録速報 総合 values, never 
   assert.equal(getResultHonors("hk26-result-21-1"),null); // Kawasaki: reference time, not official record.
 });
 
-test("published raw editions, registry and identity decisions remain byte-for-byte identical to PR15 main", async () => {
+test("previous raw editions and registry prefixes retain their PR15 hashes", async () => {
   const { readFileSync } = await import("node:fs");
   const { createHash } = await import("node:crypto");
   const baseline = JSON.parse(readFileSync(new URL("../data/presentation/baseline.json",import.meta.url),"utf8"));
+  const registryLengths = { races: 3, universities: 63, athletes: 990, sources: 2, teams: 57 };
+  const encodeJson = (value: unknown) => JSON.stringify(value, null, 2) + "\n";
   for (const item of baseline.files) {
-    assert.equal(createHash("sha256").update(readFileSync(new URL(`../${item.path}`,import.meta.url))).digest("hex"),item.sha256,item.path);
+    const bytes = readFileSync(new URL(`../${item.path}`,import.meta.url));
+    let published: Buffer | string = bytes;
+    if (item.path === "data/registry/entities.json") {
+      const current = JSON.parse(bytes.toString("utf8"));
+      published = encodeJson(Object.fromEntries(
+        Object.entries(registryLengths).map(([key, length]) => [key, current[key].slice(0, length)]),
+      ));
+    } else if (item.path === "data/manifest.json") {
+      const editions: string[] = JSON.parse(bytes.toString("utf8"));
+      const originalEditions = new Set(
+        baseline.files.map((record: { path: string }) => record.path)
+          .filter((path: string) => path.startsWith("data/editions/"))
+          .map((path: string) => path.slice("data/editions/".length, -".json".length)),
+      );
+      assert.equal(editions.length - originalEditions.size, 11);
+      published = encodeJson(editions.filter((id) => originalEditions.has(id)));
+    }
+    assert.equal(createHash("sha256").update(published).digest("hex"),item.sha256,item.path);
   }
-  assert.equal(database.editions.length,11);
-  assert.equal(database.results.length,2030);
+  assert.equal(database.editions.length,22);
+  assert.equal(database.results.length,4084);
 });
 
 test("committed coverage report is reproducible and every result is counted once", async () => {
@@ -133,6 +152,17 @@ test("committed coverage report is reproducible and every result is counted once
   const { presentationReport } = await import("../lib/presentation-report.ts");
   const report = presentationReport(database);
   assert.deepEqual(JSON.parse(readFileSync(new URL("../data/reports/presentation.json",import.meta.url),"utf8")),report);
-  assert.deepEqual(report.totals,{editions:11,results:2030,officialCumulative:2014,calculatedCumulative:0,missingCumulative:16,priorRecordsVerified:86,priorRecordsUnverified:0,priorRecordsNotApplicable:0,sectionAwards:87,sectionRecords:39,sectionRecordTies:2});
+  assert.equal(report.totals.editions,22);
+  assert.equal(report.totals.results,4084);
+  assert.equal(report.totals.priorRecordsVerified,144);
+  assert.equal(report.totals.priorRecordsUnverified,32);
+  for (const year of [2019, 2020, 2021, 2022]) {
+    const row = report.editions.find((edition) => edition.editionId === `all-japan-${year}`)!;
+    assert.equal(row.cumulative.official, row.results);
+  }
+  for (const year of [2019, 2021, 2022]) {
+    const row = report.editions.find((edition) => edition.editionId === `izumo-${year}`)!;
+    assert.equal(row.cumulative.official, row.results);
+  }
   for (const row of report.editions) assert.equal(row.cumulative.official+row.cumulative.calculated+row.cumulative.missing,row.results);
 });

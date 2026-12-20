@@ -1,0 +1,578 @@
+{
+  "editionId": "hakone-2020",
+  "reviewedAt": "2026-12-20",
+  "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd",
+  "sourceId": "hakone-2020-results",
+  "cumulativeRankingBasis": "official-overall-elapsed",
+  "cumulative": [
+    {
+      "resultId": "hk20-result-02-5",
+      "entryId": "hk20-entry-02",
+      "timeSeconds": 19276,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 1, 青山学院大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-02-10",
+      "entryId": "hk20-entry-02",
+      "timeSeconds": 38723,
+      "rank": 1,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 1, 青山学院大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-01-5",
+      "entryId": "hk20-entry-01",
+      "timeSeconds": 19478,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 2, 東海大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-01-10",
+      "entryId": "hk20-entry-01",
+      "timeSeconds": 38905,
+      "rank": 2,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 2, 東海大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-07-5",
+      "entryId": "hk20-entry-07",
+      "timeSeconds": 19369,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 3, 國學院大學, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-07-10",
+      "entryId": "hk20-entry-07",
+      "timeSeconds": 39260,
+      "rank": 3,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 3, 國學院大學, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-05-5",
+      "entryId": "hk20-entry-05",
+      "timeSeconds": 19635,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 4, 帝京大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-05-10",
+      "entryId": "hk20-entry-05",
+      "timeSeconds": 39263,
+      "rank": 4,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 4, 帝京大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-11-5",
+      "entryId": "hk20-entry-11",
+      "timeSeconds": 19473,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 5, 東京国際大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-11-10",
+      "entryId": "hk20-entry-11",
+      "timeSeconds": 39267,
+      "rank": 5,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 5, 東京国際大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-14-5",
+      "entryId": "hk20-entry-14",
+      "timeSeconds": 19631,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 6, 明治大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-14-10",
+      "entryId": "hk20-entry-14",
+      "timeSeconds": 39286,
+      "rank": 6,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 6, 明治大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-19-5",
+      "entryId": "hk20-entry-19",
+      "timeSeconds": 19728,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 7, 早稲田大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-19-10",
+      "entryId": "hk20-entry-19",
+      "timeSeconds": 39463,
+      "rank": 7,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 7, 早稲田大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-04-5",
+      "entryId": "hk20-entry-04",
+      "timeSeconds": 19661,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 8, 駒澤大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-04-10",
+      "entryId": "hk20-entry-04",
+      "timeSeconds": 39464,
+      "rank": 8,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 8, 駒澤大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-15-5",
+      "entryId": "hk20-entry-15",
+      "timeSeconds": 19654,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 9, 創価大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-15-10",
+      "entryId": "hk20-entry-15",
+      "timeSeconds": 39497,
+      "rank": 9,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 9, 創価大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-03-5",
+      "entryId": "hk20-entry-03",
+      "timeSeconds": 19755,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 10, 東洋大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-03-10",
+      "entryId": "hk20-entry-03",
+      "timeSeconds": 39551,
+      "rank": 10,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 10, 東洋大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-10-5",
+      "entryId": "hk20-entry-10",
+      "timeSeconds": 19757,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 11, 中央学院大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-10-10",
+      "entryId": "hk20-entry-10",
+      "timeSeconds": 39670,
+      "rank": 11,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 11, 中央学院大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-20-5",
+      "entryId": "hk20-entry-20",
+      "timeSeconds": 19900,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 12, 中央大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-20-10",
+      "entryId": "hk20-entry-20",
+      "timeSeconds": 39819,
+      "rank": 12,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 12, 中央大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-09-5",
+      "entryId": "hk20-entry-09",
+      "timeSeconds": 19748,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 13, 拓殖大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-09-10",
+      "entryId": "hk20-entry-09",
+      "timeSeconds": 39868,
+      "rank": 13,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 13, 拓殖大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-08-5",
+      "entryId": "hk20-entry-08",
+      "timeSeconds": 19912,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 14, 順天堂大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-08-10",
+      "entryId": "hk20-entry-08",
+      "timeSeconds": 40005,
+      "rank": 14,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 14, 順天堂大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-06-5",
+      "entryId": "hk20-entry-06",
+      "timeSeconds": 19980,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 15, 法政大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-06-10",
+      "entryId": "hk20-entry-06",
+      "timeSeconds": 40043,
+      "rank": 15,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 15, 法政大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-12-5",
+      "entryId": "hk20-entry-12",
+      "timeSeconds": 20051,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 16, 神奈川大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-12-10",
+      "entryId": "hk20-entry-12",
+      "timeSeconds": 40046,
+      "rank": 16,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 16, 神奈川大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-13-5",
+      "entryId": "hk20-entry-13",
+      "timeSeconds": 20075,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 17, 日本体育大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-13-10",
+      "entryId": "hk20-entry-13",
+      "timeSeconds": 40232,
+      "rank": 17,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 17, 日本体育大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-17-5",
+      "entryId": "hk20-entry-17",
+      "timeSeconds": 19973,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 18, 日本大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-17-10",
+      "entryId": "hk20-entry-17",
+      "timeSeconds": 40237,
+      "rank": 18,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 18, 日本大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-18-5",
+      "entryId": "hk20-entry-18",
+      "timeSeconds": 20317,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 19, 国士舘大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-18-10",
+      "entryId": "hk20-entry-18",
+      "timeSeconds": 40413,
+      "rank": 19,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 19, 国士舘大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-16-5",
+      "entryId": "hk20-entry-16",
+      "timeSeconds": 20273,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 20, 筑波大学, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-16-10",
+      "entryId": "hk20-entry-16",
+      "timeSeconds": 40573,
+      "rank": 20,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 20, 筑波大学, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-21-5",
+      "entryId": "hk20-entry-21",
+      "timeSeconds": 20094,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 21, 関東学生連合, 往路タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-21-10",
+      "entryId": "hk20-entry-21",
+      "timeSeconds": 40354,
+      "rank": null,
+      "sourceId": "hakone-2020-results",
+      "locator": "第96回大会一覧, rank row 21, 関東学生連合, 総合タイム",
+      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    }
+  ],
+  "honors": [
+    {
+      "id": "hk20-result-02-4/section-award",
+      "resultId": "hk20-result-02-4",
+      "type": "section-award",
+      "sourceId": "hakone-2020-history-awards",
+      "locator": "歴代区間賞 table row 8, 第96回, 第4区, 吉田 祐也",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk20-result-02-4/section-record",
+      "resultId": "hk20-result-02-4",
+      "type": "section-record",
+      "sourceId": "hakone-2020-awards",
+      "locator": "PDF p.1, 区間賞一覧 line 6, 第4区, 吉田 祐也, explicit ◎",
+      "revision": "Verified original, SHA-256 6e09fc0e5ec1db4bfed4183b56fdb841daef2c1874d2199c26e7d711256e3058"
+    },
+    {
+      "id": "hk20-result-02-5/section-record",
+      "resultId": "hk20-result-02-5",
+      "type": "section-record",
+      "sourceId": "hakone-2020-full",
+      "locator": "PDF p.1 往路 table 第5区, 青山学院大学/飯田 貴之, explicit ◎",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47"
+    },
+    {
+      "id": "hk20-result-02-9/section-award",
+      "resultId": "hk20-result-02-9",
+      "type": "section-award",
+      "sourceId": "hakone-2020-history-awards",
+      "locator": "歴代区間賞 table row 8, 第96回, 第9区, 神林 勇太",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk20-result-01-6/section-award",
+      "resultId": "hk20-result-01-6",
+      "type": "section-award",
+      "sourceId": "hakone-2020-history-awards",
+      "locator": "歴代区間賞 table row 8, 第96回, 第6区, 館沢 亨次",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk20-result-01-6/section-record",
+      "resultId": "hk20-result-01-6",
+      "type": "section-record",
+      "sourceId": "hakone-2020-full",
+      "locator": "PDF p.1, 復路 table 第6区, 館澤 亨次, explicit ◎",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47"
+    },
+    {
+      "id": "hk20-result-01-8/section-award",
+      "resultId": "hk20-result-01-8",
+      "type": "section-award",
+      "sourceId": "hakone-2020-history-awards",
+      "locator": "歴代区間賞 table row 8, 第96回, 第8区, 小松 陽平",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk20-result-07-5/section-record",
+      "resultId": "hk20-result-07-5",
+      "type": "section-record",
+      "sourceId": "hakone-2020-full",
+      "locator": "PDF p.1 往路 table 第5区, 國學院大學/浦野 雄平, explicit ◎",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47"
+    },
+    {
+      "id": "hk20-result-05-3/section-record",
+      "resultId": "hk20-result-05-3",
+      "type": "section-record",
+      "sourceId": "hakone-2020-full",
+      "locator": "PDF p.1 往路 table 第3区, 帝京大学/遠藤 大地, explicit ◎",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47"
+    },
+    {
+      "id": "hk20-result-05-10/section-record",
+      "resultId": "hk20-result-05-10",
+      "type": "section-record",
+      "sourceId": "hakone-2020-full",
+      "locator": "PDF p.1 復路 table 第10区, 帝京大学/吉野 貴大, explicit ◎",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47"
+    },
+    {
+      "id": "hk20-result-11-3/section-award",
+      "resultId": "hk20-result-11-3",
+      "type": "section-award",
+      "sourceId": "hakone-2020-history-awards",
+      "locator": "歴代区間賞 table row 8, 第96回, 第3区, ビンセント",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk20-result-11-3/section-record",
+      "resultId": "hk20-result-11-3",
+      "type": "section-record",
+      "sourceId": "hakone-2020-awards",
+      "locator": "PDF p.1, 区間賞一覧 line 5, 第3区, ビンセント, explicit ◎",
+      "revision": "Verified original, SHA-256 6e09fc0e5ec1db4bfed4183b56fdb841daef2c1874d2199c26e7d711256e3058"
+    },
+    {
+      "id": "hk20-result-14-7/section-award",
+      "resultId": "hk20-result-14-7",
+      "type": "section-award",
+      "sourceId": "hakone-2020-history-awards",
+      "locator": "歴代区間賞 table row 8, 第96回, 第7区, 阿部 弘輝",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk20-result-14-7/section-record",
+      "resultId": "hk20-result-14-7",
+      "type": "section-record",
+      "sourceId": "hakone-2020-full",
+      "locator": "PDF p.1, 復路 table 第7区, 阿部 弘輝, explicit ◎",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47"
+    },
+    {
+      "id": "hk20-result-04-3/section-record",
+      "resultId": "hk20-result-04-3",
+      "type": "section-record",
+      "sourceId": "hakone-2020-full",
+      "locator": "PDF p.1 往路 table 第3区, 駒澤大学/田沢 廉, explicit ◎",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47"
+    },
+    {
+      "id": "hk20-result-15-1/section-award",
+      "resultId": "hk20-result-15-1",
+      "type": "section-award",
+      "sourceId": "hakone-2020-history-awards",
+      "locator": "歴代区間賞 table row 8, 第96回, 第1区, 米満 怜",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk20-result-15-10/section-award",
+      "resultId": "hk20-result-15-10",
+      "type": "section-award",
+      "sourceId": "hakone-2020-history-awards",
+      "locator": "歴代区間賞 table row 8, 第96回, 第10区, 嶋津 雄大",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk20-result-15-10/section-record",
+      "resultId": "hk20-result-15-10",
+      "type": "section-record",
+      "sourceId": "hakone-2020-full",
+      "locator": "PDF p.1, 復路 table 第10区, 嶋津 雄大, explicit ◎",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47"
+    },
+    {
+      "id": "hk20-result-03-2/section-award",
+      "resultId": "hk20-result-03-2",
+      "type": "section-award",
+      "sourceId": "hakone-2020-history-awards",
+      "locator": "歴代区間賞 table row 8, 第96回, 第2区, 相沢 晃",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk20-result-03-2/section-record",
+      "resultId": "hk20-result-03-2",
+      "type": "section-record",
+      "sourceId": "hakone-2020-awards",
+      "locator": "PDF p.1, 区間賞一覧 line 4, 第2区, 相沢 晃, explicit ◎",
+      "revision": "Verified original, SHA-256 6e09fc0e5ec1db4bfed4183b56fdb841daef2c1874d2199c26e7d711256e3058"
+    },
+    {
+      "id": "hk20-result-03-5/section-award",
+      "resultId": "hk20-result-03-5",
+      "type": "section-award",
+      "sourceId": "hakone-2020-history-awards",
+      "locator": "歴代区間賞 table row 8, 第96回, 第5区, 宮下 隼人",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk20-result-03-5/section-record",
+      "resultId": "hk20-result-03-5",
+      "type": "section-record",
+      "sourceId": "hakone-2020-awards",
+      "locator": "PDF p.1, 区間賞一覧 line 7, 第5区, 宮下 隼人, explicit ◎",
+      "revision": "Verified original, SHA-256 6e09fc0e5ec1db4bfed4183b56fdb841daef2c1874d2199c26e7d711256e3058"
+    },
+    {
+      "id": "hk20-result-03-6/section-record",
+      "resultId": "hk20-result-03-6",
+      "type": "section-record",
+      "sourceId": "hakone-2020-full",
+      "locator": "PDF p.1 復路 table 第6区, 東洋大学/今西 駿介, explicit ◎",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47"
+    }
+  ],
+  "notes": [
+    "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
+    "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
+    "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+  ]
+}

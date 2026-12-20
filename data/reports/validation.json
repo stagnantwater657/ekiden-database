@@ -2,6 +2,71 @@
   "schemaVersion": 2,
   "reports": [
     {
+      "editionId": "all-japan-2019",
+      "teams": 27,
+      "universityTeams": 25,
+      "starts": 216,
+      "athletes": 216,
+      "officialFinalRanks": 25,
+      "unrankedTeams": [
+        "team-japan-selection",
+        "team-tokai-selection"
+      ],
+      "crossEditionAthletes": 148,
+      "reusedFromEarlierEditions": 86,
+      "resultsSha256": "2548ac78263f604c7b453c1e0ab316d20464977b97f0fe121f7abfa3ddc8ae5e",
+      "review": [],
+      "missingTeamTotals": []
+    },
+    {
+      "editionId": "all-japan-2020",
+      "teams": 25,
+      "universityTeams": 25,
+      "starts": 200,
+      "athletes": 200,
+      "officialFinalRanks": 25,
+      "unrankedTeams": [],
+      "crossEditionAthletes": 147,
+      "reusedFromEarlierEditions": 77,
+      "resultsSha256": "1346e8e922c13a24b57cf4ba5021547e60a77dfc1f1f92d352fd4d62b080f1d9",
+      "review": [],
+      "missingTeamTotals": []
+    },
+    {
+      "editionId": "all-japan-2021",
+      "teams": 27,
+      "universityTeams": 25,
+      "starts": 216,
+      "athletes": 216,
+      "officialFinalRanks": 25,
+      "unrankedTeams": [
+        "team-japan-selection",
+        "team-tokai-selection"
+      ],
+      "crossEditionAthletes": 180,
+      "reusedFromEarlierEditions": 120,
+      "resultsSha256": "0f74d7442173ec8a6c52774fe87c117c724502533a78cb582a500190bf72a2f3",
+      "review": [],
+      "missingTeamTotals": []
+    },
+    {
+      "editionId": "all-japan-2022",
+      "teams": 27,
+      "universityTeams": 25,
+      "starts": 216,
+      "athletes": 216,
+      "officialFinalRanks": 25,
+      "unrankedTeams": [
+        "team-japan-selection",
+        "team-tokai-selection"
+      ],
+      "crossEditionAthletes": 176,
+      "reusedFromEarlierEditions": 136,
+      "resultsSha256": "73031f04ad788acb79b4e00e1098918bef56839ec8d78c4a2c9719cbf7302c8d",
+      "review": [],
+      "missingTeamTotals": []
+    },
+    {
       "editionId": "all-japan-2023",
       "teams": 27,
       "universityTeams": 25,
@@ -13,8 +78,8 @@
         "team-tokai-selection",
         "team-tohoku-gakuin"
       ],
-      "crossEditionAthletes": 154,
-      "reusedFromEarlierEditions": 65,
+      "crossEditionAthletes": 175,
+      "reusedFromEarlierEditions": 131,
       "resultsSha256": "3f2c42d1936a6856834878d97bc299e8478e5f0783dd29ac9471f6adf376435b",
       "review": [
         {
@@ -243,8 +308,8 @@
         "team-japan-selection",
         "team-tokai-selection"
       ],
-      "crossEditionAthletes": 183,
-      "reusedFromEarlierEditions": 140,
+      "crossEditionAthletes": 191,
+      "reusedFromEarlierEditions": 151,
       "resultsSha256": "2aaf91d9e220fccc862b75a99f3286c324a6fb8c931caf7643fe79c4ef26ed84",
       "review": [],
       "missingTeamTotals": []
@@ -598,6 +663,70 @@
       "missingTeamTotals": []
     },
     {
+      "editionId": "hakone-2020",
+      "teams": 21,
+      "universityTeams": 20,
+      "starts": 210,
+      "athletes": 210,
+      "officialFinalRanks": 20,
+      "unrankedTeams": [
+        "team-kanto-selection"
+      ],
+      "crossEditionAthletes": 133,
+      "reusedFromEarlierEditions": 81,
+      "resultsSha256": "5177378cf9b57a68091ec182ab7b38bc6791eecc6d062eda8de8280dab5284d9",
+      "review": [],
+      "missingTeamTotals": []
+    },
+    {
+      "editionId": "hakone-2021",
+      "teams": 21,
+      "universityTeams": 20,
+      "starts": 210,
+      "athletes": 210,
+      "officialFinalRanks": 20,
+      "unrankedTeams": [
+        "team-kanto-selection"
+      ],
+      "crossEditionAthletes": 165,
+      "reusedFromEarlierEditions": 122,
+      "resultsSha256": "c95f89ed62ad3952e5dd3240f166cf87a037b964ab0bc8f1e937c8917c6085df",
+      "review": [],
+      "missingTeamTotals": []
+    },
+    {
+      "editionId": "hakone-2022",
+      "teams": 21,
+      "universityTeams": 20,
+      "starts": 210,
+      "athletes": 210,
+      "officialFinalRanks": 20,
+      "unrankedTeams": [
+        "team-kanto-selection"
+      ],
+      "crossEditionAthletes": 171,
+      "reusedFromEarlierEditions": 137,
+      "resultsSha256": "3d3a2c24889a165052ed35b7ead00f67c526eba41be30d1a2c3fd96e46109e56",
+      "review": [],
+      "missingTeamTotals": []
+    },
+    {
+      "editionId": "hakone-2023",
+      "teams": 21,
+      "universityTeams": 20,
+      "starts": 210,
+      "athletes": 210,
+      "officialFinalRanks": 20,
+      "unrankedTeams": [
+        "team-kanto-selection"
+      ],
+      "crossEditionAthletes": 176,
+      "reusedFromEarlierEditions": 133,
+      "resultsSha256": "1a861c673082092d816fa347a78a27e1f81f3d3e5494c915158725ced1b011f7",
+      "review": [],
+      "missingTeamTotals": []
+    },
+    {
       "editionId": "hakone-2024",
       "teams": 23,
       "universityTeams": 23,
@@ -605,8 +734,8 @@
       "athletes": 230,
       "officialFinalRanks": 23,
       "unrankedTeams": [],
-      "crossEditionAthletes": 150,
-      "reusedFromEarlierEditions": 87,
+      "crossEditionAthletes": 191,
+      "reusedFromEarlierEditions": 144,
       "resultsSha256": "67c55d17a4a695195b1656e0962b1d592ac507ebab8d9ad1a1bb1a8b72c566c6",
       "review": [
         {
@@ -748,8 +877,8 @@
       "unrankedTeams": [
         "team-kanto-selection"
       ],
-      "crossEditionAthletes": 170,
-      "reusedFromEarlierEditions": 144,
+      "crossEditionAthletes": 175,
+      "reusedFromEarlierEditions": 149,
       "resultsSha256": "e1df980a9e7cc5befd13a96a16620d1ff7675744a1f5e58e69608b6290b62dc4",
       "review": [
         {
@@ -852,6 +981,353 @@
       "missingTeamTotals": []
     },
     {
+      "editionId": "izumo-2019",
+      "teams": 21,
+      "universityTeams": 17,
+      "starts": 126,
+      "athletes": 126,
+      "officialFinalRanks": 21,
+      "unrankedTeams": [],
+      "crossEditionAthletes": 100,
+      "reusedFromEarlierEditions": 0,
+      "resultsSha256": "f66443f90fc0b8646df807f7a4ffd5c952334ab6870dd240ec3248c7551d8416",
+      "review": [
+        {
+          "recordId": "iz19-result-03-4",
+          "athleteId": "athlete-iz19-03-4",
+          "observedName": "市村 朋樹",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-cf6a72a9-3b73-5070-9c8b-9378a3de653c"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-04-6",
+          "athleteId": "athlete-iz19-04-6",
+          "observedName": "中村 友哉",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-a8db666e-fba3-5d39-a314-826b6ccceb1a"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-07-4",
+          "athleteId": "athlete-iz19-07-4",
+          "observedName": "谷村 龍生",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-d0723ffb-f867-56e6-a85a-78fb9aa94782"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-11-2",
+          "athleteId": "athlete-iz19-11-2",
+          "observedName": "髙橋 達彦",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-34e62cc3-7c66-52f5-8fc3-29ac60e266cc"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-08-4",
+          "athleteId": "athlete-iz19-08-4",
+          "observedName": "人見 昂誠",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-17645d67-c5d6-5fc9-942f-fba0f667c740"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-12-3",
+          "athleteId": "athlete-iz19-12-3",
+          "observedName": "髙橋 翔也",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-8228f549-f877-54f1-addf-34444e719dc6"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-21-1",
+          "athleteId": "athlete-iz19-21-1",
+          "observedName": "Jordan Mann",
+          "status": "needs-review",
+          "candidateIds": [],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster",
+            "iz19-ivy-alumni"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-21-2",
+          "athleteId": "athlete-iz19-21-2",
+          "observedName": "Timothy Gorman",
+          "status": "needs-review",
+          "candidateIds": [],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster",
+            "iz19-ivy-alumni"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-21-3",
+          "athleteId": "athlete-iz19-21-3",
+          "observedName": "Christopher Hatler",
+          "status": "needs-review",
+          "candidateIds": [],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster",
+            "iz19-ivy-alumni"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-21-4",
+          "athleteId": "athlete-iz19-21-4",
+          "observedName": "Connor Clark",
+          "status": "needs-review",
+          "candidateIds": [],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster",
+            "iz19-ivy-alumni"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-21-5",
+          "athleteId": "athlete-iz19-21-5",
+          "observedName": "James Randon",
+          "status": "needs-review",
+          "candidateIds": [],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster",
+            "iz19-ivy-alumni"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-21-6",
+          "athleteId": "athlete-iz19-21-6",
+          "observedName": "Daniel Nestor",
+          "status": "needs-review",
+          "candidateIds": [],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster",
+            "iz19-ivy-alumni"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-17-3",
+          "athleteId": "athlete-iz19-17-3",
+          "observedName": "川田 信",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-6bbb4e7b-6cbb-589d-a876-ec6f0ec30913"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-14-1",
+          "athleteId": "athlete-iz19-14-1",
+          "observedName": "上村 直也",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-0ad611a2-afc0-5227-a862-5852272d57ac"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-15-1",
+          "athleteId": "athlete-iz19-15-1",
+          "observedName": "小林 宏輔",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-023181ac-48b0-5105-8a5f-41613782b9d7"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-15-3",
+          "athleteId": "athlete-iz19-15-3",
+          "observedName": "服部 大暉",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-b6161d19-a432-5d19-b2d9-5ea8d82065df"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-18-1",
+          "athleteId": "athlete-iz19-18-1",
+          "observedName": "泉 海地",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-89c8b8c6-4dc4-558d-9e63-1964287aaeec"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-18-3",
+          "athleteId": "athlete-iz19-18-3",
+          "observedName": "北澤 涼雅",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-1a71ee64-c56d-5732-b24a-f319a8c24e9f"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-20-2",
+          "athleteId": "athlete-iz19-20-2",
+          "observedName": "前原 匠",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-54372a61-d61d-5333-a7a6-0b18dc4ba94b"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster",
+            "iz19-daiichi-rename"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-20-5",
+          "athleteId": "athlete-iz19-20-5",
+          "observedName": "小山 侑紀",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-7a7ec2d6-f59a-5f6f-9e09-90cfa1fb4970"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-roster",
+            "iz19-daiichi-rename"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-02-1",
+          "athleteId": "athlete-iz19-02-1",
+          "observedName": "松浦 崇之",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-2ee30f6f-6874-580c-92de-472d8789c9c2"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-bulletin"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        },
+        {
+          "recordId": "iz19-result-02-6",
+          "athleteId": "athlete-iz19-02-6",
+          "observedName": "千葉 一天",
+          "status": "needs-review",
+          "candidateIds": [
+            "athlete-393d543e-c7b2-5380-b65a-64641ffafea7"
+          ],
+          "evidenceSourceIds": [
+            "iuau-iz19-results",
+            "iuau-iz19-bulletin"
+          ],
+          "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+        }
+      ],
+      "missingTeamTotals": []
+    },
+    {
+      "editionId": "izumo-2021",
+      "teams": 20,
+      "universityTeams": 18,
+      "starts": 120,
+      "athletes": 120,
+      "officialFinalRanks": 20,
+      "unrankedTeams": [],
+      "crossEditionAthletes": 103,
+      "reusedFromEarlierEditions": 51,
+      "resultsSha256": "fec9e73abc632ad4cec2683234dd775f57a5d58d6a08ed5b29cb38732ed9c0b0",
+      "review": [],
+      "missingTeamTotals": []
+    },
+    {
+      "editionId": "izumo-2022",
+      "teams": 20,
+      "universityTeams": 17,
+      "starts": 120,
+      "athletes": 120,
+      "officialFinalRanks": 20,
+      "unrankedTeams": [],
+      "crossEditionAthletes": 102,
+      "reusedFromEarlierEditions": 69,
+      "resultsSha256": "72acd3f7fab93fdfb40e32a897e80dda9b8bcfb86867d6b47ff73c47e03a8d94",
+      "review": [],
+      "missingTeamTotals": []
+    },
+    {
       "editionId": "izumo-2023",
       "teams": 21,
       "universityTeams": 17,
@@ -862,8 +1338,8 @@
         "team-osaka-keizai",
         "team-soka"
       ],
-      "crossEditionAthletes": 86,
-      "reusedFromEarlierEditions": 0,
+      "crossEditionAthletes": 96,
+      "reusedFromEarlierEditions": 70,
       "resultsSha256": "f3dbc016680eec086a3b653fa6cd056f9d7355f4cae9a1218e76efc9ff795fb7",
       "review": [
         {
@@ -1122,8 +1598,8 @@
       "athletes": 126,
       "officialFinalRanks": 21,
       "unrankedTeams": [],
-      "crossEditionAthletes": 98,
-      "reusedFromEarlierEditions": 55,
+      "crossEditionAthletes": 101,
+      "reusedFromEarlierEditions": 62,
       "resultsSha256": "5ad2c8a10c7f7e3e91ea92b169f04ca97283e2646f705b6e11324027a317e238",
       "review": [
         {
@@ -1331,8 +1807,8 @@
       "unrankedTeams": [
         "team-c40dbde785ee"
       ],
-      "crossEditionAthletes": 92,
-      "reusedFromEarlierEditions": 61,
+      "crossEditionAthletes": 93,
+      "reusedFromEarlierEditions": 63,
       "resultsSha256": "a0dae7bd0e1a753a363dc60c567d19fa8dbbfbfac2c9a76578694415f1c06842",
       "review": [
         {

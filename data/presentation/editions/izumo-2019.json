@@ -1,0 +1,1270 @@
+{
+  "editionId": "izumo-2019",
+  "reviewedAt": "2026-12-20",
+  "revision": "2019-10-15 13:23 final timing matrix",
+  "sourceId": "iuau-iz19-results",
+  "cumulativeRankingBasis": "official-overall-elapsed",
+  "cumulative": [
+    {
+      "resultId": "iz19-result-09-1",
+      "entryId": "iz19-entry-09",
+      "timeSeconds": 1469,
+      "rank": 5,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-09-2",
+      "entryId": "iz19-entry-09",
+      "timeSeconds": 2450,
+      "rank": 3,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-09-3",
+      "entryId": "iz19-entry-09",
+      "timeSeconds": 3887,
+      "rank": 2,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-09-4",
+      "entryId": "iz19-entry-09",
+      "timeSeconds": 4952,
+      "rank": 4,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-09-5",
+      "entryId": "iz19-entry-09",
+      "timeSeconds": 6053,
+      "rank": 4,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-09-6",
+      "entryId": "iz19-entry-09",
+      "timeSeconds": 7798,
+      "rank": 1,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-06-1",
+      "entryId": "iz19-entry-06",
+      "timeSeconds": 1463,
+      "rank": 2,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-06-2",
+      "entryId": "iz19-entry-06",
+      "timeSeconds": 2449,
+      "rank": 2,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-06-3",
+      "entryId": "iz19-entry-06",
+      "timeSeconds": 3883,
+      "rank": 1,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-06-4",
+      "entryId": "iz19-entry-06",
+      "timeSeconds": 4933,
+      "rank": 1,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-06-5",
+      "entryId": "iz19-entry-06",
+      "timeSeconds": 6016,
+      "rank": 1,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-06-6",
+      "entryId": "iz19-entry-06",
+      "timeSeconds": 7806,
+      "rank": 2,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-05-1",
+      "entryId": "iz19-entry-05",
+      "timeSeconds": 1481,
+      "rank": 10,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-05-2",
+      "entryId": "iz19-entry-05",
+      "timeSeconds": 2461,
+      "rank": 5,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-05-3",
+      "entryId": "iz19-entry-05",
+      "timeSeconds": 3887,
+      "rank": 3,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-05-4",
+      "entryId": "iz19-entry-05",
+      "timeSeconds": 4950,
+      "rank": 3,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-05-5",
+      "entryId": "iz19-entry-05",
+      "timeSeconds": 6029,
+      "rank": 2,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-05-6",
+      "entryId": "iz19-entry-05",
+      "timeSeconds": 7809,
+      "rank": 3,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-03-1",
+      "entryId": "iz19-entry-03",
+      "timeSeconds": 1468,
+      "rank": 4,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-03-2",
+      "entryId": "iz19-entry-03",
+      "timeSeconds": 2465,
+      "rank": 6,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-03-3",
+      "entryId": "iz19-entry-03",
+      "timeSeconds": 3914,
+      "rank": 5,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-03-4",
+      "entryId": "iz19-entry-03",
+      "timeSeconds": 4963,
+      "rank": 5,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-03-5",
+      "entryId": "iz19-entry-03",
+      "timeSeconds": 6055,
+      "rank": 5,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-03-6",
+      "entryId": "iz19-entry-03",
+      "timeSeconds": 7818,
+      "rank": 4,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-04-1",
+      "entryId": "iz19-entry-04",
+      "timeSeconds": 1475,
+      "rank": 7,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-04-2",
+      "entryId": "iz19-entry-04",
+      "timeSeconds": 2451,
+      "rank": 4,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-04-3",
+      "entryId": "iz19-entry-04",
+      "timeSeconds": 3889,
+      "rank": 4,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-04-4",
+      "entryId": "iz19-entry-04",
+      "timeSeconds": 4933,
+      "rank": 2,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-04-5",
+      "entryId": "iz19-entry-04",
+      "timeSeconds": 6049,
+      "rank": 3,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-04-6",
+      "entryId": "iz19-entry-04",
+      "timeSeconds": 7851,
+      "rank": 5,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-16-1",
+      "entryId": "iz19-entry-16",
+      "timeSeconds": 1473,
+      "rank": 6,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 16 / team rank 6, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-16-2",
+      "entryId": "iz19-entry-16",
+      "timeSeconds": 2512,
+      "rank": 10,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 16 / team rank 6, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-16-3",
+      "entryId": "iz19-entry-16",
+      "timeSeconds": 3978,
+      "rank": 9,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 16 / team rank 6, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-16-4",
+      "entryId": "iz19-entry-16",
+      "timeSeconds": 5046,
+      "rank": 7,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 16 / team rank 6, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-16-5",
+      "entryId": "iz19-entry-16",
+      "timeSeconds": 6174,
+      "rank": 7,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 16 / team rank 6, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-16-6",
+      "entryId": "iz19-entry-16",
+      "timeSeconds": 7991,
+      "rank": 6,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 16 / team rank 6, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-07-1",
+      "entryId": "iz19-entry-07",
+      "timeSeconds": 1481,
+      "rank": 9,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 7 / team rank 7, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-07-2",
+      "entryId": "iz19-entry-07",
+      "timeSeconds": 2487,
+      "rank": 9,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 7 / team rank 7, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-07-3",
+      "entryId": "iz19-entry-07",
+      "timeSeconds": 3982,
+      "rank": 10,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 7 / team rank 7, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-07-4",
+      "entryId": "iz19-entry-07",
+      "timeSeconds": 5080,
+      "rank": 9,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 7 / team rank 7, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-07-5",
+      "entryId": "iz19-entry-07",
+      "timeSeconds": 6154,
+      "rank": 6,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 7 / team rank 7, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-07-6",
+      "entryId": "iz19-entry-07",
+      "timeSeconds": 8029,
+      "rank": 7,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 7 / team rank 7, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-10-1",
+      "entryId": "iz19-entry-10",
+      "timeSeconds": 1483,
+      "rank": 11,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 10 / team rank 8, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-10-2",
+      "entryId": "iz19-entry-10",
+      "timeSeconds": 2483,
+      "rank": 8,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 10 / team rank 8, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-10-3",
+      "entryId": "iz19-entry-10",
+      "timeSeconds": 3957,
+      "rank": 6,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 10 / team rank 8, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-10-4",
+      "entryId": "iz19-entry-10",
+      "timeSeconds": 5064,
+      "rank": 8,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 10 / team rank 8, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-10-5",
+      "entryId": "iz19-entry-10",
+      "timeSeconds": 6204,
+      "rank": 8,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 10 / team rank 8, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-10-6",
+      "entryId": "iz19-entry-10",
+      "timeSeconds": 8044,
+      "rank": 8,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 10 / team rank 8, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-11-1",
+      "entryId": "iz19-entry-11",
+      "timeSeconds": 1466,
+      "rank": 3,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-11-2",
+      "entryId": "iz19-entry-11",
+      "timeSeconds": 2540,
+      "rank": 15,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-11-3",
+      "entryId": "iz19-entry-11",
+      "timeSeconds": 3988,
+      "rank": 12,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-11-4",
+      "entryId": "iz19-entry-11",
+      "timeSeconds": 5081,
+      "rank": 10,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-11-5",
+      "entryId": "iz19-entry-11",
+      "timeSeconds": 6210,
+      "rank": 9,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-11-6",
+      "entryId": "iz19-entry-11",
+      "timeSeconds": 8058,
+      "rank": 9,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-08-1",
+      "entryId": "iz19-entry-08",
+      "timeSeconds": 1487,
+      "rank": 14,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 8 / team rank 10, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-08-2",
+      "entryId": "iz19-entry-08",
+      "timeSeconds": 2513,
+      "rank": 11,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 8 / team rank 10, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-08-3",
+      "entryId": "iz19-entry-08",
+      "timeSeconds": 3973,
+      "rank": 8,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 8 / team rank 10, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-08-4",
+      "entryId": "iz19-entry-08",
+      "timeSeconds": 5095,
+      "rank": 11,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 8 / team rank 10, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-08-5",
+      "entryId": "iz19-entry-08",
+      "timeSeconds": 6229,
+      "rank": 11,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 8 / team rank 10, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-08-6",
+      "entryId": "iz19-entry-08",
+      "timeSeconds": 8060,
+      "rank": 10,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 8 / team rank 10, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-12-1",
+      "entryId": "iz19-entry-12",
+      "timeSeconds": 1476,
+      "rank": 8,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 12 / team rank 11, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-12-2",
+      "entryId": "iz19-entry-12",
+      "timeSeconds": 2468,
+      "rank": 7,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 12 / team rank 11, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-12-3",
+      "entryId": "iz19-entry-12",
+      "timeSeconds": 3969,
+      "rank": 7,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 12 / team rank 11, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-12-4",
+      "entryId": "iz19-entry-12",
+      "timeSeconds": 5046,
+      "rank": 6,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 12 / team rank 11, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-12-5",
+      "entryId": "iz19-entry-12",
+      "timeSeconds": 6226,
+      "rank": 10,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 12 / team rank 11, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-12-6",
+      "entryId": "iz19-entry-12",
+      "timeSeconds": 8076,
+      "rank": 11,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 12 / team rank 11, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-01-1",
+      "entryId": "iz19-entry-01",
+      "timeSeconds": 1387,
+      "rank": 1,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 1 / team rank 12, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-01-2",
+      "entryId": "iz19-entry-01",
+      "timeSeconds": 2438,
+      "rank": 1,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 1 / team rank 12, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-01-3",
+      "entryId": "iz19-entry-01",
+      "timeSeconds": 3984,
+      "rank": 11,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 1 / team rank 12, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-01-4",
+      "entryId": "iz19-entry-01",
+      "timeSeconds": 5101,
+      "rank": 12,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 1 / team rank 12, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-01-5",
+      "entryId": "iz19-entry-01",
+      "timeSeconds": 6278,
+      "rank": 12,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 1 / team rank 12, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-01-6",
+      "entryId": "iz19-entry-01",
+      "timeSeconds": 8177,
+      "rank": 12,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 1 / team rank 12, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-21-1",
+      "entryId": "iz19-entry-21",
+      "timeSeconds": 1487,
+      "rank": 15,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 21 / team rank 13, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-21-2",
+      "entryId": "iz19-entry-21",
+      "timeSeconds": 2560,
+      "rank": 19,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 21 / team rank 13, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-21-3",
+      "entryId": "iz19-entry-21",
+      "timeSeconds": 4121,
+      "rank": 15,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 21 / team rank 13, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-21-4",
+      "entryId": "iz19-entry-21",
+      "timeSeconds": 5229,
+      "rank": 15,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 21 / team rank 13, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-21-5",
+      "entryId": "iz19-entry-21",
+      "timeSeconds": 6366,
+      "rank": 15,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 21 / team rank 13, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-21-6",
+      "entryId": "iz19-entry-21",
+      "timeSeconds": 8191,
+      "rank": 13,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 21 / team rank 13, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-17-1",
+      "entryId": "iz19-entry-17",
+      "timeSeconds": 1506,
+      "rank": 18,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 17 / team rank 14, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-17-2",
+      "entryId": "iz19-entry-17",
+      "timeSeconds": 2533,
+      "rank": 13,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 17 / team rank 14, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-17-3",
+      "entryId": "iz19-entry-17",
+      "timeSeconds": 4094,
+      "rank": 14,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 17 / team rank 14, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-17-4",
+      "entryId": "iz19-entry-17",
+      "timeSeconds": 5193,
+      "rank": 14,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 17 / team rank 14, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-17-5",
+      "entryId": "iz19-entry-17",
+      "timeSeconds": 6320,
+      "rank": 13,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 17 / team rank 14, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-17-6",
+      "entryId": "iz19-entry-17",
+      "timeSeconds": 8226,
+      "rank": 14,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 17 / team rank 14, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-14-1",
+      "entryId": "iz19-entry-14",
+      "timeSeconds": 1516,
+      "rank": 20,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-14-2",
+      "entryId": "iz19-entry-14",
+      "timeSeconds": 2515,
+      "rank": 12,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-14-3",
+      "entryId": "iz19-entry-14",
+      "timeSeconds": 4060,
+      "rank": 13,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-14-4",
+      "entryId": "iz19-entry-14",
+      "timeSeconds": 5189,
+      "rank": 13,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-14-5",
+      "entryId": "iz19-entry-14",
+      "timeSeconds": 6333,
+      "rank": 14,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-14-6",
+      "entryId": "iz19-entry-14",
+      "timeSeconds": 8253,
+      "rank": 15,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-13-1",
+      "entryId": "iz19-entry-13",
+      "timeSeconds": 1487,
+      "rank": 13,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 13 / team rank 16, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-13-2",
+      "entryId": "iz19-entry-13",
+      "timeSeconds": 2540,
+      "rank": 14,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 13 / team rank 16, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-13-3",
+      "entryId": "iz19-entry-13",
+      "timeSeconds": 4129,
+      "rank": 17,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 13 / team rank 16, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-13-4",
+      "entryId": "iz19-entry-13",
+      "timeSeconds": 5240,
+      "rank": 16,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 13 / team rank 16, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-13-5",
+      "entryId": "iz19-entry-13",
+      "timeSeconds": 6377,
+      "rank": 16,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 13 / team rank 16, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-13-6",
+      "entryId": "iz19-entry-13",
+      "timeSeconds": 8256,
+      "rank": 16,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 13 / team rank 16, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-15-1",
+      "entryId": "iz19-entry-15",
+      "timeSeconds": 1521,
+      "rank": 21,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 15 / team rank 17, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-15-2",
+      "entryId": "iz19-entry-15",
+      "timeSeconds": 2578,
+      "rank": 21,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 15 / team rank 17, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-15-3",
+      "entryId": "iz19-entry-15",
+      "timeSeconds": 4151,
+      "rank": 20,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 15 / team rank 17, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-15-4",
+      "entryId": "iz19-entry-15",
+      "timeSeconds": 5296,
+      "rank": 19,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 15 / team rank 17, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-15-5",
+      "entryId": "iz19-entry-15",
+      "timeSeconds": 6464,
+      "rank": 18,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 15 / team rank 17, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-15-6",
+      "entryId": "iz19-entry-15",
+      "timeSeconds": 8325,
+      "rank": 17,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 15 / team rank 17, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-19-1",
+      "entryId": "iz19-entry-19",
+      "timeSeconds": 1500,
+      "rank": 17,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 19 / team rank 18, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-19-2",
+      "entryId": "iz19-entry-19",
+      "timeSeconds": 2546,
+      "rank": 16,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 19 / team rank 18, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-19-3",
+      "entryId": "iz19-entry-19",
+      "timeSeconds": 4134,
+      "rank": 18,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 19 / team rank 18, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-19-4",
+      "entryId": "iz19-entry-19",
+      "timeSeconds": 5264,
+      "rank": 17,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 19 / team rank 18, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-19-5",
+      "entryId": "iz19-entry-19",
+      "timeSeconds": 6433,
+      "rank": 17,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 19 / team rank 18, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-19-6",
+      "entryId": "iz19-entry-19",
+      "timeSeconds": 8342,
+      "rank": 18,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 19 / team rank 18, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-18-1",
+      "entryId": "iz19-entry-18",
+      "timeSeconds": 1507,
+      "rank": 19,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 18 / team rank 19, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-18-2",
+      "entryId": "iz19-entry-18",
+      "timeSeconds": 2559,
+      "rank": 18,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 18 / team rank 19, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-18-3",
+      "entryId": "iz19-entry-18",
+      "timeSeconds": 4128,
+      "rank": 16,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 18 / team rank 19, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-18-4",
+      "entryId": "iz19-entry-18",
+      "timeSeconds": 5268,
+      "rank": 18,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 18 / team rank 19, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-18-5",
+      "entryId": "iz19-entry-18",
+      "timeSeconds": 6486,
+      "rank": 20,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 18 / team rank 19, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-18-6",
+      "entryId": "iz19-entry-18",
+      "timeSeconds": 8394,
+      "rank": 19,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 18 / team rank 19, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-20-1",
+      "entryId": "iz19-entry-20",
+      "timeSeconds": 1496,
+      "rank": 16,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-20-2",
+      "entryId": "iz19-entry-20",
+      "timeSeconds": 2570,
+      "rank": 20,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-20-3",
+      "entryId": "iz19-entry-20",
+      "timeSeconds": 4180,
+      "rank": 21,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-20-4",
+      "entryId": "iz19-entry-20",
+      "timeSeconds": 5317,
+      "rank": 21,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-20-5",
+      "entryId": "iz19-entry-20",
+      "timeSeconds": 6494,
+      "rank": 21,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-20-6",
+      "entryId": "iz19-entry-20",
+      "timeSeconds": 8434,
+      "rank": 20,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-02-1",
+      "entryId": "iz19-entry-02",
+      "timeSeconds": 1485,
+      "rank": 12,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 2 / team rank 21, section 1, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-02-2",
+      "entryId": "iz19-entry-02",
+      "timeSeconds": 2557,
+      "rank": 17,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 2 / team rank 21, section 2, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-02-3",
+      "entryId": "iz19-entry-02",
+      "timeSeconds": 4147,
+      "rank": 19,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 2 / team rank 21, section 3, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-02-4",
+      "entryId": "iz19-entry-02",
+      "timeSeconds": 5311,
+      "rank": 20,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 2 / team rank 21, section 4, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-02-5",
+      "entryId": "iz19-entry-02",
+      "timeSeconds": 6482,
+      "rank": 19,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 2 / team rank 21, section 5, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "resultId": "iz19-result-02-6",
+      "entryId": "iz19-entry-02",
+      "timeSeconds": 8437,
+      "rank": 21,
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 2 / team rank 21, section 6, second row",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    }
+  ],
+  "honors": [
+    {
+      "id": "iz19-result-09-3/section-record",
+      "resultId": "iz19-result-09-3",
+      "type": "section-record",
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 3, third row; highlighted individual section record per official result legend",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "id": "iz19-result-09-6/section-award",
+      "resultId": "iz19-result-09-6",
+      "type": "section-award",
+      "sourceId": "izumo-city-iz19-awards",
+      "locator": "PDF p.1, 4(2) 区間賞, section 6, 土方 英和 29:05",
+      "revision": "2019-11-05 municipal report"
+    },
+    {
+      "id": "iz19-result-06-3/section-record",
+      "resultId": "iz19-result-06-3",
+      "type": "section-record",
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 3, third row; highlighted individual section record per official result legend",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "id": "iz19-result-06-4/section-record",
+      "resultId": "iz19-result-06-4",
+      "type": "section-record",
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 4, third row; highlighted individual section record per official result legend",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "id": "iz19-result-05-3/section-award",
+      "resultId": "iz19-result-05-3",
+      "type": "section-award",
+      "sourceId": "izumo-city-iz19-awards",
+      "locator": "PDF p.1, 4(2) 区間賞, section 3, 相澤 晃 23:46",
+      "revision": "2019-11-05 municipal report"
+    },
+    {
+      "id": "iz19-result-05-3/section-record",
+      "resultId": "iz19-result-05-3",
+      "type": "section-record",
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 3, third row; highlighted individual section record per official result legend",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "id": "iz19-result-03-3/section-record",
+      "resultId": "iz19-result-03-3",
+      "type": "section-record",
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 3, third row; highlighted individual section record per official result legend",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "id": "iz19-result-03-4/section-record",
+      "resultId": "iz19-result-03-4",
+      "type": "section-record",
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 4, third row; highlighted individual section record per official result legend",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "id": "iz19-result-04-2/section-award",
+      "resultId": "iz19-result-04-2",
+      "type": "section-award",
+      "sourceId": "izumo-city-iz19-awards",
+      "locator": "PDF p.1, 4(2) 区間賞, section 2, 岸本 大紀 16:16",
+      "revision": "2019-11-05 municipal report"
+    },
+    {
+      "id": "iz19-result-04-3/section-record",
+      "resultId": "iz19-result-04-3",
+      "type": "section-record",
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 3, third row; highlighted individual section record per official result legend",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "id": "iz19-result-04-4/section-award",
+      "resultId": "iz19-result-04-4",
+      "type": "section-award",
+      "sourceId": "izumo-city-iz19-awards",
+      "locator": "PDF p.1, 4(2) 区間賞, section 4, 神林 勇太 17:24",
+      "revision": "2019-11-05 municipal report"
+    },
+    {
+      "id": "iz19-result-04-4/section-record",
+      "resultId": "iz19-result-04-4",
+      "type": "section-record",
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 4, third row; highlighted individual section record per official result legend",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "id": "iz19-result-07-5/section-award",
+      "resultId": "iz19-result-07-5",
+      "type": "section-award",
+      "sourceId": "izumo-city-iz19-awards",
+      "locator": "PDF p.1, 4(2) 区間賞, section 5, 小野寺 悠 17:54",
+      "revision": "2019-11-05 municipal report"
+    },
+    {
+      "id": "iz19-result-11-3/section-record",
+      "resultId": "iz19-result-11-3",
+      "type": "section-record",
+      "sourceId": "iuau-iz19-results",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 3, third row; highlighted individual section record per official result legend",
+      "revision": "2019-10-15 13:23 final timing matrix"
+    },
+    {
+      "id": "iz19-result-01-1/section-award",
+      "resultId": "iz19-result-01-1",
+      "type": "section-award",
+      "sourceId": "izumo-city-iz19-awards",
+      "locator": "PDF p.1, 4(2) 区間賞, section 1, Lawrence NGURE 23:07",
+      "revision": "2019-11-05 municipal report"
+    }
+  ],
+  "notes": [
+    "六区的官方累计用时和顺位采用日本学联最终成绩PDF，以出云市大会报告附表独立核对。",
+    "北海道学联、东北学联、北信越学联及Ivy选拔队均按当届官方名次保留。前三队逐人保留赛事年度原属大学。Ivy由校友组成，不把毕业学校填成当时在校所属。",
+    "2019年第一工業大学使用已核实更名的第一工科大学稳定ID，历史校名见本届事实表。"
+  ]
+}

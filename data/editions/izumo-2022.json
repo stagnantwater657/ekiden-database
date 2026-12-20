@@ -1,0 +1,4298 @@
+{
+  "schemaVersion": 2,
+  "edition": {
+    "id": "izumo-2022",
+    "raceId": "izumo",
+    "year": 2022,
+    "seasonYear": 2022,
+    "number": 34,
+    "date": "2022-10-10",
+    "officialName": "第34回出雲全日本大学選抜駅伝競走",
+    "distanceKm": 45.1,
+    "sourceId": "izumo-2022-results"
+  },
+  "sources": [
+    {
+      "id": "izumo-2022-results",
+      "title": "izumo-2022 公式区間・総合成績",
+      "url": "https://iuau.jp/ev2022/34izumo/34izumo_result.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "p.1 final IUAU version posted 2022-10-11, team and section times/placing; order row exact",
+      "coverage": "Official edition facts at the cited positions",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489",
+      "usage": {
+        "policyUrl": "https://iuau.jp/taikaijoho2022.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "izumo-2022-lineup",
+      "title": "izumo-2022 公式実走者・学年",
+      "url": "https://iuau.jp/ev2022/34izumo/34izumo_startlist1010.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "p.1 definitive 2022-10-10 starting roster, section 1–6; reserves excluded",
+      "coverage": "Official edition facts at the cited positions",
+      "revision": "Verified original, SHA-256 0711a48b6821bed4d9f95bc2911b0d04c8b71061a0d96a2a07a853bff59238b2",
+      "usage": {
+        "policyUrl": "https://iuau.jp/taikaijoho2022.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "izumo-2022-bulletin",
+      "title": "izumo-2022 学連会報",
+      "url": "https://iuau.jp/kaiho/kaiho166.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "p.5 race report and individual university affiliations of selection squads",
+      "coverage": "Official edition facts at the cited positions",
+      "revision": "Verified original, SHA-256 c2a7e1bbef742fa0346692a9e9a650618605177d6a685378c6e1a6c8bd44b1d0",
+      "usage": {
+        "policyUrl": "https://iuau.jp/taikaijoho2022.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "izumo-2022-honors",
+      "title": "izumo-2022 主催公式区間賞・記録",
+      "url": "https://www.city.izumo.shimane.jp/www/contents/1666577837995/files/siryou2.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "p.1 explicit section awards; p.2 for independent team and split verification",
+      "coverage": "Official edition facts at the cited positions",
+      "revision": "Verified original, SHA-256 6b0355ae5b5cc7b246dc5d40a13d42d4eace35774bc292bef1be78ef71455a4f",
+      "usage": {
+        "policyUrl": "https://iuau.jp/taikaijoho2022.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-6ba93f759c6bf6790cab2560",
+      "title": "第3回早稲田大学競技会：身份交叉核对",
+      "url": "https://www.waseda-ac.org/kyosobu/w-kirokukai/2022/3rd-2022waseda-trackmeet_result.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/4/column/1/line/18",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2022-05-29。",
+      "revision": "Verified original, SHA-256 d2cdb5b7675c3a4d05951ddc1ef1df2c3a384cea73979d76f1d4f522a947f692",
+      "usage": {
+        "policyUrl": "https://www.waseda-ac.org/kyosobu/w-kirokukai/2022/3rd-2022waseda-trackmeet_result.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-a2501edea860a8a83a7f65fb",
+      "title": "第54回全日本大学駅伝関東地区選考会：身份交叉核对",
+      "url": "https://www.kgrr.org/event/2022/kgrr/54zennichi/hp/rel001.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/10",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2022-06-19。",
+      "revision": "Verified original, SHA-256 8ea807e47e9273b11d25129eea09a6297d09fa2d597bff3d418793c0de00e0a7",
+      "usage": {
+        "policyUrl": "https://www.kgrr.org/event/2022/kgrr/54zennichi/hp/rel001.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-31d5d9a6fa0f636bce533ce6",
+      "title": "第26回日本学生ハーフマラソン選手権大会：身份交叉核对",
+      "url": "https://www.iuau.jp/ev2022/26mhalf/26mhalf_kiroku.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/17/line/27",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2023-03-12。",
+      "revision": "Verified original, SHA-256 9745b8d575a99cde30b591d14d43c08c9190ad889c4e406a554ad31e5708f0ad",
+      "usage": {
+        "policyUrl": "https://www.iuau.jp/ev2022/26mhalf/26mhalf_kiroku.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-217fadc4304660de0a529425",
+      "title": "第2回早稲田大学競技会：身份交叉核对",
+      "url": "https://www.waseda-ac.org/kyosobu/w-kirokukai/2022/2nd-2022waseda-trackmeet_result.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/2/column/1/line/10",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2022-05-01。",
+      "revision": "Verified original, SHA-256 086c09ff1305478442d0aa1144ea920a0c3c75a3847384be05e5db0ab024f9bc",
+      "usage": {
+        "policyUrl": "https://www.waseda-ac.org/kyosobu/w-kirokukai/2022/2nd-2022waseda-trackmeet_result.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-c28446a2c56855e80ea933f4",
+      "title": "第54回全日本大学駅伝関東地区選考会：身份交叉核对",
+      "url": "https://www.kgrr.org/event/2022/kgrr/54zennichi/hp/rel001.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/12",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2022-06-19。",
+      "revision": "Verified original, SHA-256 8ea807e47e9273b11d25129eea09a6297d09fa2d597bff3d418793c0de00e0a7",
+      "usage": {
+        "policyUrl": "https://www.kgrr.org/event/2022/kgrr/54zennichi/hp/rel001.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-6c8540ff97c62ba4f1bfa19c",
+      "title": "第99回関西学生陸上競技対校選手権大会：身份交叉核对",
+      "url": "https://gold.jaic.org/icaak/recroom/2022/8_KSIC/HTML/rel017.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/10",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2022-05-27。",
+      "revision": "Verified original, SHA-256 c110bb3cb4daeb8eaa416c1a3726f6abcc6b1c128367e80d2c68bfeb2281b671",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/icaak/recroom/2022/8_KSIC/HTML/rel017.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-757adf76360e6f6dd5d52171",
+      "title": "第91回日本学生陸上競技対校選手権大会：身份交叉核对",
+      "url": "https://iuau.jp/ev2022/91ic/res/rel037.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/18",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2022-09-09。",
+      "revision": "Verified original, SHA-256 b065d74e6ae26602e842efb3c7680e600a093b913d1b81e55d219b4913e97ac6",
+      "usage": {
+        "policyUrl": "https://iuau.jp/ev2022/91ic/res/rel037.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-683d638d3fac6f6736d2d0a1",
+      "title": "関東学連10000m記録挑戦競技会：身份交叉核对",
+      "url": "https://www.kgrr.org/event/2022/kgrr/10000/hp/rel003.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/22",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2022-11-20。",
+      "revision": "Verified original, SHA-256 fa5b8cea453a5aa7cd5e5bc030008e1efd0c5ef9b2aabba84c7fc29d91a9577c",
+      "usage": {
+        "policyUrl": "https://www.kgrr.org/event/2022/kgrr/10000/hp/rel003.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-6237fd8500ef299796e04efe",
+      "title": "第99回関西学生陸上競技対校選手権大会：身份交叉核对",
+      "url": "https://gold.jaic.org/icaak/recroom/2022/8_KSIC/HTML/rel017.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/17",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2022-05-27。",
+      "revision": "Verified original, SHA-256 c110bb3cb4daeb8eaa416c1a3726f6abcc6b1c128367e80d2c68bfeb2281b671",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/icaak/recroom/2022/8_KSIC/HTML/rel017.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-ccd677999c95993758adf81e",
+      "title": "第99回関西学生陸上競技対校選手権大会：身份交叉核对",
+      "url": "https://gold.jaic.org/icaak/recroom/2022/8_KSIC/HTML/rel018.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/13",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2022-05-25。",
+      "revision": "Verified original, SHA-256 707395c68c266b0928c140439891423e2588135a837966ad9016a21dad2c2abc",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/icaak/recroom/2022/8_KSIC/HTML/rel018.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-61538e973ebb4285f1716e1b",
+      "title": "第99回関西学生陸上競技対校選手権大会：身份交叉核对",
+      "url": "https://gold.jaic.org/icaak/recroom/2022/8_KSIC/HTML/rel018.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/6",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2022-05-25。",
+      "revision": "Verified original, SHA-256 707395c68c266b0928c140439891423e2588135a837966ad9016a21dad2c2abc",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/icaak/recroom/2022/8_KSIC/HTML/rel018.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-96d6ce188cccfd1b03cbee05",
+      "title": "第74回金栗杯玉名ハーフマラソン大会：身份交叉核对",
+      "url": "https://www.city.tamana.lg.jp/dl?q=111327_filelib_7b9417080171ddc7f0cce042a988d2d0.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/1/line/44",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2023-03-05。",
+      "revision": "Verified original, SHA-256 8af1abee30eb7312b4242181bd3fdad93e6907d075949c23f440fea26b4a3a9b",
+      "usage": {
+        "policyUrl": "https://www.city.tamana.lg.jp/dl?q=111327_filelib_7b9417080171ddc7f0cce042a988d2d0.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-266fd81170e472d8b0762cfd",
+      "title": "第26回日本学生ハーフマラソン選手権大会：身份交叉核对",
+      "url": "https://www.iuau.jp/ev2022/26mhalf/26mhalf_kiroku.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/11/line/19",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2023-03-12。",
+      "revision": "Verified original, SHA-256 9745b8d575a99cde30b591d14d43c08c9190ad889c4e406a554ad31e5708f0ad",
+      "usage": {
+        "policyUrl": "https://www.iuau.jp/ev2022/26mhalf/26mhalf_kiroku.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-2e618dd7212cf77e920c4798",
+      "title": "第101回平成国際大学長距離競技会：身份交叉核对",
+      "url": "https://drive.google.com/file/d/1zEkbSNQvOaCS9V3PNAbn5MDx2Y7TJ1sH/view",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/14/line/48",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2022-12-25。",
+      "revision": "Verified original, SHA-256 061baa4a9724fce0392981d174db0186c331e0790f8e456d02a8c7b985667205",
+      "usage": {
+        "policyUrl": "https://drive.google.com/file/d/1zEkbSNQvOaCS9V3PNAbn5MDx2Y7TJ1sH/view",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz22-identity-419af3a6e3be1070eb711720",
+      "title": "仙台国際ハーフマラソン2022チャレンジレース：身份交叉核对",
+      "url": "https://www.sendaihalf.com/record/2022/pdf/m/01.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/3/line/126",
+      "coverage": "独立既有正式记录的姓名、大学与日期 2022-05-08。",
+      "revision": "Verified original, SHA-256 c7094c8061f17018da721e6cd7f7445e9f50cabd0d8bbb6a215693e7b55670ca",
+      "usage": {
+        "policyUrl": "https://www.sendaihalf.com/record/2022/pdf/m/01.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official federation, organizer or disclosed affiliate source. Independently organized result and identity facts with locators. Original materials are retained privately. Public access is not a reuse license.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "izumo-2022-historical-identity-matsubayashi",
+      "title": "第34回出雲駅伝 北信越学連選抜 当日出走一覧",
+      "url": "https://www.izumo-ekiden.jp/34/runner/order/13.html",
+      "collectedAt": "2026-12-20",
+      "locator": "第1区 松林直亮、学年3、信州大学、県立西宮",
+      "coverage": "Official edition facts at the cited positions",
+      "revision": "Verified original, SHA-256 ab2808dce755baa129f7b4f604a5bf5e6246d107cd942967a13fc2a216b21dd1",
+      "usage": {
+        "policyUrl": "https://www.izumo-ekiden.jp/",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official organizer or university records independently establish the same participant across appearances; original evidence retained privately.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "izumo-2022-historical-identity-matsubayashi-2",
+      "title": "第52回全日本大学駅伝 公式エントリー",
+      "url": "https://iuau.jp/ev2020/52meki/52meki_entry.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "PDF p.3 信州大学 松林直亮、1年、県西宮",
+      "coverage": "Official edition facts at the cited positions",
+      "revision": "Verified original, SHA-256 2df2a26d5de0ce71de261b80909a12d268c8954e1cb482abb0cc66d9dd19ac1c",
+      "usage": {
+        "policyUrl": "https://iuau.jp/taikaijoho2020.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official organizer or university records independently establish the same participant across appearances; original evidence retained privately.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "izumo-2022-historical-identity-matsubayashi-3",
+      "title": "第36回出雲駅伝 北信越学連選抜 当日出走一覧",
+      "url": "https://www.izumo-ekiden.jp/36/runner/order/13.html",
+      "collectedAt": "2026-12-20",
+      "locator": "第3区 松林直亮、M1、信州大学、県立西宮",
+      "coverage": "Official edition facts at the cited positions",
+      "revision": "Verified original, SHA-256 53f45e5cfcbe183b603b4ea7e4408f191b9a8a7ba9bbce78a954526efd9924d7",
+      "usage": {
+        "policyUrl": "https://www.izumo-ekiden.jp/",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official organizer or university records independently establish the same participant across appearances; original evidence retained privately.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "relay-identity-review-24d876450193e1fd679ad181",
+      "title": "三大駅伝出場者の照合資料",
+      "url": "https://www.iuau.jp/ev2021/25mhalf/25mhalf_result.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/1/line/35",
+      "coverage": "Authorized relay identity review; participant, school and season as cited.",
+      "revision": "Verified archived original, SHA-256 e9a35e5132253ff00f2fed087f4f818518f6fcca69870aafd6ee85ba01c644b3",
+      "usage": {
+        "policyUrl": "https://www.iuau.jp/",
+        "reviewedAt": "2026-12-20",
+        "basis": "Independently reviewed result and roster facts; only the source link and locator are published.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "ordinary-identity-fa2fd30b8a31825d",
+      "title": "第302回日本体育大学長距離競技会",
+      "url": "http://ld.nssu-athletic.com/uploads/2022/2022-12-03_result.pdf",
+      "collectedAt": "2026-12-20",
+      "revision": "e0bc54bf422ba0994f0f8b543eedbc7153f19785172fb30469f4a80ccb6b74df",
+      "locator": "/pdf/page/6/column/2/line/53",
+      "coverage": "Official result name and race-day university only.",
+      "usage": {
+        "policyUrl": "https://www.nssu.ac.jp/",
+        "reviewedAt": "2026-12-20",
+        "basis": "Exact row in previously reviewed official HTTP source allowlist, with archived bytes and row locator.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "ordinary-identity-93b086c317b0e0ee",
+      "title": "第290回日本体育大学長距離競技会",
+      "url": "http://ld.nssu-athletic.com/uploads/2021/2021-09-19_result.pdf",
+      "collectedAt": "2026-12-20",
+      "revision": "810643eb748f86593d62726dad1f94e9d3ff120a0f1b02f4c469cdf0cc6e726a",
+      "locator": "/pdf/page/15/column/2/line/21",
+      "coverage": "Official result name and race-day university only.",
+      "usage": {
+        "policyUrl": "https://www.nssu.ac.jp/",
+        "reviewedAt": "2026-12-20",
+        "basis": "Exact row in previously reviewed official HTTP source allowlist, with archived bytes and row locator.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "ordinary-identity-54cdb8024bbdc670",
+      "title": "第294回日本体育大学長距離競技会",
+      "url": "http://ld.nssu-athletic.com/uploads/2022/2022-04-23_result.pdf",
+      "collectedAt": "2026-12-20",
+      "revision": "f4d628622563d222421c60ac13c29a1d6ac2b8fad3831e2fa4bf46b503498b3d",
+      "locator": "/pdf/page/25/column/1/line/49",
+      "coverage": "Official result name and race-day university only.",
+      "usage": {
+        "policyUrl": "https://www.nssu.ac.jp/",
+        "reviewedAt": "2026-12-20",
+        "basis": "Exact row in previously reviewed official HTTP source allowlist, with archived bytes and row locator.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "ordinary-identity-dbf048dc2320aca7",
+      "title": "第310回日本体育大学長距離競技会",
+      "url": "http://ld.nssu-athletic.com/uploads/2023/2023-11-25_result.pdf",
+      "collectedAt": "2026-12-20",
+      "revision": "d684742784c1da08ccdbbec58b8a005cbd189297bc405ea947259769fa454fed",
+      "locator": "/pdf/page/12/column/2/line/49",
+      "coverage": "Official result name and race-day university only.",
+      "usage": {
+        "policyUrl": "https://www.nssu.ac.jp/",
+        "reviewedAt": "2026-12-20",
+        "basis": "Exact row in previously reviewed official HTTP source allowlist, with archived bytes and row locator.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "ordinary-identity-47357ee641eb3f33",
+      "title": "第299回日本体育大学長距離競技会",
+      "url": "http://ld.nssu-athletic.com/uploads/2022/2022-10-01_result.pdf",
+      "collectedAt": "2026-12-20",
+      "revision": "91a14aa24c8268cf7ad6cd9af76a65e9191a594f089c2df3058b02dd1f208847",
+      "locator": "/pdf/page/13/column/1/line/18",
+      "coverage": "Official result name and race-day university only.",
+      "usage": {
+        "policyUrl": "https://www.nssu.ac.jp/",
+        "reviewedAt": "2026-12-20",
+        "basis": "Exact row in previously reviewed official HTTP source allowlist, with archived bytes and row locator.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "relay-identity-review-78880bd47caacffdaa9db72b",
+      "title": "三大駅伝出場者の照合資料",
+      "url": "https://drive.google.com/file/d/1RVyiwez146PqdtcIVnyQXWpABu4KF4L7/view",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/12/line/17",
+      "coverage": "Authorized relay identity review; participant, school and season as cited.",
+      "revision": "Verified archived original, SHA-256 73d2e1990d059a7efc01221cb255dce1b1e0e0a3cb92928fa53948def81c5d11",
+      "usage": {
+        "policyUrl": "https://drive.google.com/file/d/1RVyiwez146PqdtcIVnyQXWpABu4KF4L7/view",
+        "reviewedAt": "2026-12-20",
+        "basis": "Independently reviewed result and roster facts; only the source link and locator are published.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "ordinary-identity-73290e439c1a6146",
+      "title": "第302回日本体育大学長距離競技会",
+      "url": "http://ld.nssu-athletic.com/uploads/2022/2022-12-03_result.pdf",
+      "collectedAt": "2026-12-20",
+      "revision": "e0bc54bf422ba0994f0f8b543eedbc7153f19785172fb30469f4a80ccb6b74df",
+      "locator": "/pdf/page/6/column/1/line/40",
+      "coverage": "Official result name and race-day university only.",
+      "usage": {
+        "policyUrl": "https://www.nssu.ac.jp/",
+        "reviewedAt": "2026-12-20",
+        "basis": "Exact row in previously reviewed official HTTP source allowlist, with archived bytes and row locator.",
+        "permissionReference": null
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "iz22-s1",
+      "editionId": "izumo-2022",
+      "number": 1,
+      "distanceKm": 8,
+      "sourceId": "izumo-2022-lineup"
+    },
+    {
+      "id": "iz22-s2",
+      "editionId": "izumo-2022",
+      "number": 2,
+      "distanceKm": 5.8,
+      "sourceId": "izumo-2022-lineup"
+    },
+    {
+      "id": "iz22-s3",
+      "editionId": "izumo-2022",
+      "number": 3,
+      "distanceKm": 8.5,
+      "sourceId": "izumo-2022-lineup"
+    },
+    {
+      "id": "iz22-s4",
+      "editionId": "izumo-2022",
+      "number": 4,
+      "distanceKm": 6.2,
+      "sourceId": "izumo-2022-lineup"
+    },
+    {
+      "id": "iz22-s5",
+      "editionId": "izumo-2022",
+      "number": 5,
+      "distanceKm": 6.4,
+      "sourceId": "izumo-2022-lineup"
+    },
+    {
+      "id": "iz22-s6",
+      "editionId": "izumo-2022",
+      "number": 6,
+      "distanceKm": 10.2,
+      "sourceId": "izumo-2022-lineup"
+    }
+  ],
+  "entries": [
+    {
+      "id": "iz22-entry-05",
+      "editionId": "izumo-2022",
+      "teamId": "team-komazawa",
+      "universityId": "komazawa",
+      "rankingEligibility": "official",
+      "finalRank": 1,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 7712,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-10",
+      "editionId": "izumo-2022",
+      "teamId": "team-kokugakuin",
+      "universityId": "kokugakuin",
+      "rankingEligibility": "official",
+      "finalRank": 2,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 7764,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-08",
+      "editionId": "izumo-2022",
+      "teamId": "team-chuo",
+      "universityId": "chuo",
+      "rankingEligibility": "official",
+      "finalRank": 3,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 7788,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-03",
+      "editionId": "izumo-2022",
+      "teamId": "team-aoyama-gakuin",
+      "universityId": "aoyama-gakuin",
+      "rankingEligibility": "official",
+      "finalRank": 4,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 7818,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-04",
+      "editionId": "izumo-2022",
+      "teamId": "team-juntendo",
+      "universityId": "juntendo",
+      "rankingEligibility": "official",
+      "finalRank": 5,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 7850,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-09",
+      "editionId": "izumo-2022",
+      "teamId": "team-soka",
+      "universityId": "soka",
+      "rankingEligibility": "official",
+      "finalRank": 6,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 7852,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-12",
+      "editionId": "izumo-2022",
+      "teamId": "team-university-29abf9102602",
+      "universityId": "university-29abf9102602",
+      "rankingEligibility": "official",
+      "finalRank": 7,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 7914,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-07",
+      "editionId": "izumo-2022",
+      "teamId": "team-tokyo-international",
+      "universityId": "tokyo-international",
+      "rankingEligibility": "official",
+      "finalRank": 8,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 7919,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-06",
+      "editionId": "izumo-2022",
+      "teamId": "team-toyo",
+      "universityId": "toyo",
+      "rankingEligibility": "official",
+      "finalRank": 9,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 8015,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-16",
+      "editionId": "izumo-2022",
+      "teamId": "team-kwansei-gakuin",
+      "universityId": "kwansei-gakuin",
+      "rankingEligibility": "official",
+      "finalRank": 10,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 8067,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-11",
+      "editionId": "izumo-2022",
+      "teamId": "team-teikyo",
+      "universityId": "teikyo",
+      "rankingEligibility": "official",
+      "finalRank": 11,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 8140,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-17",
+      "editionId": "izumo-2022",
+      "teamId": "team-ritsumeikan",
+      "universityId": "ritsumeikan",
+      "rankingEligibility": "official",
+      "finalRank": 12,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 8289,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-19",
+      "editionId": "izumo-2022",
+      "teamId": "team-university-a26b3cd4582e",
+      "universityId": "university-a26b3cd4582e",
+      "rankingEligibility": "official",
+      "finalRank": 13,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 8293,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-15",
+      "editionId": "izumo-2022",
+      "teamId": "team-osaka-keizai",
+      "universityId": "osaka-keizai",
+      "rankingEligibility": "official",
+      "finalRank": 14,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 8299,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-14",
+      "editionId": "izumo-2022",
+      "teamId": "team-kogakkan",
+      "universityId": "kogakkan",
+      "rankingEligibility": "official",
+      "finalRank": 15,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 8324,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-01",
+      "editionId": "izumo-2022",
+      "teamId": "team-ed3179a493a4",
+      "universityId": null,
+      "rankingEligibility": "official",
+      "finalRank": 16,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 8331,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-18",
+      "editionId": "izumo-2022",
+      "teamId": "team-kansai",
+      "universityId": "kansai",
+      "rankingEligibility": "official",
+      "finalRank": 17,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 8364,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-20",
+      "editionId": "izumo-2022",
+      "teamId": "team-university-cbd863bd7858",
+      "universityId": "university-cbd863bd7858",
+      "rankingEligibility": "official",
+      "finalRank": 18,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 8442,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-13",
+      "editionId": "izumo-2022",
+      "teamId": "team-94d29474a338",
+      "universityId": null,
+      "rankingEligibility": "official",
+      "finalRank": 19,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 8477,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-entry-02",
+      "editionId": "izumo-2022",
+      "teamId": "team-f6ca6799da6f",
+      "universityId": null,
+      "rankingEligibility": "official",
+      "finalRank": 20,
+      "finalRankSourceId": "izumo-2022-results",
+      "totalTimeSeconds": 8769,
+      "totalTimeSourceId": "izumo-2022-results",
+      "status": "finished",
+      "sourceId": "izumo-2022-results"
+    }
+  ],
+  "results": [
+    {
+      "id": "iz22-result-05-1",
+      "entryId": "iz22-entry-05",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-hk24-02-9",
+      "timeSeconds": 1361,
+      "rank": 2,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "komazawa",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-05-2",
+      "entryId": "iz22-entry-05",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-aj25-02-7",
+      "timeSeconds": 927,
+      "rank": 1,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "komazawa",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-05-3",
+      "entryId": "iz22-entry-05",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-0d78ac25-fd3e-518b-b971-2e3815f81697",
+      "timeSeconds": 1430,
+      "rank": 2,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "komazawa",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-05-4",
+      "entryId": "iz22-entry-05",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-af7e85ce-24a6-5d4a-aab7-7aa1e2a3de35",
+      "timeSeconds": 1089,
+      "rank": 2,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "komazawa",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-05-5",
+      "entryId": "iz22-entry-05",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-aj23-01-6",
+      "timeSeconds": 1144,
+      "rank": 1,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "komazawa",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-05-6",
+      "entryId": "iz22-entry-05",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-aj23-01-7",
+      "timeSeconds": 1761,
+      "rank": 1,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "komazawa",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-10-1",
+      "entryId": "iz22-entry-10",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-aj24-01-2",
+      "timeSeconds": 1378,
+      "rank": 7,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kokugakuin",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-10-2",
+      "entryId": "iz22-entry-10",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-aj24-01-6",
+      "timeSeconds": 946,
+      "rank": 6,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kokugakuin",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-10-3",
+      "entryId": "iz22-entry-10",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-aj24-01-7",
+      "timeSeconds": 1446,
+      "rank": 6,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kokugakuin",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-10-4",
+      "entryId": "iz22-entry-10",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-2a4f5c37-2bb0-5cc9-a248-deb03f779d8e",
+      "timeSeconds": 1070,
+      "rank": 1,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kokugakuin",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-10-5",
+      "entryId": "iz22-entry-10",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-70cf6126-7f98-5803-98cf-a0e7199fa651",
+      "timeSeconds": 1156,
+      "rank": 4,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kokugakuin",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-10-6",
+      "entryId": "iz22-entry-10",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-aj23-02-8",
+      "timeSeconds": 1768,
+      "rank": 2,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kokugakuin",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-08-1",
+      "entryId": "iz22-entry-08",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-aj23-07-3",
+      "timeSeconds": 1352,
+      "rank": 1,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "chuo",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-08-2",
+      "entryId": "iz22-entry-08",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-6ccc76eb-7cee-52cd-96a3-17897522e355",
+      "timeSeconds": 941,
+      "rank": 3,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "chuo",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-08-3",
+      "entryId": "iz22-entry-08",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-aj23-07-2",
+      "timeSeconds": 1452,
+      "rank": 7,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "chuo",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-08-4",
+      "entryId": "iz22-entry-08",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-aj24-12-8",
+      "timeSeconds": 1096,
+      "rank": 3,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "chuo",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-08-5",
+      "entryId": "iz22-entry-08",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-aj24-12-1",
+      "timeSeconds": 1154,
+      "rank": 2,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "chuo",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-08-6",
+      "entryId": "iz22-entry-08",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-aj24-12-7",
+      "timeSeconds": 1793,
+      "rank": 4,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "chuo",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-03-1",
+      "entryId": "iz22-entry-03",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-fd86f9f6-51e8-5d79-848e-6e920e615656",
+      "timeSeconds": 1365,
+      "rank": 3,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "aoyama-gakuin",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-03-2",
+      "entryId": "iz22-entry-03",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-9ef5c740-a7d4-5515-9e35-130135695897",
+      "timeSeconds": 942,
+      "rank": 4,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "aoyama-gakuin",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-03-3",
+      "entryId": "iz22-entry-03",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-fea95dac-f465-5e88-be4c-fa2f7af5636c",
+      "timeSeconds": 1431,
+      "rank": 3,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "aoyama-gakuin",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-03-4",
+      "entryId": "iz22-entry-03",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-cee02fd7-7069-5329-b2c4-d0fdb7db8edc",
+      "timeSeconds": 1125,
+      "rank": 6,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "aoyama-gakuin",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-03-5",
+      "entryId": "iz22-entry-03",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-aj24-03-5",
+      "timeSeconds": 1170,
+      "rank": 6,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "aoyama-gakuin",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-03-6",
+      "entryId": "iz22-entry-03",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-aa8e9299-1565-5460-9e32-c44a57b47017",
+      "timeSeconds": 1785,
+      "rank": 3,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "aoyama-gakuin",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-04-1",
+      "entryId": "iz22-entry-04",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-6b870ee8-a4a7-56d4-a26c-5a87663eed77",
+      "timeSeconds": 1371,
+      "rank": 5,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "juntendo",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-04-2",
+      "entryId": "iz22-entry-04",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-aj23-04-2",
+      "timeSeconds": 931,
+      "rank": 2,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "juntendo",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-04-3",
+      "entryId": "iz22-entry-04",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-64640699-7357-590c-96fd-99eb035b1287",
+      "timeSeconds": 1456,
+      "rank": 8,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "juntendo",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-04-4",
+      "entryId": "iz22-entry-04",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-aj23-04-6",
+      "timeSeconds": 1110,
+      "rank": 5,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "juntendo",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-04-5",
+      "entryId": "iz22-entry-04",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-07c3d6a7-328d-5e2b-bfef-0eba05216424",
+      "timeSeconds": 1177,
+      "rank": 7,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "juntendo",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-04-6",
+      "entryId": "iz22-entry-04",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-2a764eac-5944-5066-98f5-ba63230ef8d2",
+      "timeSeconds": 1805,
+      "rank": 6,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "juntendo",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-09-1",
+      "entryId": "iz22-entry-09",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-6b0f72cc-cb92-5a67-85b2-e5eb1c98425f",
+      "timeSeconds": 1398,
+      "rank": 10,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "soka",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-09-2",
+      "entryId": "iz22-entry-09",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-4cdd0726-4ab6-5945-9514-e4a8fee35f9e",
+      "timeSeconds": 945,
+      "rank": 5,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "soka",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-09-3",
+      "entryId": "iz22-entry-09",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-e1deb44f-29dc-5d5f-87c4-70cf404232bb",
+      "timeSeconds": 1416,
+      "rank": 1,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "soka",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-09-4",
+      "entryId": "iz22-entry-09",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-aj24-04-3",
+      "timeSeconds": 1127,
+      "rank": 7,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "soka",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-09-5",
+      "entryId": "iz22-entry-09",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-2034dd94-d612-5c48-a1f6-eab444fb6266",
+      "timeSeconds": 1168,
+      "rank": 5,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "soka",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-09-6",
+      "entryId": "iz22-entry-09",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-563f4c02-92a4-5b04-a645-e5a2f6d666fa",
+      "timeSeconds": 1798,
+      "rank": 5,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "soka",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-12-1",
+      "entryId": "iz22-entry-12",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-82339c1f-3950-57ea-b80a-39674bfee798",
+      "timeSeconds": 1375,
+      "rank": 6,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-29abf9102602",
+      "locator": "PDF p.1 bib 12 / team rank 7, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-12-2",
+      "entryId": "iz22-entry-12",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-iz23-09-1",
+      "timeSeconds": 968,
+      "rank": 9,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-29abf9102602",
+      "locator": "PDF p.1 bib 12 / team rank 7, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-12-3",
+      "entryId": "iz22-entry-12",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-c8953645-41ed-5d75-aad9-f2ab2da7877b",
+      "timeSeconds": 1436,
+      "rank": 4,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-29abf9102602",
+      "locator": "PDF p.1 bib 12 / team rank 7, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-12-4",
+      "entryId": "iz22-entry-12",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-dc2e904a-908f-5f7a-ac92-1fcd21687931",
+      "timeSeconds": 1107,
+      "rank": 4,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-29abf9102602",
+      "locator": "PDF p.1 bib 12 / team rank 7, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-12-5",
+      "entryId": "iz22-entry-12",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-iz24-08-3",
+      "timeSeconds": 1155,
+      "rank": 3,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-29abf9102602",
+      "locator": "PDF p.1 bib 12 / team rank 7, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-12-6",
+      "entryId": "iz22-entry-12",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-iz23-09-6",
+      "timeSeconds": 1873,
+      "rank": 10,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-29abf9102602",
+      "locator": "PDF p.1 bib 12 / team rank 7, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-07-1",
+      "entryId": "iz22-entry-07",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-hk25-08-7",
+      "timeSeconds": 1382,
+      "rank": 8,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "tokyo-international",
+      "locator": "PDF p.1 bib 7 / team rank 8, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-07-2",
+      "entryId": "iz22-entry-07",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-b94cdfed-2780-5a09-939c-5abfc6f706da",
+      "timeSeconds": 965,
+      "rank": 8,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "tokyo-international",
+      "locator": "PDF p.1 bib 7 / team rank 8, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-07-3",
+      "entryId": "iz22-entry-07",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-43a39fed-f95e-513e-8dd1-c050ac0bff85",
+      "timeSeconds": 1441,
+      "rank": 5,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "tokyo-international",
+      "locator": "PDF p.1 bib 7 / team rank 8, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-07-4",
+      "entryId": "iz22-entry-07",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-238de672-b27a-58d4-afe3-610a7d8e4198",
+      "timeSeconds": 1135,
+      "rank": 8,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "tokyo-international",
+      "locator": "PDF p.1 bib 7 / team rank 8, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-07-5",
+      "entryId": "iz22-entry-07",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-f3026c67-0753-59af-8aa5-db94aaf6daef",
+      "timeSeconds": 1187,
+      "rank": 8,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "tokyo-international",
+      "locator": "PDF p.1 bib 7 / team rank 8, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-07-6",
+      "entryId": "iz22-entry-07",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-aj23-14-7",
+      "timeSeconds": 1809,
+      "rank": 7,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "tokyo-international",
+      "locator": "PDF p.1 bib 7 / team rank 8, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-06-1",
+      "entryId": "iz22-entry-06",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-49f9961d-cd3b-5bcc-bc2c-ebc4c376d4aa",
+      "timeSeconds": 1411,
+      "rank": 13,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "toyo",
+      "locator": "PDF p.1 bib 6 / team rank 9, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-06-2",
+      "entryId": "iz22-entry-06",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-14d197d3-dad3-5e75-9a58-b955f1755b80",
+      "timeSeconds": 963,
+      "rank": 7,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "toyo",
+      "locator": "PDF p.1 bib 6 / team rank 9, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-06-3",
+      "entryId": "iz22-entry-06",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-aj24-13-6",
+      "timeSeconds": 1478,
+      "rank": 9,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "toyo",
+      "locator": "PDF p.1 bib 6 / team rank 9, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-06-4",
+      "entryId": "iz22-entry-06",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-ec686caa-51c3-5038-8316-675ac870dca5",
+      "timeSeconds": 1145,
+      "rank": 11,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "toyo",
+      "locator": "PDF p.1 bib 6 / team rank 9, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-06-5",
+      "entryId": "iz22-entry-06",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-da9af3f1-aae6-5005-ba4d-edef10889e76",
+      "timeSeconds": 1193,
+      "rank": 9,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "toyo",
+      "locator": "PDF p.1 bib 6 / team rank 9, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-06-6",
+      "entryId": "iz22-entry-06",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-aj24-13-2",
+      "timeSeconds": 1825,
+      "rank": 8,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "toyo",
+      "locator": "PDF p.1 bib 6 / team rank 9, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-16-1",
+      "entryId": "iz22-entry-16",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-aj23-23-8",
+      "timeSeconds": 1370,
+      "rank": 4,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kwansei-gakuin",
+      "locator": "PDF p.1 bib 16 / team rank 10, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-16-2",
+      "entryId": "iz22-entry-16",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-088ede1f-046f-5287-a7c2-01feb1a9cc59",
+      "timeSeconds": 968,
+      "rank": 9,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kwansei-gakuin",
+      "locator": "PDF p.1 bib 16 / team rank 10, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-16-3",
+      "entryId": "iz22-entry-16",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-8c1c21f4-e1b8-531e-979f-9fba20fcfc3a",
+      "timeSeconds": 1505,
+      "rank": 12,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kwansei-gakuin",
+      "locator": "PDF p.1 bib 16 / team rank 10, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-16-4",
+      "entryId": "iz22-entry-16",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-aj23-23-2",
+      "timeSeconds": 1142,
+      "rank": 10,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kwansei-gakuin",
+      "locator": "PDF p.1 bib 16 / team rank 10, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-16-5",
+      "entryId": "iz22-entry-16",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-4496a43f-d254-5273-bc0a-82ea6273d4bb",
+      "timeSeconds": 1205,
+      "rank": 10,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kwansei-gakuin",
+      "locator": "PDF p.1 bib 16 / team rank 10, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-16-6",
+      "entryId": "iz22-entry-16",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-aj23-23-7",
+      "timeSeconds": 1877,
+      "rank": 11,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kwansei-gakuin",
+      "locator": "PDF p.1 bib 16 / team rank 10, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-11-1",
+      "entryId": "iz22-entry-11",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-1bf91d1b-198b-5a72-85fa-cfaeb37aadd3",
+      "timeSeconds": 1446,
+      "rank": 15,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "teikyo",
+      "locator": "PDF p.1 bib 11 / team rank 11, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-11-2",
+      "entryId": "iz22-entry-11",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-b8682b62-399a-59ba-9023-a90787833de2",
+      "timeSeconds": 975,
+      "rank": 11,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "teikyo",
+      "locator": "PDF p.1 bib 11 / team rank 11, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-11-3",
+      "entryId": "iz22-entry-11",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-hk22-08-7",
+      "timeSeconds": 1499,
+      "rank": 10,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "teikyo",
+      "locator": "PDF p.1 bib 11 / team rank 11, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-11-4",
+      "entryId": "iz22-entry-11",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-aj24-08-7",
+      "timeSeconds": 1137,
+      "rank": 9,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "teikyo",
+      "locator": "PDF p.1 bib 11 / team rank 11, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-11-5",
+      "entryId": "iz22-entry-11",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-aj24-08-2",
+      "timeSeconds": 1216,
+      "rank": 11,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "teikyo",
+      "locator": "PDF p.1 bib 11 / team rank 11, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-11-6",
+      "entryId": "iz22-entry-11",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-aj23-16-5",
+      "timeSeconds": 1867,
+      "rank": 9,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "teikyo",
+      "locator": "PDF p.1 bib 11 / team rank 11, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-17-1",
+      "entryId": "iz22-entry-17",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-aj24-22-3",
+      "timeSeconds": 1409,
+      "rank": 12,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "ritsumeikan",
+      "locator": "PDF p.1 bib 17 / team rank 12, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-17-2",
+      "entryId": "iz22-entry-17",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-aj23-21-3",
+      "timeSeconds": 1007,
+      "rank": 14,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "ritsumeikan",
+      "locator": "PDF p.1 bib 17 / team rank 12, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-17-3",
+      "entryId": "iz22-entry-17",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-f8f511ab-20c2-5c42-ad09-f6bceb29b13a",
+      "timeSeconds": 1500,
+      "rank": 11,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "ritsumeikan",
+      "locator": "PDF p.1 bib 17 / team rank 12, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-17-4",
+      "entryId": "iz22-entry-17",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-8d058c9b-2317-589b-85ec-b73c355bb4a1",
+      "timeSeconds": 1197,
+      "rank": 17,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "ritsumeikan",
+      "locator": "PDF p.1 bib 17 / team rank 12, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-17-5",
+      "entryId": "iz22-entry-17",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-aj23-21-4",
+      "timeSeconds": 1298,
+      "rank": 19,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "ritsumeikan",
+      "locator": "PDF p.1 bib 17 / team rank 12, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-17-6",
+      "entryId": "iz22-entry-17",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-aj24-22-2",
+      "timeSeconds": 1878,
+      "rank": 12,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "ritsumeikan",
+      "locator": "PDF p.1 bib 17 / team rank 12, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-19-1",
+      "entryId": "iz22-entry-19",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-aj23-24-1",
+      "timeSeconds": 1399,
+      "rank": 11,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-a26b3cd4582e",
+      "locator": "PDF p.1 bib 19 / team rank 13, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-19-2",
+      "entryId": "iz22-entry-19",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-aj23-24-8",
+      "timeSeconds": 1004,
+      "rank": 13,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-a26b3cd4582e",
+      "locator": "PDF p.1 bib 19 / team rank 13, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-19-3",
+      "entryId": "iz22-entry-19",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-aj23-24-6",
+      "timeSeconds": 1515,
+      "rank": 13,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-a26b3cd4582e",
+      "locator": "PDF p.1 bib 19 / team rank 13, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-19-4",
+      "entryId": "iz22-entry-19",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-aj23-24-3",
+      "timeSeconds": 1194,
+      "rank": 16,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-a26b3cd4582e",
+      "locator": "PDF p.1 bib 19 / team rank 13, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-19-5",
+      "entryId": "iz22-entry-19",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-aj23-24-7",
+      "timeSeconds": 1244,
+      "rank": 14,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-a26b3cd4582e",
+      "locator": "PDF p.1 bib 19 / team rank 13, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-19-6",
+      "entryId": "iz22-entry-19",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-5f14aac5-f8f0-598f-b5d9-d24ea11f68a4",
+      "timeSeconds": 1937,
+      "rank": 20,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-a26b3cd4582e",
+      "locator": "PDF p.1 bib 19 / team rank 13, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-15-1",
+      "entryId": "iz22-entry-15",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-4c518f9c-3e07-5407-9c10-033dc4bcf4a1",
+      "timeSeconds": 1451,
+      "rank": 17,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "osaka-keizai",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-15-2",
+      "entryId": "iz22-entry-15",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-iz23-15-4",
+      "timeSeconds": 1013,
+      "rank": 15,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "osaka-keizai",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-15-3",
+      "entryId": "iz22-entry-15",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-6924e6dd-6913-5b5b-9cd3-097ed30e2bf4",
+      "timeSeconds": 1530,
+      "rank": 14,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "osaka-keizai",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-15-4",
+      "entryId": "iz22-entry-15",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-aj24-18-4",
+      "timeSeconds": 1183,
+      "rank": 15,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "osaka-keizai",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-15-5",
+      "entryId": "iz22-entry-15",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-aj23-20-8",
+      "timeSeconds": 1239,
+      "rank": 13,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "osaka-keizai",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-15-6",
+      "entryId": "iz22-entry-15",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-aj23-20-4",
+      "timeSeconds": 1883,
+      "rank": 14,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "osaka-keizai",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-14-1",
+      "entryId": "iz22-entry-14",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-aj24-17-2",
+      "timeSeconds": 1463,
+      "rank": 18,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kogakkan",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-14-2",
+      "entryId": "iz22-entry-14",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-aj24-17-5",
+      "timeSeconds": 1023,
+      "rank": 16,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kogakkan",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-14-3",
+      "entryId": "iz22-entry-14",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-66384e7d-f7bc-5f83-bd67-096a0438a177",
+      "timeSeconds": 1546,
+      "rank": 16,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kogakkan",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-14-4",
+      "entryId": "iz22-entry-14",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-c6bfd587-fb79-5a55-b190-01cd630cdcf9",
+      "timeSeconds": 1174,
+      "rank": 13,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kogakkan",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-14-5",
+      "entryId": "iz22-entry-14",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-aj24-17-7",
+      "timeSeconds": 1238,
+      "rank": 12,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kogakkan",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-14-6",
+      "entryId": "iz22-entry-14",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-26508bec-f267-509e-89fc-98e95f3b6a3f",
+      "timeSeconds": 1880,
+      "rank": 13,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kogakkan",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-01-1",
+      "entryId": "iz22-entry-01",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-iz24-01-3",
+      "timeSeconds": 1438,
+      "rank": 14,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-023cc44e18f1",
+      "locator": "PDF p.1 bib 1 / team rank 16, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-01-2",
+      "entryId": "iz22-entry-01",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-aj24-20-7",
+      "timeSeconds": 1002,
+      "rank": 12,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "sapporo-gakuin",
+      "locator": "PDF p.1 bib 1 / team rank 16, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-01-3",
+      "entryId": "iz22-entry-01",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-aj24-20-3",
+      "timeSeconds": 1540,
+      "rank": 15,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "sapporo-gakuin",
+      "locator": "PDF p.1 bib 1 / team rank 16, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-01-4",
+      "entryId": "iz22-entry-01",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-aj23-09-5",
+      "timeSeconds": 1180,
+      "rank": 14,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "sapporo-gakuin",
+      "locator": "PDF p.1 bib 1 / team rank 16, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-01-5",
+      "entryId": "iz22-entry-01",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-aj24-20-1",
+      "timeSeconds": 1268,
+      "rank": 17,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "sapporo-gakuin",
+      "locator": "PDF p.1 bib 1 / team rank 16, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-01-6",
+      "entryId": "iz22-entry-01",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-aj24-20-2",
+      "timeSeconds": 1903,
+      "rank": 15,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "sapporo-gakuin",
+      "locator": "PDF p.1 bib 1 / team rank 16, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-18-1",
+      "entryId": "iz22-entry-18",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-aj23-22-2",
+      "timeSeconds": 1447,
+      "rank": 16,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kansai",
+      "locator": "PDF p.1 bib 18 / team rank 17, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-18-2",
+      "entryId": "iz22-entry-18",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-a40650e8-ebde-5cda-906f-7516a2f8fed7",
+      "timeSeconds": 1031,
+      "rank": 19,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kansai",
+      "locator": "PDF p.1 bib 18 / team rank 17, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-18-3",
+      "entryId": "iz22-entry-18",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-25d48079-7b8c-51f5-9a53-65e211739470",
+      "timeSeconds": 1559,
+      "rank": 17,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kansai",
+      "locator": "PDF p.1 bib 18 / team rank 17, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-18-4",
+      "entryId": "iz22-entry-18",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-aj24-19-4",
+      "timeSeconds": 1167,
+      "rank": 12,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kansai",
+      "locator": "PDF p.1 bib 18 / team rank 17, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-18-5",
+      "entryId": "iz22-entry-18",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-aj24-19-1",
+      "timeSeconds": 1247,
+      "rank": 15,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kansai",
+      "locator": "PDF p.1 bib 18 / team rank 17, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-18-6",
+      "entryId": "iz22-entry-18",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-23ed38c3-af74-5f33-81b6-b65bfaa6f9e0",
+      "timeSeconds": 1913,
+      "rank": 17,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "kansai",
+      "locator": "PDF p.1 bib 18 / team rank 17, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-20-1",
+      "entryId": "iz22-entry-20",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-aj21-25-1",
+      "timeSeconds": 1394,
+      "rank": 9,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-cbd863bd7858",
+      "locator": "PDF p.1 bib 20 / team rank 18, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-20-2",
+      "entryId": "iz22-entry-20",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-e2b1416a-621f-54d9-8be4-4a96a9106aa1",
+      "timeSeconds": 1056,
+      "rank": 20,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-cbd863bd7858",
+      "locator": "PDF p.1 bib 20 / team rank 18, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-20-3",
+      "entryId": "iz22-entry-20",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-iz23-20-2",
+      "timeSeconds": 1583,
+      "rank": 18,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-cbd863bd7858",
+      "locator": "PDF p.1 bib 20 / team rank 18, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-20-4",
+      "entryId": "iz22-entry-20",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-iz23-20-6",
+      "timeSeconds": 1202,
+      "rank": 18,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-cbd863bd7858",
+      "locator": "PDF p.1 bib 20 / team rank 18, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-20-5",
+      "entryId": "iz22-entry-20",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-f6cbb657-8f62-59f5-bfa3-662ebd50ec50",
+      "timeSeconds": 1287,
+      "rank": 18,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-cbd863bd7858",
+      "locator": "PDF p.1 bib 20 / team rank 18, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-20-6",
+      "entryId": "iz22-entry-20",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-iz23-20-3",
+      "timeSeconds": 1920,
+      "rank": 18,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-cbd863bd7858",
+      "locator": "PDF p.1 bib 20 / team rank 18, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-13-1",
+      "entryId": "iz22-entry-13",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-iz24-13-3",
+      "timeSeconds": 1464,
+      "rank": 19,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "shinshu",
+      "locator": "PDF p.1 bib 13 / team rank 19, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-13-2",
+      "entryId": "iz22-entry-13",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-27770f71-1bc9-5763-ae5b-696db3c5038a",
+      "timeSeconds": 1028,
+      "rank": 18,
+      "status": "finished",
+      "grade": "M1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-825436fdd5ef",
+      "locator": "PDF p.1 bib 13 / team rank 19, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-13-3",
+      "entryId": "iz22-entry-13",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-aj24-24-8",
+      "timeSeconds": 1596,
+      "rank": 19,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "niigata",
+      "locator": "PDF p.1 bib 13 / team rank 19, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-13-4",
+      "entryId": "iz22-entry-13",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-92ba0e52-4cb4-5416-89a4-4b53620909fb",
+      "timeSeconds": 1206,
+      "rank": 19,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "shinshu",
+      "locator": "PDF p.1 bib 13 / team rank 19, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-13-5",
+      "entryId": "iz22-entry-13",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-d2bbd19e-8b96-5150-9f03-e0aa41fc9bb0",
+      "timeSeconds": 1252,
+      "rank": 16,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-825436fdd5ef",
+      "locator": "PDF p.1 bib 13 / team rank 19, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-13-6",
+      "entryId": "iz22-entry-13",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-8ce40bad-fdcf-54da-8d68-35939a8e6bcb",
+      "timeSeconds": 1931,
+      "rank": 19,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "niigata",
+      "locator": "PDF p.1 bib 13 / team rank 19, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-02-1",
+      "entryId": "iz22-entry-02",
+      "sectionId": "iz22-s1",
+      "athleteId": "athlete-aj25-10-3",
+      "timeSeconds": 1555,
+      "rank": 20,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "tohoku-gakuin",
+      "locator": "PDF p.1 bib 2 / team rank 20, section 1, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-02-2",
+      "entryId": "iz22-entry-02",
+      "sectionId": "iz22-s2",
+      "athleteId": "athlete-9527918a-656c-5e3c-a3ee-fc75f009b5ce",
+      "timeSeconds": 1024,
+      "rank": 17,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-83d5bf51f05b",
+      "locator": "PDF p.1 bib 2 / team rank 20, section 2, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-02-3",
+      "entryId": "iz22-entry-02",
+      "sectionId": "iz22-s3",
+      "athleteId": "athlete-d90930a1-46a9-58a6-ad1a-2c430eabd0b7",
+      "timeSeconds": 1680,
+      "rank": 20,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-4e5c31a0118e",
+      "locator": "PDF p.1 bib 2 / team rank 20, section 3, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-02-4",
+      "entryId": "iz22-entry-02",
+      "sectionId": "iz22-s4",
+      "athleteId": "athlete-5fd0da70-6403-5cd0-9f76-301fd79e9c03",
+      "timeSeconds": 1264,
+      "rank": 20,
+      "status": "finished",
+      "grade": "M2",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "tohoku",
+      "locator": "PDF p.1 bib 2 / team rank 20, section 4, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-02-5",
+      "entryId": "iz22-entry-02",
+      "sectionId": "iz22-s5",
+      "athleteId": "athlete-aj24-25-5",
+      "timeSeconds": 1334,
+      "rank": 20,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "tohoku",
+      "locator": "PDF p.1 bib 2 / team rank 20, section 5, third row",
+      "sourceId": "izumo-2022-results"
+    },
+    {
+      "id": "iz22-result-02-6",
+      "entryId": "iz22-entry-02",
+      "sectionId": "iz22-s6",
+      "athleteId": "athlete-7c36431a-3302-5c65-afc9-b983283658a2",
+      "timeSeconds": 1912,
+      "rank": 16,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "izumo-2022-lineup",
+      "representingUniversityId": "university-9c204ad92d5d",
+      "locator": "PDF p.1 bib 2 / team rank 20, section 6, third row",
+      "sourceId": "izumo-2022-results"
+    }
+  ],
+  "identities": [
+    {
+      "recordId": "iz22-result-05-1",
+      "athleteId": "athlete-hk24-02-9",
+      "observedName": "花尾 恭輔",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-hk24-02-9"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-05-2",
+      "athleteId": "athlete-aj25-02-7",
+      "observedName": "佐藤 圭汰",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj25-02-7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-05-3",
+      "athleteId": "athlete-0d78ac25-fd3e-518b-b971-2e3815f81697",
+      "observedName": "田澤 廉",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-0d78ac25-fd3e-518b-b971-2e3815f81697"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-05-4",
+      "athleteId": "athlete-af7e85ce-24a6-5d4a-aab7-7aa1e2a3de35",
+      "observedName": "山野 力",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-af7e85ce-24a6-5d4a-aab7-7aa1e2a3de35"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "hakone-2022-team-19"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-05-5",
+      "athleteId": "athlete-aj23-01-6",
+      "observedName": "安原 太陽",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-01-6"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-05-6",
+      "athleteId": "athlete-aj23-01-7",
+      "observedName": "鈴木 芽吹",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-01-7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "hakone-2022-team-19"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-10-1",
+      "athleteId": "athlete-aj24-01-2",
+      "observedName": "青木 瑠郁",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-01-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-10-2",
+      "athleteId": "athlete-aj24-01-6",
+      "observedName": "山本 歩夢",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-01-6"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "hakone-2022-team-98"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-10-3",
+      "athleteId": "athlete-aj24-01-7",
+      "observedName": "平林 清澄",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-01-7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-10-4",
+      "athleteId": "athlete-2a4f5c37-2bb0-5cc9-a248-deb03f779d8e",
+      "observedName": "中西 大翔",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-2a4f5c37-2bb0-5cc9-a248-deb03f779d8e"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-10-5",
+      "athleteId": "athlete-70cf6126-7f98-5803-98cf-a0e7199fa651",
+      "observedName": "藤本 竜",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-70cf6126-7f98-5803-98cf-a0e7199fa651"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "ordinary-identity-54cdb8024bbdc670"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-10-6",
+      "athleteId": "athlete-aj23-02-8",
+      "observedName": "伊地知 賢造",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-02-8"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-08-1",
+      "athleteId": "athlete-aj23-07-3",
+      "observedName": "吉居 大和",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-07-3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-08-2",
+      "athleteId": "athlete-6ccc76eb-7cee-52cd-96a3-17897522e355",
+      "observedName": "千守 倫央",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-6ccc76eb-7cee-52cd-96a3-17897522e355"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "hakone-2021-team-28"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-08-3",
+      "athleteId": "athlete-aj23-07-2",
+      "observedName": "中野 翔太",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-07-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-08-4",
+      "athleteId": "athlete-aj24-12-8",
+      "observedName": "阿部 陽樹",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-12-8"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-08-5",
+      "athleteId": "athlete-aj24-12-1",
+      "observedName": "溜池 一太",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-12-1"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-08-6",
+      "athleteId": "athlete-aj24-12-7",
+      "observedName": "吉居 駿恭",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-12-7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-03-1",
+      "athleteId": "athlete-fd86f9f6-51e8-5d79-848e-6e920e615656",
+      "observedName": "目片 将大",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-fd86f9f6-51e8-5d79-848e-6e920e615656"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-03-2",
+      "athleteId": "athlete-9ef5c740-a7d4-5515-9e35-130135695897",
+      "observedName": "横田 俊吾",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-9ef5c740-a7d4-5515-9e35-130135695897"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-03-3",
+      "athleteId": "athlete-fea95dac-f465-5e88-be4c-fa2f7af5636c",
+      "observedName": "近藤 幸太郎",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-fea95dac-f465-5e88-be4c-fa2f7af5636c"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-03-4",
+      "athleteId": "athlete-cee02fd7-7069-5329-b2c4-d0fdb7db8edc",
+      "observedName": "志貴 勇斗",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-cee02fd7-7069-5329-b2c4-d0fdb7db8edc"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-03-5",
+      "athleteId": "athlete-aj24-03-5",
+      "observedName": "田中 悠登",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-03-5"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-aj23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-03-6",
+      "athleteId": "athlete-aa8e9299-1565-5460-9e32-c44a57b47017",
+      "observedName": "中村 唯翔",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aa8e9299-1565-5460-9e32-c44a57b47017"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-04-1",
+      "athleteId": "athlete-6b870ee8-a4a7-56d4-a26c-5a87663eed77",
+      "observedName": "野村 優作",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-6b870ee8-a4a7-56d4-a26c-5a87663eed77"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-04-2",
+      "athleteId": "athlete-aj23-04-2",
+      "observedName": "三浦 龍司",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-04-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-04-3",
+      "athleteId": "athlete-64640699-7357-590c-96fd-99eb035b1287",
+      "observedName": "伊豫田 達弥",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-64640699-7357-590c-96fd-99eb035b1287"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-04-4",
+      "athleteId": "athlete-aj23-04-6",
+      "observedName": "油谷 航亮",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-04-6"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-aj23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-04-5",
+      "athleteId": "athlete-07c3d6a7-328d-5e2b-bfef-0eba05216424",
+      "observedName": "西澤 侑真",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-07c3d6a7-328d-5e2b-bfef-0eba05216424"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "hakone-2022-team-21"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-04-6",
+      "athleteId": "athlete-2a764eac-5944-5066-98f5-ba63230ef8d2",
+      "observedName": "四釜 峻佑",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-2a764eac-5944-5066-98f5-ba63230ef8d2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-09-1",
+      "athleteId": "athlete-6b0f72cc-cb92-5a67-85b2-e5eb1c98425f",
+      "observedName": "新家 裕太郎",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-6b0f72cc-cb92-5a67-85b2-e5eb1c98425f"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-09-2",
+      "athleteId": "athlete-4cdd0726-4ab6-5945-9514-e4a8fee35f9e",
+      "observedName": "葛西 潤",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-4cdd0726-4ab6-5945-9514-e4a8fee35f9e"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "ordinary-identity-c1742d87fb800606"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-09-3",
+      "athleteId": "athlete-e1deb44f-29dc-5d5f-87c4-70cf404232bb",
+      "observedName": "フィリップ ムルワ",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-e1deb44f-29dc-5d5f-87c4-70cf404232bb"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "ordinary-identity-4393a78eedced3d0"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-09-4",
+      "athleteId": "athlete-aj24-04-3",
+      "observedName": "石丸 惇那",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-04-3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-09-5",
+      "athleteId": "athlete-2034dd94-d612-5c48-a1f6-eab444fb6266",
+      "observedName": "石井 大揮",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-2034dd94-d612-5c48-a1f6-eab444fb6266"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iz22-identity-6ba93f759c6bf6790cab2560"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-09-6",
+      "athleteId": "athlete-563f4c02-92a4-5b04-a645-e5a2f6d666fa",
+      "observedName": "嶋津 雄大",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-563f4c02-92a4-5b04-a645-e5a2f6d666fa"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "ordinary-identity-5976a25cda9db6a9"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-12-1",
+      "athleteId": "athlete-82339c1f-3950-57ea-b80a-39674bfee798",
+      "observedName": "松本 康汰",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-82339c1f-3950-57ea-b80a-39674bfee798"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-12-2",
+      "athleteId": "athlete-iz23-09-1",
+      "observedName": "松永 伶",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-iz23-09-1"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-12-3",
+      "athleteId": "athlete-c8953645-41ed-5d75-aad9-f2ab2da7877b",
+      "observedName": "内田 隼太",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-c8953645-41ed-5d75-aad9-f2ab2da7877b"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-12-4",
+      "athleteId": "athlete-dc2e904a-908f-5f7a-ac92-1fcd21687931",
+      "observedName": "扇 育",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-dc2e904a-908f-5f7a-ac92-1fcd21687931"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iz22-identity-a2501edea860a8a83a7f65fb"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-12-5",
+      "athleteId": "athlete-iz24-08-3",
+      "observedName": "小泉 樹",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-iz24-08-3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-12-6",
+      "athleteId": "athlete-iz23-09-6",
+      "observedName": "稲毛 崇斗",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-iz23-09-6"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "hakone-2022-team-43"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-07-1",
+      "athleteId": "athlete-hk25-08-7",
+      "observedName": "冨永 昌輝",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-hk25-08-7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "hakone-2022-team-94"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-07-2",
+      "athleteId": "athlete-b94cdfed-2780-5a09-939c-5abfc6f706da",
+      "observedName": "白井 勇佑",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-b94cdfed-2780-5a09-939c-5abfc6f706da"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-07-3",
+      "athleteId": "athlete-43a39fed-f95e-513e-8dd1-c050ac0bff85",
+      "observedName": "丹所 健",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-43a39fed-f95e-513e-8dd1-c050ac0bff85"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "ordinary-identity-fa2fd30b8a31825d"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-07-4",
+      "athleteId": "athlete-238de672-b27a-58d4-afe3-610a7d8e4198",
+      "observedName": "川端 拳史",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-238de672-b27a-58d4-afe3-610a7d8e4198"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iz22-identity-31d5d9a6fa0f636bce533ce6"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-07-5",
+      "athleteId": "athlete-f3026c67-0753-59af-8aa5-db94aaf6daef",
+      "observedName": "堀畑 佳吾",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-f3026c67-0753-59af-8aa5-db94aaf6daef"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "ordinary-identity-93b086c317b0e0ee"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-07-6",
+      "athleteId": "athlete-aj23-14-7",
+      "observedName": "村松 敬哲",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-14-7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "hakone-2022-team-94"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-06-1",
+      "athleteId": "athlete-49f9961d-cd3b-5bcc-bc2c-ebc4c376d4aa",
+      "observedName": "児玉 悠輔",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-49f9961d-cd3b-5bcc-bc2c-ebc4c376d4aa"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-06-2",
+      "athleteId": "athlete-14d197d3-dad3-5e75-9a58-b955f1755b80",
+      "observedName": "甲木 康博",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-14d197d3-dad3-5e75-9a58-b955f1755b80"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iz22-identity-217fadc4304660de0a529425"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-06-3",
+      "athleteId": "athlete-aj24-13-6",
+      "observedName": "石田 洸介",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-13-6"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-06-4",
+      "athleteId": "athlete-ec686caa-51c3-5038-8316-675ac870dca5",
+      "observedName": "佐藤 真優",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-ec686caa-51c3-5038-8316-675ac870dca5"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-06-5",
+      "athleteId": "athlete-da9af3f1-aae6-5005-ba4d-edef10889e76",
+      "observedName": "前田 義弘",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-da9af3f1-aae6-5005-ba4d-edef10889e76"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "relay-identity-review-24d876450193e1fd679ad181"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-06-6",
+      "athleteId": "athlete-aj24-13-2",
+      "observedName": "吉田 周",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-13-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "ntv-hk24-04"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-16-1",
+      "athleteId": "athlete-aj23-23-8",
+      "observedName": "守屋 和希",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-23-8"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-16-2",
+      "athleteId": "athlete-088ede1f-046f-5287-a7c2-01feb1a9cc59",
+      "observedName": "井手 翔琉",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-088ede1f-046f-5287-a7c2-01feb1a9cc59"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "relay-identity-review-78880bd47caacffdaa9db72b"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-16-3",
+      "athleteId": "athlete-8c1c21f4-e1b8-531e-979f-9fba20fcfc3a",
+      "observedName": "上田 颯汰",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-8c1c21f4-e1b8-531e-979f-9fba20fcfc3a"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "ordinary-identity-73290e439c1a6146"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-16-4",
+      "athleteId": "athlete-aj23-23-2",
+      "observedName": "佐藤 良祐",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-23-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-16-5",
+      "athleteId": "athlete-4496a43f-d254-5273-bc0a-82ea6273d4bb",
+      "observedName": "今井 由伸",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-4496a43f-d254-5273-bc0a-82ea6273d4bb"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-16-6",
+      "athleteId": "athlete-aj23-23-7",
+      "observedName": "中尾 心哉",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-23-7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-11-1",
+      "athleteId": "athlete-1bf91d1b-198b-5a72-85fa-cfaeb37aadd3",
+      "observedName": "藤本 雄大",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-1bf91d1b-198b-5a72-85fa-cfaeb37aadd3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iz22-identity-c28446a2c56855e80ea933f4"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-11-2",
+      "athleteId": "athlete-b8682b62-399a-59ba-9023-a90787833de2",
+      "observedName": "吉岡 尚紀",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-b8682b62-399a-59ba-9023-a90787833de2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "ordinary-identity-6ed95e58c1420171"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-11-3",
+      "athleteId": "athlete-hk22-08-7",
+      "observedName": "福島 渉太",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-7fc1cc6d-43a3-50f0-81a5-b45e4880ba07",
+        "athlete-hk22-08-7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "hakone-2022-team-30"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-11-4",
+      "athleteId": "athlete-aj24-08-7",
+      "observedName": "福田 翔",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-08-7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-aj23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-11-5",
+      "athleteId": "athlete-aj24-08-2",
+      "observedName": "山中 博生",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-08-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-aj23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-11-6",
+      "athleteId": "athlete-aj23-16-5",
+      "observedName": "末次 海斗",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-16-5"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-aj23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-17-1",
+      "athleteId": "athlete-aj24-22-3",
+      "observedName": "大森 駿斗",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-22-3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-17-2",
+      "athleteId": "athlete-aj23-21-3",
+      "observedName": "茶木 涼介",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-21-3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-aj23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-17-3",
+      "athleteId": "athlete-f8f511ab-20c2-5c42-ad09-f6bceb29b13a",
+      "observedName": "山田 真生",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-f8f511ab-20c2-5c42-ad09-f6bceb29b13a"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-17-4",
+      "athleteId": "athlete-8d058c9b-2317-589b-85ec-b73c355bb4a1",
+      "observedName": "松嶋 陸",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-8d058c9b-2317-589b-85ec-b73c355bb4a1"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iz22-identity-6c8540ff97c62ba4f1bfa19c"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-17-5",
+      "athleteId": "athlete-aj23-21-4",
+      "observedName": "清水 隼人",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-21-4"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-17-6",
+      "athleteId": "athlete-aj24-22-2",
+      "observedName": "山﨑 皓太",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-22-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-19-1",
+      "athleteId": "athlete-aj23-24-1",
+      "observedName": "谷末 智哉",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-24-1"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-19-2",
+      "athleteId": "athlete-aj23-24-8",
+      "observedName": "脇 健斗",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-24-8"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-19-3",
+      "athleteId": "athlete-aj23-24-6",
+      "observedName": "林本 涼",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-24-6"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-19-4",
+      "athleteId": "athlete-aj23-24-3",
+      "observedName": "松崎 寧生",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-24-3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-19-5",
+      "athleteId": "athlete-aj23-24-7",
+      "observedName": "勝部 遼",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-24-7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-19-6",
+      "athleteId": "athlete-5f14aac5-f8f0-598f-b5d9-d24ea11f68a4",
+      "observedName": "杉原 健吾",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-5f14aac5-f8f0-598f-b5d9-d24ea11f68a4"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-15-1",
+      "athleteId": "athlete-4c518f9c-3e07-5407-9c10-033dc4bcf4a1",
+      "observedName": "杉本 翔",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-4c518f9c-3e07-5407-9c10-033dc4bcf4a1"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "ordinary-identity-47357ee641eb3f33"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-15-2",
+      "athleteId": "athlete-iz23-15-4",
+      "observedName": "井上 瑞貴",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-iz23-15-4"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-15-3",
+      "athleteId": "athlete-6924e6dd-6913-5b5b-9cd3-097ed30e2bf4",
+      "observedName": "片山 蓮",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-6924e6dd-6913-5b5b-9cd3-097ed30e2bf4"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-15-4",
+      "athleteId": "athlete-aj24-18-4",
+      "observedName": "新 博貴",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-18-4"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-15-5",
+      "athleteId": "athlete-aj23-20-8",
+      "observedName": "中角 航大",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-20-8"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-15-6",
+      "athleteId": "athlete-aj23-20-4",
+      "observedName": "島野 和志",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-20-4"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-14-1",
+      "athleteId": "athlete-aj24-17-2",
+      "observedName": "毛利 昂太",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-17-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-aj2024-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-14-2",
+      "athleteId": "athlete-aj24-17-5",
+      "observedName": "浦瀬 晃太朗",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-17-5"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-14-3",
+      "athleteId": "athlete-66384e7d-f7bc-5f83-bd67-096a0438a177",
+      "observedName": "矢田 大誠",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-66384e7d-f7bc-5f83-bd67-096a0438a177"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iz22-identity-757adf76360e6f6dd5d52171"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-14-4",
+      "athleteId": "athlete-c6bfd587-fb79-5a55-b190-01cd630cdcf9",
+      "observedName": "見置 蓮音",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-c6bfd587-fb79-5a55-b190-01cd630cdcf9"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iz22-identity-683d638d3fac6f6736d2d0a1"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-14-5",
+      "athleteId": "athlete-aj24-17-7",
+      "observedName": "曽越 大成",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-27-6",
+        "athlete-aj24-17-7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-aj2024-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-14-6",
+      "athleteId": "athlete-26508bec-f267-509e-89fc-98e95f3b6a3f",
+      "observedName": "中川 雄斗",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-26508bec-f267-509e-89fc-98e95f3b6a3f"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-01-1",
+      "athleteId": "athlete-iz24-01-3",
+      "observedName": "ムチリ ディラング",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-iz23-01-1",
+        "athlete-iz24-01-3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "iuau-iz24-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-01-2",
+      "athleteId": "athlete-aj24-20-7",
+      "observedName": "山崎 樹羅",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-20-7",
+        "athlete-iz23-01-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "iuau-aj23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-01-3",
+      "athleteId": "athlete-aj24-20-3",
+      "observedName": "山田 陽翔",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-20-3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "iuau-aj2024-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-01-4",
+      "athleteId": "athlete-aj23-09-5",
+      "observedName": "佐藤 匠",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-09-5",
+        "athlete-aj25-18-4",
+        "athlete-iz23-01-4"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-01-5",
+      "athleteId": "athlete-aj24-20-1",
+      "observedName": "西塚 璃純",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-20-1"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "iuau-iz24-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-01-6",
+      "athleteId": "athlete-aj24-20-2",
+      "observedName": "渡邊 隼翼",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-20-2",
+        "athlete-iz23-01-3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-18-1",
+      "athleteId": "athlete-aj23-22-2",
+      "observedName": "亀田 仁一路",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-22-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-18-2",
+      "athleteId": "athlete-a40650e8-ebde-5cda-906f-7516a2f8fed7",
+      "observedName": "嶋田 匠海",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-a40650e8-ebde-5cda-906f-7516a2f8fed7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iz22-identity-6237fd8500ef299796e04efe"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-18-3",
+      "athleteId": "athlete-25d48079-7b8c-51f5-9a53-65e211739470",
+      "observedName": "大髙 肇",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-25d48079-7b8c-51f5-9a53-65e211739470"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iz22-identity-ccd677999c95993758adf81e"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-18-4",
+      "athleteId": "athlete-aj24-19-4",
+      "observedName": "坂本 亘生",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-19-4",
+        "athlete-aj25-21-6",
+        "athlete-aj26-26-4",
+        "athlete-iz26-17-3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-18-5",
+      "athleteId": "athlete-aj24-19-1",
+      "observedName": "谷村 恒晟",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-19-1"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-18-6",
+      "athleteId": "athlete-23ed38c3-af74-5f33-81b6-b65bfaa6f9e0",
+      "observedName": "嶋谷 鐘二郎",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-23ed38c3-af74-5f33-81b6-b65bfaa6f9e0"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iz22-identity-61538e973ebb4285f1716e1b"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-20-1",
+      "athleteId": "athlete-aj21-25-1",
+      "observedName": "アニーダ サレー",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj21-25-1"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-20-2",
+      "athleteId": "athlete-e2b1416a-621f-54d9-8be4-4a96a9106aa1",
+      "observedName": "金丸 翔星",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-e2b1416a-621f-54d9-8be4-4a96a9106aa1"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iz22-identity-96d6ce188cccfd1b03cbee05"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-20-3",
+      "athleteId": "athlete-iz23-20-2",
+      "observedName": "大藪 優一郎",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-iz23-20-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-20-4",
+      "athleteId": "athlete-iz23-20-6",
+      "observedName": "出水 愛翔",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-iz23-20-6"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "iuau-iz23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-20-5",
+      "athleteId": "athlete-f6cbb657-8f62-59f5-bfa3-662ebd50ec50",
+      "observedName": "中村 凌也",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-f6cbb657-8f62-59f5-bfa3-662ebd50ec50"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "ordinary-identity-50f2db7de7648153"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-20-6",
+      "athleteId": "athlete-iz23-20-3",
+      "observedName": "谷口 一希",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-iz23-20-3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-13-1",
+      "athleteId": "athlete-iz24-13-3",
+      "observedName": "松林 直亮",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj23-26-8",
+        "athlete-aj25-18-8",
+        "athlete-iz23-13-3",
+        "athlete-iz24-13-3",
+        "athlete-iz25-14-3"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "izumo-2022-historical-identity-matsubayashi",
+        "izumo-2022-historical-identity-matsubayashi-2",
+        "izumo-2022-historical-identity-matsubayashi-3"
+      ],
+      "reason": "赛事原榜确认本届记录，校方或主办方独立材料核实跨届姓名、所属与出场，沿用已存在的稳定选手身份。"
+    },
+    {
+      "recordId": "iz22-result-13-2",
+      "athleteId": "athlete-27770f71-1bc9-5763-ae5b-696db3c5038a",
+      "observedName": "二宮 秀",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-27770f71-1bc9-5763-ae5b-696db3c5038a",
+        "athlete-iz21-14-2",
+        "athlete-iz23-13-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "iz22-identity-266fd81170e472d8b0762cfd"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-13-3",
+      "athleteId": "athlete-aj24-24-8",
+      "observedName": "渡邊 真大",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-24-8"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "iuau-aj23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-13-4",
+      "athleteId": "athlete-92ba0e52-4cb4-5416-89a4-4b53620909fb",
+      "observedName": "上甲 和樹",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-92ba0e52-4cb4-5416-89a4-4b53620909fb"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "ordinary-identity-1c0cdc84ab239e3f"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-13-5",
+      "athleteId": "athlete-d2bbd19e-8b96-5150-9f03-e0aa41fc9bb0",
+      "observedName": "鈴木 聖矢",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-d2bbd19e-8b96-5150-9f03-e0aa41fc9bb0"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "ordinary-identity-dbf048dc2320aca7"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-13-6",
+      "athleteId": "athlete-8ce40bad-fdcf-54da-8d68-35939a8e6bcb",
+      "observedName": "久保田 雄也",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-26724b7c-9444-5b6c-8a14-c2e2da9db90d",
+        "athlete-8ce40bad-fdcf-54da-8d68-35939a8e6bcb",
+        "athlete-bbdcb394-81e6-5ec8-8139-cd76e8ff27e1"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-02-1",
+      "athleteId": "athlete-aj25-10-3",
+      "observedName": "齋藤 颯希",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj25-10-3",
+        "athlete-iz23-02-1",
+        "athlete-iz25-03-5"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "iuau-aj23-roster"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-02-2",
+      "athleteId": "athlete-9527918a-656c-5e3c-a3ee-fc75f009b5ce",
+      "observedName": "齋藤 陸杜",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-9527918a-656c-5e3c-a3ee-fc75f009b5ce",
+        "athlete-iz23-02-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "iz22-identity-2e618dd7212cf77e920c4798"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-02-3",
+      "athleteId": "athlete-d90930a1-46a9-58a6-ad1a-2c430eabd0b7",
+      "observedName": "菊地 彬",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-d90930a1-46a9-58a6-ad1a-2c430eabd0b7"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "ordinary-identity-f2ed379001f27a96"
+      ],
+      "reason": "已按同一选手核对关联至主卡；原榜出场与已签收身份依据一致。"
+    },
+    {
+      "recordId": "iz22-result-02-4",
+      "athleteId": "athlete-5fd0da70-6403-5cd0-9f76-301fd79e9c03",
+      "observedName": "田沼 怜",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-5fd0da70-6403-5cd0-9f76-301fd79e9c03",
+        "athlete-aj20-10-2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "iz22-identity-419af3a6e3be1070eb711720"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-02-5",
+      "athleteId": "athlete-aj24-25-5",
+      "observedName": "工藤 大介",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aj24-25-5"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "all-japan-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    },
+    {
+      "recordId": "iz22-result-02-6",
+      "athleteId": "athlete-7c36431a-3302-5c65-afc9-b983283658a2",
+      "observedName": "高橋 和人",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-7c36431a-3302-5c65-afc9-b983283658a2"
+      ],
+      "evidenceSourceIds": [
+        "izumo-2022-results",
+        "izumo-2022-lineup",
+        "izumo-2022-bulletin",
+        "izumo-2021-lineup"
+      ],
+      "reason": "官方出場資料核實姓名、大学和年级。既有独立赛事或出场资料核实同一大学与相容学年。"
+    }
+  ]
+}

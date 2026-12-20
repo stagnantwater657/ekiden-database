@@ -104,3 +104,34 @@ test('audited roster whitespace and Unicode variants preserve verified identity 
 });
 
 test('decomposed Japanese voiced mark normalizes only for identity candidate lookup',()=>{assert.equal(normalizeName('ウ゛ィクター キムタイ'),normalizeName('ヴィクター キムタイ'));});
+
+
+test("2019 Izumo retains official ranked selections, a historic tie and source-backed grades", () => {
+  const event = batches.find((item) => item.edition.id === "izumo-2019")!;
+  assert.equal(event.edition.number, 31);
+  assert.equal(event.edition.date, "2019-10-14");
+  assert.deepEqual(event.sections.map((section) => section.distanceKm), [8, 5.8, 8.5, 6.2, 6.4, 10.2]);
+  assert.equal(event.results.length, 126);
+  assert.deepEqual(event.entries.map((entry) => entry.finalRank).sort((a, b) => a! - b!),
+    Array.from({ length: 21 }, (_, index) => index + 1));
+  const ivy = event.entries.find((entry) => entry.id === "iz19-entry-21")!;
+  assert.equal(ivy.finalRank, 13);
+  assert.equal(ivy.universityId, null);
+  const ivyLegs = event.results.filter((row) => row.entryId === ivy.id);
+  assert.equal(ivyLegs.length, 6);
+  assert.ok(ivyLegs.every((row) => row.grade == null && row.representingUniversityId == null && row.rank != null));
+  for (const bib of [1, 2, 13]) {
+    const selection = event.entries.find((entry) => entry.id === `iz19-entry-${String(bib).padStart(2, "0")}`)!;
+    assert.equal(selection.universityId, null);
+    const runners = event.results.filter((row) => row.entryId === selection.id);
+    assert.equal(runners.length, 6);
+    assert.ok(runners.every((row) => row.grade && row.representingUniversityId && row.participationSourceId));
+  }
+  const legThree = event.results.filter((row) => row.sectionId === "iz19-s3");
+  assert.equal(legThree.filter((row) => row.rank === 14).length, 2);
+  assert.equal(event.results.filter((row) => row.grade === "M1").length, 2);
+  const finish = event.results.find((row) => row.id === "iz19-result-09-6")!;
+  assert.equal(finish.timeSeconds, 1745);
+  assert.equal(finish.rank, 1);
+  assert.equal(event.entries.find((entry) => entry.id === finish.entryId)!.totalTimeSeconds, 7798);
+});

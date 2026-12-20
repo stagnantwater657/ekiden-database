@@ -89,11 +89,12 @@ test("athlete archive retains verified cross-year identities and separates missi
   ).toHaveAttribute("aria-current", "page");
 });
 
-test("all three race archives and all eleven editions expose actual routes and complete section one", async ({
+test("all three race archives and all twenty-two editions expose actual routes and complete section one", async ({
   page,
 }) => {
+  test.setTimeout(90_000);
   expect(database.races).toHaveLength(3);
-  expect(database.editions).toHaveLength(11);
+  expect(database.editions).toHaveLength(22);
   for (const race of database.races) {
     const response = await page.goto(`/races/${race.id}`);
     expect(response?.status()).toBe(200);
@@ -138,6 +139,18 @@ test("all three race archives and all eleven editions expose actual routes and c
         .length,
     );
   }
+});
+
+test("the Izumo archive opens 2019 and retains the champion's final leg and source", async ({ page }) => {
+  await page.goto("/races/izumo");
+  await page.locator('a[href="/editions/izumo-2019"]').first().click();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("31");
+  await page.getByRole("navigation", { name: "区间导航" }).getByRole("link", { name: "6区", exact: true }).click();
+  const anchor = page.locator('tr[data-result-id="iz19-result-09-6"]');
+  await expect(anchor).toContainText("土方");
+  await expect(anchor).toContainText("29:05");
+  await expect(page.locator('a[href="https://www.iuau.jp/ev2019/31izumo/results.pdf"]').first()).toBeAttached();
+  await expect(page.locator("tr[data-result-id]")).toHaveCount(21);
 });
 
 test("section switch survives refresh, sharing and back/forward with separate final standings", async ({

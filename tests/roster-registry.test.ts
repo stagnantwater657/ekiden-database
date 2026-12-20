@@ -18,7 +18,7 @@ test('ekiden importer retains its own future additions separately from official 
  const combined=withRosterRegistry(base);
  combined.athletes.push({...base.athletes[0],id:'future-ekiden-id'});
  const persisted=withoutRosterAdditions(combined,base);
- assert.equal(persisted.athletes.length,991);
+ assert.equal(persisted.athletes.length,base.athletes.length+1);
  assert.ok(persisted.athletes.some(a=>a.id==='future-ekiden-id'));
  assert.equal(withRosterRegistry(persisted).athletes.length,base.athletes.length+additions.athletes.length+ordinaryAthletes.athletes.length+1);
 });

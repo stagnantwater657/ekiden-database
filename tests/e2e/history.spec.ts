@@ -235,7 +235,12 @@ test("mobile archives keep cross-race athlete links, reference identities and ad
     page.locator('a[href="/editions/all-japan-2024"]'),
   ).toBeVisible();
   await expect(page.locator('a[href="/editions/hakone-2025"]')).toBeVisible();
-  await noGenericProfileForm(page);
+  await noGenericProfileForm(page, true);
+  const finishes = page.getByRole("region", { name: "赛事经历" });
+  await expect(finishes.locator("tbody tr")).toHaveCount(7);
+  for (const mark of ["1:05:31", "13:48.11", "13:53.80", "28:34.10", "28:11.20", "01:04:01", "1:02:06"]) {
+    await expect(finishes.getByRole("cell", { name: mark, exact: true })).toBeVisible();
+  }
   await noPageOverflow(page);
   await page.locator('a[href="/teams/team-japan-selection"]').first().click();
   await expect(page).toHaveURL(/teams\/team-japan-selection/);

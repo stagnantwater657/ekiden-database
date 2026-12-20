@@ -11,11 +11,31 @@ import type { Filters } from "./query.ts";
 // Historical editions, roster profiles and other source types still require HTTPS.
 function reviewedRegistration(source: Database["sources"][number]): boolean {
   if (!/^ordinary-(identity|university)-[a-f0-9]{16}$/.test(source.id)) return false;
-  const locator = /^\/pdf\/page\/([1-9]\d*)\/line\/[1-9]\d*\/slot\/[12]$/.exec(source.locator);
-  return !!locator && officialHttp.some(
-    entry => entry.url === source.url && entry.sha256 === source.revision &&
-      entry.meet_name === source.title && entry.pages.includes(Number(locator[1])),
-  );
+  const locator = /^\/pdf\/page\/([1-9]\d*)\/(.+)$/.exec(source.locator);
+  if (!locator) return false;
+  const [, page, position] = locator;
+  return officialHttp.some(entry => {
+    if (entry.url !== source.url || entry.sha256 !== source.revision ||
+        entry.meet_name !== source.title || !entry.pages.includes(Number(page))) return false;
+    switch (entry.layout) {
+      case "rescan-track-nssu":
+      case "rescan-track-nssu-single":
+      case "rescan-track-nssu-align-2023":
+      case "rescan-track21-nssu":
+      case "rescan-track-2022-nssu":
+        return /^column\/[12]\/line\/[1-9]\d*$/.test(position);
+      case "rescan-track21-kyushu":
+      case "rescan-track21-hachioji":
+        return /^column\/[12]\/row\/[1-9]\d*$/.test(position);
+      case "rescan-track-regional":
+      case "rescan-track-2022-kyushu":
+        return /^line\/[1-9]\d*$/.test(position);
+      case "rescan-road-hakodate":
+        return /^rank\/[1-9]\d*\/bib\/\d+$/.test(position);
+      default:
+        return /^line\/[1-9]\d*\/slot\/[12]$/.test(position);
+    }
+  });
 }
 
 export function validateDatabase(db: Database): void {

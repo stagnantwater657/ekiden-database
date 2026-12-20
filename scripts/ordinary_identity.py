@@ -18,6 +18,8 @@ else:
     import performance_documents as docs
 
 VERSION = "university-results-v3"
+MAX_FINISH_MILLISECONDS = {"5000m": 1_020_000, "5km": 1_020_000,
+                           "half-marathon": 4_500_000, "marathon": 10_800_000}
 EVIDENCE = Path(__file__).with_name("ordinary-evidence.json")
 # Only interchangeable glyphs. A reading, edit distance or surname is never an ID.
 FORMS = str.maketrans({"眞": "真", "遙": "遥", "\U00020bb7": "吉", "宫": "宮", "ヶ": "ケ"})
@@ -25,6 +27,13 @@ FORMS = str.maketrans({"眞": "真", "遙": "遥", "\U00020bb7": "吉", "宫": "
 PDF_RADICALS = str.maketrans("⻄⻑⻘⺒", "西長青巳")
 # Unmapped radicals and supplementary private-use characters need source review.
 UNREADABLE = re.compile(r"[\u2e80-\u2eff\u2f00-\u2fd5\U000f0000-\U000ffffd\U00100000-\U0010fffd]")
+
+
+def exceeds_finish_limit(event, milliseconds):
+    if event == "10000m":
+        return type(milliseconds) is int and milliseconds >= 2_100_000
+    limit = MAX_FINISH_MILLISECONDS.get(event)
+    return limit is not None and type(milliseconds) is int and milliseconds > limit
 
 
 def normalize_radicals(text):
@@ -121,8 +130,14 @@ class OrdinaryIdentities(BulkIdentities):
         if self.targets:
             results = (dict(r, athleteId=self.targets[r["athleteId"]])
                        if r["athleteId"] in self.targets else r for r in results)
+        over_limit = {k for k, row in rows.items() if k not in excluded and k not in secondary
+                      and _official_finish(row)
+                      and exceeds_finish_limit(row["event_type"], row.get("finish_time_milliseconds"))}
         ready, held = super().screen(rows, results, excluded | secondary)
         held.update({k: "ORGANIZER_PREFERRED" for k in secondary})
+        for k in over_limit:
+            ready.pop(k, None)
+            held[k] = "FINISH_TIME_LIMIT"
         return ready, held
 
     def university(self, raw):
@@ -133,19 +148,30 @@ class OrdinaryIdentities(BulkIdentities):
         label = self.school(normalize_radicals(row["school_name_original"]))
         if label in self.selections or re.search(r"選抜|学生連合|学連連合|学連$|選考チーム", label):
             return None
-        return super().affiliation(row)
+        uid = super().affiliation(row)
+        link = self.links.get(record_id(row))
+        override = link.get("affiliationOverride") if link else None
+        if override is None:
+            return uid
+        if (link.get("reviewed") is True and uid and uid == override["from"]
+                and uid != link["university"]
+                and row["school_name_original"] == override["observed"]
+                and row["athlete_name_original"] == link["observed"]
+                and override["source"].startswith("https://")):
+            return link["university"]
+        return None
 
     def __init__(self, registry, records=()):
         self.selections = {school(normalize_radicals(t["name"])) for t in registry.get("teams", [])
                            if t.get("kind") in ("association-selection", "overseas-selection")}
         records = tuple(records)
+        policy = json.loads(EVIDENCE.read_bytes(), object_pairs_hook=unique_object)
+        self.links = policy["links"]
         super().__init__(registry, records)
         self.targets = registry.get("reviewed_targets", {})
-        policy = json.loads(EVIDENCE.read_bytes(), object_pairs_hook=unique_object)
         self.transitions = policy["transitions"]
         self.study_periods = policy.get("studyPeriods", [])
         self.holds = policy["holds"]
-        self.links = policy["links"]
         self.conflicts = {(name_key(name), uid) for name, uid in policy["conflicts"]}
         # A recovered surname does not license future matches on the truncated
         # registration. Only replay the already archived exact source rows.

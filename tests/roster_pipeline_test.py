@@ -6,7 +6,7 @@ from roster_collect import collect
 from roster_registration import context,register,rollback_registration
 from roster_rematch import rematch,rematch_records
 from performance_import import load,plan,load_registry,apply,empty,digest
-AUDIT=pathlib.Path(r'C:\Users\86152\Documents\ChatGPT\production-audit-2026-12-02')
+AUDIT=pathlib.Path.home()/'Documents/ChatGPT/production-audit-2026-12-02'
 
 class ActualPipelineTests(unittest.TestCase):
  def test_five_snapshot_adapters_and_scope(self):
@@ -32,7 +32,9 @@ class ActualPipelineTests(unittest.TestCase):
   self.assertTrue(all(row['source_record']['valid_finish'] and row['source_record']['status']=='FINISHED' for row in manifest['records']))
  def test_live_registry_historical_result_and_later_roster_affiliation(self):
   state=load(ROOT/'data/registry/university-rosters.json')
-  registry,history=context(ROOT,state)
+  # Use the same dated history as rematch. A runner with a prior ordinary
+  # result no longer serves as the roster-only evidence fixture.
+  registry,history=context(ROOT,state,historical_results=True)
   names={a['id']:a['name'] for a in registry['athletes']}
   sources={s['id'] for s in state['sources'] if s['id'].startswith('roster-hakone103-qualifier-')}
   evidence=next((p['athleteId'],e) for p in state['profiles'] for e in p['identitySources']

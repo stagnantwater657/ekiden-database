@@ -42,15 +42,26 @@ test("all roster identities resolve through the search, profile, university and 
 test("the directory keeps identical names and selection teams scoped to the observed start", () => {
   const rows = athleteDirectoryRows(database, searchAthleteDirectory(database, "近江周"));
   assert.deepEqual(rows.map(row => [row.athlete.id, row.starts, row.finishedCount]), [
-    ["athlete-iz24-02-5", ["出云 2024 · 5区 · 東北学連選抜（山形大）"], 6],
+    ["athlete-iz24-02-5", ["出云 2024 · 5区 · 東北学連選抜（山形大）"], 13],
     ["athlete-iz25-03-2", ["出云 2025 · 2区 · 東北学連選抜"], 0],
     ["athlete-iz26-03-3", ["出云 2026 · 3区 · 東北学連選抜"], 0],
   ]);
   assert.ok(rows.every(row => !row.roster.length));
-  assert.deepEqual(athletePerformances("athlete-iz24-02-5").filter(r => r.date.startsWith("2025-"))
+  assert.deepEqual(athletePerformances("athlete-iz24-02-5")
     .map(r => [r.date, r.timeOriginal, r.universityId]), [
+    ["2026-11-15", "31:51.54", "university-9c204ad92d5d"],
+    ["2026-11-08", "14:27.81", "university-9c204ad92d5d"],
+    ["2026-09-26", "30:26.06", "university-9c204ad92d5d"],
+    ["2026-06-21", "15:01.98", "university-9c204ad92d5d"],
+    ["2026-05-31", "15:09.38", "university-9c204ad92d5d"],
     ["2025-11-30", "14:39.00", "university-9c204ad92d5d"],
     ["2025-05-16", "32:10.09", "university-9c204ad92d5d"],
+    ["2024-06-02", "15:25.91", "university-9c204ad92d5d"],
+    ["2024-05-19", "14:52.66", "university-9c204ad92d5d"],
+    ["2024-04-07", "15:25.59", "university-9c204ad92d5d"],
+    ["2023-12-10", "15:18.61", "university-9c204ad92d5d"],
+    ["2023-12-03", "15:38.60", "university-9c204ad92d5d"],
+    ["2023-05-21", "15:27.93", "university-9c204ad92d5d"],
   ]);
 
   const namesakes = athleteDirectoryRows(database, searchAthleteDirectory(database, "藤本 悠太郎"));
@@ -68,11 +79,16 @@ test("multiple appearances use race year, preserve the team and never inherit a 
   assert.equal(selection.finishedCount, 0);
   const runner = namesakes.find(row => row.athlete.id === "athlete-hk24-18-3")!;
   assert.deepEqual(runner.starts, ["箱根 2026 · 2区 · 関東学生連合（駿河台大学）", "箱根 2024 · 3区 · 駿河台大学"]);
-  assert.equal(runner.finishedCount, 9);
+  assert.equal(runner.finishedCount, 23);
   assert.deepEqual(athletePerformances(runner.athlete.id).map(r => [r.date, r.timeOriginal]), [
     ["2026-11-08", "13:57.38"], ["2026-10-17", "1:02:40"], ["2026-05-04", "29:50.35"],
     ["2025-11-29", "28:57.03"], ["2025-10-18", "1:02:13"], ["2025-05-24", "29:15.35"],
     ["2025-04-26", "28:39.20"], ["2025-04-12", "14:26.59"], ["2025-02-02", "1:05:48"],
+    ["2024-12-01", "28:19.45"], ["2024-11-10", "13:51.03"], ["2024-10-19", "1:09:36"],
+    ["2024-07-14", "28:51.69"], ["2024-05-10", "14:14.25"], ["2024-04-27", "29:31.78"],
+    ["2024-04-13", "14:08.19"], ["2024-02-04", "1:03:08"],
+    ["2023-11-26", "29:39.71"], ["2023-10-14", "1:03:34"], ["2023-06-17", "29:43.62"],
+    ["2023-05-14", "14:20.20"], ["2023-05-12", "14:12.92"], ["2023-04-22", "29:12.10"],
   ]);
 });
 
@@ -81,9 +97,15 @@ test("roster evidence distinguishes undated, organizer and role-unconfirmed reco
   assert.equal(achiwa.athlete.id, "athlete-2dbd63a1-97c7-4c30-ab7f-30199a15a976");
   assert.deepEqual(achiwa.roster, ["日本体育大 · 官方名册 · 年度未标注"]);
   assert.deepEqual(achiwa.starts, []);
-  assert.equal(achiwa.finishedCount, 4);
+  assert.equal(achiwa.finishedCount, 10);
   const finishes = athletePerformances(achiwa.athlete.id);
-  assert.equal(finishes.length, 4);
+  assert.equal(finishes.length, 10);
+  assert.deepEqual(finishes.slice(4).map(r => [r.date, r.event, r.timeOriginal]), [
+    ["2024-12-31", "5000m", "15:25.46"], ["2024-12-01", "10000m", "30:47.79"],
+    ["2024-11-10", "5000m", "14:38.09"], ["2024-10-05", "5000m", "14:52.35"],
+    ["2024-04-28", "half-marathon", "1:10:45"],
+    ["2023-05-07", "5000m", "15:16.39"],
+  ]);
   const [november, finish, tokai, previous] = finishes;
   assert.equal(tokai.date, "2025-12-31");
   assert.equal(tokai.event, "10000m");

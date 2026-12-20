@@ -41,6 +41,21 @@ class RoadResultsTest(unittest.TestCase):
             row, = results("university-gun-net", _GUN_NET.replace("0:30:05", split))
             self.assertEqual((row["time"], row["rank_scope"]), ("1:03:15", "group"))
 
+    def test_compact_university_name_and_explicit_affiliation(self):
+        for school in ("例示大学", "例示大學", "例示大学院", "例示大学二部",
+                       "例示大学駅伝部", "例示大学陸上部", "例示大学陸上競技部"):
+            with self.subTest(school=school):
+                text = _GUN_NET.replace("架空 一郎 例示大学", "架空一郎 " + school)
+                row, = results("university-gun-net", text)
+                self.assertEqual((row["name"], row["team"], row["time"], row["locator"]),
+                                 ("架空一郎", school, "1:03:15", "page/7/line/5"))
+
+    def test_compact_university_row_requires_school_evidence(self):
+        for cells in ("新井 雄大", "架空 一郎", "架空一郎 例示大学附属高校", "架空一郎 駅伝部"):
+            with self.subTest(cells=cells):
+                text = _GUN_NET.replace("架空 一郎 例示大学", cells)
+                self.assertEqual(results("university-gun-net", text), [])
+
     def test_official_finish_independent_of_splits_laps_and_net(self):
         for before, after in (("0:30:05", "6:00:05"), ("0:30:05", "0:31:05"),
                               ("0:30:05", "--"), ("1:03:09", "1:03:18"), ("0:03:10", "-")):

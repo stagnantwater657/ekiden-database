@@ -149,6 +149,25 @@ class OrdinaryTests(unittest.TestCase):
         self.assertIsNone(ids.decision(dict(row, athlete_name_original="高崎 太良")))
 
 
+    def test_reviewed_affiliation_override_applies_to_one_exact_existing_card(self):
+        self.add()
+        row = dict(self.row, school_name_original="例西大学")
+        ids = oi.OrdinaryIdentities(self.reg)
+        self.assertEqual(ids.resolve(row), (None, "NEW_CARD"))
+        aid = "a"
+        link = dict(athlete=aid, registered=NAME, observed=row["athlete_name_original"],
+                    university="east", reviewed=True,
+                    affiliationOverride={"observed": "例西大学", "from": "west",
+                                         "source": "https://example.org/official"})
+        ids.links[docs.record_id(row)] = link
+        match, _ = ids.resolve(row)
+        self.assertEqual((match["athlete_id"], match["university_id"]), (aid, "east"))
+        self.assertEqual(ids.resolve(dict(row, source_record_pointer="/other")), (None, "NEW_CARD"))
+        self.assertIsNone(ids.decision(dict(row, athlete_name_original="別の 選手")))
+        self.assertIsNone(ids.decision(dict(row, school_name_original=TEAM)))
+        link["reviewed"] = False
+        self.assertIsNone(ids.decision(row))
+
     def team_copy(self, **fields):
         from unittest.mock import patch
         digest = "2" * 64

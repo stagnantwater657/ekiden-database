@@ -20,11 +20,12 @@ def entry(rule):
 class ReviewedSources(unittest.TestCase):
     def test_single_mark_review_is_limited_to_pinned_pointers(self):
         rules = json.loads(docs.OFFICIAL_HTTP.read_bytes())
+        rules = rules[:104]
         counts = []
         for rule in rules:
             reviewed = docs._REVIEWED_COLUMN_LINES.get(rule["sha256"], {})
             counts.append(sum(len(set(reviewed.get(p, ()))) for p in rule["pages"]))
-        self.assertEqual(counts, [10, 17, 1, 0, 6, 4, 15] + [0] * 37)
+        self.assertEqual(counts, [10, 17, 1, 0, 6, 4, 15] + [0] * (37 + 31 + 29))
         self.assertEqual(sum(len(lines) for pages in docs._REVIEWED_COLUMN_LINES.values()
                              for lines in pages.values()), 53)
 
@@ -44,10 +45,48 @@ class ReviewedSources(unittest.TestCase):
             ("11-28", "11-28", "5000m", "ncg-27", 12, 12),
             ("11-28", "11-29", "10000m", "nssu-334", 13, 18),
         ]
-        self.assertEqual(len(rules), len(expected) + 37)
+        season2122 = rules[104:151]
+        priority = rules[151:]
+        self.assertEqual(len(priority), 1)
+        self.assertTrue(all(row["date"][:4] in ("2021", "2022") for row in priority))
+        self.assertEqual(docs.sha256(json.dumps(priority, sort_keys=True).encode()),
+                         "c46e45fbe423c16717bacbd5f214926c18878c5901800126b0ae98c657152bf6")
+        for rule in priority:
+            self.assertEqual(docs.validate(entry(rule)), rule["variant"])
+        self.assertEqual(len(season2122), 47)
+        self.assertTrue(all(rule["date"][:4] in ("2021", "2022") for rule in season2122))
+        self.assertEqual(docs.sha256(json.dumps(season2122, sort_keys=True).encode()),
+                         "35766bd85b53d91af1e8a705d3deab9133a92ac269b9e87db6cd265064cd69c9")
+        for rule in season2122:
+            self.assertEqual(docs.validate(entry(rule)), rule["variant"])
+            for changed in (dict(pages=[4999]), dict(sha256="0" * 64), dict(date="2027-01-01")):
+                with self.assertRaises(ValueError):
+                    docs.validate(dict(entry(rule), **changed))
+        rules = rules[:104]
+        self.assertEqual(len(rules), len(expected) + 37 + 31 + 29)
         # The 2025 supplement is a separate, exact allowlist. It cannot
         # grant new single-mark exceptions to the 2026 column parser.
-        extra = rules[len(expected):]
+        extra = rules[len(expected):len(expected) + 37]
+        season_start = len(expected) + 37 + 31
+        rescan = rules[len(expected) + 37:season_start]
+        season = rules[season_start:]
+        self.assertEqual(docs.sha256(json.dumps(season, sort_keys=True).encode()),
+                         "4344a31eacc196142ceaa7113b3b60d11e64db8f05518461abb16427b16b74ed")
+        for rule in season:
+            self.assertTrue(rule["date"].startswith("2023-"))
+            self.assertEqual(docs.validate(entry(rule)), rule["variant"])
+            for changes in (dict(pages=[4999]), dict(sha256="0" * 64), dict(date="2022-01-01")):
+                with self.assertRaises(ValueError):
+                    docs.validate(dict(entry(rule), **changes))
+        self.assertEqual(docs.sha256(json.dumps(rescan, sort_keys=True).encode()),
+                         "10e153dd52496e8fa302b65cedf465647b242d7151b35ea61cd0590e7f9afe5b")
+        for rule in rescan:
+            self.assertIn(rule["layout"], {"rescan-track-nssu", "rescan-track-nssu-single",
+                                           "rescan-track-regional", "rescan-road-hakodate"})
+            self.assertEqual(docs.validate(entry(rule)), rule["variant"])
+            for changes in (dict(pages=[4999]), dict(sha256="0" * 64), dict(date="2024-01-01")):
+                with self.assertRaises(ValueError):
+                    docs.validate(dict(entry(rule), **changes))
         self.assertEqual(docs.sha256(json.dumps(extra[:28], sort_keys=True).encode()),
                          "52e8013b6300a1375d41e12159f99008c40230ba1a46d909f597f4b99912b073")
         self.assertEqual(docs.sha256(json.dumps(extra[28:], sort_keys=True).encode()),

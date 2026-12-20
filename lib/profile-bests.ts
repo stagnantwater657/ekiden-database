@@ -1,4 +1,4 @@
-import ordinary from "../data/performances/results.json" with {type:"json"};
+import { ordinaryResultsStore as ordinary } from "./ordinary-data.ts";
 import external from "../data/rosters/pb-declarations.json" with {type:"json"};
 import { formatPersonalBest } from "./athlete-facts.ts";
 import { officialProfile, officialRosterRole } from "./roster-registry.ts";

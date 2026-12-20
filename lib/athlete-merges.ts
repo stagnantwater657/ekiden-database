@@ -1,5 +1,5 @@
 import manifest from "../data/registry/athlete-merges.json" with { type: "json" };
-import performances from "../data/performances/results.json" with { type: "json" };
+import { ordinaryResultsStore as performances } from "./ordinary-data.ts";
 import policy from "../scripts/ordinary-evidence.json" with { type: "json" };
 import { normalizeName } from "./identity.ts";
 import type { Database } from "./model.ts";

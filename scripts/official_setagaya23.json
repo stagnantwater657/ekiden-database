@@ -1,0 +1,43 @@
+{
+  "5000m": {
+    "entry": {
+      "sha256": "516bd1d4cb2e76489002d2064bafa6954982f59ceb367ae1866fd801b3882093",
+      "url": "https://www.se-sports.or.jp/se-sports_wp/wp-content/themes/se-sports/__assets/static/pdf/event-setariku-result-2023-1.pdf",
+      "date": "2023-04-08",
+      "event": "5000m",
+      "kind": "track-pdf",
+      "layout": "rescan-track-setagaya23-transcript",
+      "pages": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "meet_name": "第1回世田谷陸上競技会",
+      "meet_id": "meet-2023-2403cfc164f74e34"
+    },
+    "transcript_sha256": "14c5ac71d45075459c24d201f21f16ecd0666c8a03666fa6b789dba01e2d4ba2"
+  },
+  "10000m": {
+    "entry": {
+      "sha256": "516bd1d4cb2e76489002d2064bafa6954982f59ceb367ae1866fd801b3882093",
+      "url": "https://www.se-sports.or.jp/se-sports_wp/wp-content/themes/se-sports/__assets/static/pdf/event-setariku-result-2023-1.pdf",
+      "date": "2023-04-08",
+      "event": "10000m",
+      "kind": "track-pdf",
+      "layout": "rescan-track-setagaya23-transcript",
+      "pages": [
+        20,
+        21,
+        22
+      ],
+      "meet_name": "第1回世田谷陸上競技会",
+      "meet_id": "meet-2023-2403cfc164f74e34"
+    },
+    "transcript_sha256": "a197f8fabb1e9b5d6479105baeab1a92ba65af22749a270af8f858205dddff32"
+  }
+}

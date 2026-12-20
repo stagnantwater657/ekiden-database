@@ -145,6 +145,44 @@ class OrdinaryHeatTests(unittest.TestCase):
         self.assertEqual(ids.screen({"a": a, "b": relabelled}, [])[1],
                          {"a": "DUPLICATE_ORIGIN", "b": "DUPLICATE_ORIGIN"})
 
+    def test_new_batch_enforces_inclusive_finish_limits(self):
+        for event, limit in (("5000m", 1_020_000), ("5km", 1_020_000),
+                             ("half-marathon", 4_500_000), ("marathon", 10_800_000)):
+            with self.subTest(event=event):
+                self.assertFalse(oi.exceeds_finish_limit(event, limit))
+                self.assertTrue(oi.exceeds_finish_limit(event, limit + 1))
+        self.assertFalse(oi.exceeds_finish_limit("10000m", 2_099_999))
+        self.assertTrue(oi.exceeds_finish_limit("10000m", 2_100_000))
+        self.assertTrue(oi.exceeds_finish_limit("10000m", 2_100_001))
+        self.assertFalse(oi.exceeds_finish_limit("10km", 2_400_000))
+        self.assertFalse(oi.exceeds_finish_limit("5000m", None))
+        exact, slow = self.sheet(dict(heat=1, time="17:00.00"), dict(heat=2, time="17:00.01"))
+        ids = oi.OrdinaryIdentities(self.registry)
+        ready, held = ids.screen({"exact": exact, "slow": slow}, [])
+        self.assertEqual((list(ready), held), (["exact"], {"slow": "FINISH_TIME_LIMIT"}))
+        _, report = self.plan(self.batch(exact))
+        self.assertEqual(report["inserted"], 1)
+        with self.assertRaisesRegex(ValueError, "FINISH_TIME_LIMIT"):
+            self.plan(self.batch(slow), key="slow")
+        with patch.object(oi, "MAX_FINISH_MILLISECONDS", {}):
+            archived, _ = self.plan(self.batch(slow), key="old")
+        copy_store, report = self.plan(self.batch(slow), archived, "old")
+        self.assertEqual((copy_store, report["duplicates"]), (archived, 1))
+
+    def test_slower_organizer_result_cannot_be_replaced_to_pass_cutoff(self):
+        host, = self.sheet(dict(heat=1, time="17:01.00"))
+        team, = self.sheet(dict(heat=1, time="16:59.00"), publisher="team")
+        ids = oi.OrdinaryIdentities(self.registry)
+        self.assertEqual(ids.screen({"host": host, "team": team}, []),
+                         ({}, {"host": "FINISH_TIME_LIMIT", "team": "ORGANIZER_PREFERRED"}))
+
+    def test_cutoff_preserves_ambiguous_organizer_conflict_without_heat(self):
+        host, = self.sheet(dict(time="17:01.00"))
+        team, = self.sheet(dict(time="16:59.00"), publisher="team")
+        ids = oi.OrdinaryIdentities(self.registry)
+        self.assertEqual(ids.screen({"host": host, "team": team}, []),
+                         ({}, {"host": "FINISH_TIME_LIMIT", "team": "SAME_DAY"}))
+
     def test_flagged_host_row_cannot_displace_an_eligible_team_result(self):
         host, = self.sheet(dict(heat=2, time="14:02.05", bib="PM"))
         team, = self.sheet(dict(heat=2, time="14:02.08"), publisher="team")

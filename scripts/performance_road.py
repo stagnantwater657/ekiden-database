@@ -93,7 +93,10 @@ def _single(line, layout, header):
             rank, bib, name, team, times = match.groups()
             return rank, bib, name, team, _finish(times.split(), 5)
     elif layout == "university-gun-net" and len(fields) in (14, 15):
-        if len(fields) == 14 and not fields[3].endswith(("大学", "大學")):
+        # A compact name and a school occupy the same two cells as a split
+        # name with no school. A given name ending in 大 is not sufficient.
+        if len(fields) == 14 and not re.fullmatch(
+                r"\S+大[学學](?:院|二部|駅伝部|陸上(?:競技)?部)?", fields[3]):
             return
         # 5k, 10k, lap, 15k, lap, 20k, lap, gun, final lap, net.
         return fields[0], fields[1], " ".join(fields[2:-11]), fields[-11], _seconds(fields[-3])

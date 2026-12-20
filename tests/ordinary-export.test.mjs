@@ -1,6 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import store from "../data/performances/results.json" with { type: "json" };
+import athletes from "../data/registry/ordinary-athletes.json" with { type: "json" };
+import { ordinaryResultsStore, ordinaryAthleteStore } from "../lib/ordinary-data.ts";
 
 test("ordinary results satisfy the exported JSON contract", () => {
   const strings = (obj, fields) => {
@@ -27,4 +29,9 @@ test("ordinary results satisfy the exported JSON contract", () => {
     strings(batch, "id inputHash importedOn ruleVersion");
     assert.ok(Array.isArray(batch.recordIds) && batch.recordIds.every(id => typeof id === "string"));
   }
+});
+
+test("standalone data loader preserves the complete formal stores", () => {
+  assert.deepEqual(ordinaryResultsStore, store);
+  assert.deepEqual(ordinaryAthleteStore, athletes);
 });

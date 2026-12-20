@@ -266,7 +266,7 @@ class MergeTests(unittest.TestCase):
     def test_distinct_namesakes_use_only_prior_independent_evidence(self):
         # Replay the November snapshot without just these runners' backfilled finishes.
         batches = {'nssu-328-332-annual-20261213', 'nssu-327-330-331-annual-20261213', 'bulk-rules-20261214', 'r11-20261214', 'r13-20261214',
-                   'ordinary-2025-local-20261216'}
+                   'ordinary-2025-local-20261216', 'ordinary-2024-rescan-20261217'}
         added = {rid for batch in self.store['batches'] if batch['id'] in batches for rid in batch['recordIds']}
         for name, school, original, assigned in [
                 ('田中悠貴', '中央学院大学', 'candidate-a58ab1d58e27f63655d55fc7', 'athlete-cdbb20da-b5f4-4578-98c7-f20875980dc4'),
@@ -287,8 +287,10 @@ class MergeTests(unittest.TestCase):
 
     def test_backfilled_namesakes_do_not_corroborate_their_own_first_finish(self):
         # Replay the 2026 snapshot, retaining all independent evidence available before the 2025 import.
-        batch = next(b for b in self.store['batches'] if b['id'] == 'ordinary-2025-local-20261216')
-        added = set(batch['recordIds'])
+        backfills = {'ordinary-2025-local-20261216', 'ordinary-2024-rescan-20261217'}
+        batches = [b for b in self.store['batches'] if b['id'] in backfills]
+        self.assertEqual({b['id'] for b in batches}, backfills)
+        added = {rid for batch in batches for rid in batch['recordIds']}
         sources = {r['identity']['sourceRecordId'] for r in self.store['results'] if r['id'] in added}
         history = {aid: [h for h in rows if h.get('source_record_id') not in sources]
                    for aid, rows in self.history.items()}
@@ -315,14 +317,20 @@ class MergeTests(unittest.TestCase):
                 self.assertIsNone(matcher.match(row(name, '名古屋大学', '2026-05-01'))['athlete_id'])
 
     def test_2025_namesakes_require_independent_evidence_at_the_observed_school(self):
-        matcher = Matcher(self.registry, self.history, self.aliases)
+        # The 2024 backfill was not available when reviewing the 2025 cohort.
+        batch = next(b for b in self.store['batches'] if b['id'] == 'ordinary-2024-rescan-20261217')
+        added = set(batch['recordIds'])
+        sources = {r['identity']['sourceRecordId'] for r in self.store['results'] if r['id'] in added}
+        history = {aid: [h for h in rows if h.get('source_record_id') not in sources]
+                   for aid, rows in self.history.items()}
+        matcher = Matcher(self.registry, history, self.aliases)
         for name, school, assigned, first_date, uid, mark, other_school, other_id in [
                 ('田中悠貴', '中央学院大学', 'athlete-cdbb20da-b5f4-4578-98c7-f20875980dc4',
                  '2025-04-27', 'chuo-gakuin', '15:30.25', '信州大学', 'athlete-aj25-18-7'),
                 ('小林亮太', '神奈川大学', 'athlete-4a8fcf9c-f085-517a-a98b-d009b0a7913a',
                  '2025-04-13', 'kanagawa', '15:16.93', '東洋大学', 'athlete-aj24-13-1')]:
             with self.subTest(name=name):
-                first = min((r for r in self.store['results'] if r['athleteId'] == assigned),
+                first = min((r for r in self.store['results'] if r['athleteId'] == assigned and r['id'] not in added),
                             key=lambda r: r['date'])
                 self.assertEqual((first['date'], first['universityId'], first['timeOriginal']),
                                  (first_date, uid, mark))
@@ -337,6 +345,23 @@ class MergeTests(unittest.TestCase):
                 self.assertEqual(matcher.match(row(name, school, '2025-05-01'))['athlete_id'], assigned)
                 self.assertEqual(matcher.match(row(name, other_school, '2025-05-01'))['athlete_id'], other_id)
                 self.assertIsNone(matcher.match(row(name, '名古屋大学', '2025-05-01'))['athlete_id'])
+
+    def test_kobayashi_2024_first_finish_is_not_its_own_school_evidence(self):
+        matcher = Matcher(self.registry, self.history, self.aliases)
+        name, school = '小林亮太', '神奈川大学'
+        assigned = 'athlete-4a8fcf9c-f085-517a-a98b-d009b0a7913a'
+        first = min((r for r in self.store['results'] if r['athleteId'] == assigned),
+                    key=lambda r: r['date'])
+        self.assertEqual((first['date'], first['universityId'], first['timeOriginal']),
+                         ('2024-04-13', 'kanagawa', '14:24.20'))
+        self.assertIsNone(matcher.match(row(name, school, '2024-04-12'))['athlete_id'])
+        original = row(name, school, first['date'], first['identity']['sourceRecordId'])
+        self.assertIsNone(matcher.match(original)['athlete_id'])
+        relabeled = dict(row(name, school, first['date']), source_file_sha256=first['source']['sha256'],
+                         source_record_pointer=first['source']['pointer'])
+        self.assertIsNone(matcher.match(relabeled)['athlete_id'])
+        self.assertEqual(matcher.match(row(name, school, '2024-04-14'))['athlete_id'], assigned)
+        self.assertEqual(matcher.match(row(name, '東洋大学', '2025-05-01'))['athlete_id'], 'athlete-aj24-13-1')
 
     def test_annual_spelling_and_external_school_records_preserve_starts(self):
         docs = load_document_registry(ROOT)

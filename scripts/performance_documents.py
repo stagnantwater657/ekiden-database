@@ -61,7 +61,7 @@ def unique_object(pairs):
 _TAMANA_2025 = "https://www.city.tamana.lg.jp/dl?q=151633_filelib_ade6aeb5639d21e0dff8cd15be5898ad.pdf"
 
 
-def public_url(url, *, team_report=False, tamana_half=False):
+def public_url(url, *, team_report=False, tamana_half=False, runnet_page=False):
     require(isinstance(url, str) and url.startswith("https://") and len(url) <= 2048,
             "Expected public HTTPS source")
     parsed = urlsplit(url)
@@ -74,11 +74,20 @@ def public_url(url, *, team_report=False, tamana_half=False):
     timer = (parsed.netloc == "nittai-honbu.pecori.jp" and
              re.fullmatch(r"/nittai-result/[0-9]+/shtml/result/track/[0-9_-]+_ResultTrackA\.json", parsed.path)
              and re.fullmatch(r"a=[0-9]{13}", parsed.query))
+    if runnet_page:
+        require(re.fullmatch(
+            r"https://result\.one\.runnet\.jp/api/races/[1-9][0-9]*/categories/[0-9]+"
+            r"\?page=(?:0|[1-9][0-9]*)&num=100&isFixed=true&location=[1-9][0-9]*", url),
+            "Expected a fixed public RUNNET finish page")
+        return
     # No credential-like query parameters, signed URLs or private locators.
     for key, value in parse_qsl(parsed.query, keep_blank_values=True, strict_parsing=True):
         require((key in {"id", "gid", "t", "v", "year", "export", "raceId", "page"}
                  or (timer and key == "a")
-                 or (tamana_half and url == _TAMANA_2025 and key == "q")
+                 or (tamana_half and url in {
+                     _TAMANA_2025, "https://www.city.tamana.lg.jp/dl?q=111327_filelib_7b9417080171ddc7f0cce042a988d2d0.pdf",
+                     "https://www.city.tamana.lg.jp/dl?q=127395_filelib_5880431a15373e4c72c3e63a21fe786b.pdf"
+                 } and key == "q")
                  or (team_report and key == "p" and value.isdecimal()))
                 and re.fullmatch(r"[A-Za-z0-9_.-]{1,96}", value), "Unsupported source parameter")
 
@@ -169,7 +178,12 @@ def validate(entry):
             require(entry["url"] == _TAMANA_2025 and entry["sha256"] ==
                     "13df874020eccca2d02268fa25e7b985b11405ae0fd42a6273d2a5157ff46133",
                     "Unapproved Tamana document")
-        public_url(entry["url"], team_report=is_team, tamana_half=tamana)
+        runnet_page = entry["layout"] == "rescan-road-runnet"
+        require((entry["kind"] == "road-json") == runnet_page, "Unexpected road JSON layout")
+        public_url(entry["url"], team_report=is_team,
+                   tamana_half=tamana or entry["layout"] == "rescan-road23-tamana"
+                   or entry["layout"].startswith("rescan-road-"),
+                   runnet_page=runnet_page)
     require(datetime.date.fromisoformat(entry["date"]).isoformat() == entry["date"],
             "Expected YYYY-MM-DD")
     if "date_end" in entry:
@@ -177,7 +191,7 @@ def validate(entry):
         require(datetime.date.fromisoformat(end).isoformat() == end and end > entry["date"],
                 "Expected a later end date for a multi-day meet")
     kind = entry["kind"]
-    valid_events = {"track-json": TRACK, "track-pdf": TRACK, "road-pdf": ROAD,
+    valid_events = {"track-json": TRACK, "track-pdf": TRACK, "road-pdf": ROAD, "road-json": ROAD,
                     "html": {**TRACK, **ROAD}, "x-image": {**TRACK, **ROAD}}
     require(kind in valid_events, "Unknown document kind")
     require(entry["event"] in valid_events[kind], "Document/event mismatch")
@@ -304,8 +318,68 @@ def track_json(data, entry):
                        rank_scope="group", round="final" if event.endswith("決勝") else "timed-final")
 
 
+def _rescan(data, entry):
+    """Keep the reviewed source, partition, event and layout inseparable on replay."""
+    pins = json.loads(pathlib.Path(__file__).with_name("rescan-partitions.json").read_bytes(),
+                      object_pairs_hook=unique_object)
+    metadata = {key: value for key, value in entry.items() if key != "path"}
+    require(sha256(data) == entry["sha256"] and metadata in pins,
+            "Unapproved result partition")
+    layout = entry["layout"]
+    if layout.startswith("rescan-road-2122-"):
+        if __package__:
+            from .rescan_road2122 import parse
+        else:
+            from rescan_road2122 import parse
+    elif layout.startswith("rescan-track-2022-"):
+        if __package__:
+            from .rescan_track22 import parse
+        else:
+            from rescan_track22 import parse
+    elif layout.startswith("rescan-track21-"):
+        if __package__:
+            from .rescan_track21 import parse
+        else:
+            from rescan_track21 import parse
+    elif layout.startswith("rescan-road23-"):
+        if __package__:
+            from .rescan_road23 import parse
+        else:
+            from rescan_road23 import parse
+    elif layout.startswith("rescan-track-held23-"):
+        if __package__:
+            from .rescan_track23_held import parse
+        else:
+            from rescan_track23_held import parse
+    elif layout.startswith("rescan-track-"):
+        if __package__:
+            from .rescan_track import parse
+        else:
+            from rescan_track import parse
+    elif layout.startswith("rescan-road-"):
+        if __package__:
+            from .rescan_road import parse
+        else:
+            from rescan_road import parse
+    elif layout.startswith(("team-rescan-html-", "rescan-html-")):
+        if __package__:
+            from .rescan_html import parse
+        else:
+            from rescan_html import parse
+    elif layout == "rescan-athletics":
+        if __package__:
+            from .rescan_athletics import parse
+        else:
+            from rescan_athletics import parse
+    else:
+        raise ValueError("Unknown reviewed result layout")
+    return parse(data, entry)
+
+
 def parse_bytes(data, e):
     require(e["kind"] != "x-image", "Use Catalogue to verify X image and transcript")
+    if e["layout"].startswith(("rescan-", "team-rescan-")):
+        return _rescan(data, e)
     if e["layout"] in {
         "team-2025-school",
         "meets-2025-review",
@@ -568,14 +642,34 @@ class Catalogue:
             index = {}
             variant = self._http_variants[key]
             column_rows = _reviewed_column_rows(data, entry, variant) if variant is not None else {}
-            parsed = x_rows(path, data, entry) if entry["kind"] == "x-image" else parse_bytes(data, entry)
+            if entry["kind"] == "x-image":
+                parsed = x_rows(path, data, entry)
+            elif entry["layout"] == "rescan-track-setagaya23-transcript":
+                if __package__:
+                    from .setagaya23_transcript import parse
+                else:
+                    from setagaya23_transcript import parse
+                parsed = parse(path, data, entry)
+            else:
+                parsed = parse_bytes(data, entry)
             for row in parsed:
                 # Blank affiliations cannot support a university observation.
                 if not row.get("team"):
                     continue
                 if variant is not None:
                     require(row.get("variant") == variant, "HTTP result heading mismatch")
-                    if entry["layout"] == "nssu-2025-single":
+                    if entry["layout"] == "rescan-road-hakodate":
+                        require(entry["kind"] == "road-pdf" and row.get("heat") is None and
+                                row["rank_scope"] == "overall" and row["rank"] > 0,
+                                "Expected a Hakodate men's finish rank")
+                    elif entry["layout"] in ("rescan-track-regional", "rescan-track21-kyushu",
+                                               "rescan-track-2022-kyushu") and row.get("heat") is None:
+                        require(entry["url"].startswith("http://www.kyu-athi.sakura.ne.jp/download/")
+                                and (entry["event"] == "10000m" or entry["layout"] != "rescan-track-regional")
+                                and entry["kind"] == "track-pdf"
+                                and row["round"] == "final" and row["rank_scope"] == "overall"
+                                and row["rank"] > 0, "Invalid Kyushu single final")
+                    elif entry["layout"] in ("nssu-2025-single", "rescan-track-nssu-single"):
                         require(row["heat"] is None and row["round"] == "final" and
                                 row["rank_scope"] == "overall" and row["rank"] > 0,
                                 "Invalid NSSU single final")

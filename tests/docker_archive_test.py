@@ -3,7 +3,7 @@
 Only run against a development/CI Unix socket, never a production Docker context.
 """
 import gzip
-import hashlib
+import filecmp
 import importlib.machinery
 import importlib.util
 import json
@@ -71,11 +71,20 @@ def main():
             for attempt in range(45):
                 container = json.loads(call("container", "inspect", name))[0]
                 assert container["Image"] in {after["Id"], digest}
-                if container["State"]["Health"]["Status"] == "healthy":
+                state = container["State"]
+                if state["Health"]["Status"] == "healthy":
                     break
-                if attempt == 44:
-                    raise AssertionError("Loaded image did not become healthy")
+                if state["Status"] == "exited" or attempt == 44:
+                    print(call("logs", "--tail", "20", name).decode(errors="replace"))
+                    raise AssertionError(
+                        f"Loaded image did not become healthy: exit={state['ExitCode']}, "
+                        f"OOM={state['OOMKilled']}, probes={state['Health']['Log']}"
+                    )
                 time.sleep(1)
+            for path in ("data/performances/results.json", "data/registry/ordinary-athletes.json"):
+                archived = directory / Path(path).name
+                call("cp", f"{name}:/app/{path}", str(archived))
+                assert filecmp.cmp(archived, ROOT / path, shallow=False), path
         finally:
             call("container", "rm", "-f", name)
             call("image", "rm", record["ref"])

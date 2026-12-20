@@ -1,0 +1,506 @@
+{
+  "editionId": "hakone-2023",
+  "reviewedAt": "2026-12-20",
+  "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4",
+  "sourceId": "hakone-2023-results",
+  "cumulativeRankingBasis": "official-overall-elapsed",
+  "cumulative": [
+    {
+      "resultId": "hk23-result-03-5",
+      "entryId": "hk23-entry-03",
+      "timeSeconds": 19390,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 1, 駒澤大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-03-10",
+      "entryId": "hk23-entry-03",
+      "timeSeconds": 38831,
+      "rank": 1,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 1, 駒澤大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-06-5",
+      "entryId": "hk23-entry-06",
+      "timeSeconds": 19420,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 2, 中央大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-06-10",
+      "entryId": "hk23-entry-06",
+      "timeSeconds": 38933,
+      "rank": 2,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 2, 中央大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-01-5",
+      "entryId": "hk23-entry-01",
+      "timeSeconds": 19513,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 3, 青山学院大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-01-10",
+      "entryId": "hk23-entry-01",
+      "timeSeconds": 39265,
+      "rank": 3,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 3, 青山学院大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-08-5",
+      "entryId": "hk23-entry-08",
+      "timeSeconds": 19630,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 4, 國學院大學, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-08-10",
+      "entryId": "hk23-entry-08",
+      "timeSeconds": 39301,
+      "rank": 4,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 4, 國學院大學, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-02-5",
+      "entryId": "hk23-entry-02",
+      "timeSeconds": 19661,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 5, 順天堂大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-02-10",
+      "entryId": "hk23-entry-02",
+      "timeSeconds": 39318,
+      "rank": 5,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 5, 順天堂大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-14-5",
+      "entryId": "hk23-entry-14",
+      "timeSeconds": 19653,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 6, 早稲田大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-14-10",
+      "entryId": "hk23-entry-14",
+      "timeSeconds": 39321,
+      "rank": 6,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 6, 早稲田大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-10-5",
+      "entryId": "hk23-entry-10",
+      "timeSeconds": 19733,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 7, 法政大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-10-10",
+      "entryId": "hk23-entry-10",
+      "timeSeconds": 39328,
+      "rank": 7,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 7, 法政大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-07-5",
+      "entryId": "hk23-entry-07",
+      "timeSeconds": 19755,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 8, 創価大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-07-10",
+      "entryId": "hk23-entry-07",
+      "timeSeconds": 39355,
+      "rank": 8,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 8, 創価大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-13-5",
+      "entryId": "hk23-entry-13",
+      "timeSeconds": 19748,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 9, 城西大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-13-10",
+      "entryId": "hk23-entry-13",
+      "timeSeconds": 39502,
+      "rank": 9,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 9, 城西大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-04-5",
+      "entryId": "hk23-entry-04",
+      "timeSeconds": 19842,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 10, 東洋大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-04-10",
+      "entryId": "hk23-entry-04",
+      "timeSeconds": 39506,
+      "rank": 10,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 10, 東洋大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-05-5",
+      "entryId": "hk23-entry-05",
+      "timeSeconds": 19669,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 11, 東京国際大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-05-10",
+      "entryId": "hk23-entry-05",
+      "timeSeconds": 39598,
+      "rank": 11,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 11, 東京国際大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-12-5",
+      "entryId": "hk23-entry-12",
+      "timeSeconds": 19889,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 12, 明治大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-12-10",
+      "entryId": "hk23-entry-12",
+      "timeSeconds": 39697,
+      "rank": 12,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 12, 明治大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-09-5",
+      "entryId": "hk23-entry-09",
+      "timeSeconds": 19940,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 13, 帝京大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-09-10",
+      "entryId": "hk23-entry-09",
+      "timeSeconds": 39809,
+      "rank": 13,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 13, 帝京大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-17-5",
+      "entryId": "hk23-entry-17",
+      "timeSeconds": 20019,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 14, 山梨学院大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-17-10",
+      "entryId": "hk23-entry-17",
+      "timeSeconds": 39842,
+      "rank": 14,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 14, 山梨学院大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-19-5",
+      "entryId": "hk23-entry-19",
+      "timeSeconds": 19900,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 15, 東海大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-19-10",
+      "entryId": "hk23-entry-19",
+      "timeSeconds": 39962,
+      "rank": 15,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 15, 東海大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-11-5",
+      "entryId": "hk23-entry-11",
+      "timeSeconds": 20161,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 16, 大東文化大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-11-10",
+      "entryId": "hk23-entry-11",
+      "timeSeconds": 39968,
+      "rank": 16,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 16, 大東文化大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-15-5",
+      "entryId": "hk23-entry-15",
+      "timeSeconds": 20193,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 17, 日本体育大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-15-10",
+      "entryId": "hk23-entry-15",
+      "timeSeconds": 39992,
+      "rank": 17,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 17, 日本体育大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-16-5",
+      "entryId": "hk23-entry-16",
+      "timeSeconds": 20331,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 18, 立教大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-16-10",
+      "entryId": "hk23-entry-16",
+      "timeSeconds": 40238,
+      "rank": 18,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 18, 立教大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-20-5",
+      "entryId": "hk23-entry-20",
+      "timeSeconds": 19996,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 19, 国士舘大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-20-10",
+      "entryId": "hk23-entry-20",
+      "timeSeconds": 40436,
+      "rank": 19,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 19, 国士舘大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-18-5",
+      "entryId": "hk23-entry-18",
+      "timeSeconds": 20315,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 20, 専修大学, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-18-10",
+      "entryId": "hk23-entry-18",
+      "timeSeconds": 40768,
+      "rank": 20,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 20, 専修大学, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-21-5",
+      "entryId": "hk23-entry-21",
+      "timeSeconds": 20212,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 21, 関東学生連合, 往路タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-21-10",
+      "entryId": "hk23-entry-21",
+      "timeSeconds": 40633,
+      "rank": null,
+      "sourceId": "hakone-2023-results",
+      "locator": "第99回大会一覧, rank row 21, 関東学生連合, 総合タイム",
+      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    }
+  ],
+  "honors": [
+    {
+      "id": "hk23-result-03-6/section-award",
+      "resultId": "hk23-result-03-6",
+      "type": "section-award",
+      "sourceId": "hakone-2023-history-awards",
+      "locator": "歴代区間賞 table row 5, 第99回, 第6区, 伊藤 蒼唯",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk23-result-06-2/section-award",
+      "resultId": "hk23-result-06-2",
+      "type": "section-award",
+      "sourceId": "hakone-2023-history-awards",
+      "locator": "歴代区間賞 table row 5, 第99回, 第2区, 吉居 大和",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk23-result-06-3/section-award",
+      "resultId": "hk23-result-06-3",
+      "type": "section-award",
+      "sourceId": "hakone-2023-history-awards",
+      "locator": "歴代区間賞 table row 5, 第99回, 第3区, 中野 翔太",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk23-result-01-9/section-award",
+      "resultId": "hk23-result-01-9",
+      "type": "section-award",
+      "sourceId": "hakone-2023-history-awards",
+      "locator": "歴代区間賞 table row 5, 第99回, 第9区, 岸本 大紀",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk23-result-02-10/section-award",
+      "resultId": "hk23-result-02-10",
+      "type": "section-award",
+      "sourceId": "hakone-2023-history-awards",
+      "locator": "歴代区間賞 table row 5, 第99回, 第10区, 西沢 侑真",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk23-result-10-8/section-award",
+      "resultId": "hk23-result-10-8",
+      "type": "section-award",
+      "sourceId": "hakone-2023-history-awards",
+      "locator": "歴代区間賞 table row 5, 第99回, 第8区, 宗像 直輝",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk23-result-07-7/section-award",
+      "resultId": "hk23-result-07-7",
+      "type": "section-award",
+      "sourceId": "hakone-2023-history-awards",
+      "locator": "歴代区間賞 table row 5, 第99回, 第7区, 葛西 潤",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk23-result-13-5/section-award",
+      "resultId": "hk23-result-13-5",
+      "type": "section-award",
+      "sourceId": "hakone-2023-history-awards",
+      "locator": "歴代区間賞 table row 5, 第99回, 第5区, 山本 唯翔",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk23-result-13-5/section-record",
+      "resultId": "hk23-result-13-5",
+      "type": "section-record",
+      "sourceId": "hakone-2023-awards",
+      "locator": "PDF p.1, 区間賞一覧 line 7, 第5区, 山本 唯翔, explicit ◎",
+      "revision": "Verified original, SHA-256 b92a48d29be2561dac1e32a2e4f63aa8fe3f4df0c934e4605eb2cff42ab3ad6c"
+    },
+    {
+      "id": "hk23-result-04-8/section-award",
+      "resultId": "hk23-result-04-8",
+      "type": "section-award",
+      "sourceId": "hakone-2023-history-awards",
+      "locator": "歴代区間賞 table row 5, 第99回, 第8区, 木本 大地",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk23-result-05-4/section-award",
+      "resultId": "hk23-result-05-4",
+      "type": "section-award",
+      "sourceId": "hakone-2023-history-awards",
+      "locator": "歴代区間賞 table row 5, 第99回, 第4区, ビンセント",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk23-result-05-4/section-record",
+      "resultId": "hk23-result-05-4",
+      "type": "section-record",
+      "sourceId": "hakone-2023-awards",
+      "locator": "PDF p.1, 区間賞一覧 line 6, 第4区, ビンセント, explicit ◎",
+      "revision": "Verified original, SHA-256 b92a48d29be2561dac1e32a2e4f63aa8fe3f4df0c934e4605eb2cff42ab3ad6c"
+    },
+    {
+      "id": "hk23-result-12-1/section-award",
+      "resultId": "hk23-result-12-1",
+      "type": "section-award",
+      "sourceId": "hakone-2023-history-awards",
+      "locator": "歴代区間賞 table row 5, 第99回, 第1区, 富田 峻平",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk23-result-12-7/section-award",
+      "resultId": "hk23-result-12-7",
+      "type": "section-award",
+      "sourceId": "hakone-2023-history-awards",
+      "locator": "歴代区間賞 table row 5, 第99回, 第7区, 杉 彩文海",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    }
+  ],
+  "notes": [
+    "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
+    "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
+    "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+  ]
+}

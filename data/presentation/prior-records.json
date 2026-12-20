@@ -2337,6 +2337,2094 @@
       "revision": "第38回 結果 p.1（2026-10-12）, retrieved 2026-11-15",
       "reviewedAt": "2026-11-15",
       "note": null
+    },
+    {
+      "id": "iz2019-s1-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2019",
+      "sectionNumber": 1,
+      "courseEditionId": "izumo-2019",
+      "courseVersion": "izumo-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 1350,
+      "holders": [
+        {
+          "holderName": "キラグ・ジュグナ",
+          "universityName": "第一工業大学",
+          "universityId": "university-cbd863bd7858",
+          "athleteId": null,
+          "year": 2009,
+          "editionNumber": 21,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "iuau-iz19-prior-2018-bulletin",
+      "locator": "PDF p.8; 過去最高記録 row, section 1; cross-checked against 第31回 results p.1 区間記録",
+      "revision": "IUAU 2018 bulletin no.154, p.8",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "iz2019-s2-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2019",
+      "sectionNumber": 2,
+      "courseEditionId": "izumo-2019",
+      "courseVersion": "izumo-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 947,
+      "holders": [
+        {
+          "holderName": "田村 和希",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2017,
+          "editionNumber": 29,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "iuau-iz19-prior-2018-bulletin",
+      "locator": "PDF p.8; 過去最高記録 row, section 2; cross-checked against 第31回 results p.1 区間記録",
+      "revision": "IUAU 2018 bulletin no.154, p.8",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "iz2019-s3-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2019",
+      "sectionNumber": 3,
+      "courseEditionId": "izumo-2019",
+      "courseVersion": "izumo-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 1451,
+      "holders": [
+        {
+          "holderName": "久保田 和真",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2015,
+          "editionNumber": 27,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "iuau-iz19-prior-2018-bulletin",
+      "locator": "PDF p.8; 過去最高記録 row, section 3; cross-checked against 第31回 results p.1 区間記録",
+      "revision": "IUAU 2018 bulletin no.154, p.8",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "iz2019-s4-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2019",
+      "sectionNumber": 4,
+      "courseEditionId": "izumo-2019",
+      "courseVersion": "izumo-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 1054,
+      "holders": [
+        {
+          "holderName": "鈴木 洋平",
+          "universityName": "早稲田大学",
+          "universityId": "waseda",
+          "athleteId": null,
+          "year": 2016,
+          "editionNumber": 28,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "iuau-iz19-prior-2018-bulletin",
+      "locator": "PDF p.8; 過去最高記録 row, section 4; cross-checked against 第31回 results p.1 区間記録",
+      "revision": "IUAU 2018 bulletin no.154, p.8",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "iz2019-s5-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2019",
+      "sectionNumber": 5,
+      "courseEditionId": "izumo-2019",
+      "courseVersion": "izumo-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 1063,
+      "holders": [
+        {
+          "holderName": "安藤 悠哉",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2016,
+          "editionNumber": 28,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "iuau-iz19-prior-2018-bulletin",
+      "locator": "PDF p.8; 過去最高記録 row, section 5; cross-checked against 第31回 results p.1 区間記録",
+      "revision": "IUAU 2018 bulletin no.154, p.8",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "iz2019-s6-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2019",
+      "sectionNumber": 6,
+      "courseEditionId": "izumo-2019",
+      "courseVersion": "izumo-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 1697,
+      "holders": [
+        {
+          "holderName": "ギタウ・ダニエル",
+          "universityName": "日本大学",
+          "universityId": "nihon",
+          "athleteId": null,
+          "year": 2009,
+          "editionNumber": 21,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "iuau-iz19-prior-2018-bulletin",
+      "locator": "PDF p.8; 過去最高記録 row, section 6; cross-checked against 第31回 results p.1 区間記録",
+      "revision": "IUAU 2018 bulletin no.154, p.8",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2019-s1-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2019",
+      "sectionNumber": 1,
+      "courseEditionId": "all-japan-2019",
+      "courseVersion": "all-japan-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 1645,
+      "holders": [
+        {
+          "holderName": "石井 優樹",
+          "universityName": "関西学院大学",
+          "universityId": "kwansei-gakuin",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 50,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2019-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第1区列・記録保持者三段）; 学連会報 No.154 p.15（選抜選手所属）",
+      "revision": "IUAU results print 2019/11/25 20:29; SHA-256 3e158ca43b0542e700cbca9a1ddc86b21cf45a5b1fe5eb7a88fa5555ec797ff5",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2019-s2-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2019",
+      "sectionNumber": 2,
+      "courseEditionId": "all-japan-2019",
+      "courseVersion": "all-japan-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 1928,
+      "holders": [
+        {
+          "holderName": "荻久保 寛也",
+          "universityName": "城西大",
+          "universityId": "josai",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 50,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2019-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第2区列・記録保持者三段）",
+      "revision": "IUAU results print 2019/11/25 20:29; SHA-256 3e158ca43b0542e700cbca9a1ddc86b21cf45a5b1fe5eb7a88fa5555ec797ff5",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2019-s3-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2019",
+      "sectionNumber": 3,
+      "courseEditionId": "all-japan-2019",
+      "courseVersion": "all-japan-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 2049,
+      "holders": [
+        {
+          "holderName": "館澤 亨次",
+          "universityName": "東海大",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 50,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2019-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第3区列・記録保持者三段）",
+      "revision": "IUAU results print 2019/11/25 20:29; SHA-256 3e158ca43b0542e700cbca9a1ddc86b21cf45a5b1fe5eb7a88fa5555ec797ff5",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2019-s4-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2019",
+      "sectionNumber": 4,
+      "courseEditionId": "all-japan-2019",
+      "courseVersion": "all-japan-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 2028,
+      "holders": [
+        {
+          "holderName": "塩尻 和也",
+          "universityName": "順天堂大",
+          "universityId": "juntendo",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 50,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2019-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第4区列・記録保持者三段）",
+      "revision": "IUAU results print 2019/11/25 20:29; SHA-256 3e158ca43b0542e700cbca9a1ddc86b21cf45a5b1fe5eb7a88fa5555ec797ff5",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2019-s5-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2019",
+      "sectionNumber": 5,
+      "courseEditionId": "all-japan-2019",
+      "courseVersion": "all-japan-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 2183,
+      "holders": [
+        {
+          "holderName": "吉田 祐也",
+          "universityName": "青山学院大",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 50,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2019-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第5区列・記録保持者三段）",
+      "revision": "IUAU results print 2019/11/25 20:29; SHA-256 3e158ca43b0542e700cbca9a1ddc86b21cf45a5b1fe5eb7a88fa5555ec797ff5",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2019-s6-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2019",
+      "sectionNumber": 6,
+      "courseEditionId": "all-japan-2019",
+      "courseVersion": "all-japan-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 2249,
+      "holders": [
+        {
+          "holderName": "吉田 圭太",
+          "universityName": "青山学院大",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 50,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2019-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第6区列・記録保持者三段）",
+      "revision": "IUAU results print 2019/11/25 20:29; SHA-256 3e158ca43b0542e700cbca9a1ddc86b21cf45a5b1fe5eb7a88fa5555ec797ff5",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2019-s7-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2019",
+      "sectionNumber": 7,
+      "courseEditionId": "all-japan-2019",
+      "courseVersion": "all-japan-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 3021,
+      "holders": [
+        {
+          "holderName": "ﾊﾟﾄﾘｯｸ･ﾜﾝﾌﾞｲ",
+          "universityName": "日本大",
+          "universityId": "nihon",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 50,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2019-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第7区列・記録保持者三段）",
+      "revision": "IUAU results print 2019/11/25 20:29; SHA-256 3e158ca43b0542e700cbca9a1ddc86b21cf45a5b1fe5eb7a88fa5555ec797ff5",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2019-s8-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2019",
+      "sectionNumber": 8,
+      "courseEditionId": "all-japan-2019",
+      "courseVersion": "all-japan-2019-official-route",
+      "status": "verified",
+      "timeSeconds": 3332,
+      "holders": [
+        {
+          "holderName": "ﾒｸﾎﾞ・ﾓｸﾞｽ",
+          "universityName": "山梨学院大",
+          "universityId": "university-ae98ed970e35",
+          "athleteId": null,
+          "year": 2007,
+          "editionNumber": 39,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2019-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第8区列・記録保持者三段）",
+      "revision": "IUAU results print 2019/11/25 20:29; SHA-256 3e158ca43b0542e700cbca9a1ddc86b21cf45a5b1fe5eb7a88fa5555ec797ff5",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "hakone-2020-s1-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2020",
+      "sectionNumber": 1,
+      "courseEditionId": "hakone-2020",
+      "courseVersion": "hakone-2020-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2020-s2-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2020",
+      "sectionNumber": 2,
+      "courseEditionId": "hakone-2020",
+      "courseVersion": "hakone-2020-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2020-s3-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2020",
+      "sectionNumber": 3,
+      "courseEditionId": "hakone-2020",
+      "courseVersion": "hakone-2020-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2020-s4-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2020",
+      "sectionNumber": 4,
+      "courseEditionId": "hakone-2020",
+      "courseVersion": "hakone-2020-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2020-s5-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2020",
+      "sectionNumber": 5,
+      "courseEditionId": "hakone-2020",
+      "courseVersion": "hakone-2020-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2020-s6-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2020",
+      "sectionNumber": 6,
+      "courseEditionId": "hakone-2020",
+      "courseVersion": "hakone-2020-official-route",
+      "status": "verified",
+      "timeSeconds": 3477,
+      "holders": [
+        {
+          "holderName": "小野田 勇次",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 95,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2020-full",
+      "locator": "PDF p.1, 復路「過去区間最高記録」 footer row, 第6区",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "hakone-2020-s7-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2020",
+      "sectionNumber": 7,
+      "courseEditionId": "hakone-2020",
+      "courseVersion": "hakone-2020-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2020-s8-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2020",
+      "sectionNumber": 8,
+      "courseEditionId": "hakone-2020",
+      "courseVersion": "hakone-2020-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2020-s9-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2020",
+      "sectionNumber": 9,
+      "courseEditionId": "hakone-2020",
+      "courseVersion": "hakone-2020-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2020-s10-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2020",
+      "sectionNumber": 10,
+      "courseEditionId": "hakone-2020",
+      "courseVersion": "hakone-2020-official-route",
+      "status": "verified",
+      "timeSeconds": 4139,
+      "holders": [
+        {
+          "holderName": "松瀬 元太",
+          "universityName": "順天堂大学",
+          "universityId": "juntendo",
+          "athleteId": null,
+          "year": 2007,
+          "editionNumber": 83,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2020-full",
+      "locator": "PDF p.1, 復路「過去区間最高記録」 footer row, 第10区",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2020-s1-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2020",
+      "sectionNumber": 1,
+      "courseEditionId": "all-japan-2020",
+      "courseVersion": "all-japan-2020-official-route",
+      "status": "verified",
+      "timeSeconds": 1645,
+      "holders": [
+        {
+          "holderName": "石井 優樹",
+          "universityName": "関西学院大学",
+          "universityId": "kwansei-gakuin",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 50,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第1区列・記録保持者三段）; 学連会報 No.154 p.15（選抜選手所属）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2020-s2-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2020",
+      "sectionNumber": 2,
+      "courseEditionId": "all-japan-2020",
+      "courseVersion": "all-japan-2020-official-route",
+      "status": "verified",
+      "timeSeconds": 1877,
+      "holders": [
+        {
+          "holderName": "伊藤 達彦",
+          "universityName": "東京国際大",
+          "universityId": "tokyo-international",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 51,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第2区列・記録保持者三段）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2020-s3-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2020",
+      "sectionNumber": 3,
+      "courseEditionId": "all-japan-2020",
+      "courseVersion": "all-japan-2020-official-route",
+      "status": "verified",
+      "timeSeconds": 1981,
+      "holders": [
+        {
+          "holderName": "相澤 晃",
+          "universityName": "東洋大",
+          "universityId": "toyo",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 51,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第3区列・記録保持者三段）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2020-s4-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2020",
+      "sectionNumber": 4,
+      "courseEditionId": "all-japan-2020",
+      "courseVersion": "all-japan-2020-official-route",
+      "status": "verified",
+      "timeSeconds": 2028,
+      "holders": [
+        {
+          "holderName": "塩尻 和也",
+          "universityName": "順天堂大",
+          "universityId": "juntendo",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 50,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第4区列・記録保持者三段）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2020-s5-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2020",
+      "sectionNumber": 5,
+      "courseEditionId": "all-japan-2020",
+      "courseVersion": "all-japan-2020-official-route",
+      "status": "verified",
+      "timeSeconds": 2166,
+      "holders": [
+        {
+          "holderName": "青木 祐人",
+          "universityName": "國學院大",
+          "universityId": "kokugakuin",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 51,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第5区列・記録保持者三段）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2020-s6-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2020",
+      "sectionNumber": 6,
+      "courseEditionId": "all-japan-2020",
+      "courseVersion": "all-japan-2020-official-route",
+      "status": "verified",
+      "timeSeconds": 2246,
+      "holders": [
+        {
+          "holderName": "郡司 陽大",
+          "universityName": "東海大",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 51,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第6区列・記録保持者三段）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2020-s7-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2020",
+      "sectionNumber": 7,
+      "courseEditionId": "all-japan-2020",
+      "courseVersion": "all-japan-2020-official-route",
+      "status": "verified",
+      "timeSeconds": 3021,
+      "holders": [
+        {
+          "holderName": "ﾊﾟﾄﾘｯｸ･ﾜﾝﾌﾞｲ",
+          "universityName": "日本大",
+          "universityId": "nihon",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 50,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第7区列・記録保持者三段）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2020-s8-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2020",
+      "sectionNumber": 8,
+      "courseEditionId": "all-japan-2020",
+      "courseVersion": "all-japan-2020-official-route",
+      "status": "verified",
+      "timeSeconds": 3332,
+      "holders": [
+        {
+          "holderName": "ﾒｸﾎﾞ・ﾓｸﾞｽ",
+          "universityName": "山梨学院大",
+          "universityId": "university-ae98ed970e35",
+          "athleteId": null,
+          "year": 2007,
+          "editionNumber": 39,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第8区列・記録保持者三段）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "hakone-2021-s1-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2021",
+      "sectionNumber": 1,
+      "courseEditionId": "hakone-2021",
+      "courseVersion": "hakone-2021-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2021-s2-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2021",
+      "sectionNumber": 2,
+      "courseEditionId": "hakone-2021",
+      "courseVersion": "hakone-2021-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2021-s3-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2021",
+      "sectionNumber": 3,
+      "courseEditionId": "hakone-2021",
+      "courseVersion": "hakone-2021-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2021-s4-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2021",
+      "sectionNumber": 4,
+      "courseEditionId": "hakone-2021",
+      "courseVersion": "hakone-2021-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2021-s5-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2021",
+      "sectionNumber": 5,
+      "courseEditionId": "hakone-2021",
+      "courseVersion": "hakone-2021-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2021-s6-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2021",
+      "sectionNumber": 6,
+      "courseEditionId": "hakone-2021",
+      "courseVersion": "hakone-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 3437,
+      "holders": [
+        {
+          "holderName": "館澤 亨次",
+          "universityName": "東海大学",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2021-full",
+      "locator": "PDF p.1, 復路「過去区間最高記録」 footer row, 第6区",
+      "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "hakone-2021-s7-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2021",
+      "sectionNumber": 7,
+      "courseEditionId": "hakone-2021",
+      "courseVersion": "hakone-2021-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2021-s8-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2021",
+      "sectionNumber": 8,
+      "courseEditionId": "hakone-2021",
+      "courseVersion": "hakone-2021-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2021-s9-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2021",
+      "sectionNumber": 9,
+      "courseEditionId": "hakone-2021",
+      "courseVersion": "hakone-2021-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2021-s10-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2021",
+      "sectionNumber": 10,
+      "courseEditionId": "hakone-2021",
+      "courseVersion": "hakone-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 4120,
+      "holders": [
+        {
+          "holderName": "嶋津 雄大",
+          "universityName": "創価大学",
+          "universityId": "soka",
+          "athleteId": null,
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2021-full",
+      "locator": "PDF p.1, 復路「過去区間最高記録」 footer row, 第10区",
+      "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "izumo-2021-s1-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2021",
+      "sectionNumber": 1,
+      "courseEditionId": "izumo-2021",
+      "courseVersion": "izumo-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 1350,
+      "holders": [
+        {
+          "holderName": "キラグ・ジュグナ",
+          "universityName": "第一工業大学",
+          "universityId": null,
+          "athleteId": null,
+          "year": 2009,
+          "editionNumber": 21,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "izumo-2021-bulletin",
+      "locator": "Official race bulletin, pre-race records table, section 1",
+      "revision": "Verified original, SHA-256 e7945accfc8011028e72bea43b76b87bb4d42b94b0a8f6797c02d28d54e70171",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "izumo-2021-s2-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2021",
+      "sectionNumber": 2,
+      "courseEditionId": "izumo-2021",
+      "courseVersion": "izumo-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 947,
+      "holders": [
+        {
+          "holderName": "田村 和希",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2017,
+          "editionNumber": 29,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "izumo-2021-bulletin",
+      "locator": "Official race bulletin, pre-race records table, section 2",
+      "revision": "Verified original, SHA-256 e7945accfc8011028e72bea43b76b87bb4d42b94b0a8f6797c02d28d54e70171",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "izumo-2021-s3-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2021",
+      "sectionNumber": 3,
+      "courseEditionId": "izumo-2021",
+      "courseVersion": "izumo-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 1426,
+      "holders": [
+        {
+          "holderName": "相澤 晃",
+          "universityName": "東洋大学",
+          "universityId": "toyo",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 31,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "izumo-2021-bulletin",
+      "locator": "Official race bulletin, pre-race records table, section 3",
+      "revision": "Verified original, SHA-256 e7945accfc8011028e72bea43b76b87bb4d42b94b0a8f6797c02d28d54e70171",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "izumo-2021-s4-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2021",
+      "sectionNumber": 4,
+      "courseEditionId": "izumo-2021",
+      "courseVersion": "izumo-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 1044,
+      "holders": [
+        {
+          "holderName": "神林 勇太",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 31,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "izumo-2021-bulletin",
+      "locator": "Official race bulletin, pre-race records table, section 4",
+      "revision": "Verified original, SHA-256 e7945accfc8011028e72bea43b76b87bb4d42b94b0a8f6797c02d28d54e70171",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "izumo-2021-s5-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2021",
+      "sectionNumber": 5,
+      "courseEditionId": "izumo-2021",
+      "courseVersion": "izumo-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 1063,
+      "holders": [
+        {
+          "holderName": "安藤 悠哉",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2016,
+          "editionNumber": 28,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "izumo-2021-bulletin",
+      "locator": "Official race bulletin, pre-race records table, section 5",
+      "revision": "Verified original, SHA-256 e7945accfc8011028e72bea43b76b87bb4d42b94b0a8f6797c02d28d54e70171",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "izumo-2021-s6-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2021",
+      "sectionNumber": 6,
+      "courseEditionId": "izumo-2021",
+      "courseVersion": "izumo-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 1697,
+      "holders": [
+        {
+          "holderName": "ギタウ・ダニエル",
+          "universityName": "日本大学",
+          "universityId": "nihon",
+          "athleteId": null,
+          "year": 2009,
+          "editionNumber": 21,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "izumo-2021-bulletin",
+      "locator": "Official race bulletin, pre-race records table, section 6",
+      "revision": "Verified original, SHA-256 e7945accfc8011028e72bea43b76b87bb4d42b94b0a8f6797c02d28d54e70171",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2021-s1-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2021",
+      "sectionNumber": 1,
+      "courseEditionId": "all-japan-2021",
+      "courseVersion": "all-japan-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 1627,
+      "holders": [
+        {
+          "holderName": "三浦 龍司",
+          "universityName": "順天堂大",
+          "universityId": "juntendo",
+          "athleteId": null,
+          "year": 2020,
+          "editionNumber": 52,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2021-results",
+      "locator": "PDF p.1 区間記録（成績表の上部、 第1区列・記録保持者三段）",
+      "revision": "IUAU results print 2021/11/8 18:34; SHA-256 898c6347da40ac216c4dd39f777d668382ff62f19cfa1a70b0aecb481c7459d7",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2021-s2-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2021",
+      "sectionNumber": 2,
+      "courseEditionId": "all-japan-2021",
+      "courseVersion": "all-japan-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 1877,
+      "holders": [
+        {
+          "holderName": "伊藤 達彦",
+          "universityName": "東京国際大",
+          "universityId": "tokyo-international",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 51,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2021-results",
+      "locator": "PDF p.1 区間記録（成績表の上部、 第2区列・記録保持者三段）",
+      "revision": "IUAU results print 2021/11/8 18:34; SHA-256 898c6347da40ac216c4dd39f777d668382ff62f19cfa1a70b0aecb481c7459d7",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2021-s3-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2021",
+      "sectionNumber": 3,
+      "courseEditionId": "all-japan-2021",
+      "courseVersion": "all-japan-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 1981,
+      "holders": [
+        {
+          "holderName": "相澤 晃",
+          "universityName": "東洋大",
+          "universityId": "toyo",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 51,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2021-results",
+      "locator": "PDF p.1 区間記録（成績表の上部、 第3区列・記録保持者三段）",
+      "revision": "IUAU results print 2021/11/8 18:34; SHA-256 898c6347da40ac216c4dd39f777d668382ff62f19cfa1a70b0aecb481c7459d7",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2021-s4-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2021",
+      "sectionNumber": 4,
+      "courseEditionId": "all-japan-2021",
+      "courseVersion": "all-japan-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 1996,
+      "holders": [
+        {
+          "holderName": "石原 翔太郎",
+          "universityName": "東海大",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2020,
+          "editionNumber": 52,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2021-results",
+      "locator": "PDF p.1 区間記録（成績表の上部、 第4区列・記録保持者三段）",
+      "revision": "IUAU results print 2021/11/8 18:34; SHA-256 898c6347da40ac216c4dd39f777d668382ff62f19cfa1a70b0aecb481c7459d7",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2021-s5-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2021",
+      "sectionNumber": 5,
+      "courseEditionId": "all-japan-2021",
+      "courseVersion": "all-japan-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 2147,
+      "holders": [
+        {
+          "holderName": "佐藤 一世",
+          "universityName": "青山学院大",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2020,
+          "editionNumber": 52,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2021-results",
+      "locator": "PDF p.1 区間記録（成績表の上部、 第5区列・記録保持者三段）",
+      "revision": "IUAU results print 2021/11/8 18:34; SHA-256 898c6347da40ac216c4dd39f777d668382ff62f19cfa1a70b0aecb481c7459d7",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2021-s6-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2021",
+      "sectionNumber": 6,
+      "courseEditionId": "all-japan-2021",
+      "courseVersion": "all-japan-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 2242,
+      "holders": [
+        {
+          "holderName": "長田 駿佑",
+          "universityName": "東海大",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2020,
+          "editionNumber": 52,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2021-results",
+      "locator": "PDF p.1 区間記録（成績表の上部、 第6区列・記録保持者三段）",
+      "revision": "IUAU results print 2021/11/8 18:34; SHA-256 898c6347da40ac216c4dd39f777d668382ff62f19cfa1a70b0aecb481c7459d7",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2021-s7-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2021",
+      "sectionNumber": 7,
+      "courseEditionId": "all-japan-2021",
+      "courseVersion": "all-japan-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 3021,
+      "holders": [
+        {
+          "holderName": "ﾊﾟﾄﾘｯｸ･ﾜﾝﾌﾞｲ",
+          "universityName": "日本大",
+          "universityId": "nihon",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 50,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2021-results",
+      "locator": "PDF p.1 区間記録（成績表の上部、 第7区列・記録保持者三段）",
+      "revision": "IUAU results print 2021/11/8 18:34; SHA-256 898c6347da40ac216c4dd39f777d668382ff62f19cfa1a70b0aecb481c7459d7",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2021-s8-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2021",
+      "sectionNumber": 8,
+      "courseEditionId": "all-japan-2021",
+      "courseVersion": "all-japan-2021-official-route",
+      "status": "verified",
+      "timeSeconds": 3332,
+      "holders": [
+        {
+          "holderName": "ﾒｸﾎﾞ・ﾓｸﾞｽ",
+          "universityName": "山梨学院大",
+          "universityId": "university-ae98ed970e35",
+          "athleteId": null,
+          "year": 2007,
+          "editionNumber": 39,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2021-results",
+      "locator": "PDF p.1 区間記録（成績表の上部、 第8区列・記録保持者三段）",
+      "revision": "IUAU results print 2021/11/8 18:34; SHA-256 898c6347da40ac216c4dd39f777d668382ff62f19cfa1a70b0aecb481c7459d7",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "hakone-2022-s1-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2022",
+      "sectionNumber": 1,
+      "courseEditionId": "hakone-2022",
+      "courseVersion": "hakone-2022-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2022-s2-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2022",
+      "sectionNumber": 2,
+      "courseEditionId": "hakone-2022",
+      "courseVersion": "hakone-2022-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2022-s3-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2022",
+      "sectionNumber": 3,
+      "courseEditionId": "hakone-2022",
+      "courseVersion": "hakone-2022-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2022-s4-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2022",
+      "sectionNumber": 4,
+      "courseEditionId": "hakone-2022",
+      "courseVersion": "hakone-2022-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2022-s5-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2022",
+      "sectionNumber": 5,
+      "courseEditionId": "hakone-2022",
+      "courseVersion": "hakone-2022-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2022-s6-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2022",
+      "sectionNumber": 6,
+      "courseEditionId": "hakone-2022",
+      "courseVersion": "hakone-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 3437,
+      "holders": [
+        {
+          "holderName": "館澤 亨次",
+          "universityName": "東海大学",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2022-full",
+      "locator": "PDF p.1, 復路「過去区間最高記録」 footer row, 第6区",
+      "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "hakone-2022-s7-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2022",
+      "sectionNumber": 7,
+      "courseEditionId": "hakone-2022",
+      "courseVersion": "hakone-2022-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2022-s8-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2022",
+      "sectionNumber": 8,
+      "courseEditionId": "hakone-2022",
+      "courseVersion": "hakone-2022-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2022-s9-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2022",
+      "sectionNumber": 9,
+      "courseEditionId": "hakone-2022",
+      "courseVersion": "hakone-2022-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2022-s10-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2022",
+      "sectionNumber": 10,
+      "courseEditionId": "hakone-2022",
+      "courseVersion": "hakone-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 4120,
+      "holders": [
+        {
+          "holderName": "嶋津 雄大",
+          "universityName": "創価大学",
+          "universityId": "soka",
+          "athleteId": null,
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2022-full",
+      "locator": "PDF p.1, 復路「過去区間最高記録」 footer row, 第10区",
+      "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "izumo-2022-s1-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2022",
+      "sectionNumber": 1,
+      "courseEditionId": "izumo-2022",
+      "courseVersion": "izumo-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 1350,
+      "holders": [
+        {
+          "holderName": "キラグ・ジュグナ",
+          "universityName": "第一工業大学",
+          "universityId": null,
+          "athleteId": null,
+          "year": 2009,
+          "editionNumber": 21,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "izumo-2022-bulletin",
+      "locator": "Official race bulletin, pre-race records table, section 1",
+      "revision": "Verified original, SHA-256 c2a7e1bbef742fa0346692a9e9a650618605177d6a685378c6e1a6c8bd44b1d0",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "izumo-2022-s2-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2022",
+      "sectionNumber": 2,
+      "courseEditionId": "izumo-2022",
+      "courseVersion": "izumo-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 947,
+      "holders": [
+        {
+          "holderName": "田村 和希",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2017,
+          "editionNumber": 29,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "izumo-2022-bulletin",
+      "locator": "Official race bulletin, pre-race records table, section 2",
+      "revision": "Verified original, SHA-256 c2a7e1bbef742fa0346692a9e9a650618605177d6a685378c6e1a6c8bd44b1d0",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "izumo-2022-s3-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2022",
+      "sectionNumber": 3,
+      "courseEditionId": "izumo-2022",
+      "courseVersion": "izumo-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 1426,
+      "holders": [
+        {
+          "holderName": "相澤 晃",
+          "universityName": "東洋大学",
+          "universityId": "toyo",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 31,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "izumo-2022-bulletin",
+      "locator": "Official race bulletin, pre-race records table, section 3",
+      "revision": "Verified original, SHA-256 c2a7e1bbef742fa0346692a9e9a650618605177d6a685378c6e1a6c8bd44b1d0",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "izumo-2022-s4-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2022",
+      "sectionNumber": 4,
+      "courseEditionId": "izumo-2022",
+      "courseVersion": "izumo-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 1044,
+      "holders": [
+        {
+          "holderName": "神林 勇太",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 31,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "izumo-2022-bulletin",
+      "locator": "Official race bulletin, pre-race records table, section 4",
+      "revision": "Verified original, SHA-256 c2a7e1bbef742fa0346692a9e9a650618605177d6a685378c6e1a6c8bd44b1d0",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "izumo-2022-s5-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2022",
+      "sectionNumber": 5,
+      "courseEditionId": "izumo-2022",
+      "courseVersion": "izumo-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 1063,
+      "holders": [
+        {
+          "holderName": "安藤 悠哉",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2016,
+          "editionNumber": 28,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "izumo-2022-bulletin",
+      "locator": "Official race bulletin, pre-race records table, section 5",
+      "revision": "Verified original, SHA-256 c2a7e1bbef742fa0346692a9e9a650618605177d6a685378c6e1a6c8bd44b1d0",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "izumo-2022-s6-prior",
+      "raceId": "izumo",
+      "editionId": "izumo-2022",
+      "sectionNumber": 6,
+      "courseEditionId": "izumo-2022",
+      "courseVersion": "izumo-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 1697,
+      "holders": [
+        {
+          "holderName": "ギタウ・ダニエル",
+          "universityName": "日本大学",
+          "universityId": "nihon",
+          "athleteId": null,
+          "year": 2009,
+          "editionNumber": 21,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "izumo-2022-bulletin",
+      "locator": "Official race bulletin, pre-race records table, section 6",
+      "revision": "Verified original, SHA-256 c2a7e1bbef742fa0346692a9e9a650618605177d6a685378c6e1a6c8bd44b1d0",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2022-s1-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2022",
+      "sectionNumber": 1,
+      "courseEditionId": "all-japan-2022",
+      "courseVersion": "all-japan-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 1625,
+      "holders": [
+        {
+          "holderName": "佐藤 条二",
+          "universityName": "駒澤大",
+          "universityId": "komazawa",
+          "athleteId": null,
+          "year": 2021,
+          "editionNumber": 53,
+          "editionId": null,
+          "resultId": null
+        },
+        {
+          "holderName": "吉居 大和",
+          "universityName": "中央大",
+          "universityId": "chuo",
+          "athleteId": null,
+          "year": 2021,
+          "editionNumber": 53,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2022-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第1区列・記録保持者三段）",
+      "revision": "IUAU results print 2022/11/6 14:18; SHA-256 b089281573fb6c155d5bece7babab3c81e0ac12f4c4320152f7a90e9c709493f",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2022-s2-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2022",
+      "sectionNumber": 2,
+      "courseEditionId": "all-japan-2022",
+      "courseVersion": "all-japan-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 1877,
+      "holders": [
+        {
+          "holderName": "伊藤 達彦",
+          "universityName": "東京国際大",
+          "universityId": "tokyo-international",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 51,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2022-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第2区列・記録保持者三段）",
+      "revision": "IUAU results print 2022/11/6 14:18; SHA-256 b089281573fb6c155d5bece7babab3c81e0ac12f4c4320152f7a90e9c709493f",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2022-s3-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2022",
+      "sectionNumber": 3,
+      "courseEditionId": "all-japan-2022",
+      "courseVersion": "all-japan-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 1966,
+      "holders": [
+        {
+          "holderName": "ｲｪｺﾞﾝ･ｳﾞｨﾝｾﾝﾄ",
+          "universityName": "東京国際大",
+          "universityId": "tokyo-international",
+          "athleteId": null,
+          "year": 2021,
+          "editionNumber": 53,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2022-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第3区列・記録保持者三段）",
+      "revision": "IUAU results print 2022/11/6 14:18; SHA-256 b089281573fb6c155d5bece7babab3c81e0ac12f4c4320152f7a90e9c709493f",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2022-s4-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2022",
+      "sectionNumber": 4,
+      "courseEditionId": "all-japan-2022",
+      "courseVersion": "all-japan-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 1996,
+      "holders": [
+        {
+          "holderName": "石原 翔太郎",
+          "universityName": "東海大",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2020,
+          "editionNumber": 52,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2022-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第4区列・記録保持者三段）",
+      "revision": "IUAU results print 2022/11/6 14:18; SHA-256 b089281573fb6c155d5bece7babab3c81e0ac12f4c4320152f7a90e9c709493f",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2022-s5-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2022",
+      "sectionNumber": 5,
+      "courseEditionId": "all-japan-2022",
+      "courseVersion": "all-japan-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 2147,
+      "holders": [
+        {
+          "holderName": "佐藤 一世",
+          "universityName": "青山学院大",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2020,
+          "editionNumber": 52,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2022-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第5区列・記録保持者三段）",
+      "revision": "IUAU results print 2022/11/6 14:18; SHA-256 b089281573fb6c155d5bece7babab3c81e0ac12f4c4320152f7a90e9c709493f",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2022-s6-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2022",
+      "sectionNumber": 6,
+      "courseEditionId": "all-japan-2022",
+      "courseVersion": "all-japan-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 2232,
+      "holders": [
+        {
+          "holderName": "丹所 健",
+          "universityName": "東京国際大",
+          "universityId": "tokyo-international",
+          "athleteId": null,
+          "year": 2021,
+          "editionNumber": 53,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2022-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第6区列・記録保持者三段）",
+      "revision": "IUAU results print 2022/11/6 14:18; SHA-256 b089281573fb6c155d5bece7babab3c81e0ac12f4c4320152f7a90e9c709493f",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2022-s7-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2022",
+      "sectionNumber": 7,
+      "courseEditionId": "all-japan-2022",
+      "courseVersion": "all-japan-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 3021,
+      "holders": [
+        {
+          "holderName": "ﾊﾟﾄﾘｯｸ･ﾜﾝﾌﾞｲ",
+          "universityName": "日本大",
+          "universityId": "nihon",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 50,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2022-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第7区列・記録保持者三段）",
+      "revision": "IUAU results print 2022/11/6 14:18; SHA-256 b089281573fb6c155d5bece7babab3c81e0ac12f4c4320152f7a90e9c709493f",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "all-japan-2022-s8-prior",
+      "raceId": "all-japan",
+      "editionId": "all-japan-2022",
+      "sectionNumber": 8,
+      "courseEditionId": "all-japan-2022",
+      "courseVersion": "all-japan-2022-official-route",
+      "status": "verified",
+      "timeSeconds": 3332,
+      "holders": [
+        {
+          "holderName": "ﾒｸﾎﾞ・ﾓｸﾞｽ",
+          "universityName": "山梨学院大",
+          "universityId": "university-ae98ed970e35",
+          "athleteId": null,
+          "year": 2007,
+          "editionNumber": 39,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "all-japan-2022-results",
+      "locator": "PDF p.2 区間記録（成績表の上部、 第8区列・記録保持者三段）",
+      "revision": "IUAU results print 2022/11/6 14:18; SHA-256 b089281573fb6c155d5bece7babab3c81e0ac12f4c4320152f7a90e9c709493f",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "hakone-2023-s1-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2023",
+      "sectionNumber": 1,
+      "courseEditionId": "hakone-2023",
+      "courseVersion": "hakone-2023-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2023-s2-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2023",
+      "sectionNumber": 2,
+      "courseEditionId": "hakone-2023",
+      "courseVersion": "hakone-2023-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2023-s3-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2023",
+      "sectionNumber": 3,
+      "courseEditionId": "hakone-2023",
+      "courseVersion": "hakone-2023-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2023-s4-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2023",
+      "sectionNumber": 4,
+      "courseEditionId": "hakone-2023",
+      "courseVersion": "hakone-2023-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2023-s5-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2023",
+      "sectionNumber": 5,
+      "courseEditionId": "hakone-2023",
+      "courseVersion": "hakone-2023-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2023-s6-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2023",
+      "sectionNumber": 6,
+      "courseEditionId": "hakone-2023",
+      "courseVersion": "hakone-2023-official-route",
+      "status": "verified",
+      "timeSeconds": 3437,
+      "holders": [
+        {
+          "holderName": "館澤 亨次",
+          "universityName": "東海大学",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2023-full",
+      "locator": "PDF p.1, 復路「過去区間最高記録」 footer row, 第6区",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+      "reviewedAt": "2026-12-20",
+      "note": null
+    },
+    {
+      "id": "hakone-2023-s7-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2023",
+      "sectionNumber": 7,
+      "courseEditionId": "hakone-2023",
+      "courseVersion": "hakone-2023-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2023-s8-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2023",
+      "sectionNumber": 8,
+      "courseEditionId": "hakone-2023",
+      "courseVersion": "hakone-2023-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2023-s9-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2023",
+      "sectionNumber": 9,
+      "courseEditionId": "hakone-2023",
+      "courseVersion": "hakone-2023-official-route",
+      "status": "unverified",
+      "timeSeconds": null,
+      "holders": [],
+      "sourceId": null,
+      "locator": null,
+      "revision": null,
+      "reviewedAt": null,
+      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+    },
+    {
+      "id": "hakone-2023-s10-prior",
+      "raceId": "hakone",
+      "editionId": "hakone-2023",
+      "sectionNumber": 10,
+      "courseEditionId": "hakone-2023",
+      "courseVersion": "hakone-2023-official-route",
+      "status": "verified",
+      "timeSeconds": 4070,
+      "holders": [
+        {
+          "holderName": "中倉 啓敦",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2022,
+          "editionNumber": 98,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2023-full",
+      "locator": "PDF p.1, 復路「過去区間最高記録」 footer row, 第10区",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+      "reviewedAt": "2026-12-20",
+      "note": null
     }
   ]
 }

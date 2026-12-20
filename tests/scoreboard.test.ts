@@ -266,8 +266,8 @@ test("only explicit verified official awards and records produce badges, includi
   assert.equal(scoreboard("all-japan-2025", 1).rows.filter((row) => getResultHonors(row.id)?.sectionAward).length, 1);
 });
 
-test("scoreboard section sort and navigation fallback are stable and all 11 editions remain available", () => {
-  assert.equal(database.editions.length, 11);
+test("scoreboard section sort and navigation fallback are stable and all 22 editions remain available", () => {
+  assert.equal(database.editions.length, 22);
   for (const edition of database.editions) {
     for (const leg of database.sections.filter(
       (section) => section.editionId === edition.id,

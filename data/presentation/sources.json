@@ -2863,5 +2863,20 @@
       "basis": "Visible footer and privacy policy reviewed; privacy policy concerns inquiry data, not a reuse license. Only bounded, independently expressed athlete/performance facts and locators are recorded. No page, PDF, image, prose or table layout is republished. Public availability is not permission; permissionReference remains null. No access-control bypass.",
       "permissionReference": null
     }
+  },
+  {
+    "id": "iuau-iz19-prior-2018-bulletin",
+    "title": "日本学生陸上競技連合 会報154 第30回出雲駅伝赛前区间纪录",
+    "url": "https://www.iuau.jp/kaiho/kaiho154.pdf#page=8",
+    "collectedAt": "2026-12-20",
+    "locator": "PDF p.8; 過去最高記録 row; sections 1–6; schools and record years",
+    "coverage": "第31回赛前纪录的学校和创造年份。姓名与时间另核对第31回官方成绩表首部。",
+    "revision": "IUAU 2018 bulletin no.154, p.8",
+    "usage": {
+      "policyUrl": "https://www.iuau.jp/taikaijoho2019.html",
+      "reviewedAt": "2026-12-20",
+      "basis": "Independent factual compilation from the official collegiate federation bulletin and results. Only results and source locators are published. No redistribution of source documents or layout. Permission is not inferred.",
+      "permissionReference": null
+    }
   }
 ]

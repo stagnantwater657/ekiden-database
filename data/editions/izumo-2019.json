@@ -1,0 +1,4325 @@
+{
+  "schemaVersion": 2,
+  "edition": {
+    "id": "izumo-2019",
+    "raceId": "izumo",
+    "year": 2019,
+    "seasonYear": 2019,
+    "number": 31,
+    "date": "2019-10-14",
+    "officialName": "第31回出雲全日本大学選抜駅伝競走",
+    "distanceKm": 45.1,
+    "sourceId": "iuau-iz19-results"
+  },
+  "sources": [
+    {
+      "id": "iuau-iz19-results",
+      "title": "日本学生陸上競技連合 第31回出雲 官方最终成绩",
+      "url": "https://www.iuau.jp/ev2019/31izumo/results.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "p.1 final team and section results; rendered print stamp 2019-10-15 13:23",
+      "coverage": "官方21队、126名实际出场；六区区间成绩、累计和总成绩。",
+      "revision": "2019-10-15 13:23 final timing matrix",
+      "usage": {
+        "policyUrl": "https://www.iuau.jp/taikaijoho2019.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Independent factual compilation of the federation’s official publication. The event information and federation pages reviewed did not provide an applicable express ban on the extraction of these factual fields. Do not redistribute the original PDF, text, images or layout. No permission is presumed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-roster",
+      "title": "日本学生陸上競技連合 第31回出雲 出场名单",
+      "url": "https://www.iuau.jp/ev2019/31izumo/order.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "p.1 bib and section columns 1–6; ignore reserves",
+      "coverage": "六区实际出场名单与学年；以最终结果核对姓名，排除候补。",
+      "revision": "2019-10-14 official lineup",
+      "usage": {
+        "policyUrl": "https://www.iuau.jp/taikaijoho2019.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Independent factual compilation of the federation’s official publication. The event information and federation pages reviewed did not provide an applicable express ban on the extraction of these factual fields. Do not redistribute the original PDF, text, images or layout. No permission is presumed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-bulletin",
+      "title": "日本学生陸上競技連合 会报157 第31回出雲",
+      "url": "https://www.iuau.jp/kaiho/kaiho157.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "p.8 annual bulletin cells; individual affiliation for selection squads, course distances; not the final result authority",
+      "coverage": "p.8 单独确认学联与海外选拔跑者的原属大学及各区距离；赛果以最终成绩PDF为准。",
+      "revision": "2019年度 会報157 p.8",
+      "usage": {
+        "policyUrl": "https://www.iuau.jp/taikaijoho2019.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Independent factual compilation of the federation’s official publication. The event information and federation pages reviewed did not provide an applicable express ban on the extraction of these factual fields. Do not redistribute the original PDF, text, images or layout. No permission is presumed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "izumo-city-iz19-awards",
+      "title": "出雲市 第31回出雲 全员协议会赛果报告",
+      "url": "https://www.city.izumo.shimane.jp/www/contents/1572501083127/files/siryou2.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "p.1 city confirmation, 2019-11-05; p.2 visually confirms six sections and totals",
+      "coverage": "p.1 六项明确区间奖；p.2 独立核对成绩。",
+      "revision": "2019-11-05 municipal report",
+      "usage": {
+        "policyUrl": "https://www.city.izumo.shimane.jp/www/contents/1572501083127/index.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Municipal public council document; manually reviewed objective facts only. Do not redistribute the original PDF, text, images, or table layout. No permission is presumed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz19-daiichi-rename",
+      "title": "大学改革支援・学位授与機構 第一工科大学 机构资料",
+      "url": "https://www.nicjp.niad.ac.jp/en/institute/daigaku000773.html",
+      "collectedAt": "2026-12-20",
+      "locator": "Institution details, change of name and opening",
+      "coverage": "确认2019年第一工業大学与现有第一工科大学是同一机构，2021年4月更名。",
+      "revision": "Institution listing consulted 2026-12-20",
+      "usage": {
+        "policyUrl": "https://www.nicjp.niad.ac.jp/en/institute/daigaku000773.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Manual consultation of the national recognition information centre profile. Factual name history only. No permission is presumed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz19-ivy-alumni",
+      "title": "Ivy Ekiden 选拔队 参赛代表构成",
+      "url": "https://www.ivyekiden.com/about-us",
+      "collectedAt": "2026-12-20",
+      "locator": "Origins and Alumni Selection",
+      "coverage": "队伍由近期毕业的常春藤联盟校友组成。会报所列原校为校友背景，并非本场学生参赛所属。",
+      "revision": "Official team description consulted 2026-12-20",
+      "usage": {
+        "policyUrl": "https://www.ivyekiden.com/about-us",
+        "reviewedAt": "2026-12-20",
+        "basis": "Manual review of the selection team organiser’s public team description. Independently record objective selection eligibility context only.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz19-hakone96-out-grade",
+      "title": "関東学生陸上競技連盟 箱根駅伝出場者学年資料",
+      "url": "https://www.kgrr.org/files/competition/92/40/96ouro-runner.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "PDF p.1, team sheet near the name and grade fields",
+      "coverage": "身份所用的官方姓名、大学和年级：國學院大學 1区 藤木宏太（2年）、駒澤大学 5区 伊東颯汰（3年）、駒澤大学 3区 田澤廉（1年）、東洋大学 1区 西山和弥（3年）、東洋大学 5区 宮下隼人（2年）、東海大学 2区 塩澤稀夕（3年）、帝京大学 1区 小野寺悠（3年）、順天堂大学 4区 野口雄大（3年）、拓殖大学 1区 竹蓋草太（2年）。",
+      "revision": "96th Hakone official 2020 outbound runner notice",
+      "usage": {
+        "policyUrl": "https://www.kgrr.org/competition/?id=92",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official KGRR publication checked by independent researcher. Use factual affiliation and grade only. No document, text, image or layout is reproduced, and no permission is presumed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz19-hakone96-return-grade",
+      "title": "関東学生陸上競技連盟 箱根駅伝出場者学年資料",
+      "url": "https://www.kgrr.org/event/2019/kgrr/96hakone-ekiden/96hukuro-runner.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "PDF p.1, team sheet near the name and grade fields",
+      "coverage": "身份所用的官方姓名、大学和年级：駒澤大学 7区 小林歩（3年）、帝京大学 7区 中村風馬（2年）。",
+      "revision": "2020-01-03 final return runner notice",
+      "usage": {
+        "policyUrl": "https://www.kgrr.org/competition/?id=92",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official KGRR publication checked by independent researcher. Use factual affiliation and grade only. No document, text, image or layout is reproduced, and no permission is presumed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iz19-hakone97-out-grade",
+      "title": "関東学生陸上競技連盟 箱根駅伝出場者学年資料",
+      "url": "https://www.kgrr.org/files/competition/74/40/ouro_sousha.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "PDF p.1, team sheet near the name and grade fields",
+      "coverage": "身份所用的官方姓名、大学和年级：関東学生連合（中央学院大学） 3区 小島慎也（2年）。",
+      "revision": "2021-01-02 official outbound runner notice",
+      "usage": {
+        "policyUrl": "https://www.kgrr.org/competition/?id=74",
+        "reviewedAt": "2026-12-20",
+        "basis": "Official KGRR publication checked by independent researcher. Use factual affiliation and grade only. No document, text, image or layout is reproduced, and no permission is presumed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-7aa9dccdce494d203cce15ae",
+      "title": "ホクレン・ディスタンスチャレンジ2020 深川大会：身份交叉核对",
+      "url": "https://www.jaaf.or.jp/files/upload/202007/08_210946.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/1/line/2",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-07-08；原件 SHA-256 7b82c932e03e25bc9a6d47abaea76ce33760cc0a6258bd74fc48b03eb529e03d。",
+      "revision": "7b82c932e03e25bc9a6d47abaea76ce33760cc0a6258bd74fc48b03eb529e03d",
+      "usage": {
+        "policyUrl": "https://www.jaaf.or.jp/files/upload/202007/08_210946.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-d07e757f6bf6e36d76e244eb",
+      "title": "第74回香川丸亀国際ハーフマラソン：身份交叉核对",
+      "url": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/132",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662。",
+      "revision": "b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-7abbee0b385fe9c309ca8f8f",
+      "title": "10000m記録挑戦競技会：身份交叉核对",
+      "url": "https://www.kgrr.org/files/competition/77/40/kyogisokuho.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/5/line/29",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-11-23；原件 SHA-256 d8aebd2734472e233151d980935077a7ecaa10541881acf38fdfa6605277b5f0。",
+      "revision": "d8aebd2734472e233151d980935077a7ecaa10541881acf38fdfa6605277b5f0",
+      "usage": {
+        "policyUrl": "https://www.kgrr.org/files/competition/77/40/kyogisokuho.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-8839365a42a683e5fba62ebc",
+      "title": "ホクレン・ディスタンスチャレンジ2020 深川大会：身份交叉核对",
+      "url": "https://www.jaaf.or.jp/files/upload/202009/14_163330.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/1/line/13",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-07-08；原件 SHA-256 976fc4bca3baec4585a3490e0e89d4ced2aa7b3b98c24607de426462de503b07。",
+      "revision": "976fc4bca3baec4585a3490e0e89d4ced2aa7b3b98c24607de426462de503b07",
+      "usage": {
+        "policyUrl": "https://www.jaaf.or.jp/files/upload/202009/14_163330.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-a821c47ac101e7f30e6fcf9b",
+      "title": "ホクレン・ディスタンスチャレンジ2020 千歳大会：身份交叉核对",
+      "url": "https://www.jaaf.or.jp/files/upload/202007/18_153427.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/1/line/19",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-07-18；原件 SHA-256 9a673edfb6d43a5f28804cc05d90e58eaaf09ca12b77a6fbe6d45fee18d485a9。",
+      "revision": "9a673edfb6d43a5f28804cc05d90e58eaaf09ca12b77a6fbe6d45fee18d485a9",
+      "usage": {
+        "policyUrl": "https://www.jaaf.or.jp/files/upload/202007/18_153427.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-910f511fdc5d7b4eae0903f1",
+      "title": "第3回早稲田大学競技会：身份交叉核对",
+      "url": "https://www.waseda-ac.org/kyosobu/w-kirokukai/2020/3rd2020waseda-trackmeet_result.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/7/column/1/line/12",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-07-26；原件 SHA-256 dd10333058e5072293fd2b77697b8ec7df1be8f7f47fe34ffda8e78ee2a78676。",
+      "revision": "dd10333058e5072293fd2b77697b8ec7df1be8f7f47fe34ffda8e78ee2a78676",
+      "usage": {
+        "policyUrl": "https://www.waseda-ac.org/kyosobu/w-kirokukai/2020/3rd2020waseda-trackmeet_result.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-2c2513c83330d8451d3f0efd",
+      "title": "第42回神奈川マラソン：身份交叉核对",
+      "url": "https://web.archive.org/web/20240617083823id_/https://www.runningkanagawa.com/results/kanagawa42_half_rikuren_daigaku_man.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/1/line/11",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b8bb2603fe8fef3631d8aac3fd2772fa18a9c4697842a289d7e5e15df30975ef。",
+      "revision": "b8bb2603fe8fef3631d8aac3fd2772fa18a9c4697842a289d7e5e15df30975ef",
+      "usage": {
+        "policyUrl": "https://web.archive.org/web/20240617083823id_/https://www.runningkanagawa.com/results/kanagawa42_half_rikuren_daigaku_man.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-6a738361400942f4400d7a5a",
+      "title": "第42回神奈川マラソン：身份交叉核对",
+      "url": "https://web.archive.org/web/20240617083823id_/https://www.runningkanagawa.com/results/kanagawa42_half_rikuren_daigaku_man.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/5/line/5",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b8bb2603fe8fef3631d8aac3fd2772fa18a9c4697842a289d7e5e15df30975ef。",
+      "revision": "b8bb2603fe8fef3631d8aac3fd2772fa18a9c4697842a289d7e5e15df30975ef",
+      "usage": {
+        "policyUrl": "https://web.archive.org/web/20240617083823id_/https://www.runningkanagawa.com/results/kanagawa42_half_rikuren_daigaku_man.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-a5c09db82298a0717b3dbce4",
+      "title": "2020大阪ハーフマラソン：身份交叉核对",
+      "url": "https://half.osaka-marathon.jp/wp-content/uploads/rikuren_danshi_20200126.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/2/line/19",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-01-26；原件 SHA-256 316b2b5cce6f689e4aadcf8b1632577e234d572a0da265a7721e4debe0c0c5bb。",
+      "revision": "316b2b5cce6f689e4aadcf8b1632577e234d572a0da265a7721e4debe0c0c5bb",
+      "usage": {
+        "policyUrl": "https://half.osaka-marathon.jp/wp-content/uploads/rikuren_danshi_20200126.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-8e6662c1e4f8eb3e504f4904",
+      "title": "第74回香川丸亀国際ハーフマラソン：身份交叉核对",
+      "url": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/79",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662。",
+      "revision": "b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-3f4d1f1b26197991d81e7f90",
+      "title": "10000m記録挑戦競技会：身份交叉核对",
+      "url": "https://www.kgrr.org/files/competition/77/40/kyogisokuho.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/5/line/37",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-11-23；原件 SHA-256 d8aebd2734472e233151d980935077a7ecaa10541881acf38fdfa6605277b5f0。",
+      "revision": "d8aebd2734472e233151d980935077a7ecaa10541881acf38fdfa6605277b5f0",
+      "usage": {
+        "policyUrl": "https://www.kgrr.org/files/competition/77/40/kyogisokuho.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-478bd3337d867e746ea93f5f",
+      "title": "第74回香川丸亀国際ハーフマラソン：身份交叉核对",
+      "url": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/103",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662。",
+      "revision": "b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-0ccdef88e046dd93533c42be",
+      "title": "第74回香川丸亀国際ハーフマラソン：身份交叉核对",
+      "url": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/145",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662。",
+      "revision": "b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-288f4a93f121f42780df8caf",
+      "title": "第97回東京箱根間往復大学駅伝競走予選会：身份交叉核对",
+      "url": "https://www.kgrr.org/event/2020/kgrr/97yosen/kojin.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/10/line/25",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-10-17；原件 SHA-256 b6f7ce57141f3dd3d284af5c0da2d22bdddbabf32ba9427fe63ba468e693707d。",
+      "revision": "b6f7ce57141f3dd3d284af5c0da2d22bdddbabf32ba9427fe63ba468e693707d",
+      "usage": {
+        "policyUrl": "https://www.kgrr.org/event/2020/kgrr/97yosen/kojin.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-7df911e4af0f388532bf4f17",
+      "title": "第42回神奈川マラソン：身份交叉核对",
+      "url": "https://web.archive.org/web/20240617083823id_/https://www.runningkanagawa.com/results/kanagawa42_half_rikuren_daigaku_man.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/2/line/31",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b8bb2603fe8fef3631d8aac3fd2772fa18a9c4697842a289d7e5e15df30975ef。",
+      "revision": "b8bb2603fe8fef3631d8aac3fd2772fa18a9c4697842a289d7e5e15df30975ef",
+      "usage": {
+        "policyUrl": "https://web.archive.org/web/20240617083823id_/https://www.runningkanagawa.com/results/kanagawa42_half_rikuren_daigaku_man.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-b7369c1238f40dae39a71113",
+      "title": "第74回香川丸亀国際ハーフマラソン：身份交叉核对",
+      "url": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/41",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662。",
+      "revision": "b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-066dde3b2fc1c135a4ec25a1",
+      "title": "第42回神奈川マラソン：身份交叉核对",
+      "url": "https://web.archive.org/web/20240617083823id_/https://www.runningkanagawa.com/results/kanagawa42_half_rikuren_daigaku_man.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/1/line/33",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b8bb2603fe8fef3631d8aac3fd2772fa18a9c4697842a289d7e5e15df30975ef。",
+      "revision": "b8bb2603fe8fef3631d8aac3fd2772fa18a9c4697842a289d7e5e15df30975ef",
+      "usage": {
+        "policyUrl": "https://web.archive.org/web/20240617083823id_/https://www.runningkanagawa.com/results/kanagawa42_half_rikuren_daigaku_man.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-af7688b8e76d48afc799e5b4",
+      "title": "第42回神奈川マラソン：身份交叉核对",
+      "url": "https://web.archive.org/web/20240617083823id_/https://www.runningkanagawa.com/results/kanagawa42_half_rikuren_daigaku_man.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/1/line/18",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b8bb2603fe8fef3631d8aac3fd2772fa18a9c4697842a289d7e5e15df30975ef。",
+      "revision": "b8bb2603fe8fef3631d8aac3fd2772fa18a9c4697842a289d7e5e15df30975ef",
+      "usage": {
+        "policyUrl": "https://web.archive.org/web/20240617083823id_/https://www.runningkanagawa.com/results/kanagawa42_half_rikuren_daigaku_man.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-287be18aa5634dd1568b3a6e",
+      "title": "第97回東京箱根間往復大学駅伝競走予選会：身份交叉核对",
+      "url": "https://www.kgrr.org/event/2020/kgrr/97yosen/kojin.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/3/line/47",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-10-17；原件 SHA-256 b6f7ce57141f3dd3d284af5c0da2d22bdddbabf32ba9427fe63ba468e693707d。",
+      "revision": "b6f7ce57141f3dd3d284af5c0da2d22bdddbabf32ba9427fe63ba468e693707d",
+      "usage": {
+        "policyUrl": "https://www.kgrr.org/event/2020/kgrr/97yosen/kojin.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-d0e8b31648226c5b15f001e1",
+      "title": "第74回香川丸亀国際ハーフマラソン：身份交叉核对",
+      "url": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/73",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662。",
+      "revision": "b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-c8ec8ed6e8c69993a5c38b19",
+      "title": "第74回香川丸亀国際ハーフマラソン：身份交叉核对",
+      "url": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/57",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662。",
+      "revision": "b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-218ba32ee2d2d06db626277b",
+      "title": "第74回香川丸亀国際ハーフマラソン：身份交叉核对",
+      "url": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/147",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662。",
+      "revision": "b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-263c211b73ca54830c60777f",
+      "title": "第74回香川丸亀国際ハーフマラソン：身份交叉核对",
+      "url": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/12",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662。",
+      "revision": "b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-a1e24cfc450c3bdb8dad6b67",
+      "title": "2020大阪ハーフマラソン：身份交叉核对",
+      "url": "https://half.osaka-marathon.jp/wp-content/uploads/rikuren_danshi_20200126.pdf",
+      "collectedAt": "2026-12-20",
+      "locator": "/pdf/page/2/line/22",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-01-26；原件 SHA-256 316b2b5cce6f689e4aadcf8b1632577e234d572a0da265a7721e4debe0c0c5bb。",
+      "revision": "316b2b5cce6f689e4aadcf8b1632577e234d572a0da265a7721e4debe0c0c5bb",
+      "usage": {
+        "policyUrl": "https://half.osaka-marathon.jp/wp-content/uploads/rikuren_danshi_20200126.pdf",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    },
+    {
+      "id": "iuau-iz19-match-89f3605a814c8b23e83d99d0",
+      "title": "第74回香川丸亀国際ハーフマラソン：身份交叉核对",
+      "url": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+      "collectedAt": "2026-12-20",
+      "locator": "/html/table/2/row/137",
+      "coverage": "仅用已入库官方来源的姓名和大学，比赛日 2020-02-02；原件 SHA-256 b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662。",
+      "revision": "b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662",
+      "usage": {
+        "policyUrl": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+        "reviewedAt": "2026-12-20",
+        "basis": "Reference to an already vetted official result recorded in the project's ordinary results registry. Independently cite only existing objective name, affiliation and date evidence. No document, layout or extended text is redistributed.",
+        "permissionReference": null
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "iz19-s1",
+      "editionId": "izumo-2019",
+      "number": 1,
+      "distanceKm": 8,
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-s2",
+      "editionId": "izumo-2019",
+      "number": 2,
+      "distanceKm": 5.8,
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-s3",
+      "editionId": "izumo-2019",
+      "number": 3,
+      "distanceKm": 8.5,
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-s4",
+      "editionId": "izumo-2019",
+      "number": 4,
+      "distanceKm": 6.2,
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-s5",
+      "editionId": "izumo-2019",
+      "number": 5,
+      "distanceKm": 6.4,
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-s6",
+      "editionId": "izumo-2019",
+      "number": 6,
+      "distanceKm": 10.2,
+      "sourceId": "iuau-iz19-results"
+    }
+  ],
+  "entries": [
+    {
+      "id": "iz19-entry-09",
+      "editionId": "izumo-2019",
+      "teamId": "team-kokugakuin",
+      "universityId": "kokugakuin",
+      "rankingEligibility": "official",
+      "finalRank": 1,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 7798,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-06",
+      "editionId": "izumo-2019",
+      "teamId": "team-komazawa",
+      "universityId": "komazawa",
+      "rankingEligibility": "official",
+      "finalRank": 2,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 7806,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-05",
+      "editionId": "izumo-2019",
+      "teamId": "team-toyo",
+      "universityId": "toyo",
+      "rankingEligibility": "official",
+      "finalRank": 3,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 7809,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-03",
+      "editionId": "izumo-2019",
+      "teamId": "team-tokai",
+      "universityId": "tokai",
+      "rankingEligibility": "official",
+      "finalRank": 4,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 7818,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-04",
+      "editionId": "izumo-2019",
+      "teamId": "team-aoyama-gakuin",
+      "universityId": "aoyama-gakuin",
+      "rankingEligibility": "official",
+      "finalRank": 5,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 7851,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-16",
+      "editionId": "izumo-2019",
+      "teamId": "team-ritsumeikan",
+      "universityId": "ritsumeikan",
+      "rankingEligibility": "official",
+      "finalRank": 6,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 7991,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-07",
+      "editionId": "izumo-2019",
+      "teamId": "team-teikyo",
+      "universityId": "teikyo",
+      "rankingEligibility": "official",
+      "finalRank": 7,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8029,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-10",
+      "editionId": "izumo-2019",
+      "teamId": "team-juntendo",
+      "universityId": "juntendo",
+      "rankingEligibility": "official",
+      "finalRank": 8,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8044,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-11",
+      "editionId": "izumo-2019",
+      "teamId": "team-university-73596fa0a655",
+      "universityId": "university-73596fa0a655",
+      "rankingEligibility": "official",
+      "finalRank": 9,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8058,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-08",
+      "editionId": "izumo-2019",
+      "teamId": "team-university-29abf9102602",
+      "universityId": "university-29abf9102602",
+      "rankingEligibility": "official",
+      "finalRank": 10,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8060,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-12",
+      "editionId": "izumo-2019",
+      "teamId": "team-chuo-gakuin",
+      "universityId": "chuo-gakuin",
+      "rankingEligibility": "official",
+      "finalRank": 11,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8076,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-01",
+      "editionId": "izumo-2019",
+      "teamId": "team-ed3179a493a4",
+      "universityId": null,
+      "rankingEligibility": "official",
+      "finalRank": 12,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8177,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-21",
+      "editionId": "izumo-2019",
+      "teamId": "team-6d11fce7a336",
+      "universityId": null,
+      "rankingEligibility": "official",
+      "finalRank": 13,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8191,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-17",
+      "editionId": "izumo-2019",
+      "teamId": "team-kwansei-gakuin",
+      "universityId": "kwansei-gakuin",
+      "rankingEligibility": "official",
+      "finalRank": 14,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8226,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-14",
+      "editionId": "izumo-2019",
+      "teamId": "team-kogakkan",
+      "universityId": "kogakkan",
+      "rankingEligibility": "official",
+      "finalRank": 15,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8253,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-13",
+      "editionId": "izumo-2019",
+      "teamId": "team-94d29474a338",
+      "universityId": null,
+      "rankingEligibility": "official",
+      "finalRank": 16,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8256,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-15",
+      "editionId": "izumo-2019",
+      "teamId": "team-university-96e731540e16",
+      "universityId": "university-96e731540e16",
+      "rankingEligibility": "official",
+      "finalRank": 17,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8325,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-19",
+      "editionId": "izumo-2019",
+      "teamId": "team-hiroshima-economics",
+      "universityId": "hiroshima-economics",
+      "rankingEligibility": "official",
+      "finalRank": 18,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8342,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-18",
+      "editionId": "izumo-2019",
+      "teamId": "team-kyoto-sangyo",
+      "universityId": "kyoto-sangyo",
+      "rankingEligibility": "official",
+      "finalRank": 19,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8394,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-20",
+      "editionId": "izumo-2019",
+      "teamId": "team-university-cbd863bd7858",
+      "universityId": "university-cbd863bd7858",
+      "rankingEligibility": "official",
+      "finalRank": 20,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8434,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-entry-02",
+      "editionId": "izumo-2019",
+      "teamId": "team-f6ca6799da6f",
+      "universityId": null,
+      "rankingEligibility": "official",
+      "finalRank": 21,
+      "finalRankSourceId": "iuau-iz19-results",
+      "totalTimeSeconds": 8437,
+      "totalTimeSourceId": "iuau-iz19-results",
+      "status": "finished",
+      "sourceId": "iuau-iz19-results"
+    }
+  ],
+  "results": [
+    {
+      "id": "iz19-result-09-1",
+      "entryId": "iz19-entry-09",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-13b548f2-1b98-5df8-a3d2-4f223bdee404",
+      "timeSeconds": 1469,
+      "rank": 5,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kokugakuin",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-09-2",
+      "entryId": "iz19-entry-09",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-2a4f5c37-2bb0-5cc9-a248-deb03f779d8e",
+      "timeSeconds": 981,
+      "rank": 3,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kokugakuin",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-09-3",
+      "entryId": "iz19-entry-09",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-09-3",
+      "timeSeconds": 1437,
+      "rank": 3,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kokugakuin",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-09-4",
+      "entryId": "iz19-entry-09",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-5994550f-4071-5957-a1e3-f94c25efda2f",
+      "timeSeconds": 1065,
+      "rank": 5,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kokugakuin",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-09-5",
+      "entryId": "iz19-entry-09",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-iz19-09-5",
+      "timeSeconds": 1101,
+      "rank": 5,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kokugakuin",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-09-6",
+      "entryId": "iz19-entry-09",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-2ebf78ca-e619-580a-9d62-778d739427b1",
+      "timeSeconds": 1745,
+      "rank": 1,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kokugakuin",
+      "locator": "PDF p.1 bib 9 / team rank 1, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-06-1",
+      "entryId": "iz19-entry-06",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-06-1",
+      "timeSeconds": 1463,
+      "rank": 2,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "komazawa",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-06-2",
+      "entryId": "iz19-entry-06",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-cc5b5c84-0fb7-5ebb-bfea-fc0d8053f590",
+      "timeSeconds": 986,
+      "rank": 4,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "komazawa",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-06-3",
+      "entryId": "iz19-entry-06",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-0d78ac25-fd3e-518b-b971-2e3815f81697",
+      "timeSeconds": 1434,
+      "rank": 2,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "komazawa",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-06-4",
+      "entryId": "iz19-entry-06",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-1e759120-e7d5-5d0c-b695-5d9bcdfae3f3",
+      "timeSeconds": 1050,
+      "rank": 3,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "komazawa",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-06-5",
+      "entryId": "iz19-entry-06",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-8950d483-3aa9-51e0-8e51-81719a57b1fc",
+      "timeSeconds": 1083,
+      "rank": 3,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "komazawa",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-06-6",
+      "entryId": "iz19-entry-06",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-06-6",
+      "timeSeconds": 1790,
+      "rank": 4,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "komazawa",
+      "locator": "PDF p.1 bib 6 / team rank 2, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-05-1",
+      "entryId": "iz19-entry-05",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-4b2fd973-6780-5147-bc9a-02a5ad07bfef",
+      "timeSeconds": 1481,
+      "rank": 10,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "toyo",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-05-2",
+      "entryId": "iz19-entry-05",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-iz19-05-2",
+      "timeSeconds": 980,
+      "rank": 2,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "toyo",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-05-3",
+      "entryId": "iz19-entry-05",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-05-3",
+      "timeSeconds": 1426,
+      "rank": 1,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "toyo",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-05-4",
+      "entryId": "iz19-entry-05",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-8b6b9504-80bb-5a65-90de-8bcfacc05e77",
+      "timeSeconds": 1063,
+      "rank": 4,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "toyo",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-05-5",
+      "entryId": "iz19-entry-05",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-iz19-05-5",
+      "timeSeconds": 1079,
+      "rank": 2,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "toyo",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-05-6",
+      "entryId": "iz19-entry-05",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-05-6",
+      "timeSeconds": 1780,
+      "rank": 3,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "toyo",
+      "locator": "PDF p.1 bib 5 / team rank 3, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-03-1",
+      "entryId": "iz19-entry-03",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-03-1",
+      "timeSeconds": 1468,
+      "rank": 4,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "tokai",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-03-2",
+      "entryId": "iz19-entry-03",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-iz19-03-2",
+      "timeSeconds": 997,
+      "rank": 6,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "tokai",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-03-3",
+      "entryId": "iz19-entry-03",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-5afd31a8-a2bc-5979-ae67-fb3a5d436f34",
+      "timeSeconds": 1449,
+      "rank": 6,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "tokai",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-03-4",
+      "entryId": "iz19-entry-03",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-iz19-03-4",
+      "timeSeconds": 1049,
+      "rank": 2,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "tokai",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-03-5",
+      "entryId": "iz19-entry-03",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-iz19-03-5",
+      "timeSeconds": 1092,
+      "rank": 4,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "tokai",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-03-6",
+      "entryId": "iz19-entry-03",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-3437664a-4460-5b5e-bb25-f9e69feb346a",
+      "timeSeconds": 1763,
+      "rank": 2,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "tokai",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-04-1",
+      "entryId": "iz19-entry-04",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-31b0c15b-0b00-5893-a0b0-7f6e1fbc98e8",
+      "timeSeconds": 1475,
+      "rank": 7,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "aoyama-gakuin",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-04-2",
+      "entryId": "iz19-entry-04",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-5def5241-295c-5144-b062-544a080f75e8",
+      "timeSeconds": 976,
+      "rank": 1,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "aoyama-gakuin",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-04-3",
+      "entryId": "iz19-entry-04",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-04-3",
+      "timeSeconds": 1438,
+      "rank": 4,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "aoyama-gakuin",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-04-4",
+      "entryId": "iz19-entry-04",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-967eeb81-f193-567e-bcb5-fcaf5fd8201a",
+      "timeSeconds": 1044,
+      "rank": 1,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "aoyama-gakuin",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-04-5",
+      "entryId": "iz19-entry-04",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-iz19-04-5",
+      "timeSeconds": 1116,
+      "rank": 6,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "aoyama-gakuin",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-04-6",
+      "entryId": "iz19-entry-04",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-04-6",
+      "timeSeconds": 1802,
+      "rank": 5,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "aoyama-gakuin",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-16-1",
+      "entryId": "iz19-entry-16",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-2fe9a0b2-9950-534c-8c66-ada59668f64f",
+      "timeSeconds": 1473,
+      "rank": 6,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "ritsumeikan",
+      "locator": "PDF p.1 bib 16 / team rank 6, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-16-2",
+      "entryId": "iz19-entry-16",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-iz19-16-2",
+      "timeSeconds": 1039,
+      "rank": 12,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "ritsumeikan",
+      "locator": "PDF p.1 bib 16 / team rank 6, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-16-3",
+      "entryId": "iz19-entry-16",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-b9033463-392e-5868-b764-64414b706cdb",
+      "timeSeconds": 1466,
+      "rank": 8,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "ritsumeikan",
+      "locator": "PDF p.1 bib 16 / team rank 6, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-16-4",
+      "entryId": "iz19-entry-16",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-f8f511ab-20c2-5c42-ad09-f6bceb29b13a",
+      "timeSeconds": 1068,
+      "rank": 6,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "ritsumeikan",
+      "locator": "PDF p.1 bib 16 / team rank 6, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-16-5",
+      "entryId": "iz19-entry-16",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-19229a58-f349-518f-a95a-6471cb0dc431",
+      "timeSeconds": 1128,
+      "rank": 8,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "ritsumeikan",
+      "locator": "PDF p.1 bib 16 / team rank 6, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-16-6",
+      "entryId": "iz19-entry-16",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-35f24076-29ab-51d2-a2b9-344aa8db28ae",
+      "timeSeconds": 1817,
+      "rank": 6,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "ritsumeikan",
+      "locator": "PDF p.1 bib 16 / team rank 6, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-07-1",
+      "entryId": "iz19-entry-07",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-07-1",
+      "timeSeconds": 1481,
+      "rank": 9,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "teikyo",
+      "locator": "PDF p.1 bib 7 / team rank 7, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-07-2",
+      "entryId": "iz19-entry-07",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-dfc00c4a-ad3c-5147-b29c-9e93640d659d",
+      "timeSeconds": 1006,
+      "rank": 9,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "teikyo",
+      "locator": "PDF p.1 bib 7 / team rank 7, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-07-3",
+      "entryId": "iz19-entry-07",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-07-3",
+      "timeSeconds": 1495,
+      "rank": 10,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "teikyo",
+      "locator": "PDF p.1 bib 7 / team rank 7, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-07-4",
+      "entryId": "iz19-entry-07",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-iz19-07-4",
+      "timeSeconds": 1098,
+      "rank": 9,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "teikyo",
+      "locator": "PDF p.1 bib 7 / team rank 7, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-07-5",
+      "entryId": "iz19-entry-07",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-14fd4cf6-d803-5913-81bc-e33b0dd7f4b7",
+      "timeSeconds": 1074,
+      "rank": 1,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "teikyo",
+      "locator": "PDF p.1 bib 7 / team rank 7, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-07-6",
+      "entryId": "iz19-entry-07",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-d63738d6-1833-57e0-bc5a-39529e224571",
+      "timeSeconds": 1875,
+      "rank": 13,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "teikyo",
+      "locator": "PDF p.1 bib 7 / team rank 7, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-10-1",
+      "entryId": "iz19-entry-10",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-aa972165-ac74-5f7a-bd5f-4ccaa283751c",
+      "timeSeconds": 1483,
+      "rank": 11,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "juntendo",
+      "locator": "PDF p.1 bib 10 / team rank 8, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-10-2",
+      "entryId": "iz19-entry-10",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-iz19-10-2",
+      "timeSeconds": 1000,
+      "rank": 8,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "juntendo",
+      "locator": "PDF p.1 bib 10 / team rank 8, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-10-3",
+      "entryId": "iz19-entry-10",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-10-3",
+      "timeSeconds": 1474,
+      "rank": 9,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "juntendo",
+      "locator": "PDF p.1 bib 10 / team rank 8, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-10-4",
+      "entryId": "iz19-entry-10",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-0405867c-738b-5b82-bbc7-59704fb2ff0f",
+      "timeSeconds": 1107,
+      "rank": 11,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "juntendo",
+      "locator": "PDF p.1 bib 10 / team rank 8, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-10-5",
+      "entryId": "iz19-entry-10",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-6b870ee8-a4a7-56d4-a26c-5a87663eed77",
+      "timeSeconds": 1140,
+      "rank": 13,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "juntendo",
+      "locator": "PDF p.1 bib 10 / team rank 8, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-10-6",
+      "entryId": "iz19-entry-10",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-10-6",
+      "timeSeconds": 1840,
+      "rank": 9,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "juntendo",
+      "locator": "PDF p.1 bib 10 / team rank 8, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-11-1",
+      "entryId": "iz19-entry-11",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-11-1",
+      "timeSeconds": 1466,
+      "rank": 3,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-73596fa0a655",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-11-2",
+      "entryId": "iz19-entry-11",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-iz19-11-2",
+      "timeSeconds": 1074,
+      "rank": 20,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-73596fa0a655",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-11-3",
+      "entryId": "iz19-entry-11",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-11-3",
+      "timeSeconds": 1448,
+      "rank": 5,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-73596fa0a655",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-11-4",
+      "entryId": "iz19-entry-11",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-38502e2f-4958-533b-aacb-03659460cad5",
+      "timeSeconds": 1093,
+      "rank": 8,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-73596fa0a655",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-11-5",
+      "entryId": "iz19-entry-11",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-9c075b8e-6159-53f5-a1bc-e8179a71de60",
+      "timeSeconds": 1129,
+      "rank": 9,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-73596fa0a655",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-11-6",
+      "entryId": "iz19-entry-11",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-11-6",
+      "timeSeconds": 1848,
+      "rank": 10,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-73596fa0a655",
+      "locator": "PDF p.1 bib 11 / team rank 9, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-08-1",
+      "entryId": "iz19-entry-08",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-4cc32a1e-0241-53b3-a1ae-4a792e3b484a",
+      "timeSeconds": 1487,
+      "rank": 14,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-29abf9102602",
+      "locator": "PDF p.1 bib 8 / team rank 10, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-08-2",
+      "entryId": "iz19-entry-08",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-14928c76-8673-58b1-b862-86a63574bb8f",
+      "timeSeconds": 1026,
+      "rank": 10,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-29abf9102602",
+      "locator": "PDF p.1 bib 8 / team rank 10, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-08-3",
+      "entryId": "iz19-entry-08",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-08-3",
+      "timeSeconds": 1460,
+      "rank": 7,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-29abf9102602",
+      "locator": "PDF p.1 bib 8 / team rank 10, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-08-4",
+      "entryId": "iz19-entry-08",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-iz19-08-4",
+      "timeSeconds": 1122,
+      "rank": 15,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-29abf9102602",
+      "locator": "PDF p.1 bib 8 / team rank 10, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-08-5",
+      "entryId": "iz19-entry-08",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-b0fce36d-4991-515a-8ad2-d473f7ddb4af",
+      "timeSeconds": 1134,
+      "rank": 10,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-29abf9102602",
+      "locator": "PDF p.1 bib 8 / team rank 10, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-08-6",
+      "entryId": "iz19-entry-08",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-212bae17-a976-574e-bcca-95968b0a10e8",
+      "timeSeconds": 1831,
+      "rank": 8,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-29abf9102602",
+      "locator": "PDF p.1 bib 8 / team rank 10, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-12-1",
+      "entryId": "iz19-entry-12",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-12-1",
+      "timeSeconds": 1476,
+      "rank": 8,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "chuo-gakuin",
+      "locator": "PDF p.1 bib 12 / team rank 11, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-12-2",
+      "entryId": "iz19-entry-12",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-c7f77ad9-7a15-5457-af35-13d88748a0f5",
+      "timeSeconds": 992,
+      "rank": 5,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "chuo-gakuin",
+      "locator": "PDF p.1 bib 12 / team rank 11, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-12-3",
+      "entryId": "iz19-entry-12",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-12-3",
+      "timeSeconds": 1501,
+      "rank": 11,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "chuo-gakuin",
+      "locator": "PDF p.1 bib 12 / team rank 11, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-12-4",
+      "entryId": "iz19-entry-12",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-78d72cc2-2b47-5941-a269-da1be62d2a03",
+      "timeSeconds": 1077,
+      "rank": 7,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "chuo-gakuin",
+      "locator": "PDF p.1 bib 12 / team rank 11, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-12-5",
+      "entryId": "iz19-entry-12",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-2f807886-7684-59f0-a983-b28dfcf2caf7",
+      "timeSeconds": 1180,
+      "rank": 20,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "chuo-gakuin",
+      "locator": "PDF p.1 bib 12 / team rank 11, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-12-6",
+      "entryId": "iz19-entry-12",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-12-6",
+      "timeSeconds": 1850,
+      "rank": 11,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "chuo-gakuin",
+      "locator": "PDF p.1 bib 12 / team rank 11, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-01-1",
+      "entryId": "iz19-entry-01",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-01-1",
+      "timeSeconds": 1387,
+      "rank": 1,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "sapporo-gakuin",
+      "locator": "PDF p.1 bib 1 / team rank 12, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-01-2",
+      "entryId": "iz19-entry-01",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-07c0c2a0-ef0d-5d6a-82b8-6bee59f5dde8",
+      "timeSeconds": 1051,
+      "rank": 14,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "university-800953e13eb7",
+      "locator": "PDF p.1 bib 1 / team rank 12, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-01-3",
+      "entryId": "iz19-entry-01",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-01-3",
+      "timeSeconds": 1546,
+      "rank": 13,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "sapporo-gakuin",
+      "locator": "PDF p.1 bib 1 / team rank 12, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-01-4",
+      "entryId": "iz19-entry-01",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-iz19-01-4",
+      "timeSeconds": 1117,
+      "rank": 14,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "sapporo-gakuin",
+      "locator": "PDF p.1 bib 1 / team rank 12, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-01-5",
+      "entryId": "iz19-entry-01",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-iz19-01-5",
+      "timeSeconds": 1177,
+      "rank": 18,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "university-0d5820eea301",
+      "locator": "PDF p.1 bib 1 / team rank 12, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-01-6",
+      "entryId": "iz19-entry-01",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-01-6",
+      "timeSeconds": 1899,
+      "rank": 15,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "university-023cc44e18f1",
+      "locator": "PDF p.1 bib 1 / team rank 12, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-21-1",
+      "entryId": "iz19-entry-21",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-21-1",
+      "timeSeconds": 1487,
+      "rank": 15,
+      "status": "finished",
+      "grade": null,
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": null,
+      "locator": "PDF p.1 bib 21 / team rank 13, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-21-2",
+      "entryId": "iz19-entry-21",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-iz19-21-2",
+      "timeSeconds": 1073,
+      "rank": 19,
+      "status": "finished",
+      "grade": null,
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": null,
+      "locator": "PDF p.1 bib 21 / team rank 13, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-21-3",
+      "entryId": "iz19-entry-21",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-21-3",
+      "timeSeconds": 1561,
+      "rank": 14,
+      "status": "finished",
+      "grade": null,
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": null,
+      "locator": "PDF p.1 bib 21 / team rank 13, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-21-4",
+      "entryId": "iz19-entry-21",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-iz19-21-4",
+      "timeSeconds": 1108,
+      "rank": 12,
+      "status": "finished",
+      "grade": null,
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": null,
+      "locator": "PDF p.1 bib 21 / team rank 13, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-21-5",
+      "entryId": "iz19-entry-21",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-iz19-21-5",
+      "timeSeconds": 1137,
+      "rank": 11,
+      "status": "finished",
+      "grade": null,
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": null,
+      "locator": "PDF p.1 bib 21 / team rank 13, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-21-6",
+      "entryId": "iz19-entry-21",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-21-6",
+      "timeSeconds": 1825,
+      "rank": 7,
+      "status": "finished",
+      "grade": null,
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": null,
+      "locator": "PDF p.1 bib 21 / team rank 13, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-17-1",
+      "entryId": "iz19-entry-17",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-92c824a6-5e0d-5f72-9241-3e0bb5fb3b72",
+      "timeSeconds": 1506,
+      "rank": 18,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kwansei-gakuin",
+      "locator": "PDF p.1 bib 17 / team rank 14, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-17-2",
+      "entryId": "iz19-entry-17",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-dc689a57-024d-5f12-9d5a-6cca3476c816",
+      "timeSeconds": 1027,
+      "rank": 11,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kwansei-gakuin",
+      "locator": "PDF p.1 bib 17 / team rank 14, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-17-3",
+      "entryId": "iz19-entry-17",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-17-3",
+      "timeSeconds": 1561,
+      "rank": 14,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kwansei-gakuin",
+      "locator": "PDF p.1 bib 17 / team rank 14, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-17-4",
+      "entryId": "iz19-entry-17",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-iz19-17-4",
+      "timeSeconds": 1099,
+      "rank": 10,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kwansei-gakuin",
+      "locator": "PDF p.1 bib 17 / team rank 14, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-17-5",
+      "entryId": "iz19-entry-17",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-91edea4f-bb10-576f-9676-10b16faaa950",
+      "timeSeconds": 1127,
+      "rank": 7,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kwansei-gakuin",
+      "locator": "PDF p.1 bib 17 / team rank 14, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-17-6",
+      "entryId": "iz19-entry-17",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-17-6",
+      "timeSeconds": 1906,
+      "rank": 16,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kwansei-gakuin",
+      "locator": "PDF p.1 bib 17 / team rank 14, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-14-1",
+      "entryId": "iz19-entry-14",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-14-1",
+      "timeSeconds": 1516,
+      "rank": 20,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kogakkan",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-14-2",
+      "entryId": "iz19-entry-14",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-e2965861-80e4-5adf-b3d9-1119a4a2455c",
+      "timeSeconds": 999,
+      "rank": 7,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kogakkan",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-14-3",
+      "entryId": "iz19-entry-14",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-302368e0-d767-56aa-95cd-fdcf9376f74f",
+      "timeSeconds": 1545,
+      "rank": 12,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kogakkan",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-14-4",
+      "entryId": "iz19-entry-14",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-iz19-14-4",
+      "timeSeconds": 1129,
+      "rank": 16,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kogakkan",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-14-5",
+      "entryId": "iz19-entry-14",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-iz19-14-5",
+      "timeSeconds": 1144,
+      "rank": 14,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kogakkan",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-14-6",
+      "entryId": "iz19-entry-14",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-14-6",
+      "timeSeconds": 1920,
+      "rank": 19,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kogakkan",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-13-1",
+      "entryId": "iz19-entry-13",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-0b870186-e2ea-5400-a4ff-8ea0cb813d90",
+      "timeSeconds": 1487,
+      "rank": 13,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "niigata",
+      "locator": "PDF p.1 bib 13 / team rank 16, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-13-2",
+      "entryId": "iz19-entry-13",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-iz19-13-2",
+      "timeSeconds": 1053,
+      "rank": 16,
+      "status": "finished",
+      "grade": "5",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "niigata",
+      "locator": "PDF p.1 bib 13 / team rank 16, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-13-3",
+      "entryId": "iz19-entry-13",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-13-3",
+      "timeSeconds": 1589,
+      "rank": 19,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "university-6fe078b38bfe",
+      "locator": "PDF p.1 bib 13 / team rank 16, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-13-4",
+      "entryId": "iz19-entry-13",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-iz19-13-4",
+      "timeSeconds": 1111,
+      "rank": 13,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "shinshu",
+      "locator": "PDF p.1 bib 13 / team rank 16, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-13-5",
+      "entryId": "iz19-entry-13",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-iz19-13-5",
+      "timeSeconds": 1137,
+      "rank": 11,
+      "status": "finished",
+      "grade": "M1",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "niigata",
+      "locator": "PDF p.1 bib 13 / team rank 16, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-13-6",
+      "entryId": "iz19-entry-13",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-02f59ff3-9d39-5c01-89a1-a5ff6e92233d",
+      "timeSeconds": 1879,
+      "rank": 14,
+      "status": "finished",
+      "grade": "M1",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "university-6fe078b38bfe",
+      "locator": "PDF p.1 bib 13 / team rank 16, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-15-1",
+      "entryId": "iz19-entry-15",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-15-1",
+      "timeSeconds": 1521,
+      "rank": 21,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-96e731540e16",
+      "locator": "PDF p.1 bib 15 / team rank 17, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-15-2",
+      "entryId": "iz19-entry-15",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-iz19-15-2",
+      "timeSeconds": 1057,
+      "rank": 17,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-96e731540e16",
+      "locator": "PDF p.1 bib 15 / team rank 17, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-15-3",
+      "entryId": "iz19-entry-15",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-15-3",
+      "timeSeconds": 1573,
+      "rank": 17,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-96e731540e16",
+      "locator": "PDF p.1 bib 15 / team rank 17, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-15-4",
+      "entryId": "iz19-entry-15",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-iz19-15-4",
+      "timeSeconds": 1145,
+      "rank": 20,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-96e731540e16",
+      "locator": "PDF p.1 bib 15 / team rank 17, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-15-5",
+      "entryId": "iz19-entry-15",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-iz19-15-5",
+      "timeSeconds": 1168,
+      "rank": 15,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-96e731540e16",
+      "locator": "PDF p.1 bib 15 / team rank 17, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-15-6",
+      "entryId": "iz19-entry-15",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-15-6",
+      "timeSeconds": 1861,
+      "rank": 12,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-96e731540e16",
+      "locator": "PDF p.1 bib 15 / team rank 17, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-19-1",
+      "entryId": "iz19-entry-19",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-19-1",
+      "timeSeconds": 1500,
+      "rank": 17,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "hiroshima-economics",
+      "locator": "PDF p.1 bib 19 / team rank 18, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-19-2",
+      "entryId": "iz19-entry-19",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-b5a22c77-ac85-5ae8-8f30-70caecc9095c",
+      "timeSeconds": 1046,
+      "rank": 13,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "hiroshima-economics",
+      "locator": "PDF p.1 bib 19 / team rank 18, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-19-3",
+      "entryId": "iz19-entry-19",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-15231a7c-e945-5edb-a01a-9bf28f63435c",
+      "timeSeconds": 1588,
+      "rank": 18,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "hiroshima-economics",
+      "locator": "PDF p.1 bib 19 / team rank 18, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-19-4",
+      "entryId": "iz19-entry-19",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-8aa729e6-f01d-5a71-a02e-1651c2dd9eba",
+      "timeSeconds": 1130,
+      "rank": 17,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "hiroshima-economics",
+      "locator": "PDF p.1 bib 19 / team rank 18, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-19-5",
+      "entryId": "iz19-entry-19",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-af3b3751-7301-5086-a6fe-33593c49fe0b",
+      "timeSeconds": 1169,
+      "rank": 16,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "hiroshima-economics",
+      "locator": "PDF p.1 bib 19 / team rank 18, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-19-6",
+      "entryId": "iz19-entry-19",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-c012456d-d4a3-576b-83c8-8f6fd9ff36c1",
+      "timeSeconds": 1909,
+      "rank": 18,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "hiroshima-economics",
+      "locator": "PDF p.1 bib 19 / team rank 18, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-18-1",
+      "entryId": "iz19-entry-18",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-18-1",
+      "timeSeconds": 1507,
+      "rank": 19,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kyoto-sangyo",
+      "locator": "PDF p.1 bib 18 / team rank 19, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-18-2",
+      "entryId": "iz19-entry-18",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-iz19-18-2",
+      "timeSeconds": 1052,
+      "rank": 15,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kyoto-sangyo",
+      "locator": "PDF p.1 bib 18 / team rank 19, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-18-3",
+      "entryId": "iz19-entry-18",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-18-3",
+      "timeSeconds": 1569,
+      "rank": 16,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kyoto-sangyo",
+      "locator": "PDF p.1 bib 18 / team rank 19, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-18-4",
+      "entryId": "iz19-entry-18",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-iz19-18-4",
+      "timeSeconds": 1140,
+      "rank": 19,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kyoto-sangyo",
+      "locator": "PDF p.1 bib 18 / team rank 19, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-18-5",
+      "entryId": "iz19-entry-18",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-iz19-18-5",
+      "timeSeconds": 1218,
+      "rank": 21,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kyoto-sangyo",
+      "locator": "PDF p.1 bib 18 / team rank 19, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-18-6",
+      "entryId": "iz19-entry-18",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-18-6",
+      "timeSeconds": 1908,
+      "rank": 17,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "kyoto-sangyo",
+      "locator": "PDF p.1 bib 18 / team rank 19, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-20-1",
+      "entryId": "iz19-entry-20",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-20-1",
+      "timeSeconds": 1496,
+      "rank": 16,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-cbd863bd7858",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-20-2",
+      "entryId": "iz19-entry-20",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-iz19-20-2",
+      "timeSeconds": 1074,
+      "rank": 20,
+      "status": "finished",
+      "grade": "1",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-cbd863bd7858",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-20-3",
+      "entryId": "iz19-entry-20",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-20-3",
+      "timeSeconds": 1610,
+      "rank": 21,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-cbd863bd7858",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-20-4",
+      "entryId": "iz19-entry-20",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-iz19-20-4",
+      "timeSeconds": 1137,
+      "rank": 18,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-cbd863bd7858",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-20-5",
+      "entryId": "iz19-entry-20",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-iz19-20-5",
+      "timeSeconds": 1177,
+      "rank": 18,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-cbd863bd7858",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-20-6",
+      "entryId": "iz19-entry-20",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-20-6",
+      "timeSeconds": 1940,
+      "rank": 20,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-roster",
+      "representingUniversityId": "university-cbd863bd7858",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-02-1",
+      "entryId": "iz19-entry-02",
+      "sectionId": "iz19-s1",
+      "athleteId": "athlete-iz19-02-1",
+      "timeSeconds": 1485,
+      "rank": 12,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "tohoku",
+      "locator": "PDF p.1 bib 2 / team rank 21, section 1, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-02-2",
+      "entryId": "iz19-entry-02",
+      "sectionId": "iz19-s2",
+      "athleteId": "athlete-iz19-02-2",
+      "timeSeconds": 1072,
+      "rank": 18,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "university-9c204ad92d5d",
+      "locator": "PDF p.1 bib 2 / team rank 21, section 2, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-02-3",
+      "entryId": "iz19-entry-02",
+      "sectionId": "iz19-s3",
+      "athleteId": "athlete-iz19-02-3",
+      "timeSeconds": 1590,
+      "rank": 20,
+      "status": "finished",
+      "grade": "4",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "university-23563a96c36c",
+      "locator": "PDF p.1 bib 2 / team rank 21, section 3, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-02-4",
+      "entryId": "iz19-entry-02",
+      "sectionId": "iz19-s4",
+      "athleteId": "athlete-iz19-02-4",
+      "timeSeconds": 1164,
+      "rank": 21,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "tohoku-gakuin",
+      "locator": "PDF p.1 bib 2 / team rank 21, section 4, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-02-5",
+      "entryId": "iz19-entry-02",
+      "sectionId": "iz19-s5",
+      "athleteId": "athlete-iz19-02-5",
+      "timeSeconds": 1171,
+      "rank": 17,
+      "status": "finished",
+      "grade": "3",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "university-2429ddcd1316",
+      "locator": "PDF p.1 bib 2 / team rank 21, section 5, third row",
+      "sourceId": "iuau-iz19-results"
+    },
+    {
+      "id": "iz19-result-02-6",
+      "entryId": "iz19-entry-02",
+      "sectionId": "iz19-s6",
+      "athleteId": "athlete-iz19-02-6",
+      "timeSeconds": 1955,
+      "rank": 21,
+      "status": "finished",
+      "grade": "2",
+      "participationSourceId": "iuau-iz19-bulletin",
+      "representingUniversityId": "tohoku-gakuin",
+      "locator": "PDF p.1 bib 2 / team rank 21, section 6, third row",
+      "sourceId": "iuau-iz19-results"
+    }
+  ],
+  "identities": [
+    {
+      "recordId": "iz19-result-09-1",
+      "athleteId": "athlete-13b548f2-1b98-5df8-a3d2-4f223bdee404",
+      "observedName": "藤木 宏太",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-13b548f2-1b98-5df8-a3d2-4f223bdee404"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-hakone96-out-grade",
+        "iuau-iz19-match-7aa9dccdce494d203cce15ae"
+      ],
+      "reason": "2019年出云和箱根官方出场资料分别确认同一姓名、大学及相符学年，项目既有2020-07-08官方赛果另核实姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-09-2",
+      "athleteId": "athlete-2a4f5c37-2bb0-5cc9-a248-deb03f779d8e",
+      "observedName": "中西 大翔",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-2a4f5c37-2bb0-5cc9-a248-deb03f779d8e"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-d07e757f6bf6e36d76e244eb"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-09-3",
+      "athleteId": "athlete-iz19-09-3",
+      "observedName": "浦野 雄平",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-09-4",
+      "athleteId": "athlete-5994550f-4071-5957-a1e3-f94c25efda2f",
+      "observedName": "青木 祐人",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-5994550f-4071-5957-a1e3-f94c25efda2f"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-196aa316b049049d"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-09-5",
+      "athleteId": "athlete-iz19-09-5",
+      "observedName": "茂原 大悟",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-09-6",
+      "athleteId": "athlete-2ebf78ca-e619-580a-9d62-778d739427b1",
+      "observedName": "土方 英和",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-2ebf78ca-e619-580a-9d62-778d739427b1"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-bccf341be5494261"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-06-1",
+      "athleteId": "athlete-iz19-06-1",
+      "observedName": "山下 一貴",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-06-2",
+      "athleteId": "athlete-cc5b5c84-0fb7-5ebb-bfea-fc0d8053f590",
+      "observedName": "伊東 颯汰",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-cc5b5c84-0fb7-5ebb-bfea-fc0d8053f590"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-hakone96-out-grade",
+        "iuau-iz19-match-7abbee0b385fe9c309ca8f8f"
+      ],
+      "reason": "2019年出云和箱根官方出场资料分别确认同一姓名、大学及相符学年，项目既有2020-11-23官方赛果另核实姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-06-3",
+      "athleteId": "athlete-0d78ac25-fd3e-518b-b971-2e3815f81697",
+      "observedName": "田澤 廉",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-0d78ac25-fd3e-518b-b971-2e3815f81697"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-hakone96-out-grade",
+        "iuau-iz19-match-8839365a42a683e5fba62ebc"
+      ],
+      "reason": "2019年出云和箱根官方出场资料分别确认同一姓名、大学及相符学年，项目既有2020-07-08官方赛果另核实姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-06-4",
+      "athleteId": "athlete-1e759120-e7d5-5d0c-b695-5d9bcdfae3f3",
+      "observedName": "小林 歩",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-1e759120-e7d5-5d0c-b695-5d9bcdfae3f3"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-hakone96-return-grade",
+        "iuau-iz19-match-a821c47ac101e7f30e6fcf9b"
+      ],
+      "reason": "2019年出云和箱根官方出场资料分别确认同一姓名、大学及相符学年，项目既有2020-07-18官方赛果另核实姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-06-5",
+      "athleteId": "athlete-8950d483-3aa9-51e0-8e51-81719a57b1fc",
+      "observedName": "中村 大成",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-8950d483-3aa9-51e0-8e51-81719a57b1fc"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-2b1a2e35f5678ab5"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-06-6",
+      "athleteId": "athlete-iz19-06-6",
+      "observedName": "中村 大聖",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-05-1",
+      "athleteId": "athlete-4b2fd973-6780-5147-bc9a-02a5ad07bfef",
+      "observedName": "西山 和弥",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-4b2fd973-6780-5147-bc9a-02a5ad07bfef"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-hakone96-out-grade",
+        "ordinary-identity-72bdd4565ece9e9c"
+      ],
+      "reason": "2019年出云和箱根官方出场资料分别确认同一姓名、大学及相符学年，项目既有2020-09-11官方赛果另核实姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-05-2",
+      "athleteId": "athlete-iz19-05-2",
+      "observedName": "大澤 駿",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-05-3",
+      "athleteId": "athlete-iz19-05-3",
+      "observedName": "相澤 晃",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-05-4",
+      "athleteId": "athlete-8b6b9504-80bb-5a65-90de-8bcfacc05e77",
+      "observedName": "宮下 隼人",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-8b6b9504-80bb-5a65-90de-8bcfacc05e77"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-hakone96-out-grade",
+        "iuau-iz19-match-910f511fdc5d7b4eae0903f1"
+      ],
+      "reason": "2019年出云和箱根官方出场资料分别确认同一姓名、大学及相符学年，项目既有2020-07-26官方赛果另核实姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-05-5",
+      "athleteId": "athlete-iz19-05-5",
+      "observedName": "今西 駿介",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-05-6",
+      "athleteId": "athlete-iz19-05-6",
+      "observedName": "定方 駿",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-03-1",
+      "athleteId": "athlete-iz19-03-1",
+      "observedName": "西川 雄一朗",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-03-2",
+      "athleteId": "athlete-iz19-03-2",
+      "observedName": "阪口 竜平",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-03-3",
+      "athleteId": "athlete-5afd31a8-a2bc-5979-ae67-fb3a5d436f34",
+      "observedName": "塩澤 稀夕",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-5afd31a8-a2bc-5979-ae67-fb3a5d436f34"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-hakone96-out-grade",
+        "ordinary-identity-970bd9a11e276548"
+      ],
+      "reason": "2019年出云和箱根官方出场资料分别确认同一姓名、大学及相符学年，项目既有2020-07-18官方赛果另核实姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-03-4",
+      "athleteId": "athlete-iz19-03-4",
+      "observedName": "市村 朋樹",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-cf6a72a9-3b73-5070-9c8b-9378a3de653c"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-03-5",
+      "athleteId": "athlete-iz19-03-5",
+      "observedName": "鬼塚 翔太",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-03-6",
+      "athleteId": "athlete-3437664a-4460-5b5e-bb25-f9e69feb346a",
+      "observedName": "西田 壮志",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-3437664a-4460-5b5e-bb25-f9e69feb346a"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-7a4b60c2401fbe05"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-04-1",
+      "athleteId": "athlete-31b0c15b-0b00-5893-a0b0-7f6e1fbc98e8",
+      "observedName": "湯原 慶吾",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-31b0c15b-0b00-5893-a0b0-7f6e1fbc98e8"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-2c2513c83330d8451d3f0efd"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-04-2",
+      "athleteId": "athlete-5def5241-295c-5144-b062-544a080f75e8",
+      "observedName": "岸本 大紀",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-5def5241-295c-5144-b062-544a080f75e8"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-6a738361400942f4400d7a5a"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-04-3",
+      "athleteId": "athlete-iz19-04-3",
+      "observedName": "𠮷田 圭太",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-04-4",
+      "athleteId": "athlete-967eeb81-f193-567e-bcb5-fcaf5fd8201a",
+      "observedName": "神林 勇太",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-967eeb81-f193-567e-bcb5-fcaf5fd8201a"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-c30823b2a075d796"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-04-5",
+      "athleteId": "athlete-iz19-04-5",
+      "observedName": "竹石 尚人",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-04-6",
+      "athleteId": "athlete-iz19-04-6",
+      "observedName": "中村 友哉",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-a8db666e-fba3-5d39-a314-826b6ccceb1a"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-16-1",
+      "athleteId": "athlete-2fe9a0b2-9950-534c-8c66-ada59668f64f",
+      "observedName": "高畑 祐樹",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-2fe9a0b2-9950-534c-8c66-ada59668f64f"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-13241258e53cf8ee"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-16-2",
+      "athleteId": "athlete-iz19-16-2",
+      "observedName": "前川 紘導",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-16-3",
+      "athleteId": "athlete-b9033463-392e-5868-b764-64414b706cdb",
+      "observedName": "今井 崇人",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-b9033463-392e-5868-b764-64414b706cdb"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-a25a8a13c20eadef"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-16-4",
+      "athleteId": "athlete-f8f511ab-20c2-5c42-ad09-f6bceb29b13a",
+      "observedName": "山田 真生",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-f8f511ab-20c2-5c42-ad09-f6bceb29b13a"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-a5c09db82298a0717b3dbce4"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-01-26）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-16-5",
+      "athleteId": "athlete-19229a58-f349-518f-a95a-6471cb0dc431",
+      "observedName": "岡田 浩平",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-19229a58-f349-518f-a95a-6471cb0dc431"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-2318faad10ddbc91"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-01-26）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-16-6",
+      "athleteId": "athlete-35f24076-29ab-51d2-a2b9-344aa8db28ae",
+      "observedName": "吉岡 遼人",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-35f24076-29ab-51d2-a2b9-344aa8db28ae"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-3d041146f90e9340"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-01-26）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-07-1",
+      "athleteId": "athlete-iz19-07-1",
+      "observedName": "平田 幸四郎",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-07-2",
+      "athleteId": "athlete-dfc00c4a-ad3c-5147-b29c-9e93640d659d",
+      "observedName": "遠藤 大地",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-dfc00c4a-ad3c-5147-b29c-9e93640d659d"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-8e6662c1e4f8eb3e504f4904"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-07-3",
+      "athleteId": "athlete-iz19-07-3",
+      "observedName": "小森 稜太",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-07-4",
+      "athleteId": "athlete-iz19-07-4",
+      "observedName": "谷村 龍生",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-d0723ffb-f867-56e6-a85a-78fb9aa94782"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-07-5",
+      "athleteId": "athlete-14fd4cf6-d803-5913-81bc-e33b0dd7f4b7",
+      "observedName": "小野寺 悠",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-14fd4cf6-d803-5913-81bc-e33b0dd7f4b7"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-hakone96-out-grade",
+        "ordinary-identity-d516d696d25a0597"
+      ],
+      "reason": "2019年出云和箱根官方出场资料分别确认同一姓名、大学及相符学年，项目既有2020-11-23官方赛果另核实姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-07-6",
+      "athleteId": "athlete-d63738d6-1833-57e0-bc5a-39529e224571",
+      "observedName": "中村 風馬",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-d63738d6-1833-57e0-bc5a-39529e224571"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-hakone96-return-grade",
+        "iuau-iz19-match-3f4d1f1b26197991d81e7f90"
+      ],
+      "reason": "2019年出云和箱根官方出场资料分别确认同一姓名、大学及相符学年，项目既有2020-11-23官方赛果另核实姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-10-1",
+      "athleteId": "athlete-aa972165-ac74-5f7a-bd5f-4ccaa283751c",
+      "observedName": "野口 雄大",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-aa972165-ac74-5f7a-bd5f-4ccaa283751c"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-hakone96-out-grade",
+        "ordinary-identity-e85edd47523b6104"
+      ],
+      "reason": "2019年出云和箱根官方出场资料分别确认同一姓名、大学及相符学年，项目既有2020-10-17官方赛果另核实姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-10-2",
+      "athleteId": "athlete-iz19-10-2",
+      "observedName": "藤曲 寛人",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-10-3",
+      "athleteId": "athlete-iz19-10-3",
+      "observedName": "橋本 龍一",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-10-4",
+      "athleteId": "athlete-0405867c-738b-5b82-bbc7-59704fb2ff0f",
+      "observedName": "小島 優作",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-0405867c-738b-5b82-bbc7-59704fb2ff0f"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-478bd3337d867e746ea93f5f"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-10-5",
+      "athleteId": "athlete-6b870ee8-a4a7-56d4-a26c-5a87663eed77",
+      "observedName": "野村 優作",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-6b870ee8-a4a7-56d4-a26c-5a87663eed77"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-0ccdef88e046dd93533c42be"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-10-6",
+      "athleteId": "athlete-iz19-10-6",
+      "observedName": "澤藤 響",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-11-1",
+      "athleteId": "athlete-iz19-11-1",
+      "observedName": "赤﨑 暁",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-11-2",
+      "athleteId": "athlete-iz19-11-2",
+      "observedName": "髙橋 達彦",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-34e62cc3-7c66-52f5-8fc3-29ac60e266cc"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-11-3",
+      "athleteId": "athlete-iz19-11-3",
+      "observedName": "Razini Lemeteki",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-11-4",
+      "athleteId": "athlete-38502e2f-4958-533b-aacb-03659460cad5",
+      "observedName": "竹蓋 草太",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-38502e2f-4958-533b-aacb-03659460cad5"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-hakone96-out-grade",
+        "iuau-iz19-match-288f4a93f121f42780df8caf"
+      ],
+      "reason": "2019年出云和箱根官方出场资料分别确认同一姓名、大学及相符学年，项目既有2020-10-17官方赛果另核实姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-11-5",
+      "athleteId": "athlete-9c075b8e-6159-53f5-a1bc-e8179a71de60",
+      "observedName": "佐々木 虎太郎",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-9c075b8e-6159-53f5-a1bc-e8179a71de60"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-7df911e4af0f388532bf4f17"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-11-6",
+      "athleteId": "athlete-iz19-11-6",
+      "observedName": "中井 槙吾",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-08-1",
+      "athleteId": "athlete-4cc32a1e-0241-53b3-a1ae-4a792e3b484a",
+      "observedName": "鎌田 航生",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-4cc32a1e-0241-53b3-a1ae-4a792e3b484a"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-b7369c1238f40dae39a71113"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-08-2",
+      "athleteId": "athlete-14928c76-8673-58b1-b862-86a63574bb8f",
+      "observedName": "田辺 佑典",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-14928c76-8673-58b1-b862-86a63574bb8f"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-b6d36c37a67dac77"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-08-3",
+      "athleteId": "athlete-iz19-08-3",
+      "observedName": "青木 涼真",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-08-4",
+      "athleteId": "athlete-iz19-08-4",
+      "observedName": "人見 昂誠",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-17645d67-c5d6-5fc9-942f-fba0f667c740"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-08-5",
+      "athleteId": "athlete-b0fce36d-4991-515a-8ad2-d473f7ddb4af",
+      "observedName": "清家 陸",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-b0fce36d-4991-515a-8ad2-d473f7ddb4af"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-066dde3b2fc1c135a4ec25a1"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-08-6",
+      "athleteId": "athlete-212bae17-a976-574e-bcca-95968b0a10e8",
+      "observedName": "河田 太一平",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-212bae17-a976-574e-bcca-95968b0a10e8"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-af7688b8e76d48afc799e5b4"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-12-1",
+      "athleteId": "athlete-iz19-12-1",
+      "observedName": "川村 悠登",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-12-2",
+      "athleteId": "athlete-c7f77ad9-7a15-5457-af35-13d88748a0f5",
+      "observedName": "小島 慎也",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-c7f77ad9-7a15-5457-af35-13d88748a0f5"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-hakone97-out-grade",
+        "iuau-iz19-match-287be18aa5634dd1568b3a6e"
+      ],
+      "reason": "2019年出云和箱根官方出场资料分别确认同一姓名、大学及相符学年，项目既有2020-10-17官方赛果另核实姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-12-3",
+      "athleteId": "athlete-iz19-12-3",
+      "observedName": "髙橋 翔也",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-8228f549-f877-54f1-addf-34444e719dc6"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-12-4",
+      "athleteId": "athlete-78d72cc2-2b47-5941-a269-da1be62d2a03",
+      "observedName": "吉田 光汰",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-78d72cc2-2b47-5941-a269-da1be62d2a03"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-d0e8b31648226c5b15f001e1"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-12-5",
+      "athleteId": "athlete-2f807886-7684-59f0-a983-b28dfcf2caf7",
+      "observedName": "栗原 啓吾",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-2f807886-7684-59f0-a983-b28dfcf2caf7"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-c8ec8ed6e8c69993a5c38b19"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-12-6",
+      "athleteId": "athlete-iz19-12-6",
+      "observedName": "長山 瑞季",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-01-1",
+      "athleteId": "athlete-iz19-01-1",
+      "observedName": "Lawrence NGURE",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-01-2",
+      "athleteId": "athlete-07c0c2a0-ef0d-5d6a-82b8-6bee59f5dde8",
+      "observedName": "酒井 洋明",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-07c0c2a0-ef0d-5d6a-82b8-6bee59f5dde8"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin",
+        "iuau-iz19-match-218ba32ee2d2d06db626277b"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-01-3",
+      "athleteId": "athlete-iz19-01-3",
+      "observedName": "宇野 翔",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-01-4",
+      "athleteId": "athlete-iz19-01-4",
+      "observedName": "野村 隼斗",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-01-5",
+      "athleteId": "athlete-iz19-01-5",
+      "observedName": "内生 優斗",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-01-6",
+      "athleteId": "athlete-iz19-01-6",
+      "observedName": "松舘 悠斗",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-21-1",
+      "athleteId": "athlete-iz19-21-1",
+      "observedName": "Jordan Mann",
+      "status": "needs-review",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-ivy-alumni"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-21-2",
+      "athleteId": "athlete-iz19-21-2",
+      "observedName": "Timothy Gorman",
+      "status": "needs-review",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-ivy-alumni"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-21-3",
+      "athleteId": "athlete-iz19-21-3",
+      "observedName": "Christopher Hatler",
+      "status": "needs-review",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-ivy-alumni"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-21-4",
+      "athleteId": "athlete-iz19-21-4",
+      "observedName": "Connor Clark",
+      "status": "needs-review",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-ivy-alumni"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-21-5",
+      "athleteId": "athlete-iz19-21-5",
+      "observedName": "James Randon",
+      "status": "needs-review",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-ivy-alumni"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-21-6",
+      "athleteId": "athlete-iz19-21-6",
+      "observedName": "Daniel Nestor",
+      "status": "needs-review",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-ivy-alumni"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-17-1",
+      "athleteId": "athlete-92c824a6-5e0d-5f72-9241-3e0bb5fb3b72",
+      "observedName": "石井 優樹",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-92c824a6-5e0d-5f72-9241-3e0bb5fb3b72"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-454e69ba06e1c8f6"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-01-26）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-17-2",
+      "athleteId": "athlete-dc689a57-024d-5f12-9d5a-6cca3476c816",
+      "observedName": "沖見 史哉",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-dc689a57-024d-5f12-9d5a-6cca3476c816"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-47955a09de7a264f"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-01-26）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-17-3",
+      "athleteId": "athlete-iz19-17-3",
+      "observedName": "川田 信",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-6bbb4e7b-6cbb-589d-a876-ec6f0ec30913"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-17-4",
+      "athleteId": "athlete-iz19-17-4",
+      "observedName": "川島 貴哉",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-17-5",
+      "athleteId": "athlete-91edea4f-bb10-576f-9676-10b16faaa950",
+      "observedName": "藪野 正大",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-91edea4f-bb10-576f-9676-10b16faaa950"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-c98bb4ffadf9e68f"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-01-26）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-17-6",
+      "athleteId": "athlete-iz19-17-6",
+      "observedName": "藤井 大輔",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-14-1",
+      "athleteId": "athlete-iz19-14-1",
+      "observedName": "上村 直也",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-0ad611a2-afc0-5227-a862-5852272d57ac"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-14-2",
+      "athleteId": "athlete-e2965861-80e4-5adf-b3d9-1119a4a2455c",
+      "observedName": "川瀬 翔矢",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-e2965861-80e4-5adf-b3d9-1119a4a2455c"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-263c211b73ca54830c60777f"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-14-3",
+      "athleteId": "athlete-302368e0-d767-56aa-95cd-fdcf9376f74f",
+      "observedName": "桑山 楓矢",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-302368e0-d767-56aa-95cd-fdcf9376f74f"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-7e0b2d177ae1d39d"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-14-4",
+      "athleteId": "athlete-iz19-14-4",
+      "observedName": "平野 恵大",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-14-5",
+      "athleteId": "athlete-iz19-14-5",
+      "observedName": "市川 駿希",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-14-6",
+      "athleteId": "athlete-iz19-14-6",
+      "observedName": "山下 慧士",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-13-1",
+      "athleteId": "athlete-0b870186-e2ea-5400-a4ff-8ea0cb813d90",
+      "observedName": "森 悠人",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-0b870186-e2ea-5400-a4ff-8ea0cb813d90"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin",
+        "ordinary-identity-d399eb9eaba20f07"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-01-26）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-13-2",
+      "athleteId": "athlete-iz19-13-2",
+      "observedName": "岩渕 健",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-13-3",
+      "athleteId": "athlete-iz19-13-3",
+      "observedName": "小林 史弥",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-13-4",
+      "athleteId": "athlete-iz19-13-4",
+      "observedName": "板東 健志",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-13-5",
+      "athleteId": "athlete-iz19-13-5",
+      "observedName": "鈴木 基史",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-13-6",
+      "athleteId": "athlete-02f59ff3-9d39-5c01-89a1-a5ff6e92233d",
+      "observedName": "若澤 新也",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-02f59ff3-9d39-5c01-89a1-a5ff6e92233d"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin",
+        "ordinary-identity-f63367ec72a14579"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-15-1",
+      "athleteId": "athlete-iz19-15-1",
+      "observedName": "小林 宏輔",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-023181ac-48b0-5105-8a5f-41613782b9d7"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-15-2",
+      "athleteId": "athlete-iz19-15-2",
+      "observedName": "三浦 真和",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-15-3",
+      "athleteId": "athlete-iz19-15-3",
+      "observedName": "服部 大暉",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-b6161d19-a432-5d19-b2d9-5ea8d82065df"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-15-4",
+      "athleteId": "athlete-iz19-15-4",
+      "observedName": "鈴木 高虎",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-15-5",
+      "athleteId": "athlete-iz19-15-5",
+      "observedName": "中村 正明",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-15-6",
+      "athleteId": "athlete-iz19-15-6",
+      "observedName": "植松 達也",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-19-1",
+      "athleteId": "athlete-iz19-19-1",
+      "observedName": "木邑 駿",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-19-2",
+      "athleteId": "athlete-b5a22c77-ac85-5ae8-8f30-70caecc9095c",
+      "observedName": "一宮 颯斗",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-b5a22c77-ac85-5ae8-8f30-70caecc9095c"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-dd705df21e970777"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-19-3",
+      "athleteId": "athlete-15231a7c-e945-5edb-a01a-9bf28f63435c",
+      "observedName": "福永 恭平",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-15231a7c-e945-5edb-a01a-9bf28f63435c"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-a1e24cfc450c3bdb8dad6b67"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-01-26）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-19-4",
+      "athleteId": "athlete-8aa729e6-f01d-5a71-a02e-1651c2dd9eba",
+      "observedName": "松石 啓輔",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-8aa729e6-f01d-5a71-a02e-1651c2dd9eba"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-fe2e8008e5270560"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-01-26）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-19-5",
+      "athleteId": "athlete-af3b3751-7301-5086-a6fe-33593c49fe0b",
+      "observedName": "山崎 達哉",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-af3b3751-7301-5086-a6fe-33593c49fe0b"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "ordinary-identity-c61b0b191e3c92d2"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-01-26）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-19-6",
+      "athleteId": "athlete-c012456d-d4a3-576b-83c8-8f6fd9ff36c1",
+      "observedName": "河原 洋太",
+      "status": "confirmed",
+      "candidateIds": [
+        "athlete-c012456d-d4a3-576b-83c8-8f6fd9ff36c1"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iuau-iz19-match-89f3605a814c8b23e83d99d0"
+      ],
+      "reason": "官方第31回原件载明本人姓名、大学与年级；项目既有官方赛果在同一学年（2020-02-02）独立记载同一姓名和大学。"
+    },
+    {
+      "recordId": "iz19-result-18-1",
+      "athleteId": "athlete-iz19-18-1",
+      "observedName": "泉 海地",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-89c8b8c6-4dc4-558d-9e63-1964287aaeec"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-18-2",
+      "athleteId": "athlete-iz19-18-2",
+      "observedName": "本井 義明",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-18-3",
+      "athleteId": "athlete-iz19-18-3",
+      "observedName": "北澤 涼雅",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-1a71ee64-c56d-5732-b24a-f319a8c24e9f"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-18-4",
+      "athleteId": "athlete-iz19-18-4",
+      "observedName": "稲垣 雄二",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-18-5",
+      "athleteId": "athlete-iz19-18-5",
+      "observedName": "宮下 朝光",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-18-6",
+      "athleteId": "athlete-iz19-18-6",
+      "observedName": "黒川 大輔",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-20-1",
+      "athleteId": "athlete-iz19-20-1",
+      "observedName": "Ahnida Saleh",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-daiichi-rename"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-20-2",
+      "athleteId": "athlete-iz19-20-2",
+      "observedName": "前原 匠",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-54372a61-d61d-5333-a7a6-0b18dc4ba94b"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-daiichi-rename"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-20-3",
+      "athleteId": "athlete-iz19-20-3",
+      "observedName": "川原林 廉",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-daiichi-rename"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-20-4",
+      "athleteId": "athlete-iz19-20-4",
+      "observedName": "白ケ澤 優樹",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-daiichi-rename"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-20-5",
+      "athleteId": "athlete-iz19-20-5",
+      "observedName": "小山 侑紀",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-7a7ec2d6-f59a-5f6f-9e09-90cfa1fb4970"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-daiichi-rename"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-20-6",
+      "athleteId": "athlete-iz19-20-6",
+      "observedName": "奥西 瑞希",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-roster",
+        "iz19-daiichi-rename"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-02-1",
+      "athleteId": "athlete-iz19-02-1",
+      "observedName": "松浦 崇之",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-2ee30f6f-6874-580c-92de-472d8789c9c2"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    },
+    {
+      "recordId": "iz19-result-02-2",
+      "athleteId": "athlete-iz19-02-2",
+      "observedName": "渡辺 誠也",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-02-3",
+      "athleteId": "athlete-iz19-02-3",
+      "observedName": "時田 爽志",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-02-4",
+      "athleteId": "athlete-iz19-02-4",
+      "observedName": "沼田 旭陽",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-02-5",
+      "athleteId": "athlete-iz19-02-5",
+      "observedName": "土井 健太郎",
+      "status": "new",
+      "candidateIds": [],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜、出场资料核实姓名与本场大学，未发现注册姓名候选。"
+    },
+    {
+      "recordId": "iz19-result-02-6",
+      "athleteId": "athlete-iz19-02-6",
+      "observedName": "千葉 一天",
+      "status": "needs-review",
+      "candidateIds": [
+        "athlete-393d543e-c7b2-5380-b65a-64641ffafea7"
+      ],
+      "evidenceSourceIds": [
+        "iuau-iz19-results",
+        "iuau-iz19-bulletin"
+      ],
+      "reason": "官方原榜核实本场出走。尚无足够的同一人证据与现有资料卡关联，保留独立身份。"
+    }
+  ]
+}

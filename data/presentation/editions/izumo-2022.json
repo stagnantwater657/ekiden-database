@@ -1,0 +1,1196 @@
+{
+  "editionId": "izumo-2022",
+  "reviewedAt": "2026-12-20",
+  "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489",
+  "sourceId": "izumo-2022-results",
+  "cumulativeRankingBasis": "official-overall-elapsed",
+  "cumulative": [
+    {
+      "resultId": "iz22-result-05-1",
+      "entryId": "iz22-entry-05",
+      "timeSeconds": 1361,
+      "rank": 2,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-05-2",
+      "entryId": "iz22-entry-05",
+      "timeSeconds": 2288,
+      "rank": 1,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-05-3",
+      "entryId": "iz22-entry-05",
+      "timeSeconds": 3718,
+      "rank": 1,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-05-4",
+      "entryId": "iz22-entry-05",
+      "timeSeconds": 4807,
+      "rank": 1,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-05-5",
+      "entryId": "iz22-entry-05",
+      "timeSeconds": 5951,
+      "rank": 1,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-05-6",
+      "entryId": "iz22-entry-05",
+      "timeSeconds": 7712,
+      "rank": 1,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-10-1",
+      "entryId": "iz22-entry-10",
+      "timeSeconds": 1378,
+      "rank": 7,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-10-2",
+      "entryId": "iz22-entry-10",
+      "timeSeconds": 2324,
+      "rank": 5,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-10-3",
+      "entryId": "iz22-entry-10",
+      "timeSeconds": 3770,
+      "rank": 6,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-10-4",
+      "entryId": "iz22-entry-10",
+      "timeSeconds": 4840,
+      "rank": 2,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-10-5",
+      "entryId": "iz22-entry-10",
+      "timeSeconds": 5996,
+      "rank": 3,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-10-6",
+      "entryId": "iz22-entry-10",
+      "timeSeconds": 7764,
+      "rank": 2,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-08-1",
+      "entryId": "iz22-entry-08",
+      "timeSeconds": 1352,
+      "rank": 1,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-08-2",
+      "entryId": "iz22-entry-08",
+      "timeSeconds": 2293,
+      "rank": 2,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-08-3",
+      "entryId": "iz22-entry-08",
+      "timeSeconds": 3745,
+      "rank": 3,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-08-4",
+      "entryId": "iz22-entry-08",
+      "timeSeconds": 4841,
+      "rank": 3,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-08-5",
+      "entryId": "iz22-entry-08",
+      "timeSeconds": 5995,
+      "rank": 2,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-08-6",
+      "entryId": "iz22-entry-08",
+      "timeSeconds": 7788,
+      "rank": 3,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-03-1",
+      "entryId": "iz22-entry-03",
+      "timeSeconds": 1365,
+      "rank": 3,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-03-2",
+      "entryId": "iz22-entry-03",
+      "timeSeconds": 2307,
+      "rank": 4,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-03-3",
+      "entryId": "iz22-entry-03",
+      "timeSeconds": 3738,
+      "rank": 2,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-03-4",
+      "entryId": "iz22-entry-03",
+      "timeSeconds": 4863,
+      "rank": 4,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-03-5",
+      "entryId": "iz22-entry-03",
+      "timeSeconds": 6033,
+      "rank": 4,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-03-6",
+      "entryId": "iz22-entry-03",
+      "timeSeconds": 7818,
+      "rank": 4,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-04-1",
+      "entryId": "iz22-entry-04",
+      "timeSeconds": 1371,
+      "rank": 5,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-04-2",
+      "entryId": "iz22-entry-04",
+      "timeSeconds": 2302,
+      "rank": 3,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-04-3",
+      "entryId": "iz22-entry-04",
+      "timeSeconds": 3758,
+      "rank": 4,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-04-4",
+      "entryId": "iz22-entry-04",
+      "timeSeconds": 4868,
+      "rank": 5,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-04-5",
+      "entryId": "iz22-entry-04",
+      "timeSeconds": 6045,
+      "rank": 6,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-04-6",
+      "entryId": "iz22-entry-04",
+      "timeSeconds": 7850,
+      "rank": 5,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-09-1",
+      "entryId": "iz22-entry-09",
+      "timeSeconds": 1398,
+      "rank": 10,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-09-2",
+      "entryId": "iz22-entry-09",
+      "timeSeconds": 2343,
+      "rank": 7,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-09-3",
+      "entryId": "iz22-entry-09",
+      "timeSeconds": 3759,
+      "rank": 5,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-09-4",
+      "entryId": "iz22-entry-09",
+      "timeSeconds": 4886,
+      "rank": 7,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-09-5",
+      "entryId": "iz22-entry-09",
+      "timeSeconds": 6054,
+      "rank": 7,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-09-6",
+      "entryId": "iz22-entry-09",
+      "timeSeconds": 7852,
+      "rank": 6,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-12-1",
+      "entryId": "iz22-entry-12",
+      "timeSeconds": 1375,
+      "rank": 6,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 12 / team rank 7, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-12-2",
+      "entryId": "iz22-entry-12",
+      "timeSeconds": 2343,
+      "rank": 8,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 12 / team rank 7, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-12-3",
+      "entryId": "iz22-entry-12",
+      "timeSeconds": 3779,
+      "rank": 7,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 12 / team rank 7, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-12-4",
+      "entryId": "iz22-entry-12",
+      "timeSeconds": 4886,
+      "rank": 6,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 12 / team rank 7, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-12-5",
+      "entryId": "iz22-entry-12",
+      "timeSeconds": 6041,
+      "rank": 5,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 12 / team rank 7, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-12-6",
+      "entryId": "iz22-entry-12",
+      "timeSeconds": 7914,
+      "rank": 7,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 12 / team rank 7, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-07-1",
+      "entryId": "iz22-entry-07",
+      "timeSeconds": 1382,
+      "rank": 8,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 7 / team rank 8, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-07-2",
+      "entryId": "iz22-entry-07",
+      "timeSeconds": 2347,
+      "rank": 9,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 7 / team rank 8, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-07-3",
+      "entryId": "iz22-entry-07",
+      "timeSeconds": 3788,
+      "rank": 8,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 7 / team rank 8, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-07-4",
+      "entryId": "iz22-entry-07",
+      "timeSeconds": 4923,
+      "rank": 8,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 7 / team rank 8, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-07-5",
+      "entryId": "iz22-entry-07",
+      "timeSeconds": 6110,
+      "rank": 8,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 7 / team rank 8, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-07-6",
+      "entryId": "iz22-entry-07",
+      "timeSeconds": 7919,
+      "rank": 8,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 7 / team rank 8, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-06-1",
+      "entryId": "iz22-entry-06",
+      "timeSeconds": 1411,
+      "rank": 13,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 6 / team rank 9, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-06-2",
+      "entryId": "iz22-entry-06",
+      "timeSeconds": 2374,
+      "rank": 10,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 6 / team rank 9, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-06-3",
+      "entryId": "iz22-entry-06",
+      "timeSeconds": 3852,
+      "rank": 10,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 6 / team rank 9, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-06-4",
+      "entryId": "iz22-entry-06",
+      "timeSeconds": 4997,
+      "rank": 10,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 6 / team rank 9, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-06-5",
+      "entryId": "iz22-entry-06",
+      "timeSeconds": 6190,
+      "rank": 9,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 6 / team rank 9, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-06-6",
+      "entryId": "iz22-entry-06",
+      "timeSeconds": 8015,
+      "rank": 9,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 6 / team rank 9, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-16-1",
+      "entryId": "iz22-entry-16",
+      "timeSeconds": 1370,
+      "rank": 4,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 16 / team rank 10, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-16-2",
+      "entryId": "iz22-entry-16",
+      "timeSeconds": 2338,
+      "rank": 6,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 16 / team rank 10, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-16-3",
+      "entryId": "iz22-entry-16",
+      "timeSeconds": 3843,
+      "rank": 9,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 16 / team rank 10, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-16-4",
+      "entryId": "iz22-entry-16",
+      "timeSeconds": 4985,
+      "rank": 9,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 16 / team rank 10, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-16-5",
+      "entryId": "iz22-entry-16",
+      "timeSeconds": 6190,
+      "rank": 10,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 16 / team rank 10, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-16-6",
+      "entryId": "iz22-entry-16",
+      "timeSeconds": 8067,
+      "rank": 10,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 16 / team rank 10, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-11-1",
+      "entryId": "iz22-entry-11",
+      "timeSeconds": 1446,
+      "rank": 15,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 11 / team rank 11, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-11-2",
+      "entryId": "iz22-entry-11",
+      "timeSeconds": 2421,
+      "rank": 13,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 11 / team rank 11, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-11-3",
+      "entryId": "iz22-entry-11",
+      "timeSeconds": 3920,
+      "rank": 13,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 11 / team rank 11, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-11-4",
+      "entryId": "iz22-entry-11",
+      "timeSeconds": 5057,
+      "rank": 11,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 11 / team rank 11, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-11-5",
+      "entryId": "iz22-entry-11",
+      "timeSeconds": 6273,
+      "rank": 11,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 11 / team rank 11, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-11-6",
+      "entryId": "iz22-entry-11",
+      "timeSeconds": 8140,
+      "rank": 11,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 11 / team rank 11, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-17-1",
+      "entryId": "iz22-entry-17",
+      "timeSeconds": 1409,
+      "rank": 12,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 17 / team rank 12, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-17-2",
+      "entryId": "iz22-entry-17",
+      "timeSeconds": 2416,
+      "rank": 12,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 17 / team rank 12, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-17-3",
+      "entryId": "iz22-entry-17",
+      "timeSeconds": 3916,
+      "rank": 11,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 17 / team rank 12, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-17-4",
+      "entryId": "iz22-entry-17",
+      "timeSeconds": 5113,
+      "rank": 13,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 17 / team rank 12, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-17-5",
+      "entryId": "iz22-entry-17",
+      "timeSeconds": 6411,
+      "rank": 13,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 17 / team rank 12, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-17-6",
+      "entryId": "iz22-entry-17",
+      "timeSeconds": 8289,
+      "rank": 12,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 17 / team rank 12, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-19-1",
+      "entryId": "iz22-entry-19",
+      "timeSeconds": 1399,
+      "rank": 11,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 19 / team rank 13, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-19-2",
+      "entryId": "iz22-entry-19",
+      "timeSeconds": 2403,
+      "rank": 11,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 19 / team rank 13, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-19-3",
+      "entryId": "iz22-entry-19",
+      "timeSeconds": 3918,
+      "rank": 12,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 19 / team rank 13, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-19-4",
+      "entryId": "iz22-entry-19",
+      "timeSeconds": 5112,
+      "rank": 12,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 19 / team rank 13, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-19-5",
+      "entryId": "iz22-entry-19",
+      "timeSeconds": 6356,
+      "rank": 12,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 19 / team rank 13, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-19-6",
+      "entryId": "iz22-entry-19",
+      "timeSeconds": 8293,
+      "rank": 13,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 19 / team rank 13, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-15-1",
+      "entryId": "iz22-entry-15",
+      "timeSeconds": 1451,
+      "rank": 17,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-15-2",
+      "entryId": "iz22-entry-15",
+      "timeSeconds": 2464,
+      "rank": 16,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-15-3",
+      "entryId": "iz22-entry-15",
+      "timeSeconds": 3994,
+      "rank": 15,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-15-4",
+      "entryId": "iz22-entry-15",
+      "timeSeconds": 5177,
+      "rank": 15,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-15-5",
+      "entryId": "iz22-entry-15",
+      "timeSeconds": 6416,
+      "rank": 14,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-15-6",
+      "entryId": "iz22-entry-15",
+      "timeSeconds": 8299,
+      "rank": 14,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-14-1",
+      "entryId": "iz22-entry-14",
+      "timeSeconds": 1463,
+      "rank": 18,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-14-2",
+      "entryId": "iz22-entry-14",
+      "timeSeconds": 2486,
+      "rank": 18,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-14-3",
+      "entryId": "iz22-entry-14",
+      "timeSeconds": 4032,
+      "rank": 16,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-14-4",
+      "entryId": "iz22-entry-14",
+      "timeSeconds": 5206,
+      "rank": 17,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-14-5",
+      "entryId": "iz22-entry-14",
+      "timeSeconds": 6444,
+      "rank": 16,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-14-6",
+      "entryId": "iz22-entry-14",
+      "timeSeconds": 8324,
+      "rank": 15,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-01-1",
+      "entryId": "iz22-entry-01",
+      "timeSeconds": 1438,
+      "rank": 14,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 1 / team rank 16, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-01-2",
+      "entryId": "iz22-entry-01",
+      "timeSeconds": 2440,
+      "rank": 14,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 1 / team rank 16, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-01-3",
+      "entryId": "iz22-entry-01",
+      "timeSeconds": 3980,
+      "rank": 14,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 1 / team rank 16, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-01-4",
+      "entryId": "iz22-entry-01",
+      "timeSeconds": 5160,
+      "rank": 14,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 1 / team rank 16, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-01-5",
+      "entryId": "iz22-entry-01",
+      "timeSeconds": 6428,
+      "rank": 15,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 1 / team rank 16, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-01-6",
+      "entryId": "iz22-entry-01",
+      "timeSeconds": 8331,
+      "rank": 16,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 1 / team rank 16, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-18-1",
+      "entryId": "iz22-entry-18",
+      "timeSeconds": 1447,
+      "rank": 16,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 18 / team rank 17, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-18-2",
+      "entryId": "iz22-entry-18",
+      "timeSeconds": 2478,
+      "rank": 17,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 18 / team rank 17, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-18-3",
+      "entryId": "iz22-entry-18",
+      "timeSeconds": 4037,
+      "rank": 18,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 18 / team rank 17, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-18-4",
+      "entryId": "iz22-entry-18",
+      "timeSeconds": 5204,
+      "rank": 16,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 18 / team rank 17, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-18-5",
+      "entryId": "iz22-entry-18",
+      "timeSeconds": 6451,
+      "rank": 17,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 18 / team rank 17, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-18-6",
+      "entryId": "iz22-entry-18",
+      "timeSeconds": 8364,
+      "rank": 17,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 18 / team rank 17, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-20-1",
+      "entryId": "iz22-entry-20",
+      "timeSeconds": 1394,
+      "rank": 9,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 20 / team rank 18, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-20-2",
+      "entryId": "iz22-entry-20",
+      "timeSeconds": 2450,
+      "rank": 15,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 20 / team rank 18, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-20-3",
+      "entryId": "iz22-entry-20",
+      "timeSeconds": 4033,
+      "rank": 17,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 20 / team rank 18, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-20-4",
+      "entryId": "iz22-entry-20",
+      "timeSeconds": 5235,
+      "rank": 18,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 20 / team rank 18, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-20-5",
+      "entryId": "iz22-entry-20",
+      "timeSeconds": 6522,
+      "rank": 18,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 20 / team rank 18, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-20-6",
+      "entryId": "iz22-entry-20",
+      "timeSeconds": 8442,
+      "rank": 18,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 20 / team rank 18, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-13-1",
+      "entryId": "iz22-entry-13",
+      "timeSeconds": 1464,
+      "rank": 19,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 13 / team rank 19, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-13-2",
+      "entryId": "iz22-entry-13",
+      "timeSeconds": 2492,
+      "rank": 19,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 13 / team rank 19, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-13-3",
+      "entryId": "iz22-entry-13",
+      "timeSeconds": 4088,
+      "rank": 19,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 13 / team rank 19, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-13-4",
+      "entryId": "iz22-entry-13",
+      "timeSeconds": 5294,
+      "rank": 19,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 13 / team rank 19, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-13-5",
+      "entryId": "iz22-entry-13",
+      "timeSeconds": 6546,
+      "rank": 19,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 13 / team rank 19, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-13-6",
+      "entryId": "iz22-entry-13",
+      "timeSeconds": 8477,
+      "rank": 19,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 13 / team rank 19, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-02-1",
+      "entryId": "iz22-entry-02",
+      "timeSeconds": 1555,
+      "rank": 20,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 2 / team rank 20, section 1, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-02-2",
+      "entryId": "iz22-entry-02",
+      "timeSeconds": 2579,
+      "rank": 20,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 2 / team rank 20, section 2, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-02-3",
+      "entryId": "iz22-entry-02",
+      "timeSeconds": 4259,
+      "rank": 20,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 2 / team rank 20, section 3, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-02-4",
+      "entryId": "iz22-entry-02",
+      "timeSeconds": 5523,
+      "rank": 20,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 2 / team rank 20, section 4, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-02-5",
+      "entryId": "iz22-entry-02",
+      "timeSeconds": 6857,
+      "rank": 20,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 2 / team rank 20, section 5, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "resultId": "iz22-result-02-6",
+      "entryId": "iz22-entry-02",
+      "timeSeconds": 8769,
+      "rank": 20,
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 2 / team rank 20, section 6, second row",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    }
+  ],
+  "honors": [
+    {
+      "id": "iz22-result-05-2/section-award",
+      "resultId": "iz22-result-05-2",
+      "type": "section-award",
+      "sourceId": "izumo-2022-honors",
+      "locator": "PDF p.1 大会結果（2）区間賞, 2区",
+      "revision": "Verified original, SHA-256 6b0355ae5b5cc7b246dc5d40a13d42d4eace35774bc292bef1be78ef71455a4f"
+    },
+    {
+      "id": "iz22-result-05-2/section-record",
+      "resultId": "iz22-result-05-2",
+      "type": "section-record",
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 5 / team rank 1, section 2, third row; bold italic under PDF legend 太字斜体＝大会新記録",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "id": "iz22-result-05-5/section-award",
+      "resultId": "iz22-result-05-5",
+      "type": "section-award",
+      "sourceId": "izumo-2022-honors",
+      "locator": "PDF p.1 大会結果（2）区間賞, 5区",
+      "revision": "Verified original, SHA-256 6b0355ae5b5cc7b246dc5d40a13d42d4eace35774bc292bef1be78ef71455a4f"
+    },
+    {
+      "id": "iz22-result-05-6/section-award",
+      "resultId": "iz22-result-05-6",
+      "type": "section-award",
+      "sourceId": "izumo-2022-honors",
+      "locator": "PDF p.1 大会結果（2）区間賞, 6区",
+      "revision": "Verified original, SHA-256 6b0355ae5b5cc7b246dc5d40a13d42d4eace35774bc292bef1be78ef71455a4f"
+    },
+    {
+      "id": "iz22-result-10-2/section-record",
+      "resultId": "iz22-result-10-2",
+      "type": "section-record",
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 10 / team rank 2, section 2, third row; bold italic under PDF legend 太字斜体＝大会新記録",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "id": "iz22-result-10-4/section-award",
+      "resultId": "iz22-result-10-4",
+      "type": "section-award",
+      "sourceId": "izumo-2022-honors",
+      "locator": "PDF p.1 大会結果（2）区間賞, 4区",
+      "revision": "Verified original, SHA-256 6b0355ae5b5cc7b246dc5d40a13d42d4eace35774bc292bef1be78ef71455a4f"
+    },
+    {
+      "id": "iz22-result-08-1/section-award",
+      "resultId": "iz22-result-08-1",
+      "type": "section-award",
+      "sourceId": "izumo-2022-honors",
+      "locator": "PDF p.1 大会結果（2）区間賞, 1区",
+      "revision": "Verified original, SHA-256 6b0355ae5b5cc7b246dc5d40a13d42d4eace35774bc292bef1be78ef71455a4f"
+    },
+    {
+      "id": "iz22-result-08-2/section-record",
+      "resultId": "iz22-result-08-2",
+      "type": "section-record",
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 8 / team rank 3, section 2, third row; bold italic under PDF legend 太字斜体＝大会新記録",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "id": "iz22-result-03-2/section-record",
+      "resultId": "iz22-result-03-2",
+      "type": "section-record",
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 3 / team rank 4, section 2, third row; bold italic under PDF legend 太字斜体＝大会新記録",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "id": "iz22-result-04-2/section-record",
+      "resultId": "iz22-result-04-2",
+      "type": "section-record",
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 2, third row; bold italic under PDF legend 太字斜体＝大会新記録",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "id": "iz22-result-09-2/section-record",
+      "resultId": "iz22-result-09-2",
+      "type": "section-record",
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 2, third row; bold italic under PDF legend 太字斜体＝大会新記録",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    },
+    {
+      "id": "iz22-result-09-3/section-award",
+      "resultId": "iz22-result-09-3",
+      "type": "section-award",
+      "sourceId": "izumo-2022-honors",
+      "locator": "PDF p.1 大会結果（2）区間賞, 3区",
+      "revision": "Verified original, SHA-256 6b0355ae5b5cc7b246dc5d40a13d42d4eace35774bc292bef1be78ef71455a4f"
+    },
+    {
+      "id": "iz22-result-09-3/section-record",
+      "resultId": "iz22-result-09-3",
+      "type": "section-record",
+      "sourceId": "izumo-2022-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 3, third row; bold italic under PDF legend 太字斜体＝大会新記録",
+      "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489"
+    }
+  ],
+  "notes": []
+}

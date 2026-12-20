@@ -37,7 +37,8 @@ test("race archives use the latest verified course, independent of catalog order
 
 test("winner history uses official final standings and totals, never the section winner", () => {
   const profile = getRaceProfile(database, "all-japan")!;
-  assert.equal(profile.archive.length, 4);
+  assert.deepEqual(profile.archive.map(({ edition }) => edition.year),
+    [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019]);
   const aj24 = profile.archive.find(
     (item) => item.edition.id === "all-japan-2024",
   )!;

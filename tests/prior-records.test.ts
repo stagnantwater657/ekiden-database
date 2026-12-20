@@ -11,7 +11,7 @@ import { buildEditionScoreboard, getResultHonors } from "../lib/scoreboard.ts";
 
 test("every imported edition and section carries an explicit pre-race record state", () => {
   validatePriorRecords(database);
-  const expected = { hakone: 30, "all-japan": 32, izumo: 24 };
+  const expected = { hakone: 70, "all-japan": 64, izumo: 42 };
   for (const [raceId, sections] of Object.entries(expected)) {
     const editionIds = database.editions
       .filter((edition) => edition.raceId === raceId)
@@ -35,11 +35,11 @@ test("every imported edition and section carries an explicit pre-race record sta
   }
   assert.equal(
     priorSectionRecords.filter((record) => record.status === "verified").length,
-    86,
+    144,
   );
   assert.equal(
     priorSectionRecords.filter((record) => record.status !== "verified").length,
-    0,
+    32,
   );
 });
 
@@ -139,4 +139,14 @@ test("the Izumo 1区 record is attributed to the table that actually prints it",
     assert.equal(board.priorRecord!.sourceId, "iuau-iz26-results");
     assert.equal(board.priorRecord!.note, null);
   }
+});
+
+test("All Japan 2022 keeps both pre-race first-leg co-holders from the 53rd edition", () => {
+  const record = priorRecordFor("all-japan-2022", 1)!;
+  assert.equal(record.status, "verified");
+  assert.equal(record.timeSeconds, 1625);
+  assert.deepEqual(record.holders.map(({ year, editionNumber, universityId }) => [
+    year, editionNumber, universityId,
+  ]), [[2021, 53, "komazawa"], [2021, 53, "chuo"]]);
+  assert.equal(record.sourceId, "all-japan-2022-results");
 });

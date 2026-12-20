@@ -1,10 +1,21 @@
 import hk2024 from "./editions/hakone-2024.json" with { type: "json" };
 import hk2025 from "./editions/hakone-2025.json" with { type: "json" };
 import hk2026 from "./editions/hakone-2026.json" with { type: "json" };
+import iz2019 from "./editions/izumo-2019.json" with { type: "json" };
 import iz2023 from "./editions/izumo-2023.json" with { type: "json" };
 import iz2024 from "./editions/izumo-2024.json" with { type: "json" };
 import iz2025 from "./editions/izumo-2025.json" with { type: "json" };
 import iz2026 from "./editions/izumo-2026.json" with { type: "json" };
+import aj2019 from "./editions/all-japan-2019.json" with { type: "json" };
+import hk2020 from "./editions/hakone-2020.json" with { type: "json" };
+import aj2020 from "./editions/all-japan-2020.json" with { type: "json" };
+import hk2021 from "./editions/hakone-2021.json" with { type: "json" };
+import iz2021 from "./editions/izumo-2021.json" with { type: "json" };
+import aj2021 from "./editions/all-japan-2021.json" with { type: "json" };
+import hk2022 from "./editions/hakone-2022.json" with { type: "json" };
+import iz2022 from "./editions/izumo-2022.json" with { type: "json" };
+import aj2022 from "./editions/all-japan-2022.json" with { type: "json" };
+import hk2023 from "./editions/hakone-2023.json" with { type: "json" };
 import extraSources from "./sources.json" with { type: "json" };
 import aj2024 from "./all-japan-2024.json" with { type: "json" };
 import aj2023 from "./editions/all-japan-2023.json" with { type: "json" };
@@ -36,5 +47,5 @@ const legacy: EditionPresentation = {
   ),
   notes: [],
 };
-export const editionPresentations = [aj2023, legacy, aj2025, aj2026, iz2023, iz2024, iz2025, iz2026, hk2024, hk2025, hk2026] as EditionPresentation[];
+export const editionPresentations = [aj2023, legacy, aj2025, aj2026, iz2019, iz2023, iz2024, iz2025, iz2026, hk2024, hk2025, hk2026, aj2019, hk2020, aj2020, hk2021, iz2021, aj2021, hk2022, iz2022, aj2022, hk2023] as EditionPresentation[];
 export const presentationSources = extraSources as Source[];

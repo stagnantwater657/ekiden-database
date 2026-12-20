@@ -110,8 +110,16 @@ test("reviewed cards preserve every race, school roster and bookmark without dup
   assert.deepEqual(performances.results, before);
   const matches = (name: string) => searchAthleteDirectory(db, name).map(a => a.id);
   assert.deepEqual(matches("キムタイ"), ["athlete-aj24-06-3"]);
-  assert.equal(athleteArchive(db, "athlete-aj24-06-3")!.starts, 9);
-  assert.equal(athleteArchive(db, "athlete-aj24-06-3")!.needsReview, false);
+  const kimutai = athleteArchive(db, "athlete-aj24-06-3")!;
+  assert.equal(kimutai.starts, 10);
+  assert.equal(kimutai.needsReview, false);
+  const debut = kimutai.groups.flatMap(g => g.rows).find(r => r.id === "hk23-result-13-3")!;
+  assert.equal(debut.edition.id, "hakone-2023");
+  assert.equal(debut.section.number, 3);
+  assert.equal(debut.grade, "1");
+  assert.equal(debut.timeSeconds, 3761);
+  assert.equal(debut.rank, 11);
+  assert.equal(debut.university?.id, "josai");
   assert.deepEqual(matches("アロン キプランガット"), ["athlete-iz26-10-3"]);
   assert.equal(matches("森下翔太").length, 2);
   assert.equal(matches("佐藤匠").length, 2);
@@ -262,7 +270,7 @@ test("ordinary finishes are on the right cards and selection starts retain their
       ["2024-05-26", "15:09.19"], ["2024-04-28", "14:39.64"], ["2024-02-17", "30:34.75"], ["2023-05-28", "14:46.32"],
       ["2022-11-26", "15:24.79"], ["2022-10-22", "32:30.88"], ["2022-03-27", "31:39.25"],
       ["2021-11-14", "16:08.04"], ["2021-10-03", "15:12.45"]], "東海学連選抜"],
-    ["吉原諒", "athlete-aj23-19-4", 4, [["2026-11-29", "29:40.22"], ["2026-11-08", "14:06.68"], ["2026-10-17", "14:17.06"], ["2026-10-03", "14:27.64"], ["2026-06-20", "30:53.54"], ["2026-05-07", "30:17.30"], ["2026-04-18", "14:28.66"], ["2026-02-14", "30:46.41"], ["2026-02-14", "15:24.65"],
+    ["吉原諒", "athlete-aj23-19-4", 5, [["2026-11-29", "29:40.22"], ["2026-11-08", "14:06.68"], ["2026-10-17", "14:17.06"], ["2026-10-03", "14:27.64"], ["2026-06-20", "30:53.54"], ["2026-05-07", "30:17.30"], ["2026-04-18", "14:28.66"], ["2026-02-14", "30:46.41"], ["2026-02-14", "15:24.65"],
       ["2025-11-15", "29:31.03"], ["2025-09-14", "15:13.59"], ["2025-06-21", "30:43.81"], ["2025-04-20", "15:04.41"],
       ["2024-11-10", "14:18.12"], ["2024-05-24", "31:04.70"], ["2024-04-27", "14:59.22"], ["2024-02-17", "14:52.28"],
       ["2022-11-26", "14:58.75"], ["2021-12-05", "15:05.84"]], "東海学連選抜"],
@@ -285,6 +293,13 @@ test("ordinary finishes are on the right cards and selection starts retain their
     assert.equal(selection.university, null);
     assert.equal(selection.representingUniversityId ?? null, null);
   }
+  const historicalSelection = athleteArchive(db, "athlete-aj23-19-4")!.groups
+    .flatMap(g => g.rows).find(r => r.id === "aj22-result-27-5")!;
+  assert.equal(historicalSelection.team.name, "東海学連選抜");
+  assert.equal(historicalSelection.status, "reference");
+  assert.equal(historicalSelection.university, null);
+  assert.equal(historicalSelection.representingUniversityId, "nagoya");
+  assert.equal(historicalSelection.timeSeconds, 2419);
 });
 
 test("reject unknown or overlapping IDs, chains, wrong affiliations and two starts in one edition", () => {

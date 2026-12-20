@@ -1,0 +1,1996 @@
+{
+  "editionId": "all-japan-2020",
+  "reviewedAt": "2026-12-20",
+  "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df",
+  "sourceId": "all-japan-2020-results",
+  "cumulativeRankingBasis": "official-overall-elapsed",
+  "cumulative": [
+    {
+      "resultId": "aj20-result-03-1",
+      "entryId": "aj20-entry-03",
+      "timeSeconds": 1633,
+      "rank": 3,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.3（駒澤大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-03-2",
+      "entryId": "aj20-entry-03",
+      "timeSeconds": 3572,
+      "rank": 9,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.3（駒澤大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-03-3",
+      "entryId": "aj20-entry-03",
+      "timeSeconds": 5619,
+      "rank": 8,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.3（駒澤大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-03-4",
+      "entryId": "aj20-entry-03",
+      "timeSeconds": 7657,
+      "rank": 7,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.3（駒澤大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-03-5",
+      "entryId": "aj20-entry-03",
+      "timeSeconds": 9819,
+      "rank": 3,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.3（駒澤大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-03-6",
+      "entryId": "aj20-entry-03",
+      "timeSeconds": 12084,
+      "rank": 4,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.3（駒澤大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-03-7",
+      "entryId": "aj20-entry-03",
+      "timeSeconds": 15214,
+      "rank": 3,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.3（駒澤大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-03-8",
+      "entryId": "aj20-entry-03",
+      "timeSeconds": 18668,
+      "rank": 1,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.3（駒澤大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-01-1",
+      "entryId": "aj20-entry-01",
+      "timeSeconds": 1643,
+      "rank": 7,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.1（東海大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-01-2",
+      "entryId": "aj20-entry-01",
+      "timeSeconds": 3632,
+      "rank": 17,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.1（東海大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-01-3",
+      "entryId": "aj20-entry-01",
+      "timeSeconds": 5657,
+      "rank": 11,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.1（東海大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-01-4",
+      "entryId": "aj20-entry-01",
+      "timeSeconds": 7653,
+      "rank": 6,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.1（東海大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-01-5",
+      "entryId": "aj20-entry-01",
+      "timeSeconds": 9831,
+      "rank": 7,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.1（東海大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-01-6",
+      "entryId": "aj20-entry-01",
+      "timeSeconds": 12073,
+      "rank": 1,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.1（東海大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-01-7",
+      "entryId": "aj20-entry-01",
+      "timeSeconds": 15212,
+      "rank": 2,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.1（東海大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-01-8",
+      "entryId": "aj20-entry-01",
+      "timeSeconds": 18691,
+      "rank": 2,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.1（東海大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-13-1",
+      "entryId": "aj20-entry-13",
+      "timeSeconds": 1635,
+      "rank": 5,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.13（明治大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-13-2",
+      "entryId": "aj20-entry-13",
+      "timeSeconds": 3540,
+      "rank": 2,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.13（明治大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-13-3",
+      "entryId": "aj20-entry-13",
+      "timeSeconds": 5591,
+      "rank": 2,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.13（明治大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-13-4",
+      "entryId": "aj20-entry-13",
+      "timeSeconds": 7626,
+      "rank": 2,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.13（明治大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-13-5",
+      "entryId": "aj20-entry-13",
+      "timeSeconds": 9826,
+      "rank": 5,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.13（明治大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-13-6",
+      "entryId": "aj20-entry-13",
+      "timeSeconds": 12073,
+      "rank": 2,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.13（明治大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-13-7",
+      "entryId": "aj20-entry-13",
+      "timeSeconds": 15223,
+      "rank": 4,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.13（明治大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-13-8",
+      "entryId": "aj20-entry-13",
+      "timeSeconds": 18744,
+      "rank": 3,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.13（明治大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-02-1",
+      "entryId": "aj20-entry-02",
+      "timeSeconds": 1646,
+      "rank": 10,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.2（青山学院大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-02-2",
+      "entryId": "aj20-entry-02",
+      "timeSeconds": 3591,
+      "rank": 14,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.2（青山学院大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-02-3",
+      "entryId": "aj20-entry-02",
+      "timeSeconds": 5617,
+      "rank": 6,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.2（青山学院大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-02-4",
+      "entryId": "aj20-entry-02",
+      "timeSeconds": 7651,
+      "rank": 4,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.2（青山学院大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-02-5",
+      "entryId": "aj20-entry-02",
+      "timeSeconds": 9798,
+      "rank": 2,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.2（青山学院大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-02-6",
+      "entryId": "aj20-entry-02",
+      "timeSeconds": 12096,
+      "rank": 6,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.2（青山学院大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-02-7",
+      "entryId": "aj20-entry-02",
+      "timeSeconds": 15173,
+      "rank": 1,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.2（青山学院大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-02-8",
+      "entryId": "aj20-entry-02",
+      "timeSeconds": 18762,
+      "rank": 4,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.2（青山学院大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-06-1",
+      "entryId": "aj20-entry-06",
+      "timeSeconds": 1638,
+      "rank": 6,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.6（早稲田大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-06-2",
+      "entryId": "aj20-entry-06",
+      "timeSeconds": 3549,
+      "rank": 3,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.6（早稲田大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-06-3",
+      "entryId": "aj20-entry-06",
+      "timeSeconds": 5571,
+      "rank": 1,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.6（早稲田大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-06-4",
+      "entryId": "aj20-entry-06",
+      "timeSeconds": 7574,
+      "rank": 1,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.6（早稲田大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-06-5",
+      "entryId": "aj20-entry-06",
+      "timeSeconds": 9788,
+      "rank": 1,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.6（早稲田大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-06-6",
+      "entryId": "aj20-entry-06",
+      "timeSeconds": 12076,
+      "rank": 3,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.6（早稲田大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-06-7",
+      "entryId": "aj20-entry-06",
+      "timeSeconds": 15234,
+      "rank": 5,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.6（早稲田大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-06-8",
+      "entryId": "aj20-entry-06",
+      "timeSeconds": 18784,
+      "rank": 5,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.6（早稲田大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-05-1",
+      "entryId": "aj20-entry-05",
+      "timeSeconds": 1645,
+      "rank": 9,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.5（東洋大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-05-2",
+      "entryId": "aj20-entry-05",
+      "timeSeconds": 3564,
+      "rank": 7,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.5（東洋大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-05-3",
+      "entryId": "aj20-entry-05",
+      "timeSeconds": 5618,
+      "rank": 7,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.5（東洋大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-05-4",
+      "entryId": "aj20-entry-05",
+      "timeSeconds": 7652,
+      "rank": 5,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.5（東洋大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-05-5",
+      "entryId": "aj20-entry-05",
+      "timeSeconds": 9824,
+      "rank": 4,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.5（東洋大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-05-6",
+      "entryId": "aj20-entry-05",
+      "timeSeconds": 12093,
+      "rank": 5,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.5（東洋大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-05-7",
+      "entryId": "aj20-entry-05",
+      "timeSeconds": 15287,
+      "rank": 7,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.5（東洋大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-05-8",
+      "entryId": "aj20-entry-05",
+      "timeSeconds": 18795,
+      "rank": 6,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.5（東洋大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-08-1",
+      "entryId": "aj20-entry-08",
+      "timeSeconds": 1654,
+      "rank": 18,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.8（帝京大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-08-2",
+      "entryId": "aj20-entry-08",
+      "timeSeconds": 3582,
+      "rank": 11,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.8（帝京大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-08-3",
+      "entryId": "aj20-entry-08",
+      "timeSeconds": 5616,
+      "rank": 5,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.8（帝京大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-08-4",
+      "entryId": "aj20-entry-08",
+      "timeSeconds": 7712,
+      "rank": 11,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.8（帝京大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-08-5",
+      "entryId": "aj20-entry-08",
+      "timeSeconds": 9914,
+      "rank": 9,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.8（帝京大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-08-6",
+      "entryId": "aj20-entry-08",
+      "timeSeconds": 12177,
+      "rank": 8,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.8（帝京大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-08-7",
+      "entryId": "aj20-entry-08",
+      "timeSeconds": 15311,
+      "rank": 8,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.8（帝京大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-08-8",
+      "entryId": "aj20-entry-08",
+      "timeSeconds": 18880,
+      "rank": 7,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.8（帝京大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-14-1",
+      "entryId": "aj20-entry-14",
+      "timeSeconds": 1627,
+      "rank": 1,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.14（順天堂大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-14-2",
+      "entryId": "aj20-entry-14",
+      "timeSeconds": 3575,
+      "rank": 10,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.14（順天堂大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-14-3",
+      "entryId": "aj20-entry-14",
+      "timeSeconds": 5630,
+      "rank": 10,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.14（順天堂大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-14-4",
+      "entryId": "aj20-entry-14",
+      "timeSeconds": 7644,
+      "rank": 3,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.14（順天堂大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-14-5",
+      "entryId": "aj20-entry-14",
+      "timeSeconds": 9827,
+      "rank": 6,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.14（順天堂大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-14-6",
+      "entryId": "aj20-entry-14",
+      "timeSeconds": 12106,
+      "rank": 7,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.14（順天堂大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-14-7",
+      "entryId": "aj20-entry-14",
+      "timeSeconds": 15274,
+      "rank": 6,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.14（順天堂大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-14-8",
+      "entryId": "aj20-entry-14",
+      "timeSeconds": 18883,
+      "rank": 8,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.14（順天堂大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-07-1",
+      "entryId": "aj20-entry-07",
+      "timeSeconds": 1635,
+      "rank": 4,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.7（國學院大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-07-2",
+      "entryId": "aj20-entry-07",
+      "timeSeconds": 3551,
+      "rank": 5,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.7（國學院大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-07-3",
+      "entryId": "aj20-entry-07",
+      "timeSeconds": 5603,
+      "rank": 4,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.7（國學院大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-07-4",
+      "entryId": "aj20-entry-07",
+      "timeSeconds": 7669,
+      "rank": 8,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.7（國學院大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-07-5",
+      "entryId": "aj20-entry-07",
+      "timeSeconds": 9867,
+      "rank": 8,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.7（國學院大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-07-6",
+      "entryId": "aj20-entry-07",
+      "timeSeconds": 12190,
+      "rank": 9,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.7（國學院大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-07-7",
+      "entryId": "aj20-entry-07",
+      "timeSeconds": 15331,
+      "rank": 9,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.7（國學院大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-07-8",
+      "entryId": "aj20-entry-07",
+      "timeSeconds": 18916,
+      "rank": 9,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.7（國學院大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-04-1",
+      "entryId": "aj20-entry-04",
+      "timeSeconds": 1650,
+      "rank": 13,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.4（東京国際大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-04-2",
+      "entryId": "aj20-entry-04",
+      "timeSeconds": 3570,
+      "rank": 8,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.4（東京国際大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-04-3",
+      "entryId": "aj20-entry-04",
+      "timeSeconds": 5677,
+      "rank": 14,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.4（東京国際大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-04-4",
+      "entryId": "aj20-entry-04",
+      "timeSeconds": 7757,
+      "rank": 12,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.4（東京国際大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-04-5",
+      "entryId": "aj20-entry-04",
+      "timeSeconds": 9986,
+      "rank": 11,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.4（東京国際大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-04-6",
+      "entryId": "aj20-entry-04",
+      "timeSeconds": 12317,
+      "rank": 11,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.4（東京国際大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-04-7",
+      "entryId": "aj20-entry-04",
+      "timeSeconds": 15551,
+      "rank": 12,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.4（東京国際大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-04-8",
+      "entryId": "aj20-entry-04",
+      "timeSeconds": 19025,
+      "rank": 10,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.4（東京国際大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-12-1",
+      "entryId": "aj20-entry-12",
+      "timeSeconds": 1652,
+      "rank": 15,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.12（中央学院大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-12-2",
+      "entryId": "aj20-entry-12",
+      "timeSeconds": 3601,
+      "rank": 15,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.12（中央学院大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-12-3",
+      "entryId": "aj20-entry-12",
+      "timeSeconds": 5667,
+      "rank": 13,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.12（中央学院大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-12-4",
+      "entryId": "aj20-entry-12",
+      "timeSeconds": 7816,
+      "rank": 14,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.12（中央学院大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-12-5",
+      "entryId": "aj20-entry-12",
+      "timeSeconds": 10036,
+      "rank": 14,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.12（中央学院大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-12-6",
+      "entryId": "aj20-entry-12",
+      "timeSeconds": 12393,
+      "rank": 14,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.12（中央学院大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-12-7",
+      "entryId": "aj20-entry-12",
+      "timeSeconds": 15609,
+      "rank": 14,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.12（中央学院大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-12-8",
+      "entryId": "aj20-entry-12",
+      "timeSeconds": 19165,
+      "rank": 11,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.12（中央学院大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-16-1",
+      "entryId": "aj20-entry-16",
+      "timeSeconds": 1653,
+      "rank": 17,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.16（日本体育大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-16-2",
+      "entryId": "aj20-entry-16",
+      "timeSeconds": 3552,
+      "rank": 6,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.16（日本体育大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-16-3",
+      "entryId": "aj20-entry-16",
+      "timeSeconds": 5621,
+      "rank": 9,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.16（日本体育大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-16-4",
+      "entryId": "aj20-entry-16",
+      "timeSeconds": 7710,
+      "rank": 10,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.16（日本体育大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-16-5",
+      "entryId": "aj20-entry-16",
+      "timeSeconds": 9930,
+      "rank": 10,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.16（日本体育大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-16-6",
+      "entryId": "aj20-entry-16",
+      "timeSeconds": 12256,
+      "rank": 10,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.16（日本体育大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-16-7",
+      "entryId": "aj20-entry-16",
+      "timeSeconds": 15488,
+      "rank": 10,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.16（日本体育大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-16-8",
+      "entryId": "aj20-entry-16",
+      "timeSeconds": 19175,
+      "rank": 12,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.16（日本体育大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-15-1",
+      "entryId": "aj20-entry-15",
+      "timeSeconds": 1643,
+      "rank": 8,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.15（山梨学院大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-15-2",
+      "entryId": "aj20-entry-15",
+      "timeSeconds": 3584,
+      "rank": 12,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.15（山梨学院大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-15-3",
+      "entryId": "aj20-entry-15",
+      "timeSeconds": 5775,
+      "rank": 19,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.15（山梨学院大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-15-4",
+      "entryId": "aj20-entry-15",
+      "timeSeconds": 7864,
+      "rank": 15,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.15（山梨学院大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-15-5",
+      "entryId": "aj20-entry-15",
+      "timeSeconds": 10102,
+      "rank": 15,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.15（山梨学院大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-15-6",
+      "entryId": "aj20-entry-15",
+      "timeSeconds": 12519,
+      "rank": 16,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.15（山梨学院大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-15-7",
+      "entryId": "aj20-entry-15",
+      "timeSeconds": 15636,
+      "rank": 16,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.15（山梨学院大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-15-8",
+      "entryId": "aj20-entry-15",
+      "timeSeconds": 19203,
+      "rank": 13,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.15（山梨学院大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-11-1",
+      "entryId": "aj20-entry-11",
+      "timeSeconds": 1651,
+      "rank": 14,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.11（日本大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-11-2",
+      "entryId": "aj20-entry-11",
+      "timeSeconds": 3612,
+      "rank": 16,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.11（日本大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-11-3",
+      "entryId": "aj20-entry-11",
+      "timeSeconds": 5742,
+      "rank": 16,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.11（日本大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-11-4",
+      "entryId": "aj20-entry-11",
+      "timeSeconds": 7877,
+      "rank": 16,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.11（日本大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-11-5",
+      "entryId": "aj20-entry-11",
+      "timeSeconds": 10104,
+      "rank": 16,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.11（日本大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-11-6",
+      "entryId": "aj20-entry-11",
+      "timeSeconds": 12380,
+      "rank": 13,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.11（日本大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-11-7",
+      "entryId": "aj20-entry-11",
+      "timeSeconds": 15489,
+      "rank": 11,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.11（日本大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-11-8",
+      "entryId": "aj20-entry-11",
+      "timeSeconds": 19241,
+      "rank": 14,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.11（日本大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-20-1",
+      "entryId": "aj20-entry-20",
+      "timeSeconds": 1653,
+      "rank": 16,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.20（立命館大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-20-2",
+      "entryId": "aj20-entry-20",
+      "timeSeconds": 3586,
+      "rank": 13,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.20（立命館大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-20-3",
+      "entryId": "aj20-entry-20",
+      "timeSeconds": 5661,
+      "rank": 12,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.20（立命館大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-20-4",
+      "entryId": "aj20-entry-20",
+      "timeSeconds": 7760,
+      "rank": 13,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.20（立命館大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-20-5",
+      "entryId": "aj20-entry-20",
+      "timeSeconds": 10001,
+      "rank": 13,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.20（立命館大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-20-6",
+      "entryId": "aj20-entry-20",
+      "timeSeconds": 12347,
+      "rank": 12,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.20（立命館大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-20-7",
+      "entryId": "aj20-entry-20",
+      "timeSeconds": 15588,
+      "rank": 13,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.20（立命館大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-20-8",
+      "entryId": "aj20-entry-20",
+      "timeSeconds": 19346,
+      "rank": 15,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.20（立命館大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-17-1",
+      "entryId": "aj20-entry-17",
+      "timeSeconds": 1630,
+      "rank": 2,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.17（城西大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-17-2",
+      "entryId": "aj20-entry-17",
+      "timeSeconds": 3527,
+      "rank": 1,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.17（城西大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-17-3",
+      "entryId": "aj20-entry-17",
+      "timeSeconds": 5602,
+      "rank": 3,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.17（城西大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-17-4",
+      "entryId": "aj20-entry-17",
+      "timeSeconds": 7709,
+      "rank": 9,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.17（城西大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-17-5",
+      "entryId": "aj20-entry-17",
+      "timeSeconds": 9997,
+      "rank": 12,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.17（城西大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-17-6",
+      "entryId": "aj20-entry-17",
+      "timeSeconds": 12402,
+      "rank": 15,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.17（城西大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-17-7",
+      "entryId": "aj20-entry-17",
+      "timeSeconds": 15621,
+      "rank": 15,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.17（城西大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-17-8",
+      "entryId": "aj20-entry-17",
+      "timeSeconds": 19409,
+      "rank": 16,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.17（城西大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-19-1",
+      "entryId": "aj20-entry-19",
+      "timeSeconds": 1666,
+      "rank": 21,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.19（皇學館大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-19-2",
+      "entryId": "aj20-entry-19",
+      "timeSeconds": 3550,
+      "rank": 4,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.19（皇學館大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-19-3",
+      "entryId": "aj20-entry-19",
+      "timeSeconds": 5707,
+      "rank": 15,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.19（皇學館大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-19-4",
+      "entryId": "aj20-entry-19",
+      "timeSeconds": 7904,
+      "rank": 18,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.19（皇學館大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-19-5",
+      "entryId": "aj20-entry-19",
+      "timeSeconds": 10202,
+      "rank": 17,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.19（皇學館大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-19-6",
+      "entryId": "aj20-entry-19",
+      "timeSeconds": 12656,
+      "rank": 18,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.19（皇學館大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-19-7",
+      "entryId": "aj20-entry-19",
+      "timeSeconds": 15968,
+      "rank": 17,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.19（皇學館大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-19-8",
+      "entryId": "aj20-entry-19",
+      "timeSeconds": 19645,
+      "rank": 17,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.19（皇學館大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-21-1",
+      "entryId": "aj20-entry-21",
+      "timeSeconds": 1700,
+      "rank": 24,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.21（関西学院大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-21-2",
+      "entryId": "aj20-entry-21",
+      "timeSeconds": 3705,
+      "rank": 22,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.21（関西学院大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-21-3",
+      "entryId": "aj20-entry-21",
+      "timeSeconds": 5753,
+      "rank": 17,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.21（関西学院大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-21-4",
+      "entryId": "aj20-entry-21",
+      "timeSeconds": 7894,
+      "rank": 17,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.21（関西学院大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-21-5",
+      "entryId": "aj20-entry-21",
+      "timeSeconds": 10203,
+      "rank": 18,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.21（関西学院大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-21-6",
+      "entryId": "aj20-entry-21",
+      "timeSeconds": 12636,
+      "rank": 17,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.21（関西学院大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-21-7",
+      "entryId": "aj20-entry-21",
+      "timeSeconds": 16014,
+      "rank": 19,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.21（関西学院大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-21-8",
+      "entryId": "aj20-entry-21",
+      "timeSeconds": 19655,
+      "rank": 18,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.21（関西学院大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-23-1",
+      "entryId": "aj20-entry-23",
+      "timeSeconds": 1672,
+      "rank": 22,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.23（びわこ学院大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-23-2",
+      "entryId": "aj20-entry-23",
+      "timeSeconds": 3722,
+      "rank": 23,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.23（びわこ学院大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-23-3",
+      "entryId": "aj20-entry-23",
+      "timeSeconds": 5880,
+      "rank": 23,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.23（びわこ学院大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-23-4",
+      "entryId": "aj20-entry-23",
+      "timeSeconds": 8051,
+      "rank": 22,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.23（びわこ学院大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-23-5",
+      "entryId": "aj20-entry-23",
+      "timeSeconds": 10350,
+      "rank": 21,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.23（びわこ学院大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-23-6",
+      "entryId": "aj20-entry-23",
+      "timeSeconds": 12758,
+      "rank": 20,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.23（びわこ学院大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-23-7",
+      "entryId": "aj20-entry-23",
+      "timeSeconds": 16037,
+      "rank": 20,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.23（びわこ学院大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-23-8",
+      "entryId": "aj20-entry-23",
+      "timeSeconds": 19775,
+      "rank": 19,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.23（びわこ学院大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-24-1",
+      "entryId": "aj20-entry-24",
+      "timeSeconds": 1657,
+      "rank": 20,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.24（広島経済大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-24-2",
+      "entryId": "aj20-entry-24",
+      "timeSeconds": 3644,
+      "rank": 19,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.24（広島経済大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-24-3",
+      "entryId": "aj20-entry-24",
+      "timeSeconds": 5839,
+      "rank": 20,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.24（広島経済大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-24-4",
+      "entryId": "aj20-entry-24",
+      "timeSeconds": 8051,
+      "rank": 21,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.24（広島経済大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-24-5",
+      "entryId": "aj20-entry-24",
+      "timeSeconds": 10344,
+      "rank": 20,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.24（広島経済大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-24-6",
+      "entryId": "aj20-entry-24",
+      "timeSeconds": 12726,
+      "rank": 19,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.24（広島経済大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-24-7",
+      "entryId": "aj20-entry-24",
+      "timeSeconds": 16167,
+      "rank": 21,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.24（広島経済大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-24-8",
+      "entryId": "aj20-entry-24",
+      "timeSeconds": 19923,
+      "rank": 20,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.24（広島経済大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-22-1",
+      "entryId": "aj20-entry-22",
+      "timeSeconds": 1649,
+      "rank": 12,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.22（京都産業大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-22-2",
+      "entryId": "aj20-entry-22",
+      "timeSeconds": 3637,
+      "rank": 18,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.22（京都産業大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-22-3",
+      "entryId": "aj20-entry-22",
+      "timeSeconds": 5764,
+      "rank": 18,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.22（京都産業大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-22-4",
+      "entryId": "aj20-entry-22",
+      "timeSeconds": 7931,
+      "rank": 19,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.22（京都産業大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-22-5",
+      "entryId": "aj20-entry-22",
+      "timeSeconds": 10286,
+      "rank": 19,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.22（京都産業大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-22-6",
+      "entryId": "aj20-entry-22",
+      "timeSeconds": 12762,
+      "rank": 21,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.22（京都産業大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-22-7",
+      "entryId": "aj20-entry-22",
+      "timeSeconds": 15989,
+      "rank": 18,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.22（京都産業大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-22-8",
+      "entryId": "aj20-entry-22",
+      "timeSeconds": 19953,
+      "rank": 21,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.22（京都産業大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-18-1",
+      "entryId": "aj20-entry-18",
+      "timeSeconds": 1696,
+      "rank": 23,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.18（信州大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-18-2",
+      "entryId": "aj20-entry-18",
+      "timeSeconds": 3729,
+      "rank": 24,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.18（信州大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-18-3",
+      "entryId": "aj20-entry-18",
+      "timeSeconds": 5905,
+      "rank": 24,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.18（信州大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-18-4",
+      "entryId": "aj20-entry-18",
+      "timeSeconds": 8179,
+      "rank": 24,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.18（信州大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-18-5",
+      "entryId": "aj20-entry-18",
+      "timeSeconds": 10482,
+      "rank": 23,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.18（信州大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-18-6",
+      "entryId": "aj20-entry-18",
+      "timeSeconds": 13011,
+      "rank": 23,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.18（信州大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-18-7",
+      "entryId": "aj20-entry-18",
+      "timeSeconds": 16402,
+      "rank": 23,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.18（信州大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-18-8",
+      "entryId": "aj20-entry-18",
+      "timeSeconds": 20185,
+      "rank": 22,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.18（信州大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-09-1",
+      "entryId": "aj20-entry-09",
+      "timeSeconds": 1649,
+      "rank": 11,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.9（札幌学院大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-09-2",
+      "entryId": "aj20-entry-09",
+      "timeSeconds": 3671,
+      "rank": 21,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.9（札幌学院大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-09-3",
+      "entryId": "aj20-entry-09",
+      "timeSeconds": 5879,
+      "rank": 22,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.9（札幌学院大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-09-4",
+      "entryId": "aj20-entry-09",
+      "timeSeconds": 8042,
+      "rank": 20,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.9（札幌学院大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-09-5",
+      "entryId": "aj20-entry-09",
+      "timeSeconds": 10427,
+      "rank": 22,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.9（札幌学院大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-09-6",
+      "entryId": "aj20-entry-09",
+      "timeSeconds": 12916,
+      "rank": 22,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.9（札幌学院大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-09-7",
+      "entryId": "aj20-entry-09",
+      "timeSeconds": 16261,
+      "rank": 22,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.9（札幌学院大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-09-8",
+      "entryId": "aj20-entry-09",
+      "timeSeconds": 20216,
+      "rank": 23,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.9（札幌学院大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-25-1",
+      "entryId": "aj20-entry-25",
+      "timeSeconds": 1656,
+      "rank": 19,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.25（日本文理大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-25-2",
+      "entryId": "aj20-entry-25",
+      "timeSeconds": 3662,
+      "rank": 20,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.25（日本文理大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-25-3",
+      "entryId": "aj20-entry-25",
+      "timeSeconds": 5846,
+      "rank": 21,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.25（日本文理大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-25-4",
+      "entryId": "aj20-entry-25",
+      "timeSeconds": 8139,
+      "rank": 23,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.25（日本文理大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-25-5",
+      "entryId": "aj20-entry-25",
+      "timeSeconds": 10589,
+      "rank": 24,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.25（日本文理大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-25-6",
+      "entryId": "aj20-entry-25",
+      "timeSeconds": 13018,
+      "rank": 24,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.25（日本文理大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-25-7",
+      "entryId": "aj20-entry-25",
+      "timeSeconds": 16502,
+      "rank": 24,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.25（日本文理大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-25-8",
+      "entryId": "aj20-entry-25",
+      "timeSeconds": 20284,
+      "rank": 24,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.25（日本文理大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-10-1",
+      "entryId": "aj20-entry-10",
+      "timeSeconds": 1814,
+      "rank": 25,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.10（東北大）第1区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-10-2",
+      "entryId": "aj20-entry-10",
+      "timeSeconds": 4040,
+      "rank": 25,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.10（東北大）第2区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-10-3",
+      "entryId": "aj20-entry-10",
+      "timeSeconds": 6361,
+      "rank": 25,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.10（東北大）第3区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-10-4",
+      "entryId": "aj20-entry-10",
+      "timeSeconds": 8680,
+      "rank": 25,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.10（東北大）第4区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-10-5",
+      "entryId": "aj20-entry-10",
+      "timeSeconds": 11138,
+      "rank": 25,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.10（東北大）第5区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-10-6",
+      "entryId": "aj20-entry-10",
+      "timeSeconds": 13672,
+      "rank": 25,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.10（東北大）第6区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-10-7",
+      "entryId": "aj20-entry-10",
+      "timeSeconds": 17135,
+      "rank": 25,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.10（東北大）第7区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "resultId": "aj20-result-10-8",
+      "entryId": "aj20-entry-10",
+      "timeSeconds": 20858,
+      "rank": 25,
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.10（東北大）第8区 上段",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    }
+  ],
+  "honors": [
+    {
+      "id": "aj20-result-03-1/section-record",
+      "resultId": "aj20-result-03-1",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.3（駒澤大）第1区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-03-5/section-record",
+      "resultId": "aj20-result-03-5",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.3（駒澤大）第5区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-03-8/section-award",
+      "resultId": "aj20-result-03-8",
+      "type": "section-award",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.1 区間賞 第8区（表内第9行）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-01-1/section-record",
+      "resultId": "aj20-result-01-1",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.1（東海大）第1区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-01-4/section-record",
+      "resultId": "aj20-result-01-4",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.1（東海大）第4区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-01-4/section-award",
+      "resultId": "aj20-result-01-4",
+      "type": "section-award",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.1 区間賞 第4区（表内第5行）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-01-6/section-record",
+      "resultId": "aj20-result-01-6",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.1（東海大）第6区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-01-6/section-award",
+      "resultId": "aj20-result-01-6",
+      "type": "section-award",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.1 区間賞 第6区（表内第7行）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-13-1/section-record",
+      "resultId": "aj20-result-13-1",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.13（明治大）第1区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-02-5/section-record",
+      "resultId": "aj20-result-02-5",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.2（青山学院大）第5区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-02-5/section-award",
+      "resultId": "aj20-result-02-5",
+      "type": "section-award",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.1 区間賞 第5区（表内第6行）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-02-7/section-award",
+      "resultId": "aj20-result-02-7",
+      "type": "section-award",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.1 区間賞 第7区（表内第8行）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-06-1/section-record",
+      "resultId": "aj20-result-06-1",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.6（早稲田大）第1区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-06-3/section-award",
+      "resultId": "aj20-result-06-3",
+      "type": "section-award",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.1 区間賞 第3区（表内第4行）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-06-4/section-record",
+      "resultId": "aj20-result-06-4",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.6（早稲田大）第4区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-05-1/section-record-tie",
+      "resultId": "aj20-result-05-1",
+      "type": "section-record-tie",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.5（東洋大）第1区 下段 ○",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-14-1/section-record",
+      "resultId": "aj20-result-14-1",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.14（順天堂大）第1区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-14-1/section-award",
+      "resultId": "aj20-result-14-1",
+      "type": "section-award",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.1 区間賞 第1区（表内第2行）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-14-4/section-record",
+      "resultId": "aj20-result-14-4",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.14（順天堂大）第4区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-07-1/section-record",
+      "resultId": "aj20-result-07-1",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.7（國學院大）第1区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-15-1/section-record",
+      "resultId": "aj20-result-15-1",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.15（山梨学院大）第1区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-17-1/section-record",
+      "resultId": "aj20-result-17-1",
+      "type": "section-record",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.2 成績表 No.17（城西大）第1区 下段 ◎",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    },
+    {
+      "id": "aj20-result-19-2/section-award",
+      "resultId": "aj20-result-19-2",
+      "type": "section-award",
+      "sourceId": "all-japan-2020-results",
+      "locator": "PDF p.1 区間賞 第2区（表内第3行）",
+      "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df"
+    }
+  ],
+  "notes": []
+}

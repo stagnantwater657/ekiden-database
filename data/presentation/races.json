@@ -630,6 +630,94 @@
       "label": "第38回（2026）6区间路线，45.1 km",
       "sourceId": "iuau-iz26-results",
       "locator": "p.1 current section distances and record header"
+    },
+    {
+      "id": "izumo-2019-official-route",
+      "raceId": "izumo",
+      "courseEditionId": "izumo-2019",
+      "label": "第31回（2019）6区间路线，45.1 km",
+      "sourceId": "iuau-iz19-roster",
+      "locator": "PDF p.1; all six section distances in order; matched final results course heading"
+    },
+    {
+      "id": "all-japan-2019-official-route",
+      "raceId": "all-japan",
+      "courseEditionId": "all-japan-2019",
+      "label": "第51回（2019）8区间，106.8 km",
+      "sourceId": "all-japan-2019-results",
+      "locator": "Official section distances and event course heading"
+    },
+    {
+      "id": "hakone-2020-official-route",
+      "raceId": "hakone",
+      "courseEditionId": "hakone-2020",
+      "label": "第96回（2020）10区间，217.1 km",
+      "sourceId": "hakone-2020-results",
+      "locator": "Official race archive, see each cited team and section row"
+    },
+    {
+      "id": "all-japan-2020-official-route",
+      "raceId": "all-japan",
+      "courseEditionId": "all-japan-2020",
+      "label": "第52回（2020）8区间，106.8 km",
+      "sourceId": "all-japan-2020-results",
+      "locator": "Official section distances and event course heading"
+    },
+    {
+      "id": "hakone-2021-official-route",
+      "raceId": "hakone",
+      "courseEditionId": "hakone-2021",
+      "label": "第97回（2021）10区间，217.1 km",
+      "sourceId": "hakone-2021-results",
+      "locator": "Official race archive, see each cited team and section row"
+    },
+    {
+      "id": "izumo-2021-official-route",
+      "raceId": "izumo",
+      "courseEditionId": "izumo-2021",
+      "label": "第33回（2021）6区间，45.1 km",
+      "sourceId": "izumo-2021-lineup",
+      "locator": "p.1 definitive 2021-10-10 starting roster, section 1–6; reserves excluded"
+    },
+    {
+      "id": "all-japan-2021-official-route",
+      "raceId": "all-japan",
+      "courseEditionId": "all-japan-2021",
+      "label": "第53回（2021）8区间，106.8 km",
+      "sourceId": "all-japan-2021-results",
+      "locator": "Official section distances and event course heading"
+    },
+    {
+      "id": "hakone-2022-official-route",
+      "raceId": "hakone",
+      "courseEditionId": "hakone-2022",
+      "label": "第98回（2022）10区间，217.1 km",
+      "sourceId": "hakone-2022-results",
+      "locator": "Official race archive, see each cited team and section row"
+    },
+    {
+      "id": "izumo-2022-official-route",
+      "raceId": "izumo",
+      "courseEditionId": "izumo-2022",
+      "label": "第34回（2022）6区间，45.1 km",
+      "sourceId": "izumo-2022-lineup",
+      "locator": "p.1 definitive 2022-10-10 starting roster, section 1–6; reserves excluded"
+    },
+    {
+      "id": "all-japan-2022-official-route",
+      "raceId": "all-japan",
+      "courseEditionId": "all-japan-2022",
+      "label": "第54回（2022）8区间，106.8 km",
+      "sourceId": "all-japan-2022-results",
+      "locator": "Official section distances and event course heading"
+    },
+    {
+      "id": "hakone-2023-official-route",
+      "raceId": "hakone",
+      "courseEditionId": "hakone-2023",
+      "label": "第99回（2023）10区间，217.1 km",
+      "sourceId": "hakone-2023-results",
+      "locator": "Official race archive, see each cited team and section row"
     }
   ]
 }

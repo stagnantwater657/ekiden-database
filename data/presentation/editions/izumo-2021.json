@@ -1,0 +1,1140 @@
+{
+  "editionId": "izumo-2021",
+  "reviewedAt": "2026-12-20",
+  "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140",
+  "sourceId": "izumo-2021-results",
+  "cumulativeRankingBasis": "official-overall-elapsed",
+  "cumulative": [
+    {
+      "resultId": "iz21-result-13-1",
+      "entryId": "iz21-entry-13",
+      "timeSeconds": 1426,
+      "rank": 3,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 13 / team rank 1, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-13-2",
+      "entryId": "iz21-entry-13",
+      "timeSeconds": 2409,
+      "rank": 3,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 13 / team rank 1, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-13-3",
+      "entryId": "iz21-entry-13",
+      "timeSeconds": 3861,
+      "rank": 1,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 13 / team rank 1, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-13-4",
+      "entryId": "iz21-entry-13",
+      "timeSeconds": 5000,
+      "rank": 1,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 13 / team rank 1, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-13-5",
+      "entryId": "iz21-entry-13",
+      "timeSeconds": 6169,
+      "rank": 1,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 13 / team rank 1, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-13-6",
+      "entryId": "iz21-entry-13",
+      "timeSeconds": 7930,
+      "rank": 1,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 13 / team rank 1, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-07-1",
+      "entryId": "iz21-entry-07",
+      "timeSeconds": 1421,
+      "rank": 1,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 7 / team rank 2, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-07-2",
+      "entryId": "iz21-entry-07",
+      "timeSeconds": 2410,
+      "rank": 5,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 7 / team rank 2, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-07-3",
+      "entryId": "iz21-entry-07",
+      "timeSeconds": 3894,
+      "rank": 3,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 7 / team rank 2, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-07-4",
+      "entryId": "iz21-entry-07",
+      "timeSeconds": 5054,
+      "rank": 3,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 7 / team rank 2, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-07-5",
+      "entryId": "iz21-entry-07",
+      "timeSeconds": 6234,
+      "rank": 4,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 7 / team rank 2, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-07-6",
+      "entryId": "iz21-entry-07",
+      "timeSeconds": 8047,
+      "rank": 2,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 7 / team rank 2, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-06-1",
+      "entryId": "iz21-entry-06",
+      "timeSeconds": 1429,
+      "rank": 7,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 6 / team rank 3, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-06-2",
+      "entryId": "iz21-entry-06",
+      "timeSeconds": 2436,
+      "rank": 9,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 6 / team rank 3, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-06-3",
+      "entryId": "iz21-entry-06",
+      "timeSeconds": 3940,
+      "rank": 8,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 6 / team rank 3, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-06-4",
+      "entryId": "iz21-entry-06",
+      "timeSeconds": 5062,
+      "rank": 6,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 6 / team rank 3, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-06-5",
+      "entryId": "iz21-entry-06",
+      "timeSeconds": 6197,
+      "rank": 2,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 6 / team rank 3, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-06-6",
+      "entryId": "iz21-entry-06",
+      "timeSeconds": 8053,
+      "rank": 3,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 6 / team rank 3, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-12-1",
+      "entryId": "iz21-entry-12",
+      "timeSeconds": 1429,
+      "rank": 6,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 12 / team rank 4, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-12-2",
+      "entryId": "iz21-entry-12",
+      "timeSeconds": 2405,
+      "rank": 1,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 12 / team rank 4, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-12-3",
+      "entryId": "iz21-entry-12",
+      "timeSeconds": 3934,
+      "rank": 7,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 12 / team rank 4, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-12-4",
+      "entryId": "iz21-entry-12",
+      "timeSeconds": 5056,
+      "rank": 4,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 12 / team rank 4, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-12-5",
+      "entryId": "iz21-entry-12",
+      "timeSeconds": 6211,
+      "rank": 3,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 12 / team rank 4, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-12-6",
+      "entryId": "iz21-entry-12",
+      "timeSeconds": 8057,
+      "rank": 4,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 12 / team rank 4, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-04-1",
+      "entryId": "iz21-entry-04",
+      "timeSeconds": 1437,
+      "rank": 8,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-04-2",
+      "entryId": "iz21-entry-04",
+      "timeSeconds": 2419,
+      "rank": 6,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-04-3",
+      "entryId": "iz21-entry-04",
+      "timeSeconds": 3913,
+      "rank": 5,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-04-4",
+      "entryId": "iz21-entry-04",
+      "timeSeconds": 5095,
+      "rank": 8,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-04-5",
+      "entryId": "iz21-entry-04",
+      "timeSeconds": 6311,
+      "rank": 8,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-04-6",
+      "entryId": "iz21-entry-04",
+      "timeSeconds": 8093,
+      "rank": 5,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 4 / team rank 5, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-09-1",
+      "entryId": "iz21-entry-09",
+      "timeSeconds": 1425,
+      "rank": 2,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-09-2",
+      "entryId": "iz21-entry-09",
+      "timeSeconds": 2410,
+      "rank": 4,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-09-3",
+      "entryId": "iz21-entry-09",
+      "timeSeconds": 3904,
+      "rank": 4,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-09-4",
+      "entryId": "iz21-entry-09",
+      "timeSeconds": 5024,
+      "rank": 2,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-09-5",
+      "entryId": "iz21-entry-09",
+      "timeSeconds": 6252,
+      "rank": 5,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-09-6",
+      "entryId": "iz21-entry-09",
+      "timeSeconds": 8100,
+      "rank": 6,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 9 / team rank 6, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-05-1",
+      "entryId": "iz21-entry-05",
+      "timeSeconds": 1447,
+      "rank": 11,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 5 / team rank 7, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-05-2",
+      "entryId": "iz21-entry-05",
+      "timeSeconds": 2461,
+      "rank": 10,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 5 / team rank 7, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-05-3",
+      "entryId": "iz21-entry-05",
+      "timeSeconds": 3890,
+      "rank": 2,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 5 / team rank 7, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-05-4",
+      "entryId": "iz21-entry-05",
+      "timeSeconds": 5073,
+      "rank": 7,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 5 / team rank 7, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-05-5",
+      "entryId": "iz21-entry-05",
+      "timeSeconds": 6266,
+      "rank": 7,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 5 / team rank 7, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-05-6",
+      "entryId": "iz21-entry-05",
+      "timeSeconds": 8137,
+      "rank": 7,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 5 / team rank 7, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-11-1",
+      "entryId": "iz21-entry-11",
+      "timeSeconds": 1443,
+      "rank": 9,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 11 / team rank 8, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-11-2",
+      "entryId": "iz21-entry-11",
+      "timeSeconds": 2427,
+      "rank": 7,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 11 / team rank 8, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-11-3",
+      "entryId": "iz21-entry-11",
+      "timeSeconds": 3932,
+      "rank": 6,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 11 / team rank 8, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-11-4",
+      "entryId": "iz21-entry-11",
+      "timeSeconds": 5060,
+      "rank": 5,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 11 / team rank 8, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-11-5",
+      "entryId": "iz21-entry-11",
+      "timeSeconds": 6262,
+      "rank": 6,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 11 / team rank 8, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-11-6",
+      "entryId": "iz21-entry-11",
+      "timeSeconds": 8184,
+      "rank": 8,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 11 / team rank 8, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-08-1",
+      "entryId": "iz21-entry-08",
+      "timeSeconds": 1443,
+      "rank": 10,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 8 / team rank 9, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-08-2",
+      "entryId": "iz21-entry-08",
+      "timeSeconds": 2436,
+      "rank": 8,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 8 / team rank 9, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-08-3",
+      "entryId": "iz21-entry-08",
+      "timeSeconds": 3985,
+      "rank": 10,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 8 / team rank 9, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-08-4",
+      "entryId": "iz21-entry-08",
+      "timeSeconds": 5173,
+      "rank": 9,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 8 / team rank 9, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-08-5",
+      "entryId": "iz21-entry-08",
+      "timeSeconds": 6350,
+      "rank": 9,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 8 / team rank 9, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-08-6",
+      "entryId": "iz21-entry-08",
+      "timeSeconds": 8213,
+      "rank": 9,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 8 / team rank 9, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-10-1",
+      "entryId": "iz21-entry-10",
+      "timeSeconds": 1428,
+      "rank": 5,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 10 / team rank 10, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-10-2",
+      "entryId": "iz21-entry-10",
+      "timeSeconds": 2406,
+      "rank": 2,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 10 / team rank 10, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-10-3",
+      "entryId": "iz21-entry-10",
+      "timeSeconds": 3985,
+      "rank": 9,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 10 / team rank 10, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-10-4",
+      "entryId": "iz21-entry-10",
+      "timeSeconds": 5217,
+      "rank": 11,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 10 / team rank 10, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-10-5",
+      "entryId": "iz21-entry-10",
+      "timeSeconds": 6393,
+      "rank": 10,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 10 / team rank 10, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-10-6",
+      "entryId": "iz21-entry-10",
+      "timeSeconds": 8237,
+      "rank": 10,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 10 / team rank 10, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-16-1",
+      "entryId": "iz21-entry-16",
+      "timeSeconds": 1455,
+      "rank": 12,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 16 / team rank 11, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-16-2",
+      "entryId": "iz21-entry-16",
+      "timeSeconds": 2489,
+      "rank": 11,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 16 / team rank 11, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-16-3",
+      "entryId": "iz21-entry-16",
+      "timeSeconds": 4004,
+      "rank": 11,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 16 / team rank 11, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-16-4",
+      "entryId": "iz21-entry-16",
+      "timeSeconds": 5185,
+      "rank": 10,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 16 / team rank 11, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-16-5",
+      "entryId": "iz21-entry-16",
+      "timeSeconds": 6400,
+      "rank": 11,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 16 / team rank 11, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-16-6",
+      "entryId": "iz21-entry-16",
+      "timeSeconds": 8414,
+      "rank": 11,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 16 / team rank 11, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-18-1",
+      "entryId": "iz21-entry-18",
+      "timeSeconds": 1520,
+      "rank": 16,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 18 / team rank 12, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-18-2",
+      "entryId": "iz21-entry-18",
+      "timeSeconds": 2566,
+      "rank": 15,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 18 / team rank 12, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-18-3",
+      "entryId": "iz21-entry-18",
+      "timeSeconds": 4110,
+      "rank": 13,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 18 / team rank 12, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-18-4",
+      "entryId": "iz21-entry-18",
+      "timeSeconds": 5319,
+      "rank": 13,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 18 / team rank 12, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-18-5",
+      "entryId": "iz21-entry-18",
+      "timeSeconds": 6583,
+      "rank": 13,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 18 / team rank 12, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-18-6",
+      "entryId": "iz21-entry-18",
+      "timeSeconds": 8508,
+      "rank": 12,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 18 / team rank 12, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-17-1",
+      "entryId": "iz21-entry-17",
+      "timeSeconds": 1479,
+      "rank": 13,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 17 / team rank 13, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-17-2",
+      "entryId": "iz21-entry-17",
+      "timeSeconds": 2507,
+      "rank": 13,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 17 / team rank 13, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-17-3",
+      "entryId": "iz21-entry-17",
+      "timeSeconds": 4018,
+      "rank": 12,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 17 / team rank 13, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-17-4",
+      "entryId": "iz21-entry-17",
+      "timeSeconds": 5249,
+      "rank": 12,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 17 / team rank 13, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-17-5",
+      "entryId": "iz21-entry-17",
+      "timeSeconds": 6525,
+      "rank": 12,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 17 / team rank 13, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-17-6",
+      "entryId": "iz21-entry-17",
+      "timeSeconds": 8546,
+      "rank": 13,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 17 / team rank 13, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-15-1",
+      "entryId": "iz21-entry-15",
+      "timeSeconds": 1553,
+      "rank": 19,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-15-2",
+      "entryId": "iz21-entry-15",
+      "timeSeconds": 2607,
+      "rank": 17,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-15-3",
+      "entryId": "iz21-entry-15",
+      "timeSeconds": 4186,
+      "rank": 17,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-15-4",
+      "entryId": "iz21-entry-15",
+      "timeSeconds": 5392,
+      "rank": 16,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-15-5",
+      "entryId": "iz21-entry-15",
+      "timeSeconds": 6616,
+      "rank": 14,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-15-6",
+      "entryId": "iz21-entry-15",
+      "timeSeconds": 8587,
+      "rank": 14,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 15 / team rank 14, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-14-1",
+      "entryId": "iz21-entry-14",
+      "timeSeconds": 1492,
+      "rank": 14,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-14-2",
+      "entryId": "iz21-entry-14",
+      "timeSeconds": 2561,
+      "rank": 14,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-14-3",
+      "entryId": "iz21-entry-14",
+      "timeSeconds": 4126,
+      "rank": 14,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-14-4",
+      "entryId": "iz21-entry-14",
+      "timeSeconds": 5372,
+      "rank": 15,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-14-5",
+      "entryId": "iz21-entry-14",
+      "timeSeconds": 6620,
+      "rank": 15,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-14-6",
+      "entryId": "iz21-entry-14",
+      "timeSeconds": 8638,
+      "rank": 15,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 14 / team rank 15, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-19-1",
+      "entryId": "iz21-entry-19",
+      "timeSeconds": 1518,
+      "rank": 15,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 19 / team rank 16, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-19-2",
+      "entryId": "iz21-entry-19",
+      "timeSeconds": 2607,
+      "rank": 16,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 19 / team rank 16, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-19-3",
+      "entryId": "iz21-entry-19",
+      "timeSeconds": 4145,
+      "rank": 16,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 19 / team rank 16, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-19-4",
+      "entryId": "iz21-entry-19",
+      "timeSeconds": 5392,
+      "rank": 17,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 19 / team rank 16, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-19-5",
+      "entryId": "iz21-entry-19",
+      "timeSeconds": 6642,
+      "rank": 16,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 19 / team rank 16, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-19-6",
+      "entryId": "iz21-entry-19",
+      "timeSeconds": 8676,
+      "rank": 16,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 19 / team rank 16, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-01-1",
+      "entryId": "iz21-entry-01",
+      "timeSeconds": 1548,
+      "rank": 17,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 1 / team rank 17, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-01-2",
+      "entryId": "iz21-entry-01",
+      "timeSeconds": 2666,
+      "rank": 19,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 1 / team rank 17, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-01-3",
+      "entryId": "iz21-entry-01",
+      "timeSeconds": 4207,
+      "rank": 18,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 1 / team rank 17, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-01-4",
+      "entryId": "iz21-entry-01",
+      "timeSeconds": 5454,
+      "rank": 18,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 1 / team rank 17, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-01-5",
+      "entryId": "iz21-entry-01",
+      "timeSeconds": 6711,
+      "rank": 17,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 1 / team rank 17, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-01-6",
+      "entryId": "iz21-entry-01",
+      "timeSeconds": 8736,
+      "rank": 17,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 1 / team rank 17, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-03-1",
+      "entryId": "iz21-entry-03",
+      "timeSeconds": 1428,
+      "rank": 4,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 3 / team rank 18, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-03-2",
+      "entryId": "iz21-entry-03",
+      "timeSeconds": 2500,
+      "rank": 12,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 3 / team rank 18, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-03-3",
+      "entryId": "iz21-entry-03",
+      "timeSeconds": 4135,
+      "rank": 15,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 3 / team rank 18, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-03-4",
+      "entryId": "iz21-entry-03",
+      "timeSeconds": 5371,
+      "rank": 14,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 3 / team rank 18, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-03-5",
+      "entryId": "iz21-entry-03",
+      "timeSeconds": 6756,
+      "rank": 18,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 3 / team rank 18, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-03-6",
+      "entryId": "iz21-entry-03",
+      "timeSeconds": 8750,
+      "rank": 18,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 3 / team rank 18, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-02-1",
+      "entryId": "iz21-entry-02",
+      "timeSeconds": 1549,
+      "rank": 18,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 2 / team rank 19, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-02-2",
+      "entryId": "iz21-entry-02",
+      "timeSeconds": 2652,
+      "rank": 18,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 2 / team rank 19, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-02-3",
+      "entryId": "iz21-entry-02",
+      "timeSeconds": 4310,
+      "rank": 19,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 2 / team rank 19, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-02-4",
+      "entryId": "iz21-entry-02",
+      "timeSeconds": 5565,
+      "rank": 19,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 2 / team rank 19, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-02-5",
+      "entryId": "iz21-entry-02",
+      "timeSeconds": 6861,
+      "rank": 19,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 2 / team rank 19, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-02-6",
+      "entryId": "iz21-entry-02",
+      "timeSeconds": 8872,
+      "rank": 19,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 2 / team rank 19, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-20-1",
+      "entryId": "iz21-entry-20",
+      "timeSeconds": 1594,
+      "rank": 20,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 1, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-20-2",
+      "entryId": "iz21-entry-20",
+      "timeSeconds": 2682,
+      "rank": 20,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 2, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-20-3",
+      "entryId": "iz21-entry-20",
+      "timeSeconds": 4362,
+      "rank": 20,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 3, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-20-4",
+      "entryId": "iz21-entry-20",
+      "timeSeconds": 5642,
+      "rank": 20,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 4, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-20-5",
+      "entryId": "iz21-entry-20",
+      "timeSeconds": 6941,
+      "rank": 20,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 5, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    },
+    {
+      "resultId": "iz21-result-20-6",
+      "entryId": "iz21-entry-20",
+      "timeSeconds": 9042,
+      "rank": 20,
+      "sourceId": "izumo-2021-results",
+      "locator": "PDF p.1 bib 20 / team rank 20, section 6, second row",
+      "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140"
+    }
+  ],
+  "honors": [
+    {
+      "id": "iz21-result-13-6/section-award",
+      "resultId": "iz21-result-13-6",
+      "type": "section-award",
+      "sourceId": "izumo-2021-honors",
+      "locator": "PDF p.1 大会結果（2）区間賞, 6区",
+      "revision": "Verified original, SHA-256 c52585562212afce451acbf3f2997a85ca36b2a3acbace93995300d058b98d8a"
+    },
+    {
+      "id": "iz21-result-07-1/section-award",
+      "resultId": "iz21-result-07-1",
+      "type": "section-award",
+      "sourceId": "izumo-2021-honors",
+      "locator": "PDF p.1 大会結果（2）区間賞, 1区",
+      "revision": "Verified original, SHA-256 c52585562212afce451acbf3f2997a85ca36b2a3acbace93995300d058b98d8a"
+    },
+    {
+      "id": "iz21-result-06-5/section-award",
+      "resultId": "iz21-result-06-5",
+      "type": "section-award",
+      "sourceId": "izumo-2021-honors",
+      "locator": "PDF p.1 大会結果（2）区間賞, 5区",
+      "revision": "Verified original, SHA-256 c52585562212afce451acbf3f2997a85ca36b2a3acbace93995300d058b98d8a"
+    },
+    {
+      "id": "iz21-result-12-2/section-award",
+      "resultId": "iz21-result-12-2",
+      "type": "section-award",
+      "sourceId": "izumo-2021-honors",
+      "locator": "PDF p.1 大会結果（2）区間賞, 2区",
+      "revision": "Verified original, SHA-256 c52585562212afce451acbf3f2997a85ca36b2a3acbace93995300d058b98d8a"
+    },
+    {
+      "id": "iz21-result-09-4/section-award",
+      "resultId": "iz21-result-09-4",
+      "type": "section-award",
+      "sourceId": "izumo-2021-honors",
+      "locator": "PDF p.1 大会結果（2）区間賞, 4区",
+      "revision": "Verified original, SHA-256 c52585562212afce451acbf3f2997a85ca36b2a3acbace93995300d058b98d8a"
+    },
+    {
+      "id": "iz21-result-05-3/section-award",
+      "resultId": "iz21-result-05-3",
+      "type": "section-award",
+      "sourceId": "izumo-2021-honors",
+      "locator": "PDF p.1 大会結果（2）区間賞, 3区",
+      "revision": "Verified original, SHA-256 c52585562212afce451acbf3f2997a85ca36b2a3acbace93995300d058b98d8a"
+    }
+  ],
+  "notes": []
+}

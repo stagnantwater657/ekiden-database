@@ -3,6 +3,140 @@
   "rankingBasis": "Official cumulative elapsed ranking, never road passage order; null ranks remain unknown/ineligible",
   "editions": [
     {
+      "editionId": "all-japan-2019",
+      "editionNumber": 51,
+      "results": 216,
+      "cumulative": {
+        "official": 216,
+        "calculated": 0,
+        "missing": 0,
+        "officialTimeWithoutRank": 16
+      },
+      "priorRecords": {
+        "sections": 8,
+        "verified": 8,
+        "unverified": 0,
+        "notApplicable": 0
+      },
+      "sectionAwards": 8,
+      "sectionRecords": 18,
+      "sectionRecordTies": 1,
+      "gaps": [],
+      "sources": [
+        {
+          "id": "all-japan-2019-results",
+          "url": "https://iuau.jp/ev2019/51meki/19-51meki_results.pdf",
+          "revision": "IUAU results print 2019/11/25 20:29; SHA-256 3e158ca43b0542e700cbca9a1ddc86b21cf45a5b1fe5eb7a88fa5555ec797ff5",
+          "locator": "See the specific original document locator on each fact"
+        }
+      ]
+    },
+    {
+      "editionId": "all-japan-2020",
+      "editionNumber": 52,
+      "results": 200,
+      "cumulative": {
+        "official": 200,
+        "calculated": 0,
+        "missing": 0,
+        "officialTimeWithoutRank": 0
+      },
+      "priorRecords": {
+        "sections": 8,
+        "verified": 8,
+        "unverified": 0,
+        "notApplicable": 0
+      },
+      "sectionAwards": 8,
+      "sectionRecords": 14,
+      "sectionRecordTies": 1,
+      "gaps": [],
+      "sources": [
+        {
+          "id": "all-japan-2020-results",
+          "url": "https://iuau.jp/ev2020/52meki/20-52meki_results.pdf",
+          "revision": "IUAU results print 2020/11/1 14:09; SHA-256 757add83981f9c7dfb7428212c25a28be41442373777f2aaa750f0b01f4fc1df",
+          "locator": "See the specific original document locator on each fact"
+        }
+      ]
+    },
+    {
+      "editionId": "all-japan-2021",
+      "editionNumber": 53,
+      "results": 216,
+      "cumulative": {
+        "official": 216,
+        "calculated": 0,
+        "missing": 0,
+        "officialTimeWithoutRank": 16
+      },
+      "priorRecords": {
+        "sections": 8,
+        "verified": 8,
+        "unverified": 0,
+        "notApplicable": 0
+      },
+      "sectionAwards": 9,
+      "sectionRecords": 5,
+      "sectionRecordTies": 0,
+      "gaps": [],
+      "sources": [
+        {
+          "id": "all-japan-2021-results",
+          "url": "https://iuau.jp/ev2021/53meki/21-53meki_results.pdf",
+          "revision": "IUAU results print 2021/11/8 18:34; SHA-256 898c6347da40ac216c4dd39f777d668382ff62f19cfa1a70b0aecb481c7459d7",
+          "locator": "See the specific original document locator on each fact"
+        },
+        {
+          "id": "all-japan-2021-lineup",
+          "url": "https://iuau.jp/kaiho/kaiho163.pdf",
+          "revision": "Verified original, SHA-256 84ecb8c47b344da260008ad0696b1573288c3664719659722dd34b33dbe68614",
+          "locator": "See the specific original document locator on each fact"
+        },
+        {
+          "id": "all-japan-2021-2021-kokugakuin",
+          "url": "https://www.kokugakuin.ac.jp/news/268134",
+          "revision": "Verified original, SHA-256 726b16caee97942d8d51c5b8679c51c649c092d55afb316f7df0908b84a4fe15",
+          "locator": "See the specific original document locator on each fact"
+        },
+        {
+          "id": "all-japan-2021-2021-kansai-awards",
+          "url": "https://www.kansai-u.ac.jp/sports/sys_img/sp_arrived_01132_1.pdf",
+          "revision": "Verified original, SHA-256 15f5a45950271bf8a94df1e912792d6ea9c61589cfe1a7cc8c34b1f3742a470f",
+          "locator": "PDF p.1 区間賞"
+        }
+      ]
+    },
+    {
+      "editionId": "all-japan-2022",
+      "editionNumber": 54,
+      "results": 216,
+      "cumulative": {
+        "official": 216,
+        "calculated": 0,
+        "missing": 0,
+        "officialTimeWithoutRank": 16
+      },
+      "priorRecords": {
+        "sections": 8,
+        "verified": 8,
+        "unverified": 0,
+        "notApplicable": 0
+      },
+      "sectionAwards": 8,
+      "sectionRecords": 7,
+      "sectionRecordTies": 0,
+      "gaps": [],
+      "sources": [
+        {
+          "id": "all-japan-2022-results",
+          "url": "https://iuau.jp/ev2022/54meki/result.pdf",
+          "revision": "IUAU results print 2022/11/6 14:18; SHA-256 b089281573fb6c155d5bece7babab3c81e0ac12f4c4320152f7a90e9c709493f",
+          "locator": "See the specific original document locator on each fact"
+        }
+      ]
+    },
+    {
       "editionId": "all-japan-2023",
       "editionNumber": 55,
       "results": 216,
@@ -117,6 +251,210 @@
           "url": "https://iuau.jp/ev2026/58meki/58meki_result.pdf",
           "revision": "2026/11/1 14:46",
           "locator": "PDF p.1 totals; p.2 lineup; pp.3–10 section results"
+        }
+      ]
+    },
+    {
+      "editionId": "hakone-2020",
+      "editionNumber": 96,
+      "results": 210,
+      "cumulative": {
+        "official": 42,
+        "calculated": 0,
+        "missing": 168,
+        "officialTimeWithoutRank": 22
+      },
+      "priorRecords": {
+        "sections": 10,
+        "verified": 2,
+        "unverified": 8,
+        "notApplicable": 0
+      },
+      "sectionAwards": 10,
+      "sectionRecords": 13,
+      "sectionRecordTies": 0,
+      "gaps": [
+        "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
+        "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
+        "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+      ],
+      "sources": [
+        {
+          "id": "hakone-2020-full",
+          "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+          "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+          "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "hakone-2020-awards",
+          "url": "https://www.kgrr.org/files/competition/92/40/96ouro-kukansyo.pdf",
+          "revision": "Verified original, SHA-256 6e09fc0e5ec1db4bfed4183b56fdb841daef2c1874d2199c26e7d711256e3058",
+          "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "hakone-2020-history-awards",
+          "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+          "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+          "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "hakone-2020-results",
+          "url": "https://www.hakone-ekiden.jp/record/tournament-detail.php?tn=96",
+          "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd",
+          "locator": "Official race archive, see each cited team and section row"
+        }
+      ]
+    },
+    {
+      "editionId": "hakone-2021",
+      "editionNumber": 97,
+      "results": 210,
+      "cumulative": {
+        "official": 42,
+        "calculated": 0,
+        "missing": 168,
+        "officialTimeWithoutRank": 22
+      },
+      "priorRecords": {
+        "sections": 10,
+        "verified": 2,
+        "unverified": 8,
+        "notApplicable": 0
+      },
+      "sectionAwards": 10,
+      "sectionRecords": 1,
+      "sectionRecordTies": 0,
+      "gaps": [
+        "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
+        "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
+        "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+      ],
+      "sources": [
+        {
+          "id": "hakone-2021-full",
+          "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+          "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+          "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "hakone-2021-awards",
+          "url": "https://www.kgrr.org/files/competition/74/40/hukuro%20kukansyou.PDF",
+          "revision": "Verified original, SHA-256 f2c88616aa92b05b95d23f08e1f5a7b42e2a5d6e3eb0037d57739397f9539547",
+          "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "hakone-2021-history-awards",
+          "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+          "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+          "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "hakone-2021-results",
+          "url": "https://www.hakone-ekiden.jp/record/tournament-detail.php?tn=99",
+          "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9",
+          "locator": "Official race archive, see each cited team and section row"
+        }
+      ]
+    },
+    {
+      "editionId": "hakone-2022",
+      "editionNumber": 98,
+      "results": 210,
+      "cumulative": {
+        "official": 42,
+        "calculated": 0,
+        "missing": 168,
+        "officialTimeWithoutRank": 22
+      },
+      "priorRecords": {
+        "sections": 10,
+        "verified": 2,
+        "unverified": 8,
+        "notApplicable": 0
+      },
+      "sectionAwards": 10,
+      "sectionRecords": 3,
+      "sectionRecordTies": 0,
+      "gaps": [
+        "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
+        "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
+        "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+      ],
+      "sources": [
+        {
+          "id": "hakone-2022-awards",
+          "url": "https://www.kgrr.org/files/competition/61/40/fukuro_kukan.pdf",
+          "revision": "Verified original, SHA-256 0395254a7718ba809076669f4890494115ceb021557780c2652e3b49f2bea40e",
+          "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "hakone-2022-full",
+          "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+          "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+          "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "hakone-2022-history-awards",
+          "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+          "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+          "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "hakone-2022-results",
+          "url": "https://www.hakone-ekiden.jp/record/tournament-detail.php?tn=101",
+          "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598",
+          "locator": "Official race archive, see each cited team and section row"
+        }
+      ]
+    },
+    {
+      "editionId": "hakone-2023",
+      "editionNumber": 99,
+      "results": 210,
+      "cumulative": {
+        "official": 42,
+        "calculated": 0,
+        "missing": 168,
+        "officialTimeWithoutRank": 22
+      },
+      "priorRecords": {
+        "sections": 10,
+        "verified": 2,
+        "unverified": 8,
+        "notApplicable": 0
+      },
+      "sectionAwards": 12,
+      "sectionRecords": 2,
+      "sectionRecordTies": 0,
+      "gaps": [
+        "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
+        "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
+        "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+      ],
+      "sources": [
+        {
+          "id": "hakone-2023-awards",
+          "url": "https://www.kgrr.org/files/competition/29/40/hukurokukan.PDF",
+          "revision": "Verified original, SHA-256 b92a48d29be2561dac1e32a2e4f63aa8fe3f4df0c934e4605eb2cff42ab3ad6c",
+          "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "hakone-2023-full",
+          "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+          "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+          "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "hakone-2023-history-awards",
+          "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+          "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+          "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "hakone-2023-results",
+          "url": "https://www.hakone-ekiden.jp/record/tournament-detail.php?tn=102",
+          "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4",
+          "locator": "Official race archive, see each cited team and section row"
         }
       ]
     },
@@ -273,6 +611,133 @@
           "url": "https://www.kgrr.org/files/competition/125/40/sougoukiroku.pdf",
           "revision": "第102回（2026-01-03） 版, retrieved 2026-11-15",
           "locator": "p.1 過去区間最高記録 row, sections 1–10 (往路/復路 tables)"
+        }
+      ]
+    },
+    {
+      "editionId": "izumo-2019",
+      "editionNumber": 31,
+      "results": 126,
+      "cumulative": {
+        "official": 126,
+        "calculated": 0,
+        "missing": 0,
+        "officialTimeWithoutRank": 0
+      },
+      "priorRecords": {
+        "sections": 6,
+        "verified": 6,
+        "unverified": 0,
+        "notApplicable": 0
+      },
+      "sectionAwards": 6,
+      "sectionRecords": 9,
+      "sectionRecordTies": 0,
+      "gaps": [
+        "六区的官方累计用时和顺位采用日本学联最终成绩PDF，以出云市大会报告附表独立核对。",
+        "北海道学联、东北学联、北信越学联及Ivy选拔队均按当届官方名次保留。前三队逐人保留赛事年度原属大学。Ivy由校友组成，不把毕业学校填成当时在校所属。",
+        "2019年第一工業大学使用已核实更名的第一工科大学稳定ID，历史校名见本届事实表。"
+      ],
+      "sources": [
+        {
+          "id": "iuau-iz19-results",
+          "url": "https://www.iuau.jp/ev2019/31izumo/results.pdf",
+          "revision": "2019-10-15 13:23 final timing matrix",
+          "locator": "p.1 final team and section results; rendered print stamp 2019-10-15 13:23"
+        },
+        {
+          "id": "izumo-city-iz19-awards",
+          "url": "https://www.city.izumo.shimane.jp/www/contents/1572501083127/files/siryou2.pdf",
+          "revision": "2019-11-05 municipal report",
+          "locator": "p.1 city confirmation, 2019-11-05; p.2 visually confirms six sections and totals"
+        },
+        {
+          "id": "iuau-iz19-prior-2018-bulletin",
+          "url": "https://www.iuau.jp/kaiho/kaiho154.pdf#page=8",
+          "revision": "IUAU 2018 bulletin no.154, p.8",
+          "locator": "PDF p.8; 過去最高記録 row; sections 1–6; schools and record years"
+        }
+      ]
+    },
+    {
+      "editionId": "izumo-2021",
+      "editionNumber": 33,
+      "results": 120,
+      "cumulative": {
+        "official": 120,
+        "calculated": 0,
+        "missing": 0,
+        "officialTimeWithoutRank": 0
+      },
+      "priorRecords": {
+        "sections": 6,
+        "verified": 6,
+        "unverified": 0,
+        "notApplicable": 0
+      },
+      "sectionAwards": 6,
+      "sectionRecords": 0,
+      "sectionRecordTies": 0,
+      "gaps": [],
+      "sources": [
+        {
+          "id": "izumo-2021-results",
+          "url": "https://iuau.jp/ev2021/33izumo/33izumo_result.pdf",
+          "revision": "IUAU official results print stamp 2021/10/10 15:18, archived SHA-256 fa1c0db71d3bd3c75a45f531938f11462928d3d4e9b9be41ab19f2b6680fc140",
+          "locator": "p.1 final team and section 1–6 results, time and rank"
+        },
+        {
+          "id": "izumo-2021-bulletin",
+          "url": "https://iuau.jp/kaiho/kaiho162.pdf",
+          "revision": "Verified original, SHA-256 e7945accfc8011028e72bea43b76b87bb4d42b94b0a8f6797c02d28d54e70171",
+          "locator": "p.13 race report and individual university affiliations of selection squads"
+        },
+        {
+          "id": "izumo-2021-honors",
+          "url": "https://www.city.izumo.shimane.jp/www/contents/1635389136276/files/siryou3.pdf",
+          "revision": "Verified original, SHA-256 c52585562212afce451acbf3f2997a85ca36b2a3acbace93995300d058b98d8a",
+          "locator": "p.1 explicit section awards; p.2 for independent team and split verification"
+        }
+      ]
+    },
+    {
+      "editionId": "izumo-2022",
+      "editionNumber": 34,
+      "results": 120,
+      "cumulative": {
+        "official": 120,
+        "calculated": 0,
+        "missing": 0,
+        "officialTimeWithoutRank": 0
+      },
+      "priorRecords": {
+        "sections": 6,
+        "verified": 6,
+        "unverified": 0,
+        "notApplicable": 0
+      },
+      "sectionAwards": 6,
+      "sectionRecords": 7,
+      "sectionRecordTies": 0,
+      "gaps": [],
+      "sources": [
+        {
+          "id": "izumo-2022-results",
+          "url": "https://iuau.jp/ev2022/34izumo/34izumo_result.pdf",
+          "revision": "IUAU official results print stamp 2022/10/11 14:56, archived SHA-256 138213606fc2a33a1e1aa17e5a7ab4ef05ec8e32a1d5a32835126d7ad2374489",
+          "locator": "p.1 final IUAU version posted 2022-10-11, team and section times/placing; order row exact"
+        },
+        {
+          "id": "izumo-2022-bulletin",
+          "url": "https://iuau.jp/kaiho/kaiho166.pdf",
+          "revision": "Verified original, SHA-256 c2a7e1bbef742fa0346692a9e9a650618605177d6a685378c6e1a6c8bd44b1d0",
+          "locator": "p.5 race report and individual university affiliations of selection squads"
+        },
+        {
+          "id": "izumo-2022-honors",
+          "url": "https://www.city.izumo.shimane.jp/www/contents/1666577837995/files/siryou2.pdf",
+          "revision": "Verified original, SHA-256 6b0355ae5b5cc7b246dc5d40a13d42d4eace35774bc292bef1be78ef71455a4f",
+          "locator": "p.1 explicit section awards; p.2 for independent team and split verification"
         }
       ]
     },
@@ -465,16 +930,16 @@
     }
   ],
   "totals": {
-    "editions": 11,
-    "results": 2030,
-    "officialCumulative": 2014,
+    "editions": 22,
+    "results": 4084,
+    "officialCumulative": 3396,
     "calculatedCumulative": 0,
-    "missingCumulative": 16,
-    "priorRecordsVerified": 86,
-    "priorRecordsUnverified": 0,
+    "missingCumulative": 688,
+    "priorRecordsVerified": 144,
+    "priorRecordsUnverified": 32,
     "priorRecordsNotApplicable": 0,
-    "sectionAwards": 87,
-    "sectionRecords": 39,
-    "sectionRecordTies": 2
+    "sectionAwards": 180,
+    "sectionRecords": 118,
+    "sectionRecordTies": 4
   }
 }

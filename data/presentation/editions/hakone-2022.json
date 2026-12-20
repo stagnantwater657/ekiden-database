@@ -1,0 +1,498 @@
+{
+  "editionId": "hakone-2022",
+  "reviewedAt": "2026-12-20",
+  "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598",
+  "sourceId": "hakone-2022-results",
+  "cumulativeRankingBasis": "official-overall-elapsed",
+  "cumulative": [
+    {
+      "resultId": "hk22-result-04-5",
+      "entryId": "hk22-entry-04",
+      "timeSeconds": 19326,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 1, 青山学院大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-04-10",
+      "entryId": "hk22-entry-04",
+      "timeSeconds": 38622,
+      "rank": 1,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 1, 青山学院大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-07-5",
+      "entryId": "hk22-entry-07",
+      "timeSeconds": 19570,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 2, 順天堂大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-07-10",
+      "entryId": "hk22-entry-07",
+      "timeSeconds": 39273,
+      "rank": 2,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 2, 順天堂大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-01-5",
+      "entryId": "hk22-entry-01",
+      "timeSeconds": 19534,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 3, 駒澤大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-01-10",
+      "entryId": "hk22-entry-01",
+      "timeSeconds": 39297,
+      "rank": 3,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 3, 駒澤大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-03-5",
+      "entryId": "hk22-entry-03",
+      "timeSeconds": 19714,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 4, 東洋大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-03-10",
+      "entryId": "hk22-entry-03",
+      "timeSeconds": 39299,
+      "rank": 4,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 4, 東洋大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-10-5",
+      "entryId": "hk22-entry-10",
+      "timeSeconds": 19615,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 5, 東京国際大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-10-10",
+      "entryId": "hk22-entry-10",
+      "timeSeconds": 39314,
+      "rank": 5,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 5, 東京国際大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-12-5",
+      "entryId": "hk22-entry-12",
+      "timeSeconds": 19585,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 6, 中央大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-12-10",
+      "entryId": "hk22-entry-12",
+      "timeSeconds": 39344,
+      "rank": 6,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 6, 中央大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-02-5",
+      "entryId": "hk22-entry-02",
+      "timeSeconds": 19664,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 7, 創価大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-02-10",
+      "entryId": "hk22-entry-02",
+      "timeSeconds": 39390,
+      "rank": 7,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 7, 創価大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-09-5",
+      "entryId": "hk22-entry-09",
+      "timeSeconds": 19549,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 8, 國學院大學, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-09-10",
+      "entryId": "hk22-entry-09",
+      "timeSeconds": 39430,
+      "rank": 8,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 8, 國學院大學, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-08-5",
+      "entryId": "hk22-entry-08",
+      "timeSeconds": 19483,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 9, 帝京大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-08-10",
+      "entryId": "hk22-entry-08",
+      "timeSeconds": 39486,
+      "rank": 9,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 9, 帝京大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-16-5",
+      "entryId": "hk22-entry-16",
+      "timeSeconds": 19776,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 10, 法政大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-16-10",
+      "entryId": "hk22-entry-16",
+      "timeSeconds": 39526,
+      "rank": 10,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 10, 法政大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-05-5",
+      "entryId": "hk22-entry-05",
+      "timeSeconds": 19754,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 11, 東海大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-05-10",
+      "entryId": "hk22-entry-05",
+      "timeSeconds": 39578,
+      "rank": 11,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 11, 東海大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-15-5",
+      "entryId": "hk22-entry-15",
+      "timeSeconds": 19766,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 12, 神奈川大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-15-10",
+      "entryId": "hk22-entry-15",
+      "timeSeconds": 39600,
+      "rank": 12,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 12, 神奈川大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-06-5",
+      "entryId": "hk22-entry-06",
+      "timeSeconds": 19755,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 13, 早稲田大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-06-10",
+      "entryId": "hk22-entry-06",
+      "timeSeconds": 39603,
+      "rank": 13,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 13, 早稲田大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-11-5",
+      "entryId": "hk22-entry-11",
+      "timeSeconds": 19940,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 14, 明治大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-11-10",
+      "entryId": "hk22-entry-11",
+      "timeSeconds": 39628,
+      "rank": 14,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 14, 明治大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-20-5",
+      "entryId": "hk22-entry-20",
+      "timeSeconds": 19789,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 15, 国士舘大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-20-10",
+      "entryId": "hk22-entry-20",
+      "timeSeconds": 39786,
+      "rank": 15,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 15, 国士舘大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-17-5",
+      "entryId": "hk22-entry-17",
+      "timeSeconds": 20164,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 16, 中央学院大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-17-10",
+      "entryId": "hk22-entry-17",
+      "timeSeconds": 40053,
+      "rank": 16,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 16, 中央学院大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-13-5",
+      "entryId": "hk22-entry-13",
+      "timeSeconds": 19927,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 17, 日本体育大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-13-10",
+      "entryId": "hk22-entry-13",
+      "timeSeconds": 40271,
+      "rank": 17,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 17, 日本体育大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-14-5",
+      "entryId": "hk22-entry-14",
+      "timeSeconds": 19902,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 18, 山梨学院大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-14-10",
+      "entryId": "hk22-entry-14",
+      "timeSeconds": 40281,
+      "rank": 18,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 18, 山梨学院大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-18-5",
+      "entryId": "hk22-entry-18",
+      "timeSeconds": 20471,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 19, 駿河台大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-18-10",
+      "entryId": "hk22-entry-18",
+      "timeSeconds": 40422,
+      "rank": 19,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 19, 駿河台大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-19-5",
+      "entryId": "hk22-entry-19",
+      "timeSeconds": 20326,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 20, 専修大学, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-19-10",
+      "entryId": "hk22-entry-19",
+      "timeSeconds": 40509,
+      "rank": 20,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 20, 専修大学, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-21-5",
+      "entryId": "hk22-entry-21",
+      "timeSeconds": 19815,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 21, 関東学生連合, 往路タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-21-10",
+      "entryId": "hk22-entry-21",
+      "timeSeconds": 39625,
+      "rank": null,
+      "sourceId": "hakone-2022-results",
+      "locator": "第98回大会一覧, rank row 21, 関東学生連合, 総合タイム",
+      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    }
+  ],
+  "honors": [
+    {
+      "id": "hk22-result-04-7/section-award",
+      "resultId": "hk22-result-04-7",
+      "type": "section-award",
+      "sourceId": "hakone-2022-history-awards",
+      "locator": "歴代区間賞 table row 6, 第98回, 第7区, 岸本 大紀",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk22-result-04-9/section-award",
+      "resultId": "hk22-result-04-9",
+      "type": "section-award",
+      "sourceId": "hakone-2022-history-awards",
+      "locator": "歴代区間賞 table row 6, 第98回, 第9区, 中村 唯翔",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk22-result-04-9/section-record",
+      "resultId": "hk22-result-04-9",
+      "type": "section-record",
+      "sourceId": "hakone-2022-awards",
+      "locator": "PDF p.1, 区間賞一覧 line 11, 第9区, 中村 唯翔, explicit ◎",
+      "revision": "Verified original, SHA-256 0395254a7718ba809076669f4890494115ceb021557780c2652e3b49f2bea40e"
+    },
+    {
+      "id": "hk22-result-04-10/section-award",
+      "resultId": "hk22-result-04-10",
+      "type": "section-award",
+      "sourceId": "hakone-2022-history-awards",
+      "locator": "歴代区間賞 table row 6, 第98回, 第10区, 中倉 啓敦",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk22-result-04-10/section-record",
+      "resultId": "hk22-result-04-10",
+      "type": "section-record",
+      "sourceId": "hakone-2022-awards",
+      "locator": "PDF p.1, 区間賞一覧 line 12, 第10区, 中倉 啓敦, explicit ◎",
+      "revision": "Verified original, SHA-256 0395254a7718ba809076669f4890494115ceb021557780c2652e3b49f2bea40e"
+    },
+    {
+      "id": "hk22-result-07-6/section-award",
+      "resultId": "hk22-result-07-6",
+      "type": "section-award",
+      "sourceId": "hakone-2022-history-awards",
+      "locator": "歴代区間賞 table row 6, 第98回, 第6区, 牧瀬 圭斗",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk22-result-07-8/section-award",
+      "resultId": "hk22-result-07-8",
+      "type": "section-award",
+      "sourceId": "hakone-2022-history-awards",
+      "locator": "歴代区間賞 table row 6, 第98回, 第8区, 津田 将希",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk22-result-01-2/section-award",
+      "resultId": "hk22-result-01-2",
+      "type": "section-award",
+      "sourceId": "hakone-2022-history-awards",
+      "locator": "歴代区間賞 table row 6, 第98回, 第2区, 田沢 廉",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk22-result-10-3/section-award",
+      "resultId": "hk22-result-10-3",
+      "type": "section-award",
+      "sourceId": "hakone-2022-history-awards",
+      "locator": "歴代区間賞 table row 6, 第98回, 第3区, 丹所 健",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk22-result-12-1/section-award",
+      "resultId": "hk22-result-12-1",
+      "type": "section-award",
+      "sourceId": "hakone-2022-history-awards",
+      "locator": "歴代区間賞 table row 6, 第98回, 第1区, 吉居 大和",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk22-result-12-1/section-record",
+      "resultId": "hk22-result-12-1",
+      "type": "section-record",
+      "sourceId": "hakone-2022-awards",
+      "locator": "PDF p.1, 区間賞一覧 line 3, 第1区, 吉居 大和, explicit ◎",
+      "revision": "Verified original, SHA-256 0395254a7718ba809076669f4890494115ceb021557780c2652e3b49f2bea40e"
+    },
+    {
+      "id": "hk22-result-02-4/section-award",
+      "resultId": "hk22-result-02-4",
+      "type": "section-award",
+      "sourceId": "hakone-2022-history-awards",
+      "locator": "歴代区間賞 table row 6, 第98回, 第4区, 嶋津 雄大",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk22-result-08-5/section-award",
+      "resultId": "hk22-result-08-5",
+      "type": "section-award",
+      "sourceId": "hakone-2022-history-awards",
+      "locator": "歴代区間賞 table row 6, 第98回, 第5区, 細谷 翔馬",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    }
+  ],
+  "notes": [
+    "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
+    "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
+    "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+  ]
+}

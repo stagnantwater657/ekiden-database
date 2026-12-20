@@ -1,0 +1,482 @@
+{
+  "editionId": "hakone-2021",
+  "reviewedAt": "2026-12-20",
+  "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9",
+  "sourceId": "hakone-2021-results",
+  "cumulativeRankingBasis": "official-overall-elapsed",
+  "cumulative": [
+    {
+      "resultId": "hk21-result-08-5",
+      "entryId": "hk21-entry-08",
+      "timeSeconds": 19829,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 1, 駒澤大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-08-10",
+      "entryId": "hk21-entry-08",
+      "timeSeconds": 39364,
+      "rank": 1,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 1, 駒澤大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-09-5",
+      "entryId": "hk21-entry-09",
+      "timeSeconds": 19688,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 2, 創価大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-09-10",
+      "entryId": "hk21-entry-09",
+      "timeSeconds": 39416,
+      "rank": 2,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 2, 創価大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-10-5",
+      "entryId": "hk21-entry-10",
+      "timeSeconds": 19822,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 3, 東洋大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-10-10",
+      "entryId": "hk21-entry-10",
+      "timeSeconds": 39656,
+      "rank": 3,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 3, 東洋大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-01-5",
+      "entryId": "hk21-entry-01",
+      "timeSeconds": 20143,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 4, 青山学院大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-01-10",
+      "entryId": "hk21-entry-01",
+      "timeSeconds": 39676,
+      "rank": 4,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 4, 青山学院大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-02-5",
+      "entryId": "hk21-entry-02",
+      "timeSeconds": 19895,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 5, 東海大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-02-10",
+      "entryId": "hk21-entry-02",
+      "timeSeconds": 39764,
+      "rank": 5,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 5, 東海大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-07-5",
+      "entryId": "hk21-entry-07",
+      "timeSeconds": 20112,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 6, 早稲田大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-07-10",
+      "entryId": "hk21-entry-07",
+      "timeSeconds": 39839,
+      "rank": 6,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 6, 早稲田大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-11-5",
+      "entryId": "hk21-entry-11",
+      "timeSeconds": 20011,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 7, 順天堂大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-11-10",
+      "entryId": "hk21-entry-11",
+      "timeSeconds": 39843,
+      "rank": 7,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 7, 順天堂大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-04-5",
+      "entryId": "hk21-entry-04",
+      "timeSeconds": 19839,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 8, 帝京大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-04-10",
+      "entryId": "hk21-entry-04",
+      "timeSeconds": 39848,
+      "rank": 8,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 8, 帝京大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-03-5",
+      "entryId": "hk21-entry-03",
+      "timeSeconds": 20092,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 9, 國學院大學, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-03-10",
+      "entryId": "hk21-entry-03",
+      "timeSeconds": 39862,
+      "rank": 9,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 9, 國學院大學, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-05-5",
+      "entryId": "hk21-entry-05",
+      "timeSeconds": 19926,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 10, 東京国際大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-05-10",
+      "entryId": "hk21-entry-05",
+      "timeSeconds": 39949,
+      "rank": 10,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 10, 東京国際大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-06-5",
+      "entryId": "hk21-entry-06",
+      "timeSeconds": 20163,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 11, 明治大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-06-10",
+      "entryId": "hk21-entry-06",
+      "timeSeconds": 39975,
+      "rank": 11,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 11, 明治大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-12-5",
+      "entryId": "hk21-entry-12",
+      "timeSeconds": 20357,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 12, 中央大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-12-10",
+      "entryId": "hk21-entry-12",
+      "timeSeconds": 40076,
+      "rank": 12,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 12, 中央大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-14-5",
+      "entryId": "hk21-entry-14",
+      "timeSeconds": 20020,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 13, 神奈川大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-14-10",
+      "entryId": "hk21-entry-14",
+      "timeSeconds": 40135,
+      "rank": 13,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 13, 神奈川大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-16-5",
+      "entryId": "hk21-entry-16",
+      "timeSeconds": 20198,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 14, 日本体育大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-16-10",
+      "entryId": "hk21-entry-16",
+      "timeSeconds": 40224,
+      "rank": 14,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 14, 日本体育大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-19-5",
+      "entryId": "hk21-entry-19",
+      "timeSeconds": 20101,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 15, 拓殖大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-19-10",
+      "entryId": "hk21-entry-19",
+      "timeSeconds": 40247,
+      "rank": 15,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 15, 拓殖大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-13-5",
+      "entryId": "hk21-entry-13",
+      "timeSeconds": 20144,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 16, 城西大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-13-10",
+      "entryId": "hk21-entry-13",
+      "timeSeconds": 40280,
+      "rank": 16,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 16, 城西大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-18-5",
+      "entryId": "hk21-entry-18",
+      "timeSeconds": 20234,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 17, 法政大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-18-10",
+      "entryId": "hk21-entry-18",
+      "timeSeconds": 40410,
+      "rank": 17,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 17, 法政大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-15-5",
+      "entryId": "hk21-entry-15",
+      "timeSeconds": 20268,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 18, 国士舘大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-15-10",
+      "entryId": "hk21-entry-15",
+      "timeSeconds": 40447,
+      "rank": 18,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 18, 国士舘大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-17-5",
+      "entryId": "hk21-entry-17",
+      "timeSeconds": 20318,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 19, 山梨学院大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-17-10",
+      "entryId": "hk21-entry-17",
+      "timeSeconds": 40656,
+      "rank": 19,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 19, 山梨学院大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-20-5",
+      "entryId": "hk21-entry-20",
+      "timeSeconds": 20996,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 20, 専修大学, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-20-10",
+      "entryId": "hk21-entry-20",
+      "timeSeconds": 41306,
+      "rank": 20,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 20, 専修大学, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-21-5",
+      "entryId": "hk21-entry-21",
+      "timeSeconds": 20746,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 21, 関東学生連合, 往路タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-21-10",
+      "entryId": "hk21-entry-21",
+      "timeSeconds": 40690,
+      "rank": null,
+      "sourceId": "hakone-2021-results",
+      "locator": "第97回大会一覧, rank row 21, 関東学生連合, 総合タイム",
+      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    }
+  ],
+  "honors": [
+    {
+      "id": "hk21-result-08-6/section-award",
+      "resultId": "hk21-result-08-6",
+      "type": "section-award",
+      "sourceId": "hakone-2021-history-awards",
+      "locator": "歴代区間賞 table row 7, 第97回, 第6区, 花崎 悠紀",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk21-result-08-10/section-award",
+      "resultId": "hk21-result-08-10",
+      "type": "section-award",
+      "sourceId": "hakone-2021-history-awards",
+      "locator": "歴代区間賞 table row 7, 第97回, 第10区, 石川 拓慎",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk21-result-09-9/section-award",
+      "resultId": "hk21-result-09-9",
+      "type": "section-award",
+      "sourceId": "hakone-2021-history-awards",
+      "locator": "歴代区間賞 table row 7, 第97回, 第9区, 石津 佳晃",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk21-result-02-3/section-award",
+      "resultId": "hk21-result-02-3",
+      "type": "section-award",
+      "sourceId": "hakone-2021-history-awards",
+      "locator": "歴代区間賞 table row 7, 第97回, 第3区, 石原 翔太郎",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk21-result-04-5/section-award",
+      "resultId": "hk21-result-04-5",
+      "type": "section-award",
+      "sourceId": "hakone-2021-history-awards",
+      "locator": "歴代区間賞 table row 7, 第97回, 第5区, 細谷 翔馬",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk21-result-05-2/section-award",
+      "resultId": "hk21-result-05-2",
+      "type": "section-award",
+      "sourceId": "hakone-2021-history-awards",
+      "locator": "歴代区間賞 table row 7, 第97回, 第2区, ビンセント",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk21-result-05-2/section-record",
+      "resultId": "hk21-result-05-2",
+      "type": "section-record",
+      "sourceId": "hakone-2021-awards",
+      "locator": "PDF p.1, 区間賞一覧 line 4, 第2区, ビンセント, explicit ◎",
+      "revision": "Verified original, SHA-256 f2c88616aa92b05b95d23f08e1f5a7b42e2a5d6e3eb0037d57739397f9539547"
+    },
+    {
+      "id": "hk21-result-05-7/section-award",
+      "resultId": "hk21-result-05-7",
+      "type": "section-award",
+      "sourceId": "hakone-2021-history-awards",
+      "locator": "歴代区間賞 table row 7, 第97回, 第7区, 佐伯 涼",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk21-result-06-8/section-award",
+      "resultId": "hk21-result-06-8",
+      "type": "section-award",
+      "sourceId": "hakone-2021-history-awards",
+      "locator": "歴代区間賞 table row 7, 第97回, 第8区, 大保 海士",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk21-result-18-1/section-award",
+      "resultId": "hk21-result-18-1",
+      "type": "section-award",
+      "sourceId": "hakone-2021-history-awards",
+      "locator": "歴代区間賞 table row 7, 第97回, 第1区, 鎌田 航生",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk21-result-17-4/section-award",
+      "resultId": "hk21-result-17-4",
+      "type": "section-award",
+      "sourceId": "hakone-2021-history-awards",
+      "locator": "歴代区間賞 table row 7, 第97回, 第4区, オニエゴ",
+      "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    }
+  ],
+  "notes": [
+    "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
+    "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
+    "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+  ]
+}

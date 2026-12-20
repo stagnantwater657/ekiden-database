@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { database, registry, batches } from '../data/index.ts';
 import legacy from '../data/all-japan-2024.json' with {type:'json'};
+import baseline from '../data/presentation/baseline.json' with {type:'json'};
 import facts from '../data/imports/all-japan-2024-completion-facts.json' with {type:'json'};
 import preservation from '../data/revisions/all-japan-2024-preservation.json' with {type:'json'};
 import audit from '../data/imports/all-japan-2024-identity-audit.json' with {type:'json'};
@@ -12,8 +13,8 @@ import { createFileRepository } from '../lib/repository.ts';
 import { parseFilters } from '../lib/query.ts';
 const batch = batches.find(b => b.edition.id === 'all-japan-2024')!;
 
-test('56th All Japan completeness: 27 teams / 216 records, all 11 editions and 2030 records validate', () => {
-  assert.equal(batches.length,11); assert.equal(database.results.length,2030);
+test('56th All Japan completeness: 27 teams / 216 records, all 22 editions and 4084 records validate', () => {
+  assert.equal(batches.length,22); assert.equal(database.results.length,4084);
   assert.equal(batch.entries.length,27); assert.equal(batch.results.length,216);
   for (const b of batches) assert.doesNotThrow(() => validateImport(registry,batches,b));
   assert.equal(batch.entries.filter(e => e.finalRank!==null).length,25);
@@ -55,7 +56,9 @@ test('both selection teams keep official section ranks and source locators but n
 
 test('all 16 identity decisions have explicit evidence; existing identities and candidates are not merged', () => {
   assert.equal(audit.athletes.length,16);
-  const originalIds=new Set(database.results.filter(r=>!audit.athletes.some(a=>a.recordId===r.id)).map(r=>r.athleteId));
+  const originalFiles=new Set(baseline.files.map(file=>file.path));
+  const originalResults=batches.filter(b=>originalFiles.has('data/editions/'+b.edition.id+'.json')).flatMap(b=>b.results);
+  const originalIds=new Set(originalResults.filter(r=>!audit.athletes.some(a=>a.recordId===r.id)).map(r=>r.athleteId));
   const reused=audit.athletes.filter(a=>originalIds.has(a.athleteId));
   assert.equal(reused.length,12);
   assert.equal(audit.athletes.filter(a=>!originalIds.has(a.athleteId)).length,4);

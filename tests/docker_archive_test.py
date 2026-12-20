@@ -3,7 +3,7 @@
 Only run against a development/CI Unix socket, never a production Docker context.
 """
 import gzip
-import hashlib
+import filecmp
 import importlib.machinery
 import importlib.util
 import json
@@ -84,8 +84,7 @@ def main():
             for path in ("data/performances/results.json", "data/registry/ordinary-athletes.json"):
                 archived = directory / Path(path).name
                 call("cp", f"{name}:/app/{path}", str(archived))
-                with archived.open("rb") as actual, (ROOT / path).open("rb") as expected:
-                    assert hashlib.file_digest(actual, "sha256").digest() == hashlib.file_digest(expected, "sha256").digest(), path
+                assert filecmp.cmp(archived, ROOT / path, shallow=False), path
         finally:
             call("container", "rm", "-f", name)
             call("image", "rm", record["ref"])

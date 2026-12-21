@@ -7,7 +7,7 @@ import roster from "../data/registry/university-rosters.json" with {type:"json"}
 import historical from "../data/registry/entities.json" with {type:"json"};
 import performance from "../data/performances/results.json" with {type:"json"};
 import meets from "../data/performances/meet-specifications.json" with {type:"json"};
-import { athleteArchive, athleteDirectoryRows, searchAthleteDirectory, universityArchive } from "../lib/profiles.ts";
+import { athleteArchive, athleteDirectoryRows, rankedDirectoryMatches, searchAthleteDirectory, universityArchive } from "../lib/profiles.ts";
 import { athletePerformances } from "../lib/performance-results.ts";
 import { knownBests } from "../lib/best-performances.ts";
 import { athleteSupplementFor } from "../lib/athlete-facts.ts";
@@ -37,6 +37,20 @@ test("all roster identities resolve through the search, profile, university and 
   }
   assert.ok(roster.athletes.every(a => ids.has(a.id) && roster.profiles.some(p => p.athleteId === a.id)));
   assert.ok(performance.results.every(row => ids.has(row.athleteId)));
+});
+
+test("directory search ranks documented schools first without assigning them to namesakes", async () => {
+  assert.deepEqual(rankedDirectoryMatches(database, "　 "), []);
+  const raw = rankedDirectoryMatches(database, "古橋 希翁");
+  assert.equal(raw[0].athlete.id, "athlete-hk24-18-3");
+  assert.deepEqual(raw[0].schools, ["駿河台大学"]);
+  assert.deepEqual(raw.find(row => row.athlete.id === "athlete-aj25-26-1")?.schools, []);
+
+  const catalog = await getRepository().catalog();
+  const ids = (name: string) => rankedDirectoryMatches(catalog, name).map(row => row.athlete.id);
+  assert.deepEqual(ids("アチワユウタ"), ["athlete-2dbd63a1-97c7-4c30-ab7f-30199a15a976"]);
+  assert.deepEqual(ids("与那嶺　斗翔"), ["athlete-f3106c8f-3be6-41aa-8cb4-d943b9cc3cf1"]);
+  assert.deepEqual(rankedDirectoryMatches(catalog, "笹原裕也")[0].schools, ["大阪学院大学"]);
 });
 
 test("the directory keeps identical names and selection teams scoped to the observed start", () => {

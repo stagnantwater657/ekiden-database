@@ -33,7 +33,7 @@ for (const width of [1280, 390, 320]) {
     await page.goto("/");
     await expect(page.getByRole("link", { name: "Ekiden Database 首页", exact: true })).toContainText("EKIDEN DATABASE");
     await expect(page.locator(".wordmark-icon")).toHaveText("駅");
-    await expect(page.locator("h1")).toHaveText("每一程，都有迹可循。");
+    await expect(page.locator("h1")).toHaveText("箱根驿传");
     await expect(page.locator(".site-nav")).toBeVisible();
     const footer = page.getByRole("contentinfo");
     const link = footer.getByRole("link", { name: "浙ICP备2026106618号-1", exact: true });

@@ -80,15 +80,17 @@ for (const width of [1280, 740, 390]) {
   test(`homepage gutters and number-first statistics, archive details at ${width}px`, async ({page}) => {
     await page.setViewportSize({width,height:900});
     await page.goto("/");
-    const layout = await page.locator(".home-hero").evaluate((hero) => {
-      const copy = hero.querySelector(".home-hero-copy")!;
-      const panel = hero.querySelector(".home-stat-panel")!;
-      const leftInset = copy.querySelector("p")!.getBoundingClientRect().left-copy.getBoundingClientRect().left;
-      const rightInset = panel.querySelector("p")!.getBoundingClientRect().left-panel.getBoundingClientRect().left;
-      return {leftInset,rightInset,numberFirst:[...panel.querySelectorAll("dl > div")].map((item) => item.querySelector("dd")!.getBoundingClientRect().bottom <= item.querySelector("dt")!.getBoundingClientRect().top)};
-    });
-    expect(layout.leftInset).toBe(layout.rightInset);
-    expect(layout.numberFirst).toEqual([true,true,true,true]);
+    const panel = page.getByRole("region", { name: "数据库收录范围" });
+    await expect(panel.locator("dt")).toHaveText(["位选手", "条驿传记录", "条场地成绩"]);
+    const numbersFirst = await panel.locator("dl > div").evaluateAll(items =>
+      items.map(item => item.querySelector("dd")!.getBoundingClientRect().bottom <=
+        item.querySelector("dt")!.getBoundingClientRect().top));
+    expect(numbersFirst).toEqual([true, true, true]);
+    const hero = await page.locator(".hakone-hero").boundingBox();
+    const stats = await panel.boundingBox();
+    expect(stats!.y + stats!.height).toBeLessThanOrEqual(hero!.y);
+    expect(stats!.x).toBe(hero!.x);
+    expect(stats!.width).toBe(hero!.width);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await page.goto("/editions/all-japan-2024?section=2");
     await expect(page.getByRole("region",{name:"本区间成绩概览"})).toBeVisible();
@@ -100,3 +102,36 @@ for (const width of [1280, 740, 390]) {
     await expect(page.getByRole("columnheader",{name:"总成绩",exact:true})).toBeVisible();
   });
 }
+
+test("Hakone dashboard preserves roster scope, accolades and separate entry bands", async ({page}) => {
+  await page.goto("/");
+  const track = page.locator("#ek-track-stars a").first();
+  for (const text of ["飯田翔大", "3年", "4组1位", "6区 区间4位", "全日本大学驿传"]) {
+    await expect(track).toContainText(text);
+  }
+  await expect(page.locator("#ek-relay-stars a").first().locator(".result-badge--award")).toHaveCount(2);
+  await expect(page.locator("#ek-relay-stars a").first().locator(".result-badge--record")).toHaveCount(2);
+  await expect(page.locator(".hk-ranking li").first()).toContainText("13:32.57");
+  const sports = page.getByRole("group", {name: "参赛校对比项目"});
+  await sports.getByRole("button", {name:"万米"}).click();
+  await expect(page.locator(".hk-ranking li").first()).toContainText("28:02.00");
+  const chart = page.locator(".hk-chart");
+  await expect(chart.locator(".donut")).toContainText("320");
+  await chart.getByRole("combobox").selectOption({label:"全部 21 队"});
+  await expect(chart.locator(".donut")).toContainText("336");
+  const counts = chart.getByRole("button", {name:/28 分台/});
+  await expect(counts).toBeDisabled();
+  await expect(counts).toContainText("148");
+  await chart.locator(".donut").click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.locator("li")).toHaveCount(336);
+  await expect(dialog.locator("li a")).toHaveCount(331);
+  await expect(dialog.getByLabel("报名成绩区间")).not.toContainText("28 分台");
+  await page.keyboard.press("Escape");
+  await expect(dialog).not.toBeVisible();
+  await sports.getByRole("button", {name:"半马"}).click();
+  await expect(page.locator(".hk-individual .subhour")).toContainText("59:49");
+  await page.locator(".hk-individual .hk-more").click();
+  await expect(page.locator(".hk-individual li:not(.subhour)")).toHaveCount(19);
+  await expect(page.locator(".hk-ranking li").first()).toContainText("1:01:03.8");
+});

@@ -1,3 +1,9 @@
+import { ordinaryResultsStore } from "../lib/ordinary-data";
+import { HakoneDashboard } from "../components/hakone-dashboard";
+import { SeasonSpotlight, RaceBulletin } from "../components/season-spotlight";
+import { SeasonBoard } from "../components/season-board";
+import { seasonSchools } from "../lib/season-schools";
+import "./home.css";
 import Link from "next/link";
 import { SiteHeader } from "../components/site-shell";
 import { getRepository } from "../lib/repository";
@@ -27,55 +33,44 @@ export default async function Home() {
   const latest = [...db.editions]
     .sort((a, b) => b.date.localeCompare(a.date))
     .slice(0, 4);
+  const trackCount = ordinaryResultsStore.results.filter(
+    r => r.surface === "track" && r.status === "finished",
+  ).length;
+  const stats = [
+    ["位选手", db.athletes.length],
+    ["条驿传记录", db.results.length],
+    ["条场地成绩", trackCount],
+  ] as const;
   return (
     <>
       <SiteHeader />
-      <main className="site-width">
-        <section className="home-hero">
-          <div className="home-hero-copy">
-            <p className="eyebrow">THE JAPANESE COLLEGIATE EKIDEN ARCHIVE</p>
-            <h1 className="home-title">
-              每一程，<span>都有迹可循。</span>
-            </h1>
-            <p className="archive-lead">
-              从出云到伊势路，再到箱根。
-              <br />
-              连接赛事、大学与选手的日本大学驿传年鉴。
-            </p>
-            <div className="mt-7 flex flex-wrap items-center gap-6">
-              <Link className="action-link" href="/results">
-                检索历史成绩 <span>↗</span>
-              </Link>
-              <Link className="archive-link text-xs" href="/races">
-                浏览三大驿传 →
-              </Link>
-            </div>
-          </div>
-          <aside className="home-stat-panel" aria-label="数据库收录范围">
-            <p className="eyebrow">
-              ARCHIVE / {Math.min(...db.editions.map((e) => e.year))} —{" "}
-              {Math.max(...db.editions.map((e) => e.year))}
-            </p>
-            <dl>
-              {[
-                [db.editions.length, "届赛事"],
-                [db.results.length.toLocaleString(), "条区间记录"],
-                [db.athletes.length.toLocaleString(), "位选手"],
-                [db.universities.length, "所大学"],
-              ].map(([value, label]) => (
-                <div key={label}>
-                  <dt>{label}</dt>
-                  <dd>{value}</dd>
-                </div>
-              ))}
-            </dl>
-            <p className="text-xs leading-6 text-[var(--muted)]">
-              历史成绩按届次保存，选手跨赛季关联。
-              <br />
-              每条记录均可追溯至对应资料来源。
-            </p>
-          </aside>
+      <main id="hakone-home" className="site-width">
+        <section className="coverage" aria-label="数据库收录范围" id="data-coverage">
+          <p>目前已统计</p>
+          <dl>
+            {stats.map(([label, count]) => (
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd>{count.toLocaleString("en-US")}</dd>
+              </div>
+            ))}
+          </dl>
         </section>
+        <section className="hakone-hero" aria-label="第103回箱根驿传">
+          <div className="hero-copy">
+            <p><b>HAKONE 2027</b> 第 103 回</p>
+            <h1>箱根驿传</h1>
+            <div><b>01.02</b> 往路 <span /> <b>01.03</b> 复路</div>
+            <a href="https://www.kgrr.org/competition/?id=148" target="_blank" rel="noreferrer">
+              12.29 区间报名 ↗
+            </a>
+          </div>
+        </section>
+        <HakoneDashboard>
+          <SeasonSpotlight />
+        </HakoneDashboard>
+        <RaceBulletin />
+        <SeasonBoard schools={seasonSchools(db, ordinaryResultsStore.results)} />
         <section className="archive-section" aria-labelledby="races">
           <h2 id="races" className="section-heading">
             三大驿传 <small>THE BIG THREE</small>
@@ -100,8 +95,7 @@ export default async function Home() {
                     </span>
                   </div>
                   <h3>
-                    {r.name}
-                    <span className="ml-2 text-lg font-normal">駅伝</span>
+                    {r.name}{r.id === "all-japan" ? "大学" : ""}驿传
                   </h3>
                   <p className="mt-2">{r.caption}</p>
                   <div className="mt-7 flex justify-between border-t border-[var(--line)] pt-4 text-xs">
@@ -189,17 +183,6 @@ export default async function Home() {
             </table>
           </div>
         </section>
-        <aside id="data-coverage" className="source-reference">
-          <h2>从比赛记录，走进选手档案</h2>
-          <p className="mt-2">
-            已收录 {db.editions.length} 届赛事、{db.results.length}{" "}
-            条区间参赛记录。资料不完整的字段保持空缺；赛道纪录及个人 PB
-            仅在来源核实后补充。
-          </p>
-          <Link className="archive-link mt-3 inline-block" href="/results">
-            按年份、赛季、大学和选手交叉检索 →
-          </Link>
-        </aside>
       </main>
     </>
   );

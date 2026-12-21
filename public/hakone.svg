@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 200" preserveAspectRatio="xMaxYMid slice">
+  <defs>
+    <linearGradient id="hk-sky" x2="0" y2="1"><stop stop-color="#174588"/><stop offset=".47" stop-color="#409bd6"/><stop offset=".77" stop-color="#ffc69d"/><stop offset="1" stop-color="#977b95"/></linearGradient>
+    <linearGradient id="hk-water" x2="0" y2="1"><stop stop-color="#5f9dc4"/><stop offset=".45" stop-color="#3277ad"/><stop offset="1" stop-color="#183f77"/></linearGradient>
+    <linearGradient id="hk-fade"><stop stop-color="#0d203f"/><stop offset=".3" stop-color="#0e2347" stop-opacity=".97"/><stop offset=".62" stop-color="#0d2347" stop-opacity=".18"/><stop offset="1" stop-color="#0d2347" stop-opacity="0"/></linearGradient>
+    <linearGradient id="hk-mt" x2=".9" y2=".2"><stop stop-color="#1b5286"/><stop offset=".62" stop-color="#22477d"/><stop offset="1" stop-color="#5379a8"/></linearGradient>
+    <radialGradient id="hk-glow"><stop stop-color="#ffac80" stop-opacity=".85"/><stop offset="1" stop-color="#ffac80" stop-opacity="0"/></radialGradient>
+    <path id="hk-pine" d="M0 0 -9 0 -4 -6 -8 -5 -3 -12 -6 -11 0 -24 5 -11 3 -12 8 -5 4 -6 10 0Z"/>
+  </defs>
+  <path fill="url(#hk-sky)" d="M0 0H850V200H0Z"/>
+  <circle cx="708" cy="80" r="122" fill="url(#hk-glow)"/>
+  <circle cx="708" cy="80" r="34" fill="#ffd9ae"/>
+  <path fill="#fdcbad" opacity=".55" d="M590 86l112-4 63 2-114 3ZM733 67l117-8v5zM277 63l240-9-58 7-142 6zM483 90l142-5-82 7z"/>
+  <path fill="url(#hk-mt)" d="M282 137L411 99 466 75 498 57 520 38 531 39 535 37 548 39 554 38 581 61 631 92 687 115 736 140Z"/>
+  <path fill="#fbdfd1" d="M450 83L496 58 520 38 531 39 535 37 548 39 554 38 581 61 631 92 592 74 560 55 595 84 556 58 567 73 547 52 552 66 539 51 520 76 530 53 499 83 519 53 491 71 502 60Z"/>
+  <path fill="#acd4ec" d="M520 38l15 3-9 9-13 10 8-11-25 20 9-10-55 24 46-25zM542 51l-4 8-18 22 4-9-34 28 25-26 14-11z"/>
+  <path fill="#46659a" d="M212 88l157 23 70-17 26 4 20-1 28 9 24 2 46 19 31 1 72-21 13 2 29-7 122 43H283Z"/>
+  <path fill="#1a4877" d="M376 145l104-32 29 6 47 8 48 7 64-18 26-2 39-16 22 2 34-11 69-3v64Z"/>
+  <path fill="#103464" d="M112 84l135-9 113 29 22-1 38 9 10 6 37 3 67 17 57 7H200ZM561 144l81-11 46-11 10 1 27-7 47-10 78-21v61Z"/>
+  <path fill="url(#hk-water)" d="M0 144H850V200H0Z"/>
+  <path fill="none" stroke="#ffcbad" opacity=".8" d="M645 145h97m-81 2h61m-51 3h73m-50 4h31m-19 5h60m-96 2h34m-7 3h26m-54 6h42m-24 2h45m-22 8h27m-58 3h20m-7 7h28"/>
+  <path stroke="#8bbdd5" fill="none" opacity=".7" d="M370 167h150m-63-15h141m-42-3h52m-16 9h53m-167 34h151m-32-7h68m-20-9h33m-115-3h48m60-25h15m28 42h36"/>
+  <path fill="#0c2347" d="M604 148l65-10 53-15 31-7 33-20 36 3 28-31v80Z"/>
+  <g fill="#0c2347"><use href="#hk-pine" transform="translate(748 120) scale(.6)"/><use href="#hk-pine" transform="translate(759 117) scale(.8)"/><use href="#hk-pine" transform="translate(770 116)"/><use href="#hk-pine" transform="translate(783 111) scale(.78)"/><use href="#hk-pine" transform="translate(794 104) scale(1.2)"/><use href="#hk-pine" transform="translate(811 101) scale(1.8)"/><use href="#hk-pine" transform="translate(821 98) scale(1.2)"/><use href="#hk-pine" transform="translate(839 99) scale(2.3)"/></g>
+  <g transform="translate(738 83)">
+    <path fill="#c44138" d="M-24 10h6l-1 69h-8zm42 0h6l3 69h-8z"/>
+    <path fill="#ff7650" d="M-24 10h2l-2 68h-3zm42 0h2l1 68h-2zM-35 4Q0 11 35 4l-3 7q-32 6-64 0zM-31 22h62v5h-62zm28-10h6v11h-6z"/>
+    <path fill="#10213c" d="M-39 0q39 7 78 0l-3 5q-36 7-72 0zM-28 72h10v8h-10zm46 0h10v8H18z"/>
+    <path fill="#0b1d3b" d="M-40 80h80v3h-80z"/>
+  </g>
+  <path fill="#10294c" d="M641 200l88-22 31-5 44-17 46-6v50zM115 190l93-76 137-15 98 38 42 9 83 11-95 2z"/>
+  <path fill="#091a35" d="M0 106l233-46 111 45 39 24 88 18 13 10 95 15 42 15 58 13H0ZM742 200l25-14 55-14 28-10v38Z"/>
+  <g fill="#091a35"><use href="#hk-pine" transform="translate(827 177) scale(2.2)"/><use href="#hk-pine" transform="translate(805 185) scale(1.25)"/><use href="#hk-pine" transform="translate(848 172) scale(2.9)"/><use href="#hk-pine" transform="translate(454 153) scale(1.8)"/><use href="#hk-pine" transform="translate(476 158) scale(1.2)"/><use href="#hk-pine" transform="translate(493 167) scale(.9)"/><use href="#hk-pine" transform="translate(506 168) scale(1.5)"/></g>
+  <path fill="url(#hk-fade)" d="M0 0H850V200H0Z"/>
+        </svg>

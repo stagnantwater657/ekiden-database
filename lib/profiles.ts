@@ -257,11 +257,14 @@ export function officialRosterAthletes(db: Database, universityId: string) {
   return db.athletes.filter(athlete => ids.has(athlete.id));
 }
 
+function directoryName(value: string) {
+  return value.normalize("NFKC").replace(/\s+/g, "").toLowerCase();
+}
+
 export function searchAthleteDirectory(db: Database, query: string) {
-  const normalize = (value: string) => value.normalize("NFKC").replace(/\s+/g, "").toLowerCase();
-  const key = normalize(query);
+  const key = directoryName(query);
   return db.athletes.filter(athlete =>
-    [athlete.name, ...(athlete.aliases ?? []), String(officialRosterFact(athlete.id, "reading")?.raw ?? "")].some(name => normalize(name).includes(key)),
+    [athlete.name, ...(athlete.aliases ?? []), String(officialRosterFact(athlete.id, "reading")?.raw ?? "")].some(name => directoryName(name).includes(key)),
   ).sort((a, b) => a.name.localeCompare(b.name, "ja") || a.id.localeCompare(b.id));
 }
 
@@ -273,10 +276,10 @@ const directoryRaceNames = new Map([
 
 interface DirectorySources {
   profiles?: typeof roster.profiles;
-  performances?: readonly Pick<Performance, "athleteId" | "status" | "timeMilliseconds">[];
+  performances?: readonly Pick<Performance, "athleteId" | "universityId" | "status" | "timeMilliseconds">[];
 }
 
-/** Enrich the current page in search order, joining each source by stable ID only. */
+/** Enrich in search order, joining each source by stable ID only. */
 export function athleteDirectoryRows(
   db: Database,
   athletes: Athlete[],
@@ -284,6 +287,7 @@ export function athleteDirectoryRows(
 ) {
   const rows = athletes.map(athlete => ({
     athlete,
+    schools: new Set<string>(),
     roster: [] as string[],
     starts: [] as string[],
     finishedCount: 0,
@@ -299,6 +303,7 @@ export function athleteDirectoryRows(
     for (const source of profile.identitySources) {
       const school = universities.get(source.universityId);
       if (!school) continue;
+      row.schools.add(school);
       const kind = source.sourceId.startsWith("roster-hakone103-qualifier-")
         ? "箱根预选赛报名" : "官方名册";
       const label = `${school} · ${kind} · ${source.season ?? "年度未标注"}${pending ? " · 角色待确认" : ""}`;
@@ -311,20 +316,41 @@ export function athleteDirectoryRows(
     const race = directoryRaceNames.get(start.race.id) ?? start.race.name;
     const schoolId = representedUniversityId(start);
     const school = schoolId && universities.get(schoolId);
+    const row = byId.get(start.athleteId)!;
+    if (school) row.schools.add(school);
     const team = start.team.name;
     const affiliation = school && school !== team ? `${team}（${school}）` : team;
-    byId.get(start.athleteId)!.starts.push(
+    row.starts.push(
       `${race} ${start.edition.year} · ${start.section.number}区 · ${affiliation}`,
     );
   }
 
   // Match the eligibility used for known bests, but count every valid finish.
-  for (const { athleteId, status, timeMilliseconds } of performances) {
+  for (const { athleteId, universityId, status, timeMilliseconds } of performances) {
     const row = byId.get(canonicalAthleteId(athleteId));
     if (row && status === "finished" && timeMilliseconds !== null &&
         Number.isSafeInteger(timeMilliseconds) && timeMilliseconds > 0) {
       row.finishedCount++;
+      const school = universityId && universities.get(universityId);
+      if (school) row.schools.add(school);
     }
   }
   return rows;
+}
+
+/** Rank the complete match set before pagination. Ties keep the name and ID order. */
+export function rankedDirectoryMatches(db: Database, query: string) {
+  const key = directoryName(query);
+  if (!key) return [];
+  const rows = athleteDirectoryRows(db, searchAthleteDirectory(db, query));
+  return rows.map(({ athlete, schools, starts, finishedCount }) => {
+    const name = directoryName(athlete.name);
+    const match = name === key ? 2 : name.startsWith(key) ? 1 : 0;
+    const raced = starts.length > 0 || finishedCount > 0;
+    return { athlete, schools: [...schools], match, raced };
+  }).sort((a, b) =>
+    b.match - a.match ||
+    Number(b.schools.length > 0) - Number(a.schools.length > 0) ||
+    Number(b.raced) - Number(a.raced),
+  );
 }

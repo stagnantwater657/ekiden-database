@@ -195,7 +195,7 @@ test("legacy athlete routes render without requiring a physical profile", async 
 });
 
 for (const width of [1440, 390]) {
-  test(`directory separates namesakes and links finished results at ${width}px`, async ({ page }) => {
+  test(`directory separates namesakes with one profile link per search result at ${width}px`, async ({ page }) => {
     const output = process.env.EKIDEN_SCREENSHOT_DIR;
     await page.setViewportSize({ width, height: width === 390 ? 844 : 960 });
     await page.goto("/athletes");
@@ -215,19 +215,39 @@ for (const width of [1440, 390]) {
     };
 
     await expectDirectoryOnly();
+    const items = directory.getByRole("listitem");
+    await expect(directory.getByRole("link")).toHaveCount(0);
+    await expect(directory.getByRole("status")).toHaveCount(0);
+    await search("　 ");
+    await expect(items).toHaveCount(0);
+    await expect(directory.getByRole("status")).toHaveCount(0);
+    await search("no-athlete-match");
+    await expect(directory.getByRole("status")).toHaveText("没有匹配的选手");
+    await expect(directory.getByRole("link")).toHaveCount(0);
+
+    await search("木村駿太");
+    await expect(items).toHaveCount(2);
+    await expect(items.getByRole("link")).toHaveCount(2);
+    await expect(items.getByRole("link", { name: /木村 駿太\s*神奈川大/ }))
+      .toHaveAttribute("href", "/athletes/athlete-39a00428-b431-4970-bdf2-f53235af63eb");
+    await expect(items.getByRole("link", { name: /木村 駿太\s*流通経済大/ }))
+      .toHaveAttribute("href", "/athletes/athlete-e1725efc-9d40-51bc-acd6-caf6f373e934");
+    await checkLayout();
+
     await search("近江周");
     await expectDirectoryOnly();
-    const items = directory.getByRole("listitem");
     await expect(items).toHaveCount(1);
-    await expect(items.getByRole("link", { name: "近江 周", exact: true })).toHaveAttribute("href", "/athletes/athlete-iz24-02-5");
-    for (const [year, section] of [[2024, 5], [2025, 2], [2026, 3]]) {
-      await expect(items).toContainText(`出云 ${year} · ${section}区 · 東北学連選抜`);
-    }
-    await expect(items).toContainText("山形大");
+    await expect(items).toHaveText(/^近江 周\s*山形大$/);
+    await expect(items.getByRole("link")).toHaveAttribute("href", "/athletes/athlete-iz24-02-5");
     await checkLayout();
     if (output) await page.screenshot({ path: `${output}/after-omi-${width}.png` });
-    await directory.getByRole("link", { name: "普通成绩 13 条" }).click();
-    await expect(page).toHaveURL(/\/athletes\/athlete-iz24-02-5#ordinary-results$/);
+    await items.getByText("山形大").click();
+    await expect(page).toHaveURL(/\/athletes\/athlete-iz24-02-5$/);
+    for (const [year, section] of [[2024, 5], [2025, 2], [2026, 3]]) {
+      const start = page.locator("tr[data-result-id]").filter({ hasText: String(year) });
+      await expect(start).toContainText(`${section}区`);
+      await expect(start).toContainText("東北学連選抜");
+    }
     const performances = page.getByRole("table", { name: "普通比赛成绩" }).locator("tbody tr");
     await expect(performances).toHaveCount(13);
     for (const mark of ["15:09.38", "15:01.98", "30:26.06", "14:39.00", "32:10.09", "31:51.54", "14:52.66", "15:25.59"]) {
@@ -258,23 +278,20 @@ for (const width of [1440, 390]) {
 
     await search("キムタイ");
     await expect(items).toHaveCount(1);
-    await expect(items.getByRole("link", { name: "ヴィクター キムタイ", exact: true }))
+    await expect(items.getByRole("link", { name: /ヴィクター キムタイ\s*城西大/ }))
       .toHaveAttribute("href", "/athletes/athlete-aj24-06-3");
-    await expect(items).toContainText("另有 9 次驿传出赛");
-    await expect(items).toContainText("箱根 2023 · 3区 · 城西大");
     await page.goto("/athletes/athlete-hk24-03-3");
     await expect(page).toHaveURL(/\/athletes\/athlete-aj24-06-3$/);
     await expect(page.getByRole("heading", { name: "ヴィクター キムタイ", exact: true })).toBeVisible();
+    await expect(page.locator("tr[data-result-id]")).toHaveCount(10);
+    await expect(page.locator('a[href="/editions/hakone-2023?section=3"]')).toHaveText("3区");
     await page.goBack();
 
     await search("阿知和優汰");
     await expect(items).toHaveCount(1);
-    await expect(items).toContainText("日本体育大");
-    await expect(items).toContainText("官方名册");
-    await expect(items).toContainText("年度未标注");
+    await expect(items).toHaveText(/^阿知和 優汰\s*日本体育大$/);
     const achiwaId = "athlete-2dbd63a1-97c7-4c30-ab7f-30199a15a976";
-    await expect(items.getByRole("link", { name: "普通成绩 10 条", exact: true }))
-      .toHaveAttribute("href", `/athletes/${achiwaId}#ordinary-results`);
+    await expect(items.getByRole("link")).toHaveAttribute("href", `/athletes/${achiwaId}`);
     await checkLayout();
     if (output) await page.screenshot({ path: `${output}/after-achiwa-${width}.png` });
     await items.getByRole("link", { name: "阿知和 優汰" }).click();
@@ -305,15 +322,14 @@ for (const width of [1440, 390]) {
     await page.goBack();
 
     await search("工藤慎作");
-    const history = items.filter({ has: page.locator('a[href="/athletes/athlete-aj24-05-8"]') });
-    const details = history.locator("details");
-    await details.locator("summary").click();
-    await expect(details.locator("p").first()).toBeVisible();
+    await expect(items.getByRole("link")).toHaveAttribute("href", "/athletes/athlete-aj24-05-8");
+    await expect(items).toHaveText(/^工藤 慎作\s*早稲田大$/);
     await checkLayout();
 
     await search("田");
     const pagination = directory.getByRole("navigation", { name: "名录分页" });
     await expect(items).toHaveCount(50);
+    await expect(items.getByRole("link")).toHaveCount(50);
     const first = await items.first().getByRole("link").first().getAttribute("href");
     await pagination.getByRole("link", { name: "下一页" }).click();
     await expect(page).toHaveURL(url => url.searchParams.get("q") === "田" && url.searchParams.get("directoryPage") === "2");

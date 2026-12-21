@@ -560,52 +560,6 @@ select {
   display: block;
   margin-top: 3px;
 }
-.home-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-  gap: clamp(24px, 4vw, 48px);
-  padding-block: 58px 46px;
-  border-bottom: 1px solid var(--line);
-}
-.home-title {
-  margin-top: 20px;
-  font-size: clamp(40px, 5.4vw, 68px);
-  line-height: 1.12;
-  letter-spacing: -0.06em;
-  font-weight: 900;
-}
-.home-title span {
-  display: block;
-  color: var(--brand);
-}
-.home-stat-panel {
-  background: linear-gradient(90deg, #0d2146 0%, #0d2146b8 58%, #0d21462e), var(--track), var(--hero);
-  border-radius: 10px;
-  color: var(--ink);
-  padding: 28px;
-  display: grid;
-  align-content: space-between;
-  gap: 28px;
-}
-.home-stat-panel .eyebrow {
-  color: var(--brand);
-}
-.home-stat-panel dl {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 25px 20px;
-}
-.home-stat-panel dt {
-  color: var(--muted);
-  font-size: 13px;
-}
-.home-stat-panel dd {
-  margin: 0;
-  order: -1;
-  font-size: 32px;
-  font-weight: 800;
-  font-variant-numeric: tabular-nums;
-}
 .home-race {
   display: block;
   border-radius: 8px;
@@ -701,24 +655,6 @@ select {
   .broadcast-champion .time {
     font-size: 26px;
   }
-  .home-hero {
-    grid-template-columns: 1fr;
-    gap: 28px;
-    padding-block: 34px 30px;
-  }
-  .home-stat-panel {
-    padding: 22px;
-  }
-  .home-stat-panel dl {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px;
-  }
-  .home-stat-panel dd {
-    font-size: 23px;
-  }
-  .home-stat-panel dt {
-    font-size: 12px;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -745,15 +681,6 @@ select {
 
 .result-badge--tie { background: #352e21; color: var(--gold); border: 1px solid #816b38; }
 
-.home-hero-copy {
-  padding: 28px;
-  min-width: 0;
-}
-.home-stat-panel dl > div {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
 .rank-movement--up,
 .rank-movement--down {
   border-radius: 4px;
@@ -792,7 +719,6 @@ select {
   line-height: 1.9;
 }
 @media (max-width: 767px) {
-  .home-hero-copy { padding: 22px; }
   .section-overview { grid-template-columns: 1fr; gap: 16px; }
 }
 

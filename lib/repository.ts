@@ -2,7 +2,9 @@ import { allSources, honorFacts } from "./presentation.ts";
 import { database as dataset } from "../data/index.ts";
 import { canonicalAthleteId, mergedCatalog } from "./athlete-merges.ts";
 import { seasonYearFor } from "./seasons.ts";
-import { validateIdentity, normalizeName } from "./identity.ts";
+import { validateIdentity } from "./identity.ts";
+import { athleteNameMatcher, representedUniversityId } from "./athlete-search.ts";
+import { withHistory } from "./history.ts";
 import type { Database, ResultRow } from "./model.ts";
 import officialHttp from "../scripts/official_http.json" with { type: "json" };
 import type { Filters } from "./query.ts";
@@ -55,11 +57,12 @@ export function validateDatabase(db: Database): void {
   const allIds = groups.flat().map((x) => x.id);
   if (new Set(allIds).size !== allIds.length)
     throw new Error("Duplicate global entity ID");
+  const sourceIds = new Set(db.sources.map((s) => s.id));
   const has = (group: { id: string }[], id: string) =>
     group.some((x) => x.id === id);
   for (const group of groups.slice(1))
     for (const item of group)
-      if (!("sourceId" in item) || !has(db.sources, item.sourceId as string))
+      if (!("sourceId" in item) || !sourceIds.has(item.sourceId as string))
         throw new Error("Missing source");
   for (const source of db.sources)
     if (
@@ -89,7 +92,7 @@ export function validateDatabase(db: Database): void {
       throw new Error("Invalid final rank");
     if (
       entry.finalRankSourceId !== null &&
-      !has(db.sources, entry.finalRankSourceId)
+      !sourceIds.has(entry.finalRankSourceId)
     )
       throw new Error("Missing final rank source");
   }
@@ -108,6 +111,7 @@ export function validateDatabase(db: Database): void {
       !Number.isInteger(edition.number) ||
       edition.number < 1 ||
       !Number.isFinite(Date.parse(edition.date)) ||
+      edition.distanceKm === null ||
       !Number.isFinite(edition.distanceKm) ||
       edition.distanceKm <= 0 ||
       edition.year !== Number(edition.date.slice(0, 4))
@@ -177,7 +181,7 @@ export function validateDatabase(db: Database): void {
       (!Number.isSafeInteger(entry.totalTimeSeconds) ||
         entry.totalTimeSeconds <= 0 ||
         !entry.totalTimeSourceId ||
-        !has(db.sources, entry.totalTimeSourceId))
+        !sourceIds.has(entry.totalTimeSourceId))
     )
       throw new Error("Invalid official team time");
   }
@@ -185,11 +189,7 @@ export function validateDatabase(db: Database): void {
   if (decisions.size !== db.identities.length)
     throw new Error("Duplicate identity decision");
   for (const decision of db.identities) {
-    validateIdentity(
-      decision,
-      db.athletes,
-      new Set(db.sources.map((s) => s.id)),
-    );
+    validateIdentity(decision, db.athletes, sourceIds);
     if (!has(db.results, decision.recordId))
       throw new Error("Orphan identity decision");
   }
@@ -218,7 +218,7 @@ export function validateDatabase(db: Database): void {
       throw new Error("Invalid participation grade");
     if (
       result.participationSourceId &&
-      !has(db.sources, result.participationSourceId)
+      !sourceIds.has(result.participationSourceId)
     )
       throw new Error("Unknown participation source");
     if (result.grade && !result.participationSourceId)
@@ -249,20 +249,27 @@ export function validateDatabase(db: Database): void {
 }
 export function createFileRepository(db: Database, resolveAthlete = (id: string) => id) {
   validateDatabase(db);
+  return indexedRepository(db, resolveAthlete);
+}
+
+function indexedRepository(db: Database, resolveAthlete: (id: string) => string) {
+  const index = <T extends { id: string }>(items: T[]) => new Map(items.map(item => [item.id, item]));
+  const entries = index(db.entries), editions = index(db.editions), races = index(db.races);
+  const sections = index(db.sections), universities = index(db.universities), teams = index(db.teams);
+  const athletes = index(db.athletes), sources = index(db.sources);
   const rows: ResultRow[] = db.results.map((result) => {
-    const entry = db.entries.find((x) => x.id === result.entryId)!;
-    const edition = db.editions.find((x) => x.id === entry.editionId)!;
+    const entry = entries.get(result.entryId)!;
+    const edition = editions.get(entry.editionId)!;
     return {
       ...result,
       entry,
       edition,
-      race: db.races.find((x) => x.id === edition.raceId)!,
-      section: db.sections.find((x) => x.id === result.sectionId)!,
-      university:
-        db.universities.find((x) => x.id === entry.universityId) ?? null,
-      team: db.teams.find((x) => x.id === entry.teamId)!,
-      athlete: db.athletes.find((x) => x.id === result.athleteId)!,
-      source: db.sources.find((x) => x.id === result.sourceId)!,
+      race: races.get(edition.raceId)!,
+      section: sections.get(result.sectionId)!,
+      university: entry.universityId ? universities.get(entry.universityId)! : null,
+      team: teams.get(entry.teamId)!,
+      athlete: athletes.get(result.athleteId)!,
+      source: sources.get(result.sourceId)!,
     };
   });
   return {
@@ -270,7 +277,7 @@ export function createFileRepository(db: Database, resolveAthlete = (id: string)
       return db;
     },
     async search(filters: Filters) {
-      const normalize = normalizeName;
+      const matchesName = athleteNameMatcher(db, filters.q);
       const athleteId = resolveAthlete(filters.athlete);
       const matched = rows.filter(
         (row) =>
@@ -280,14 +287,11 @@ export function createFileRepository(db: Database, resolveAthlete = (id: string)
           (!filters.season ||
             String(row.edition.seasonYear) === filters.season) &&
           (!filters.team || row.team.id === filters.team) &&
-          (!filters.university || row.university?.id === filters.university) &&
+          (!filters.university || representedUniversityId(row) === filters.university) &&
           (!filters.section ||
             String(row.section.number) === filters.section) &&
           (!athleteId || row.athlete.id === athleteId) &&
-          (!filters.q ||
-            [row.athlete.name, ...(row.athlete.aliases ?? [])].some((name) =>
-              normalize(name).includes(normalize(filters.q)),
-            )),
+          matchesName(row.athlete),
       );
       matched.sort(compareResults(filters));
       // Summaries describe the entire filtered result, not only this page.
@@ -335,7 +339,9 @@ let repository: EkidenRepository | undefined;
 export function getRepository(): EkidenRepository {
   if (!repository) {
     validateDatabase(dataset);
-    repository = createFileRepository(mergedCatalog(dataset), canonicalAthleteId);
+    const core = mergedCatalog(dataset);
+    validateDatabase(core);
+    repository = indexedRepository(withHistory(core), canonicalAthleteId);
   }
   return repository;
 }

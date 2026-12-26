@@ -263,9 +263,10 @@ test("mobile archives keep cross-race athlete links, reference identities and ad
       .filter((entry) => entry.teamId === "team-japan-selection")
       .map((entry) => entry.id),
   );
-  await expect(page.getByRole("status")).toHaveText(
-    `共 ${database.results.filter((row) => selectionEntries.has(row.entryId)).length} 条成绩`,
-  );
+  const recent = database.results.filter(row => selectionEntries.has(row.entryId)).length;
+  expect(recent).toBe(56);
+  // 10 starts in the archived Hakone relay and 8 in the All-Japan relay.
+  await expect(page.getByRole("status")).toHaveText(`共 ${recent + 18} 条成绩`);
 });
 
 test("official cumulative standing, movement and leader gap are distinct from individual section rank", async ({

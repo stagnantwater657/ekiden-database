@@ -1,0 +1,43 @@
+import { normalizeName } from "./identity.ts";
+import type { Athlete, Database, ResultRow } from "./model.ts";
+import { officialRosterFact } from "./roster-registry.ts";
+
+// Each immutable catalog has its own IDs, including any reviewed redirects.
+const indexes = new WeakMap<Database, Map<string, string[]>>();
+
+function nameIndex(db: Database) {
+  const cached = indexes.get(db);
+  if (cached) return cached;
+
+  const names = new Map<string, string[]>();
+  for (const athlete of db.athletes) {
+    const reading = officialRosterFact(athlete.id, "reading")?.raw;
+    const spellings = [athlete.name, ...(athlete.aliases ?? [])];
+    if (reading) spellings.push(reading);
+    names.set(athlete.id, [...new Set(spellings.map(normalizeName))]);
+  }
+  // Only a confirmed spelling tied to this exact start may extend a card.
+  const starters = new Map(db.results.map(row => [row.id, row.athleteId]));
+  for (const decision of db.identities) {
+    if (decision.status !== "confirmed" ||
+        starters.get(decision.recordId) !== decision.athleteId) continue;
+    const spellings = names.get(decision.athleteId);
+    const observed = normalizeName(decision.observedName);
+    if (spellings && !spellings.includes(observed)) spellings.push(observed);
+  }
+  indexes.set(db, names);
+  return names;
+}
+
+export function athleteNameMatcher(db: Database, query: string) {
+  const key = normalizeName(query);
+  if (!key) return () => true;
+  const names = nameIndex(db);
+  return (athlete: Athlete) =>
+    names.get(athlete.id)?.some(name => name.includes(key)) ?? false;
+}
+
+/** A historical affiliation is an observed start, never a current roster claim. */
+export function representedUniversityId(row: ResultRow): string | null {
+  return row.representingUniversityId ?? row.entry.universityId;
+}

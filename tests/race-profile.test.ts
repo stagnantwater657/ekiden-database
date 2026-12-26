@@ -20,7 +20,7 @@ test("race archives use the latest verified course, independent of catalog order
       profile.sections
         .reduce((sum, section) => sum + section.distanceKm!, 0)
         .toFixed(1),
-      latest.distanceKm.toFixed(1),
+      latest.distanceKm!.toFixed(1),
     );
     assert.ok(
       profile.sections.every((section) => section.editionId === latest.id),

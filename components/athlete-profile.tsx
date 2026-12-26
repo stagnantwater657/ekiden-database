@@ -1,7 +1,10 @@
+import { cache } from "react";
 import { registry } from "../data/index";
 import { officialRosterFact, officialRosterRole } from "../lib/roster-registry";
 import { OrdinaryPerformances } from "./ordinary-performances";
 import { athletePerformances } from "../lib/performance-results";
+import { corporatePerformances, corporateTeams } from "../lib/corporate-results";
+import type { Performance } from "../lib/best-performances";
 import meetData from "../data/performances/meet-specifications.json";
 import Link from "next/link";
 import type { Source } from "../lib/model";
@@ -9,6 +12,8 @@ import type { AthleteArchive } from "../lib/profiles";
 import { yearRange } from "../lib/profiles";
 import { formatTime, queryHref } from "../lib/query";
 import { profileBests, type ProfileMark } from "../lib/profile-bests";
+import { performanceBests, seasonYear } from "../lib/performance-bests";
+import { BestPanel } from "./best-panel";
 import { ResultBadges } from "./result-badges";
 
 export function ProfileSources({
@@ -97,29 +102,33 @@ function MarkDetails({ label, mark, indoor }: { label: string; mark: ProfileMark
   );
 }
 
-function PersonalBests({ profile }: { profile: AthleteArchive }) {
-  return (
-    <section className="archive-section" aria-labelledby="athlete-pb">
-      <h2 id="athlete-pb" className="section-heading">个人 PB</h2>
-      <dl className="pb-list">
-        {profileBests(profile).map(({ event, label, best, indoor, absent }) => {
-          const missing = absent ? "暂无正式成绩" : "尚未收录";
-          return (
-            <div key={event}>
-              <dt>{label}</dt>
-              <dd>
-                {best && <MarkDetails label={label} mark={best} />}
-                {indoor && <MarkDetails label={label} mark={indoor} indoor />}
-                {!best && !indoor && (
-                  <span className="pb-time" role="group" title={missing} aria-label={label + " " + missing}>—</span>
-                )}
-              </dd>
-            </div>
-          );
-        })}
-      </dl>
-    </section>
-  );
+// One Japan-local cutoff per server request, including renders across midnight.
+const japaneseDay = cache(() => new Date(Date.now() + 9 * 3_600_000).toISOString().slice(0, 10));
+
+function PersonalBests({ profile, results }: {
+  profile: AthleteArchive;
+  results: Performance[];
+}) {
+  const slots = profileBests(profile);
+  const today = japaneseDay();
+  const held = profile.needsReview || officialRosterRole(profile.athlete.id)?.status === "ROLE_UNCONFIRMED";
+  const stats = held ? [] : performanceBests(profile.athlete.id, results, meetData.meets, today, slots);
+  const rows = slots.map(({ event, label, best, indoor, absent }) => {
+    const missing = absent ? "暂无正式成绩" : "尚未收录";
+    return {
+      event, label, series: stats.filter(item => item.event === event),
+      pb: (
+        <>
+          {best && <MarkDetails label={label} mark={best} />}
+          {indoor && <MarkDetails label={label} mark={indoor} indoor />}
+          {!best && !indoor && (
+            <span className="pb-time" role="group" title={missing} aria-label={label + " " + missing}>—</span>
+          )}
+        </>
+      ),
+    };
+  });
+  return <BestPanel key={profile.athlete.id} rows={rows} season={seasonYear(today)} hasCorporate={results.some(r => !r.universityId)} />;
 }
 
 export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
@@ -139,6 +148,8 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
     if (!schools.some(school => school.id === university.id)) schools.push(university);
   }
   const role = officialRosterRole(athlete.id);
+  const corporateRows = profile.needsReview || role ? [] : corporatePerformances(athlete.id);
+  const employers = corporateRows.length ? corporateTeams(athlete.id) : [];
   const fact = (field: string) => {
     const item = officialRosterFact(athlete.id, field);
     return item ? <a className="archive-link" href={item.source_url}>{item.raw}</a> : null;
@@ -182,13 +193,13 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
               )) : "—"}
             </dd>
           </div>
-          <div><dt>实业团</dt><dd>{fact("employer") ?? "—"}</dd></div>
+          <div><dt>实业团</dt><dd>{fact("employer") ?? (employers.join("、") || "—")}</dd></div>
           <div><dt>出生日期</dt><dd>{supplement?.birthDate?.value ?? athlete.birthDate ?? fact("birth_date") ?? "—"}</dd></div>
           <div><dt>出身高中</dt><dd>{supplement?.highSchool?.value ?? fact("high_school") ?? "—"}</dd></div>
           {hometown && <div><dt>出身地</dt><dd>{hometown}</dd></div>}
         </dl>
       </section>
-      <PersonalBests profile={profile} />
+      <PersonalBests profile={profile} results={[...results, ...corporateRows]} />
       <section className="archive-section" aria-labelledby="athlete-history">
         <h2 id="athlete-history" className="section-heading">
           三大驿传战绩
@@ -321,7 +332,7 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
           ))}
         </div>
       </section>
-      <OrdinaryPerformances rows={results} meets={meetData.meets} />
+      <OrdinaryPerformances key={athlete.id} rows={results} corporateRows={corporateRows} meets={meetData.meets} />
       <ProfileSources sources={profile.sources} roster={rosterAffiliations} />
     </>
   );

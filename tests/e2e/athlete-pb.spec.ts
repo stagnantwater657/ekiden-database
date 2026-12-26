@@ -142,3 +142,38 @@ test("round-2 athletes render sourced marks and the missing state where unverifi
   await expect(emptyFive).toHaveText("—");
   await expect(emptyFive).toHaveAttribute("aria-label", /尚未收录/);
 });
+
+test("annual results retain ties and sources and group January into the previous season", async ({ page }) => {
+  await page.goto("/athletes/athlete-93c5c669-11fc-4ba0-91a3-45bf43452ca0");
+  const pb = page.getByRole("region", { name: "个人 PB" });
+  await pb.getByRole("button", { name: "历年最佳" }).click();
+  await pb.getByRole("button", { name: "半马", exact: true }).click();
+  const tied = pb.getByRole("button", { name: /2026 年最佳 1:05:44/ });
+  await expect(tied).toContainText("2 次并列");
+  await tied.click();
+  await expect(pb.getByRole("link", { name: /成绩来源/ })).toHaveCount(2);
+  await expect(pb).toContainText("2026-02-01");
+  await expect(pb).toContainText("2026-10-17");
+  await pb.getByRole("button", { name: "大学赛季" }).click();
+  await expect(pb.getByRole("button", { name: /2025 赛季最佳 1:04:09/ })).toContainText("2025-11-16");
+  await expect(pb.getByRole("button", { name: /2026 赛季最佳 1:05:44/ })).toContainText("2026-10-17");
+  await pb.getByRole("button", { name: "返回总览" }).click();
+  await expect(pb.locator("dt")).toHaveText(events);
+});
+
+test("published PB and archive marks stay distinct on a narrow screen", async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto("/athletes/athlete-aj26-03-1");
+  const panel = page.getByRole("region", { name: "个人 PB" });
+  const five = panel.getByText("5000m", { exact: true }).locator("..");
+  await expect(five.locator(".pb-time")).toHaveText("13:47.73");
+  const known = five.getByRole("button", { name: /本站最佳 13:49.89/ });
+  await known.click();
+  await expect(five.getByRole("link", { name: /成绩来源/ })).toHaveAttribute("href", /^https?:/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await known.click();
+  await panel.getByRole("button", { name: "历年最佳" }).click();
+  await panel.getByRole("button", { name: "5000m", exact: true }).click();
+  await expect(panel.getByRole("button", { name: /2026 年最佳 13:57.30/ })).toBeVisible();
+  await expect(panel.getByRole("button", { name: /2025 年最佳 13:49.89/ })).toBeVisible();
+});

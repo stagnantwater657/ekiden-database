@@ -74,7 +74,8 @@ test("athlete archive retains verified cross-year identities and separates missi
   await page.goto("/athletes/athlete-fa3c48b1-0c9d-5d3b-9118-36e1ef8c433a");
   const emptyPb = page.getByRole("region", { name: "个人 PB" });
   await expect(emptyPb.locator(".pb-time")).toHaveText(Array(6).fill("—"));
-  await expect(emptyPb).not.toContainText(/\d+:\d{2}/);
+  await expect(emptyPb.locator("[data-pb-slot]")).toHaveText(Array(6).fill("—"));
+  await expect(emptyPb.getByRole("group", { name: "本站最佳" }).filter({ hasText: /\d+:\d{2}/ }).first()).toBeVisible();
   await page.goBack();
   await page
     .locator(

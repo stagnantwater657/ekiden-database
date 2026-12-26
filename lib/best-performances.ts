@@ -7,7 +7,7 @@ export interface Performance {
  source: { id: string; url: string; sha256: string; pointer: string };
 }
 export interface MeetSpecification { meetId: string; venue: string | null; indoor: boolean | null; sourceUrl: string; note: string; }
-export function specification(row: Performance, meets: readonly MeetSpecification[] = []) {
+export function specification(row: Performance, meets: readonly MeetSpecification[] = []): "indoor" | "outdoor" | "unknown" | "road" {
  const meet = meets.find(m => m.meetId === row.meetId);
  const indoor = row.indoor ?? meet?.indoor ?? null;
  return row.surface === "road" ? "road" : indoor === true ? "indoor" : indoor === false ? "outdoor" : "unknown";
@@ -41,4 +41,18 @@ export function pbCandidates(rows: readonly Performance[], pbs: readonly {event:
    hasExistingPB:!!old, comparison:best.specification==="unknown" ? "SPECIFICATION_REVIEW" : !old ? "NO_EXISTING_PB" : !comparable ? "SPECIFICATION_REVIEW" : r.timeMilliseconds! < old.timeMilliseconds ? "FASTER" : r.timeMilliseconds! > old.timeMilliseconds ? "SLOWER" : "EQUAL",
    requiresCareerEvidence:true};
  });
+}
+
+// Match the v3 document importer's printed precision, including tenths and
+// thousandths on the track. A split or annotated net time cannot be parsed.
+export function validMark(row: Pick<Performance, "surface" | "timeOriginal" | "timeMilliseconds" | "precision">) {
+  if (row.timeMilliseconds === null || !Number.isSafeInteger(row.timeMilliseconds) || row.timeMilliseconds <= 0) return false;
+  if (row.surface === "road") {
+    const time = /^(\d{1,2}):([0-5]\d):([0-5]\d)$/.exec(row.timeOriginal);
+    return time && row.precision === "second" &&
+      (Number(time[1]) * 3600 + Number(time[2]) * 60 + Number(time[3])) * 1000 === row.timeMilliseconds;
+  }
+  const time = /^(\d{1,2}):([0-5]\d)\.(\d{1,3})$/.exec(row.timeOriginal);
+  return time && row.precision === ["", "decisecond", "centisecond", "millisecond"][time[3].length] &&
+    (Number(time[1]) * 60 + Number(time[2])) * 1000 + Number(time[3].padEnd(3, "0")) === row.timeMilliseconds;
 }

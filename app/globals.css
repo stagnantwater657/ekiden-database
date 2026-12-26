@@ -792,7 +792,7 @@ input:focus-visible, select:focus-visible {
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
-.athlete-facts > div, .pb-list > div {
+.athlete-facts > div {
   display: grid;
   grid-template-columns: 110px minmax(0, 1fr);
   gap: 12px;
@@ -806,17 +806,6 @@ input:focus-visible, select:focus-visible {
 }
 .athlete-facts .archive-link {
   color: #9ddaff;
-}
-.pb-list {
-  background: var(--surface);
-  border-radius: 8px;
-  border: 1px solid var(--line);
-}
-.pb-list > div:last-child {
-  border: 0;
-}
-.pb-list dt {
-  font-weight: 600;
 }
 .pb-mark + .pb-mark {
   margin-top: 10px;
@@ -938,7 +927,7 @@ input:focus-visible, select:focus-visible {
   .athlete-stats dd {
     font-size: 17px;
   }
-  .athlete-facts > div, .pb-list > div {
+  .athlete-facts > div {
     grid-template-columns: 5em minmax(0, 1fr);
     padding: 12px;
   }

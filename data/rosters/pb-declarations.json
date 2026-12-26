@@ -2630,6 +2630,559 @@
       {"athleteId":"athlete-1a71fa83-2e3a-576d-94c1-ab46be30b825","name":"江原 守平","universityId":"university-edcffdb6c28e","locator":"p.10 表1 行12","marks":{"5000m":"14:37.01","10000m":"30:42.39"}},
       {"athleteId":"athlete-hk25-17-4","name":"手塚 太一","universityId":"university-3e43790d0363","locator":"p.10 表2 行4","marks":{"5000m":"14:25.16","10000m":"30:53.89"}},
       {"athleteId":"athlete-hk25-17-1","name":"新井 友裕","universityId":"university-3e43790d0363","locator":"p.10 表2 行13","marks":{"5000m":"14:15.73","10000m":"30:25.43"}}
+    ]},
+    {"title":"育英大学 陸上競技部","url":"https://www.ikuei-g.ac.jp/university/track-and-field-club/member/ekiden/","sha256":"e7e9d00372cb751d07a2fc8828e0deffbd511a8640145ecb81ee64e246e18e00","observedOn":"2026-12-26","asOf":null,"kind":"school","rows":[
+      {"athleteId":"athlete-7698b3fb-705c-5962-96d7-ec26b74881ef","name":"井沢 北斗","universityId":"university-249e1bdbf861","locator":"01 駅伝ブロック 自己ベスト","marks":{"3000m":"9:04.76"}},
+      {"athleteId":"athlete-ceba5d12-7dbf-569c-a5b0-abbd54d96820","name":"石堂 留偉","universityId":"university-249e1bdbf861","locator":"02 駅伝ブロック 自己ベスト","marks":{"1500m":"4:02.33","3000m":"8:29.58"}},
+      {"athleteId":"athlete-de5de039-09e2-5ee1-a4c7-024b1045bcee","name":"笠原 雅敬","universityId":"university-249e1bdbf861","locator":"03 駅伝ブロック 自己ベスト","marks":{"1500m":"3:59.58","3000m":"8:24.36"}},
+      {"athleteId":"athlete-ad1d6587-8444-500a-ae36-22a040668413","name":"川又 一生","universityId":"university-249e1bdbf861","locator":"04 駅伝ブロック 自己ベスト","marks":{"1500m":"4:05.93","3000m":"8:53.30"}},
+      {"athleteId":"athlete-4827a4f7-6237-5745-8934-f07ca15ad1b0","name":"酒上 晃太朗","universityId":"university-249e1bdbf861","locator":"05 駅伝ブロック 自己ベスト","marks":{"1500m":"3:58.45","3000m":"8:23.20"}},
+      {"athleteId":"athlete-3ba16471-861e-5860-b690-51cb598fd8e1","name":"清水 思温","universityId":"university-249e1bdbf861","locator":"06 駅伝ブロック 自己ベスト","marks":{"1500m":"3:59.02","3000m":"8:58.70"}},
+      {"athleteId":"athlete-679f5e89-b9cf-54bf-927c-4aa78941c60a","name":"中村 翔吾","universityId":"university-249e1bdbf861","locator":"07 駅伝ブロック 自己ベスト","marks":{"1500m":"4:00.69","3000m":"8:28.23"}},
+      {"athleteId":"athlete-28de84b0-b855-5892-b0a4-e9b773bce236","name":"丸岡 春翔","universityId":"university-249e1bdbf861","locator":"08 駅伝ブロック 自己ベスト","marks":{"1500m":"4:07.34","3000m":"8:53.03"}},
+      {"athleteId":"athlete-04e3c0e4-4737-50af-8c3a-353e6f29d882","name":"岩渕 琉已","universityId":"university-249e1bdbf861","locator":"10 駅伝ブロック 自己ベスト","marks":{"1500m":"4:16.71","3000m":"9:06.90"}},
+      {"athleteId":"athlete-960a626e-81fe-599b-b256-dbf2c1f221fa","name":"海野 竜輝","universityId":"university-249e1bdbf861","locator":"11 駅伝ブロック 自己ベスト","marks":{"1500m":"4:02.89","3000m":"8:47.86"}},
+      {"athleteId":"athlete-1a7351ad-74b4-52f5-b81e-ec2e20846bc4","name":"越智 流輝","universityId":"university-249e1bdbf861","locator":"12 駅伝ブロック 自己ベスト","marks":{"1500m":"4:00.05","3000m":"8:31.58"}},
+      {"athleteId":"athlete-73352ace-d35c-59d7-b474-e7c7d8ef5e60","name":"黒崎 雄介","universityId":"university-249e1bdbf861","locator":"13 駅伝ブロック 自己ベスト","marks":{"1500m":"4:24.12","3000m":"9:12.22"}},
+      {"athleteId":"athlete-d65a7b63-d6d3-524b-9aea-c984e307684a","name":"小海 颯太","universityId":"university-249e1bdbf861","locator":"14 駅伝ブロック 自己ベスト","marks":{"1500m":"4:03.57","3000m":"8:31.58"}},
+      {"athleteId":"athlete-51eed916-01e6-5206-80fc-2613b7b59c09","name":"佐藤 明慈","universityId":"university-249e1bdbf861","locator":"15 駅伝ブロック 自己ベスト","marks":{"1500m":"4:02.70"}},
+      {"athleteId":"athlete-42861f56-8423-544e-a3f6-b3f10dc0c500","name":"佐野 魁","universityId":"university-249e1bdbf861","locator":"16 駅伝ブロック 自己ベスト","marks":{"1500m":"3:59.39","3000m":"8:34.48"}},
+      {"athleteId":"athlete-9a724d5b-d5c5-5715-a984-3ebc4d997479","name":"永瀬 結貴","universityId":"university-249e1bdbf861","locator":"17 駅伝ブロック 自己ベスト","marks":{"1500m":"3:59.52","3000m":"8:22.82"}},
+      {"athleteId":"athlete-a5ee97b0-2dfe-58ed-82a6-2951257682bf","name":"新野 歩武","universityId":"university-249e1bdbf861","locator":"18 駅伝ブロック 自己ベスト","marks":{"1500m":"4:02.59","3000m":"8:47.91"}},
+      {"athleteId":"athlete-da72789c-8056-5ab0-8820-23dd9a3f8018","name":"西村 昂琉","universityId":"university-249e1bdbf861","locator":"19 駅伝ブロック 自己ベスト","marks":{"1500m":"4:12.35","3000m":"9:08.27"}},
+      {"athleteId":"athlete-ad1c9efc-60cf-5fb0-9bf2-a9b4f6e4b691","name":"牧野 龍哉","universityId":"university-249e1bdbf861","locator":"20 駅伝ブロック 自己ベスト","marks":{"1500m":"3:58.54","3000m":"8:29.70"}},
+      {"athleteId":"athlete-453d4c92-8a37-5194-9eb6-b5cdc07fd535","name":"大塚 煌","universityId":"university-249e1bdbf861","locator":"21 駅伝ブロック 自己ベスト","marks":{"1500m":"3:55.38","3000m":"8:14.19"}},
+      {"athleteId":"athlete-3b6f1818-edd2-54ff-8b3d-5a60e2875626","name":"岡崎 秀祐","universityId":"university-249e1bdbf861","locator":"22 駅伝ブロック 自己ベスト","marks":{"1500m":"4:19.05","3000m":"9:00.05"}},
+      {"athleteId":"athlete-9e9e6f89-6fbe-53f5-b611-545634fac35c","name":"川端 樹","universityId":"university-249e1bdbf861","locator":"23 駅伝ブロック 自己ベスト","marks":{"1500m":"4:03.04","3000m":"8:24.51"}},
+      {"athleteId":"athlete-24f8f7ac-5b65-52d4-8d9e-6cb0aea013a5","name":"高坂 心乃","universityId":"university-249e1bdbf861","locator":"24 駅伝ブロック 自己ベスト","marks":{"1500m":"4:04.94","3000m":"8:39.90"}},
+      {"athleteId":"athlete-7a3584be-26e2-5b6a-8613-8dbe6dd84a30","name":"田中 直仁","universityId":"university-249e1bdbf861","locator":"26 駅伝ブロック 自己ベスト","marks":{"1500m":"3:58.54","3000m":"8:56.74"}},
+      {"athleteId":"athlete-feb57dc9-f635-5c96-826e-b9ff688c2161","name":"美藤 悠海","universityId":"university-249e1bdbf861","locator":"27 駅伝ブロック 自己ベスト","marks":{"1500m":"4:05.43","3000m":"8:38.90"}},
+      {"athleteId":"athlete-92363a9c-1574-5e57-aca6-d6257015b8b7","name":"山口 晃広","universityId":"university-249e1bdbf861","locator":"28 駅伝ブロック 自己ベスト","marks":{"1500m":"4:16.35","3000m":"8:47.84"}},
+      {"athleteId":"athlete-d8c2d13c-1aa4-5d86-afff-572f3593e10e","name":"石黒 壱晴","universityId":"university-249e1bdbf861","locator":"30 駅伝ブロック 自己ベスト","marks":{"1500m":"4:09.77","3000m":"8:45.01"}},
+      {"athleteId":"athlete-849a6a73-5ef3-5f3f-a732-43f314da3ed4","name":"岩下 瑛祐","universityId":"university-249e1bdbf861","locator":"31 駅伝ブロック 自己ベスト","marks":{"1500m":"4:00.81","3000m":"8:35.36"}},
+      {"athleteId":"athlete-a6338972-8814-5cbb-8b7d-70a26447bd44","name":"浦 蒼馬","universityId":"university-249e1bdbf861","locator":"32 駅伝ブロック 自己ベスト","marks":{"1500m":"4:10.35","3000m":"8:50.28"}},
+      {"athleteId":"athlete-9ae2fa53-97a4-5149-b3a3-576dd9fd9445","name":"江連 聖友","universityId":"university-249e1bdbf861","locator":"33 駅伝ブロック 自己ベスト","marks":{"1500m":"3:59.76","3000m":"8:52.84"}},
+      {"athleteId":"athlete-cc287d34-607e-5201-b299-27856fb1831b","name":"佐藤 龍夢","universityId":"university-249e1bdbf861","locator":"35 駅伝ブロック 自己ベスト","marks":{"1500m":"3:57.56","3000m":"8:25.41"}},
+      {"athleteId":"athlete-18a729a5-cb54-59b0-8a75-af372572f001","name":"椎葉 大夢","universityId":"university-249e1bdbf861","locator":"36 駅伝ブロック 自己ベスト","marks":{"1500m":"4:17.38","3000m":"9:24.41"}},
+      {"athleteId":"athlete-57e48abe-ebfd-56ae-8cc1-3c0ec70c4bdf","name":"松宮 陽向","universityId":"university-249e1bdbf861","locator":"38 駅伝ブロック 自己ベスト","marks":{"1500m":"4:03.46","3000m":"8:40.56"}},
+      {"athleteId":"athlete-e7b72991-fe8e-596d-a387-6144384ba989","name":"柳田 悠稀","universityId":"university-249e1bdbf861","locator":"39 駅伝ブロック 自己ベスト","marks":{"1500m":"4:16.45"}},
+      {"athleteId":"athlete-ab733388-5930-5660-b8e4-d6bdc5ad0641","name":"矢村 勇輝","universityId":"university-249e1bdbf861","locator":"40 駅伝ブロック 自己ベスト","marks":{"1500m":"4:08.62","3000m":"8:49.75"}}
+    ]},
+    {"title":"中央大学陸上競技部","url":"https://chuo-tf.com/member-short/3rd-grade/","sha256":"30f3dca6fd7e876b93b533a516770b299df450397ed9c4fcfdbfc62e658acbd9","observedOn":"2026-12-26","asOf":null,"kind":"school","rows":[
+      {"athleteId":"athlete-fd626368-3c4d-5a1f-af6b-f47e5ede64ef","name":"寺田 向希","universityId":"chuo","locator":"3年 中距離 ベスト記録","marks":{"1500m":"3:38.02","3000m":"8:04.34"}}
+    ]},
+    {"title":"富士通陸上競技部 2027年度新加入選手","url":"https://sports.jp.fujitsu.com/trackfield/news/28247","sha256":"4adde9692199a0221af532d4f278e2a4e61b8573eac0925881d3ce2a557ae345","observedOn":"2026-12-26","asOf":"2026-11-10","kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-15-2","name":"前田 和摩","universityId":"university-dfbc7ad54b3f","locator":"自己ベスト 3000m","marks":{"3000m":"7:57.25"},"achievedOn":"2024-03-22","meet":"2023年度 第9回順大競技会","support":{"url":"https://www.iiwanet.jp/j_trackfield/wp-content/uploads/48021f76f5a21d32227a4b5ab1ded7f5-2.pdf#page=7","sha256":"c0967eb7ceb4cb48aaf78caaada56befd3a056f7d67012293c2d7c507f68c03b","locator":"p.7 M-3000m 決勝 6058 1位"}},
+      {"athleteId":"athlete-aj25-13-1","name":"吉岡 大翔","universityId":"juntendo","locator":"自己ベスト 3000m","marks":{"3000m":"7:54.88"},"achievedOn":"2026-03-29","meet":"第152回日本体育大学陸上競技会 兼 第326回日本体育大学長距離競技会","support":{"url":"https://nittai-honbu.pecori.jp/nssu-athletic/games_tf/152result.pdf#page=23","sha256":"984fefbaac7fb7b861b8de03acc25af81b68e85d781486fb61b9111c3b04a3cb","locator":"p.23 3000Metres Men Heat4 2544 1位"}}
+    ]},
+    {"title":"富士通陸上競技部","url":"https://sports.jp.fujitsu.com/trackfield/athletes/kotaro-shinohara","sha256":"6fe04d2cd1f491895e82d39d2857dd3ecfd55bcf34da7168d801f8e27068592d","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-02-7","name":"篠原 倖太朗","universityId":"komazawa","locator":"自己記録 3000m","marks":{"3000m":"7:48.59"},"achievedOn":"2025-05-18","meet":"セイコーゴールデングランプリ陸上 2025 東京","support":{"url":"https://sports.jp.fujitsu.com/trackfield/games/22720","sha256":"da518094dda3e102b3f183e03bae36bc603d03f223a5fbee4e9092c3efcd605d","locator":"男子3000m 決勝 10位 自己新記録"}}
+    ]},
+    {"title":"SGホールディングス陸上競技部","url":"https://www.sg-hldgs.co.jp/trackfield/member/sekiguchi.html","sha256":"767a1ee5712e2df50d1cf84f522f7978fc0b4bbf5006fd0508302f9065fccaf2","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-14-10","name":"関口 絢太","universityId":"rikkyo","locator":"自己記録 1500m・3000m","marks":{"1500m":"3:44.44","3000m":"8:02.16"}}
+    ]},
+    {"title":"SGホールディングス陸上競技部","url":"https://www.sg-hldgs.co.jp/trackfield/member/sekiguchi.html","sha256":"767a1ee5712e2df50d1cf84f522f7978fc0b4bbf5006fd0508302f9065fccaf2","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-14-10","name":"関口 絢太","universityId":"rikkyo","locator":"自己記録 10000m","marks":{"10000m":"28:07.46"},"achievedOn":"2025-03-29","meet":"THE TEN 2025（米国・San Juan Capistrano）","support":{"url":"https://www.sg-hldgs.co.jp/trackfield/result/2025/result250329-1.html","sha256":"68eea26e146ae4d9847d49d645f94f97e51554bfea151b240acb38d306d3ab4e","locator":"20:00スタート 5位 自己新記録"}}
+    ]},
+    {"title":"SGホールディングス陸上競技部","url":"https://www.sg-hldgs.co.jp/trackfield/member/yamaguchi.html","sha256":"9ce474457edec00c7f35b3d050176b4b880ee6a85a41260feee9eaab5e451cce","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-05-2","name":"山口 智規","universityId":"waseda","locator":"自己記録 1500m","marks":{"1500m":"3:38.16"},"achievedOn":"2025-07-06","meet":"第109回日本陸上競技選手権大会","support":{"url":"https://www.jaaf.or.jp/pdf/jch/110/2025-ranking.pdf#page=4","sha256":"e58b0360e39473abeabb76b70fffb01e629277015efb8811b3e550dfaf13854f","locator":"p.4 男子1500m ランキング 4位 早稲田大"}}
+    ]},
+    {"title":"SGホールディングス陸上競技部","url":"https://www.sg-hldgs.co.jp/trackfield/member/nishikawa.html","sha256":"c27a0cc0e3aabe17277a9f41491adc0c808f0a1f25e975cbb9e8bc92e6a88e2e","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-iz19-03-1","name":"西川 雄一朗","universityId":"tokai","locator":"自己記録 3000m","marks":{"3000m":"7:48.57"},"achievedOn":"2026-05-17","meet":"セイコーゴールデングランプリ陸上 2026 東京","support":{"url":"https://sei.co.jp/trackfield/schedule/2026/38.html","sha256":"5cf23e531d31c75adaca361bcda696f1538eabf56cd30ef29bb920fc08f51cc3","locator":"3000m 9位 自己記録更新"}}
+    ]},
+    {"title":"住友電工陸上競技部","url":"https://sei.co.jp/trackfield/schedule/2026/03.html","sha256":"13afff2ea60d40d6c7ba3898da4cbe3de012472439c5852921c2f844bf28d70e","observedOn":"2026-12-26","asOf":"2026-01-31","kind":"individual","rows":[
+      {"athleteId":"athlete-iz19-03-1","name":"西川 雄一朗","universityId":"tokai","locator":"BU 3000m Open 1組11着 自己新記録","marks":{"3000m":"7:50.01"},"achievedOn":"2026-01-31","meet":"BU John Thomas Terrier Classic 2026（米国・Boston）","indoor":true,"support":{"url":"https://lancertiming.com/results/winter26/terrier-m.pdf#page=19","sha256":"7b06c4ff63e52aa00babd51a46454d23d33a128ae735a304d8b07dc31d59b576","locator":"p.19 Men 3000 M Run Open 1647 Nishikawa 11位"}}
+    ]},
+    {"title":"花王陸上競技部","url":"https://www.kao.com/jp/track/members/hasegawa/","sha256":"fbaf507a7b7f10ab977dd9231fb5528ddab0d10945e787e27ef4e6a45a35b261","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj19-26-1","name":"長谷川 柊","universityId":"university-3e43790d0363","locator":"自己ベスト 3000m","marks":{"3000m":"8:03.86"},"achievedOn":"2024-04-06","meet":"第1回世田谷陸上競技会","support":{"url":"https://www.kao.com/jp/track/records/2024/","sha256":"877e3beb787858b01ef4ef1bf65bcf68297f6ae00aa866fdddd128ceb7361688","locator":"4月6日 3000m 4組3位 自己新"}}
+    ]},
+    {"title":"花王陸上競技部","url":"https://www.kao.com/jp/track/members/sugiyama/","sha256":"25f5081f2869b333dfbb6c1ce028c880b4ec3e863c9a1b34dc15d939f3cb3ae0","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-b572a317-e91b-5314-8dc5-5cb155ff0bae","name":"杉山 魁声","universityId":"university-5fce171fb5bb","locator":"自己ベスト 1500m","marks":{"1500m":"3:45.73"}}
+    ]},
+    {"title":"花王陸上競技部","url":"https://www.kao.com/jp/track/members/makita/","sha256":"21b7d4f336334eda6222da76ddbf9bad852604aebb203286b51b89ca3b9a162d","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-21-1","name":"巻田 理空","universityId":"kanagawa","locator":"自己ベスト 1500m","marks":{"1500m":"3:50.71"}}
+    ]},
+    {"title":"山陽特殊製鋼陸上競技部","url":"https://www.sanyo-steel.co.jp/rikujyo/members/","sha256":"c6c1dd9c91b9d07bc2e3665faccd4f3de28d2763ea93af987fcf3cb0e3c4ec3d","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-65202734-e6a7-5f29-81ce-355142a19d4f","name":"高橋 佑輔","universityId":"university-800953e13eb7","locator":"選手プロフィール ベスト記録 1,500m","marks":{"1500m":"3:38.69"}}
+    ]},
+    {"title":"Honda陸上競技部","url":"https://global.honda/jp/sports/track/player/juda_hyodo/","sha256":"2857b0695e7514fb5ca19b052ff3853b86955bb6da841f10e6de30501df8c87c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj25-15-1","name":"兵藤 ジュダ","universityId":"tokai","locator":"ベストタイム 1500m","marks":{"1500m":"3:39.62"}}
+    ]},
+    {"title":"Honda陸上競技部","url":"https://global.honda/jp/sports/track/player/chio_nishikawa/","sha256":"ab413c893ef45963a91207ca19a774ffdd217e9640f1189a1af0371762bde22e","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-11-2","name":"西川 千青","universityId":"daito-bunka","locator":"ベストタイム 1500m","marks":{"1500m":"3:45.38"}}
+    ]},
+    {"title":"Honda陸上競技部","url":"https://global.honda/jp/sports/track/player/ryoma_aoki/","sha256":"62e16cbfc883f8fad86ee6e7680a6e491dc795d7fb3174eb783dcff32541407c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-iz19-08-3","name":"青木 涼真","universityId":"university-29abf9102602","locator":"ベストタイム 3000ｍ","marks":{"3000m":"7:57.84"}}
+    ]},
+    {"title":"Honda陸上競技部","url":"https://global.honda/jp/sports/track/result/2024.html","sha256":"57ca4281835e76c688c4dd430eff0025fae4a4a572fe1ef64fe5fcbca2484461","observedOn":"2026-12-26","asOf":"2025-02-14","kind":"individual","rows":[
+      {"athleteId":"athlete-iz19-08-3","name":"青木 涼真","universityId":"university-29abf9102602","locator":"2月14日 室内3000m 2組1位 自己新記録","marks":{"3000m":"7:48.37"},"achievedOn":"2025-02-14","meet":"BU David Hemery Valentine Invitational（米国・Boston）","indoor":true,"support":{"url":"https://www.lancertiming.com/results/winter25/valentine-m.pdf#page=28","sha256":"fdd4b08e2dfc975ea245a1fa333bbdd0a0714ef806bbb7b7defcd50856a32d27","locator":"p.28 Men 3000 M Run 616 Aoki 14位"}}
+    ]},
+    {"title":"Honda陸上競技部","url":"https://global.honda/jp/sports/track/player/nagiya_mori/","sha256":"482309b304dd2419cac6759c31d30ecbb08b85acedcff7b1f41f9bb65509e310","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-db48adae-046a-5a71-a0bf-a858e40866f4","name":"森 凪也","universityId":"chuo","locator":"ベストタイム 1500m","marks":{"1500m":"3:36.53"},"achievedOn":"2026-05-30","meet":"TWOLAPS MIDDLE DISTANCE CIRCUIT 2026","support":{"url":"https://global.honda/jp/sports/track/result/2026.html","sha256":"42f68f201a88a7ce12d7aa1767d32b2661a3feac030003acbc835359bf2e75bb","locator":"5月30日 1500m 2組2位 自己新記録"}}
+    ]},
+    {"title":"Honda陸上競技部","url":"https://global.honda/jp/sports/track/player/nagiya_mori/","sha256":"482309b304dd2419cac6759c31d30ecbb08b85acedcff7b1f41f9bb65509e310","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-db48adae-046a-5a71-a0bf-a858e40866f4","name":"森 凪也","universityId":"chuo","locator":"ベストタイム 3000m","marks":{"3000m":"7:38.98"},"achievedOn":"2026-05-17","meet":"セイコーゴールデングランプリ陸上 2026 東京","support":{"url":"https://global.honda/jp/sports/track/result/2026.html","sha256":"42f68f201a88a7ce12d7aa1767d32b2661a3feac030003acbc835359bf2e75bb","locator":"5月17日 3000m 1位 自己新記録"}}
+    ]},
+    {"title":"Honda陸上競技部","url":"https://global.honda/jp/sports/track/player/nagiya_mori/","sha256":"482309b304dd2419cac6759c31d30ecbb08b85acedcff7b1f41f9bb65509e310","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-db48adae-046a-5a71-a0bf-a858e40866f4","name":"森 凪也","universityId":"chuo","locator":"ベストタイム 5000m","marks":{"5000m":"13:14.18"},"achievedOn":"2026-05-04","meet":"第37回ゴールデンゲームズ in のべおか","support":{"url":"https://global.honda/jp/sports/track/result/2026.html","sha256":"42f68f201a88a7ce12d7aa1767d32b2661a3feac030003acbc835359bf2e75bb","locator":"5月4日 5000m 2位 自己新記録"}}
+    ]},
+    {"title":"Honda陸上競技部","url":"https://global.honda/jp/sports/track/player/nagiya_mori/","sha256":"482309b304dd2419cac6759c31d30ecbb08b85acedcff7b1f41f9bb65509e310","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-db48adae-046a-5a71-a0bf-a858e40866f4","name":"森 凪也","universityId":"chuo","locator":"ベストタイム 3000m sh","marks":{"3000m":"7:48.82"},"achievedOn":"2026-02-14","meet":"Sound Invite（米国・Winston-Salem）","indoor":true,"support":{"url":"https://global.honda/jp/sports/track/result/2025.html","sha256":"337002ae95e641efa61a5f5c24c9162285df03fd341d3d8608e02c22d25d28ab","locator":"2月14日 3000m(室内) 4位 自己新記録"}}
+    ]},
+    {"title":"Honda陸上競技部","url":"https://global.honda/jp/sports/track/player/nagiya_mori/","sha256":"482309b304dd2419cac6759c31d30ecbb08b85acedcff7b1f41f9bb65509e310","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-db48adae-046a-5a71-a0bf-a858e40866f4","name":"森 凪也","universityId":"chuo","locator":"ベストタイム 5000m sh","marks":{"5000m":"13:32.07"},"achievedOn":"2026-02-22","meet":"2026 Saucony Battle for Boston（米国・Boston）","indoor":true,"support":{"url":"https://global.honda/jp/sports/track/result/2025.html","sha256":"337002ae95e641efa61a5f5c24c9162285df03fd341d3d8608e02c22d25d28ab","locator":"2月22日 5000m(室内) 4位 自己新記録"}}
+    ]},
+    {"title":"Honda陸上競技部","url":"https://global.honda/jp/sports/track/result/2025.html","sha256":"337002ae95e641efa61a5f5c24c9162285df03fd341d3d8608e02c22d25d28ab","observedOn":"2026-12-26","asOf":"2025-08-13","kind":"individual","rows":[
+      {"athleteId":"athlete-db48adae-046a-5a71-a0bf-a858e40866f4","name":"森 凪也","universityId":"chuo","locator":"8月13日 1500m A組7位 自己新記録","marks":{"1500m":"3:43.65"},"achievedOn":"2025-08-13","meet":"Motonet GP Oulu（フィンランド）","support":{"url":"https://www.yleisurheilu.fi/uutinen/tuomas-heikkila-pesi-suomen-mestarit-kotirannan-ja-helanderin-illukka-sivusi-kauden-parastaan-kemppinen-kiihdytti-1125-pulli-ponkaisi-797/","sha256":"83dcc8e37560a6ad5d353e6a0b0f688bffc9faded727808d38ea3f54edb29a12","locator":"OULU 13.8.2025 Miehet 1500m 7) Nagiya Mori"}}
+    ]},
+    {"title":"Honda陸上競技部","url":"https://global.honda/jp/sports/track/result/2025.html","sha256":"337002ae95e641efa61a5f5c24c9162285df03fd341d3d8608e02c22d25d28ab","observedOn":"2026-12-26","asOf":"2025-08-16","kind":"individual","rows":[
+      {"athleteId":"athlete-db48adae-046a-5a71-a0bf-a858e40866f4","name":"森 凪也","universityId":"chuo","locator":"8月16日 1500m D組2位 自己新記録","marks":{"1500m":"3:40.86"},"achievedOn":"2025-08-16","meet":"Meeting voor Mon（ベルギー・Leuven）","support":{"url":"https://www.meetingvoormon.be/wp-content/uploads/2026/04/results-mvm-2025.pdf#page=34","sha256":"5e4b644a70f659b3f1059f674344589b602eb1163a3df9b3f9fb7d308a24afc3","locator":"pp.32–34 AC Mannen 1500 metres 33 Nagiya Mori PB"}}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2023 深川大会","url":"https://www.jaaf.or.jp/files/distance/document/232-5.pdf","sha256":"ecbc838d7b8860c3086924026bf9c2e150223933d10ef88bbdb36ba610075bd1","observedOn":"2026-12-26","asOf":"2023-07-05","kind":"entry","rows":[
+      {"athleteId":"athlete-aj23-09-4","name":"大栁 達哉","universityId":"sapporo-gakuin","locator":"p.10 男子1500m BIB9 4位 記録 PB","marks":{"1500m":"3:47.85"},"achievedOn":"2023-07-05","meet":"ホクレン・ディスタンスチャレンジ2023 深川大会"},
+      {"athleteId":"athlete-iz26-02-2","name":"宮瀬 陸","universityId":"university-800953e13eb7","locator":"p.10 男子1500m BIB13 自己記録欄","marks":{"1500m":"3:52.22"}}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2023 網走大会","url":"https://www.jaaf.or.jp/files/distance/document/233-5.pdf","sha256":"a0ddb2d4207584b7b3a5709ff2268c5d65779428f966747e48a8819282ee769b","observedOn":"2026-12-26","asOf":"2023-07-08","kind":"entry","rows":[
+      {"athleteId":"athlete-b3da662a-f8e5-5202-b066-eea3fdd27ac9","name":"金 樹","universityId":"sapporo-gakuin","locator":"p.2 男子1500m BIB13 7位 記録 PB","marks":{"1500m":"3:46.01"},"achievedOn":"2023-07-08","meet":"ホクレン・ディスタンスチャレンジ2023 網走大会"},
+      {"athleteId":"athlete-aj24-20-7","name":"山崎 樹羅","universityId":"sapporo-gakuin","locator":"p.2 男子1500m BIB14 10位 記録 PB","marks":{"1500m":"3:50.74"},"achievedOn":"2023-07-08","meet":"ホクレン・ディスタンスチャレンジ2023 網走大会"},
+      {"athleteId":"athlete-aa972165-ac74-5f7a-bd5f-4ccaa283751c","name":"野口 雄大","universityId":"juntendo","locator":"p.8 男子3000m BIB6 5位 記録 PB","marks":{"3000m":"7:56.62"},"achievedOn":"2023-07-08","meet":"ホクレン・ディスタンスチャレンジ2023 網走大会"}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2024 北見大会","url":"https://www.jaaf.or.jp/files/distance/document/241-5.pdf","sha256":"d4dcf3fc9d48736d2c1d5fd2d6fcda63b89bea9ddc0b9ebf3fa8e655397f4d34","observedOn":"2026-12-26","asOf":"2024-07-06","kind":"entry","rows":[
+      {"athleteId":"athlete-bafa9cd0-7ec5-5ba0-83c7-976917670743","name":"池田 蓮","universityId":"kanagawa","locator":"p.3 男子1500m BIB5 3位 記録 PB","marks":{"1500m":"3:49.15"},"achievedOn":"2024-07-06","meet":"ホクレン・ディスタンスチャレンジ2024 北見大会"},
+      {"athleteId":"athlete-892df5f0-4789-5d97-a5ea-f70f952c3254","name":"松岡 竜矢","universityId":"nihon","locator":"p.6 男子3000m BIB11 1位 記録 PB","marks":{"3000m":"7:58.01"},"achievedOn":"2024-07-06","meet":"ホクレン・ディスタンスチャレンジ2024 北見大会","support":{"url":"https://www.kao.com/jp/track/records/2024/","sha256":"877e3beb787858b01ef4ef1bf65bcf68297f6ae00aa866fdddd128ceb7361688","locator":"7月6日 北見大会 3000m 1位 自己新"}},
+      {"athleteId":"athlete-aj23-01-6","name":"安原 太陽","universityId":"komazawa","locator":"p.6 男子3000m BIB2 3位 記録 PB","marks":{"3000m":"8:01.05"},"achievedOn":"2024-07-06","meet":"ホクレン・ディスタンスチャレンジ2024 北見大会","support":{"url":"https://www.kao.com/jp/track/records/2024/","sha256":"877e3beb787858b01ef4ef1bf65bcf68297f6ae00aa866fdddd128ceb7361688","locator":"7月6日 北見大会 3000m 3位 自己新"}},
+      {"athleteId":"athlete-hk24-21-1","name":"巻田 理空","universityId":"kanagawa","locator":"p.6 男子3000m BIB15 11位 記録 PB","marks":{"3000m":"8:09.49"},"achievedOn":"2024-07-06","meet":"ホクレン・ディスタンスチャレンジ2024 北見大会","support":{"url":"https://www.kao.com/jp/track/records/2024/","sha256":"877e3beb787858b01ef4ef1bf65bcf68297f6ae00aa866fdddd128ceb7361688","locator":"7月6日 北見大会 3000m 11位 自己新"}},
+      {"athleteId":"athlete-aj24-20-1","name":"西塚 璃純","universityId":"sapporo-gakuin","locator":"p.6 男子3000m BIB21 12位 記録 PB","marks":{"3000m":"8:12.67"},"achievedOn":"2024-07-06","meet":"ホクレン・ディスタンスチャレンジ2024 北見大会"},
+      {"athleteId":"athlete-aj24-20-3","name":"山田 陽翔","universityId":"sapporo-gakuin","locator":"p.6 男子3000m BIB6 自己記録欄","marks":{"3000m":"8:24.16"}}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2024 網走大会","url":"https://www.jaaf.or.jp/files/distance/document/242-5.pdf","sha256":"9c03964a1803c5aea4bfe48ace61f12c0746e38cd74c4f885fdacd2ac3075a9d","observedOn":"2026-12-26","asOf":"2024-07-10","kind":"entry","rows":[
+      {"athleteId":"athlete-82d864f2-9f36-4400-9f46-3f3a4c62131f","name":"加世堂 懸","universityId":"university-07830b68b074","locator":"p.1 男子1500m BIB2 1位 記録 PB","marks":{"1500m":"3:43.68"},"achievedOn":"2024-07-10","meet":"ホクレン・ディスタンスチャレンジ2024 網走大会"}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2024 士別大会","url":"https://www.jaaf.or.jp/files/distance/document/243-5.pdf","sha256":"957971a89bc54da6629e0dad54db90926f4118c0eeb82ff964f617cf9f51489c","observedOn":"2026-12-26","asOf":"2024-07-13","kind":"entry","rows":[
+      {"athleteId":"athlete-aj26-23-4","name":"藪田 虎志朗","universityId":"ritsumeikan","locator":"p.6 男子1500m BIB12 4位 記録 PB","marks":{"1500m":"3:45.60"},"achievedOn":"2024-07-13","meet":"ホクレン・ディスタンスチャレンジ2024 士別大会"},
+      {"athleteId":"athlete-aj23-07-2","name":"中野 翔太","universityId":"chuo","locator":"p.10 男子3000m BIB1 1位 記録 PB","marks":{"3000m":"7:46.37"},"achievedOn":"2024-07-13","meet":"ホクレン・ディスタンスチャレンジ2024 士別大会"},
+      {"athleteId":"athlete-hk24-16-3","name":"漆畑 徳輝","universityId":"nippon-sport-science","locator":"p.10 男子3000m BIB6 4位 記録 PB","marks":{"3000m":"7:55.95"},"achievedOn":"2024-07-13","meet":"ホクレン・ディスタンスチャレンジ2024 士別大会"}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2024 千歳大会","url":"https://www.jaaf.or.jp/files/distance/document/245-5.pdf","sha256":"732cc8586908f32198ba811c990edc92a6e8674f472b02ea3d5895c5924e5011","observedOn":"2026-12-26","asOf":"2024-07-20","kind":"entry","rows":[
+      {"athleteId":"athlete-53931669-828e-5795-909e-e44affdc3b47","name":"八鍬 拓斗","universityId":"university-ae98ed970e35","locator":"p.12 男子1500mB BIB14 8位 記録 PB","marks":{"1500m":"3:46.53"},"achievedOn":"2024-07-20","meet":"ホクレン・ディスタンスチャレンジ2024 千歳大会"},
+      {"athleteId":"athlete-aj24-20-1","name":"西塚 璃純","universityId":"sapporo-gakuin","locator":"p.12 男子1500mB BIB15 9位 記録 PB","marks":{"1500m":"3:48.18"},"achievedOn":"2024-07-20","meet":"ホクレン・ディスタンスチャレンジ2024 千歳大会"},
+      {"athleteId":"athlete-e7d89fac-4091-5c65-8da0-c64c83910447","name":"安倍 優紀","universityId":"tokai","locator":"p.13 男子1500mA BIB14 2位 記録 PB","marks":{"1500m":"3:40.33"},"achievedOn":"2024-07-20","meet":"ホクレン・ディスタンスチャレンジ2024 千歳大会"},
+      {"athleteId":"athlete-iz19-08-3","name":"青木 涼真","universityId":"university-29abf9102602","locator":"p.13 男子1500mA BIB25 3位 記録 PB","marks":{"1500m":"3:40.83"},"achievedOn":"2024-07-20","meet":"ホクレン・ディスタンスチャレンジ2024 千歳大会","support":{"url":"https://global.honda/jp/sports/track/result/2024.html","sha256":"57ca4281835e76c688c4dd430eff0025fae4a4a572fe1ef64fe5fcbca2484461","locator":"7月20日 千歳大会 1500m A組3位 自己新記録"}}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2025 深川大会","url":"https://www.jaaf.or.jp/files/distance/document/251-5.pdf","sha256":"f30766c8464fcd7f4a44f2eea22855b8872a4619bab8312ddef5a96855a9090c","observedOn":"2026-12-26","asOf":"2025-06-11","kind":"entry","rows":[
+      {"athleteId":"athlete-28f379b5-2b3e-53c3-aeb4-6fd45b34d8e4","name":"中島 一翠","universityId":"university-93f28f9f8a19","locator":"p.6 男子1500m BIB13 5位 記録 PB","marks":{"1500m":"3:47.44"},"achievedOn":"2025-06-11","meet":"ホクレン・ディスタンスチャレンジ2025 深川大会"}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2025 士別大会","url":"https://www.jaaf.or.jp/files/distance/document/252-5.pdf","sha256":"0e3ee381c77b7786f7b4381f833623200261189921e3416869157d8e3db84471","observedOn":"2026-12-26","asOf":"2025-06-14","kind":"entry","rows":[
+      {"athleteId":"athlete-65202734-e6a7-5f29-81ce-355142a19d4f","name":"高橋 佑輔","universityId":"university-800953e13eb7","locator":"p.5 男子3000m BIB1 4位 記録 PB","marks":{"3000m":"8:04.53"},"achievedOn":"2025-06-14","meet":"ホクレン・ディスタンスチャレンジ2025 士別大会"},
+      {"athleteId":"athlete-30dadc38-2837-5939-af26-9a42d151bddb","name":"中野 倫希","universityId":"chuo","locator":"p.5 男子3000m BIB2 5位 記録 PB","marks":{"3000m":"8:06.48"},"achievedOn":"2025-06-14","meet":"ホクレン・ディスタンスチャレンジ2025 士別大会"}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2025 千歳大会","url":"https://www.jaaf.or.jp/files/distance/document/253-5.pdf","sha256":"84718464d5552c0ac8d7dedeaae32a5b90c6263e6074898a369429fb7291336a","observedOn":"2026-12-26","asOf":"2025-07-12","kind":"entry","rows":[
+      {"athleteId":"athlete-aj23-07-3","name":"吉居 大和","universityId":"chuo","locator":"p.3 男子3000m BIB13 1位 記録 PB","marks":{"3000m":"7:48.36"},"achievedOn":"2025-07-12","meet":"ホクレン・ディスタンスチャレンジ2025 千歳大会","support":{"url":"https://www.jaaf.or.jp/news/article/22211/","sha256":"f02950967ce792e826a4c72f7a007ad422903c8603fe136a906123270caf6a7e","locator":"男子3000ｍ 優勝 自己ベスト"}},
+      {"athleteId":"athlete-b572a317-e91b-5314-8dc5-5cb155ff0bae","name":"杉山 魁声","universityId":"university-5fce171fb5bb","locator":"p.3 男子3000m BIB5 5位 記録 PB","marks":{"3000m":"7:58.45"},"achievedOn":"2025-07-12","meet":"ホクレン・ディスタンスチャレンジ2025 千歳大会","support":{"url":"https://www.kao.com/jp/track/records/2025/","sha256":"d7fcfa7f558e63237efa95c6e40d38211dc0d8c3d47f5954162fb68e09bcfa61","locator":"7月12日 千歳大会 3000m 5位 自己新"}},
+      {"athleteId":"athlete-17ed32fd-af44-59f3-a4e4-19b0fd1691f8","name":"尾方 馨斗","universityId":"kanagawa","locator":"p.3 男子3000m BIB16 7位 記録 PB","marks":{"3000m":"8:04.73"},"achievedOn":"2025-07-12","meet":"ホクレン・ディスタンスチャレンジ2025 千歳大会"},
+      {"athleteId":"athlete-ebb62b02-011e-5d1b-89d4-2d33103c5619","name":"兒玉 陸斗","universityId":"university-73596fa0a655","locator":"p.3 男子3000m BIB6 11位 記録 PB","marks":{"3000m":"8:12.33"},"achievedOn":"2025-07-12","meet":"ホクレン・ディスタンスチャレンジ2025 千歳大会"},
+      {"athleteId":"athlete-iz25-16-2","name":"清水 大斗","universityId":"kogakkan","locator":"p.3 男子3000m BIB21 17位 記録 PB","marks":{"3000m":"8:19.95"},"achievedOn":"2025-07-12","meet":"ホクレン・ディスタンスチャレンジ2025 千歳大会"},
+      {"athleteId":"athlete-hk25-21-2","name":"森川 蒼太","universityId":"university-f95b7ec36d5f","locator":"p.3 男子3000m BIB19 18位 記録 PB","marks":{"3000m":"8:21.32"},"achievedOn":"2025-07-12","meet":"ホクレン・ディスタンスチャレンジ2025 千歳大会"},
+      {"athleteId":"athlete-iz25-16-1","name":"曽越 祐志","universityId":"kogakkan","locator":"p.3 男子3000m BIB22 20位 記録 PB","marks":{"3000m":"8:28.45"},"achievedOn":"2025-07-12","meet":"ホクレン・ディスタンスチャレンジ2025 千歳大会"}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2025 北見大会","url":"https://www.jaaf.or.jp/files/distance/document/254-5.pdf","sha256":"17d2a72c36a4824ce5e969138333fcfdf0c20f9866d257173807fd7ab1fb1d36","observedOn":"2026-12-26","asOf":"2025-07-16","kind":"entry","rows":[
+      {"athleteId":"athlete-aj23-07-2","name":"中野 翔太","universityId":"chuo","locator":"p.9 男子1500m BIB8 3位 記録 PB","marks":{"1500m":"3:40.08"},"achievedOn":"2025-07-16","meet":"ホクレン・ディスタンスチャレンジ2025 北見大会"}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2026 北見大会","url":"https://www.jaaf.or.jp/files/upload/202607/kitamiResult.pdf","sha256":"b002609184df1dd2c839bff1d7f2dbc74f49b43edecc34c7cb029457bb9f6229","observedOn":"2026-12-26","asOf":"2026-07-11","kind":"entry","rows":[
+      {"athleteId":"athlete-21ce85aa-2a28-4008-970d-3abb8a61414f","name":"野川 元希","universityId":"university-07830b68b074","locator":"p.2 男子1500m BIB3 2位 記録 PB","marks":{"1500m":"3:45.34"},"achievedOn":"2026-07-11","meet":"ホクレン・ディスタンスチャレンジ2026 北見大会"},
+      {"athleteId":"athlete-aj25-15-1","name":"兵藤 ジュダ","universityId":"tokai","locator":"p.7 男子3000m BIB12 1位 記録 PB","marks":{"3000m":"7:52.61"},"achievedOn":"2026-07-11","meet":"ホクレン・ディスタンスチャレンジ2026 北見大会"},
+      {"athleteId":"athlete-e2965861-80e4-5adf-b3d9-1119a4a2455c","name":"川瀬 翔矢","universityId":"kogakkan","locator":"p.7 男子3000m BIB1 2位 記録 PB","marks":{"3000m":"7:56.63"},"achievedOn":"2026-07-11","meet":"ホクレン・ディスタンスチャレンジ2026 北見大会"},
+      {"athleteId":"athlete-aj24-11-2","name":"西川 千青","universityId":"daito-bunka","locator":"p.7 男子3000m BIB11 3位 記録 PB","marks":{"3000m":"7:56.99"},"achievedOn":"2026-07-11","meet":"ホクレン・ディスタンスチャレンジ2026 北見大会"},
+      {"athleteId":"athlete-iz24-05-2","name":"山中 達貴","universityId":"josai","locator":"p.7 男子3000m BIB4 4位 記録 PB","marks":{"3000m":"7:57.94"},"achievedOn":"2026-07-11","meet":"ホクレン・ディスタンスチャレンジ2026 北見大会"},
+      {"athleteId":"athlete-69283c30-7f82-52bc-8783-fd43bafb9387","name":"居田 優太","universityId":"chuo","locator":"p.7 男子3000m BIB5 5位 記録 PB","marks":{"3000m":"8:03.81"},"achievedOn":"2026-07-11","meet":"ホクレン・ディスタンスチャレンジ2026 北見大会"},
+      {"athleteId":"athlete-aj24-20-6","name":"浦田 陽聖","universityId":"sapporo-gakuin","locator":"p.7 男子3000m BIB6 自己記録欄","marks":{"3000m":"8:25.93"}},
+      {"athleteId":"athlete-aj23-09-6","name":"宮野 勇太","universityId":"sapporo-gakuin","locator":"p.7 男子3000m BIB10 自己記録欄","marks":{"3000m":"8:29.98"}}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2026 深川大会","url":"https://www.jaaf.or.jp/files/upload/202607/fukagawaResult.pdf","sha256":"b63fdc29508044e32c6eef85c5492782287aecbbc2ca3ecfbb88c9bf5a74ad1b","observedOn":"2026-12-26","asOf":"2026-07-15","kind":"entry","rows":[
+      {"athleteId":"athlete-hk24-16-3","name":"漆畑 徳輝","universityId":"nippon-sport-science","locator":"p.7 男子1500m BIB2 2位 記録 PB","marks":{"1500m":"3:38.98"},"achievedOn":"2026-07-15","meet":"ホクレン・ディスタンスチャレンジ2026 深川大会"}
+    ]},
+    {"title":"日本陸上競技連盟 ホクレン・ディスタンスチャレンジ2026 士別大会","url":"https://www.jaaf.or.jp/files/upload/202607/shibetsuResult.pdf","sha256":"c9795273cce02138b4c54d0d55ae8993e4fbf8cc6a0bfd30bae6c2aa932e76db","observedOn":"2026-12-26","asOf":"2026-07-18","kind":"entry","rows":[
+      {"athleteId":"athlete-ac5573fe-71eb-5404-b896-02036b4a4dbf","name":"宮本 凪","universityId":"josai","locator":"p.6 男子1500m BIB8 2位 記録 PB","marks":{"1500m":"3:38.86"},"achievedOn":"2026-07-18","meet":"ホクレン・ディスタンスチャレンジ2026 士別大会","support":{"url":"https://www.josai.ac.jp/tjp/club/dansiekiden/","sha256":"f7e37cdb4d9d517dbf2a97c13048469f5cbbb940633bb5f444043dc744392de2","locator":"1500m 10傑 ホクレン士別 2026.7.18"}},
+      {"athleteId":"athlete-57bc6522-bf0e-55c4-94c9-ee0c5d886bae","name":"田村 亘之介","universityId":"josai","locator":"p.6 男子1500m BIB10 3位 記録 PB","marks":{"1500m":"3:39.08"},"achievedOn":"2026-07-18","meet":"ホクレン・ディスタンスチャレンジ2026 士別大会","support":{"url":"https://www.josai.ac.jp/tjp/club/dansiekiden/","sha256":"f7e37cdb4d9d517dbf2a97c13048469f5cbbb940633bb5f444043dc744392de2","locator":"1500m 10傑 ホクレン士別 2026.7.18"}},
+      {"athleteId":"athlete-424878a3-6226-557f-b332-7cdea11ed77e","name":"岩下 和史","universityId":"waseda","locator":"p.6 男子1500m BIB4 5位 記録 PB","marks":{"1500m":"3:41.82"},"achievedOn":"2026-07-18","meet":"ホクレン・ディスタンスチャレンジ2026 士別大会"},
+      {"athleteId":"athlete-8ce65540-7eb2-52b5-ac46-f8cdd05aab21","name":"福田 海未","universityId":"josai","locator":"p.6 男子1500m BIB11 8位 記録 PB","marks":{"1500m":"3:43.46"},"achievedOn":"2026-07-18","meet":"ホクレン・ディスタンスチャレンジ2026 士別大会","support":{"url":"https://www.josai.ac.jp/tjp/club/dansiekiden/","sha256":"f7e37cdb4d9d517dbf2a97c13048469f5cbbb940633bb5f444043dc744392de2","locator":"1500m 10傑 ホクレン士別 2026.7.18"}},
+      {"athleteId":"athlete-aj25-09-1","name":"高坂 光希","universityId":"sapporo-gakuin","locator":"p.6 男子1500m BIB13 9位 記録 PB","marks":{"1500m":"3:44.71"},"achievedOn":"2026-07-18","meet":"ホクレン・ディスタンスチャレンジ2026 士別大会"},
+      {"athleteId":"athlete-3afad46a-3e4a-55e6-a646-3ff4040d44c7","name":"菅原 爽","universityId":"university-a26b3cd4582e","locator":"p.6 男子1500m BIB12 10位 記録 PB","marks":{"1500m":"3:44.78"},"achievedOn":"2026-07-18","meet":"ホクレン・ディスタンスチャレンジ2026 士別大会"}
+    ]},
+    {"title":"日本陸上競技連盟","url":"https://www.jaaf.or.jp/athletes/profile/mebuki_suzuki/","sha256":"686a549daff3300ab15c97187d562aaf4386567d1b913c50f74f9272f007abe0","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-01-7","name":"鈴木 芽吹","universityId":"komazawa","locator":"自己ベスト 10000m 八王子ロングディスタンス","marks":{"10000m":"27:05.92"},"achievedOn":"2025-11-22","meet":"八王子ロングディスタンス 2025","support":{"url":"https://www.hachioji-10000.com/wp-content/uploads/2025/11/2025hachioji-results.pdf#page=7","sha256":"a9d3d528ac45ca083d1ecada64f3f29d87ce0318f6e995a3b478a52441ad010e","locator":"p.7 男子10000m 7組 BIB 4 6位 NNR"}}
+    ]},
+    {"title":"トヨタ自動車陸上長距離部","url":"https://long-distance.toyotatimes-sports.toyota/schedule/2024/43/","sha256":"440533602643b54d029be9a3cb0adbc2f3c0adc858450571c830ac9f17c3a846","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-01-7","name":"鈴木 芽吹","universityId":"komazawa","locator":"ヨギボーチャレンジ 5000mGP 2位 PB（開催日は日本陸連原表）","marks":{"5000m":"13:13.80"},"achievedOn":"2024-09-28","meet":"Yogibo Athletics Challenge Cup 2024（新潟）","support":{"url":"https://www.jaaf.or.jp/files/competition/document/1877-7.pdf#page=9","sha256":"a265be08fbb7641c39a036d1b0937385b824ba06a9d506759c355b738e11a4d9","locator":"p.9 Men 5000m Final 1113 SUZUKI 2位"}}
+    ]},
+    {"title":"花王陸上競技部","url":"https://www.kao.com/jp/track/members/ikeda/","sha256":"c1c073c3310588d40ddc26adb9a4336d823590f3f9200034e7b28c93682ab18f","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj19-16-1","name":"池田 耀平","universityId":"nippon-sport-science","locator":"自己ベスト 5000m","marks":{"5000m":"13:24.14"},"achievedOn":"2023-06-17","meet":"Track Night Vienna（オーストリア）","support":{"url":"https://www.kao.com/jp/track/records/2023/","sha256":"1a6c46242cda5e00a2b5c195450e3077a55c938b1beb4dcc881e1336fdcf2553","locator":"6月17日 5000m 池田耀平 6位 自己新"}}
+    ]},
+    {"title":"花王陸上競技部","url":"https://www.kao.com/jp/track/members/ikeda/","sha256":"c1c073c3310588d40ddc26adb9a4336d823590f3f9200034e7b28c93682ab18f","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj19-16-1","name":"池田 耀平","universityId":"nippon-sport-science","locator":"自己ベスト marathon","marks":{"marathon":"2:05:12"},"achievedOn":"2024-09-29","meet":"Berlin Marathon 2024（ドイツ）","support":{"url":"https://www.kao.com/jp/track/records/2024/","sha256":"877e3beb787858b01ef4ef1bf65bcf68297f6ae00aa866fdddd128ceb7361688","locator":"9月29日 マラソン 池田耀平 6位 自己新"}}
+    ]},
+    {"title":"花王陸上競技部","url":"https://www.kao.com/jp/track/members/sugiyama/","sha256":"25f5081f2869b333dfbb6c1ce028c880b4ec3e863c9a1b34dc15d939f3cb3ae0","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-b572a317-e91b-5314-8dc5-5cb155ff0bae","name":"杉山 魁声","universityId":"university-5fce171fb5bb","locator":"自己ベスト marathon","marks":{"marathon":"2:09:03"},"achievedOn":"2026-07-05","meet":"ゴールドコーストマラソン 2026（オーストラリア）","support":{"url":"https://www.kao.com/jp/track/records/2026/","sha256":"1f33da04a3ad9a5ab8ad69246e509a1fe7d5bb789cc949d55fa49c6fed95f289","locator":"7月5日 マラソン 杉山魁声 5位 自己新"}}
+    ]},
+    {"title":"SGホールディングス陸上競技部","url":"https://www.sg-hldgs.co.jp/trackfield/member/nishikawa.html","sha256":"c27a0cc0e3aabe17277a9f41491adc0c808f0a1f25e975cbb9e8bc92e6a88e2e","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-iz19-03-1","name":"西川 雄一朗","universityId":"tokai","locator":"自己記録 5000m（住友電工・BU 室内）","marks":{"5000m":"13:26.63"},"achievedOn":"2026-02-13","meet":"BU David Hemery Valentine Invitational（米国・Boston）","support":{"url":"https://sei.co.jp/trackfield/schedule/2026/11.html","sha256":"955f5c0c63135ec833c1c38ec4ac7539073ef7ed21441630025468d716e61de0","locator":"5000m Invite 西川雄一朗 6着 自己新記録"},"indoor":true}
+    ]},
+    {"title":"花王 陸上競技部・選手プロフィール","url":"https://www.kao.com/jp/track/members/hasegawa/","sha256":"fbaf507a7b7f10ab977dd9231fb5528ddab0d10945e787e27ef4e6a45a35b261","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj19-26-1","name":"長谷川 柊","universityId":"university-3e43790d0363","locator":"長谷川 柊 自己ベスト","marks":{"5000m":"13:28.30","10000m":"28:20.57","half-marathon":"1:01:02"}}
+    ]},
+    {"title":"花王 陸上競技部・選手プロフィール","url":"https://www.kao.com/jp/track/members/ikeda/","sha256":"c1c073c3310588d40ddc26adb9a4336d823590f3f9200034e7b28c93682ab18f","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj19-16-1","name":"池田 耀平","universityId":"nippon-sport-science","locator":"池田 耀平 自己ベスト","marks":{"1500m":"3:45.58","3000m":"7:50.39","10000m":"27:58.52"}}
+    ]},
+    {"title":"花王 陸上競技部・選手プロフィール","url":"https://www.kao.com/jp/track/members/sugiyama/","sha256":"25f5081f2869b333dfbb6c1ce028c880b4ec3e863c9a1b34dc15d939f3cb3ae0","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-b572a317-e91b-5314-8dc5-5cb155ff0bae","name":"杉山 魁声","universityId":"university-5fce171fb5bb","locator":"杉山 魁声 自己ベスト","marks":{"5000m":"13:41.23","10000m":"28:20.92","half-marathon":"1:01:38"}}
+    ]},
+    {"title":"花王 陸上競技部・選手プロフィール","url":"https://www.kao.com/jp/track/members/matsuoka/","sha256":"dbf96cfe559e7802ab64375c8faad6c7d3e7cc92fc37ec41efdc85b2f30b4ec3","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-892df5f0-4789-5d97-a5ea-f70f952c3254","name":"松岡 竜矢","universityId":"nihon","locator":"松岡 竜矢 自己ベスト","marks":{"5000m":"13:35.51","10000m":"27:54.14","half-marathon":"1:01:59"}}
+    ]},
+    {"title":"花王 陸上競技部・選手プロフィール","url":"https://www.kao.com/jp/track/members/wakabayashi/","sha256":"8ef347f66c015853c21ceeff3818688e43778441050a2d135cbc67dd25117339","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-1fb8c2a6-9594-588a-8ff0-2251cefe2ea7","name":"若林 陽大","universityId":"chuo","locator":"若林 陽大 自己ベスト","marks":{"3000m":"8:08.99","5000m":"13:48.60","10000m":"28:36.71","half-marathon":"1:05:30"}}
+    ]},
+    {"title":"花王 陸上競技部・選手プロフィール","url":"https://www.kao.com/jp/track/members/shobu/","sha256":"6be3290958dc744885062924dedb3eed44c3f063c6493c285f50065c0c62d59c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-06-5","name":"菖蒲 敦司","universityId":"waseda","locator":"菖蒲 敦司 自己ベスト","marks":{"1500m":"3:44.39","3000m":"8:07.94"}}
+    ]},
+    {"title":"花王 陸上競技部・選手プロフィール","url":"https://www.kao.com/jp/track/members/makita/","sha256":"21b7d4f336334eda6222da76ddbf9bad852604aebb203286b51b89ca3b9a162d","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-21-1","name":"巻田 理空","universityId":"kanagawa","locator":"巻田 理空 自己ベスト","marks":{"5000m":"13:52.17","10000m":"28:21.70","half-marathon":"1:01:49","marathon":"2:21:12"}}
+    ]},
+    {"title":"花王 陸上競技部・選手プロフィール","url":"https://www.kao.com/jp/track/members/yasuhara/","sha256":"c95e8f19bcd644608b2a362d794bf2f4c8ac6651b5d1938823d06354913ec108","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-01-6","name":"安原 太陽","universityId":"komazawa","locator":"安原 太陽 自己ベスト","marks":{"10000m":"28:52.88"}}
+    ]},
+    {"title":"花王 陸上競技部・選手プロフィール","url":"https://www.kao.com/jp/track/members/takeda/","sha256":"4fc110463ba685c4297228c01b69f4c0c44654d657bf7d8c90a949189db9175e","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-iz23-09-3","name":"武田 和馬","universityId":"university-29abf9102602","locator":"武田 和馬 自己ベスト","marks":{"1500m":"3:49.01","3000m":"8:02.57","10000m":"28:38.25","half-marathon":"1:02:43"}}
+    ]},
+    {"title":"花王 陸上競技部・選手プロフィール","url":"https://www.kao.com/jp/track/members/koyama/","sha256":"9519c9146a41865c53b8d41eaf2829445289aa33042dfc174ead3ac3f092804c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk25-21-3","name":"小山 洋生","universityId":"university-5fce171fb5bb","locator":"小山 洋生 自己ベスト","marks":{"1500m":"3:48.48","3000m":"8:35.82","5000m":"13:58.59","10000m":"28:56.72","half-marathon":"1:01:03"}}
+    ]},
+    {"title":"花王 陸上競技部・選手プロフィール","url":"https://www.kao.com/jp/track/members/yamazaki/","sha256":"71b74c53548593469d1cefa10335f80b918dd4dbf258178467e6c5486089546e","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-10-2","name":"山崎 丞","universityId":"nippon-sport-science","locator":"山崎 丞 自己ベスト","marks":{"1500m":"3:47.75","3000m":"8:13.47","5000m":"13:47.59"}}
+    ]},
+    {"title":"SGホールディングス 陸上競技部・選手プロフィール","url":"https://www.sg-hldgs.co.jp/trackfield/member/tatezawa.html","sha256":"5f57aada875d61a777aa81b5828b221bb330c83f47cb8183885430ee9f058951","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk20-01-6","name":"館澤 亨次","universityId":"tokai","locator":"館澤 亨次 自己記録","marks":{"1500m":"3:36.68","3000m":"7:55.84","5000m":"13:48.89"}}
+    ]},
+    {"title":"SGホールディングス 陸上競技部・選手プロフィール","url":"https://www.sg-hldgs.co.jp/trackfield/member/hashimoto.html","sha256":"3a65fed9705e43ae87acd8131d872e15d99acbdf1244c2b63f8d542d2d532108","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-eb8a2d3f-9600-5c2e-901f-0376576212dc","name":"橋本 大輝","universityId":"university-07830b68b074","locator":"橋本 大輝 自己記録","marks":{"5000m":"13:51.34","10000m":"28:36.02","half-marathon":"1:01:40"}}
+    ]},
+    {"title":"SGホールディングス 陸上競技部・選手プロフィール","url":"https://www.sg-hldgs.co.jp/trackfield/member/nakamura.html","sha256":"a9cc81f0afef344e79d1cb8bb036abfeec7141ede35dab3cccb4bc69fa87bd52","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aa8e9299-1565-5460-9e32-c44a57b47017","name":"中村 唯翔","universityId":"aoyama-gakuin","locator":"中村 唯翔 自己記録","marks":{"10000m":"28:29.43","half-marathon":"1:02:52"}}
+    ]},
+    {"title":"SGホールディングス 陸上競技部・選手プロフィール","url":"https://www.sg-hldgs.co.jp/trackfield/member/takemura.html","sha256":"49cb670f4d8f6182f5b87f0858540a777a8b569322fea6dc95ce2d729c513d5d","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-3cc6550c-498a-5087-be57-573b6cced45d","name":"竹村 拓真","universityId":"tokai","locator":"竹村 拓真 自己記録","marks":{"5000m":"13:54.35","10000m":"28:54.56","half-marathon":"1:02:42","marathon":"2:10:59"}}
+    ]},
+    {"title":"SGホールディングス 陸上競技部・選手プロフィール","url":"https://www.sg-hldgs.co.jp/trackfield/member/issei_sato.html","sha256":"41e1400d7dab5affcb31ab22326feb1906eeacd45d0e27aa843f5b075770000d","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-03-3","name":"佐藤 一世","universityId":"aoyama-gakuin","locator":"佐藤 一世 自己記録","marks":{"10000m":"28:05.06"}}
+    ]},
+    {"title":"SGホールディングス 陸上競技部・選手プロフィール","url":"https://www.sg-hldgs.co.jp/trackfield/member/sekiguchi.html","sha256":"767a1ee5712e2df50d1cf84f522f7978fc0b4bbf5006fd0508302f9065fccaf2","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-14-10","name":"関口 絢太","universityId":"rikkyo","locator":"関口 絢太 自己記録","marks":{"half-marathon":"1:01:07"}}
+    ]},
+    {"title":"SGホールディングス 陸上競技部・選手プロフィール","url":"https://www.sg-hldgs.co.jp/trackfield/member/ishihara.html","sha256":"50e5f8b73a0329215e6d71f21ec5d9854fb64887bd839a2a0bac33b56710a5b1","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-11-7","name":"石原 翔太郎","universityId":"tokai","locator":"石原 翔太郎 自己記録","marks":{"1500m":"3:47.85","10000m":"27:53.19"}}
+    ]},
+    {"title":"SGホールディングス 陸上競技部・選手プロフィール","url":"https://www.sg-hldgs.co.jp/trackfield/member/yoshimoto.html","sha256":"e3e106f17042417f3d669c63ac2e94f5f72c82123eeedb96b890f5ca09562045","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-cebce151-b3d4-5001-9ebb-1aa057207e7a","name":"吉本 真啓","universityId":"komazawa","locator":"吉本 真啓 自己記録","marks":{"10000m":"28:31.83","half-marathon":"1:02:30"}}
+    ]},
+    {"title":"SGホールディングス 陸上競技部・選手プロフィール","url":"https://www.sg-hldgs.co.jp/trackfield/member/obayashi.html","sha256":"1953aeb772af559e820ea6d04a46b71b25ff81d71b595fb99f8267f7eb1af14c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-09-7","name":"大林 洸己","universityId":"tokyo-international","locator":"大林 洸己 自己記録","marks":{"5000m":"14:00.05","10000m":"28:56.93","half-marathon":"1:01:39"}}
+    ]},
+    {"title":"SGホールディングス 陸上競技部・選手プロフィール","url":"https://www.sg-hldgs.co.jp/trackfield/member/tameike.html","sha256":"30bf186d5976cf8bb61e34988ac998b1647ebe202e08f9396b359947a79e3cee","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-12-1","name":"溜池 一太","universityId":"chuo","locator":"溜池 一太 自己記録","marks":{"marathon":"2:07:59"}}
+    ]},
+    {"title":"SGホールディングス 陸上競技部・選手プロフィール","url":"https://www.sg-hldgs.co.jp/trackfield/member/nishikawa.html","sha256":"c27a0cc0e3aabe17277a9f41491adc0c808f0a1f25e975cbb9e8bc92e6a88e2e","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-iz19-03-1","name":"西川 雄一朗","universityId":"tokai","locator":"西川 雄一朗 自己記録","marks":{"10000m":"27:57.64"}}
+    ]},
+    {"title":"Honda 陸上競技部・選手プロフィール","url":"https://global.honda/jp/sports/track/player/tatsuhiko_ito/","sha256":"c8a53815bf9f95231072a103abf24a5d7f2af9d6671117f0e888eb4fdbbed35c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj19-13-2","name":"伊藤 達彦","universityId":"tokyo-international","locator":"伊藤 達彦 ベストタイム","marks":{"1500m":"3:40.34","5000m":"13:13.56","10000m":"27:25.73","half-marathon":"1:00:27","marathon":"2:13:10"}}
+    ]},
+    {"title":"Honda 陸上競技部・選手プロフィール","url":"https://global.honda/jp/sports/track/player/ryoma_aoki/","sha256":"62e16cbfc883f8fad86ee6e7680a6e491dc795d7fb3174eb783dcff32541407c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-iz19-08-3","name":"青木 涼真","universityId":"university-29abf9102602","locator":"青木 涼真 ベストタイム","marks":{"5000m":"13:21.81","10000m":"28:59.52","half-marathon":"1:04:12"}}
+    ]},
+    {"title":"Honda 陸上競技部・選手プロフィール","url":"https://global.honda/jp/sports/track/player/nagiya_mori/","sha256":"482309b304dd2419cac6759c31d30ecbb08b85acedcff7b1f41f9bb65509e310","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-db48adae-046a-5a71-a0bf-a858e40866f4","name":"森 凪也","universityId":"chuo","locator":"森 凪也 ベストタイム","marks":{"10000m":"28:15.17","half-marathon":"1:02:08"}}
+    ]},
+    {"title":"Honda 陸上競技部・選手プロフィール","url":"https://global.honda/jp/sports/track/player/ken_tansho/","sha256":"fb7fc3307f96a808aeb67548695b4efab459e7dda01435c742c6af6f769dd8a4","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-43a39fed-f95e-513e-8dd1-c050ac0bff85","name":"丹所 健","universityId":"tokyo-international","locator":"丹所 健 ベストタイム","marks":{"5000m":"13:46.17","10000m":"28:01.24","half-marathon":"1:02:45","marathon":"2:10:55"}}
+    ]},
+    {"title":"Honda 陸上競技部・選手プロフィール","url":"https://global.honda/jp/sports/track/player/vincent_yegon/","sha256":"0d784324551ebe4495e23e6bca5e99431c42fca3ac2e43ca7efd7e19428a6947","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj21-11-3","name":"イェゴン ヴィンセント","universityId":"tokyo-international","locator":"イェゴン ヴィンセント ベストタイム","marks":{"5000m":"13:13.22","10000m":"27:24.42","half-marathon":"1:00:39"}}
+    ]},
+    {"title":"Honda 陸上競技部・選手プロフィール","url":"https://global.honda/jp/sports/track/player/toru_kubota/","sha256":"094ca68b052ecb84ed48fd14b066f9b151e75b5615eba1a66c7a319fbd496bc1","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-12-3","name":"久保田 徹","universityId":"daito-bunka","locator":"久保田 徹 ベストタイム","marks":{"1500m":"3:50.85","5000m":"13:36.26","10000m":"27:50.12","half-marathon":"1:00:49","marathon":"2:12:58"}}
+    ]},
+    {"title":"Honda 陸上競技部・選手プロフィール","url":"https://global.honda/jp/sports/track/player/shota_nakano/","sha256":"eab3f90a6e3131dadef89abac463b16aacee0fd478c11ecdcca3f82859f86d8d","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-07-2","name":"中野 翔太","universityId":"chuo","locator":"中野 翔太 ベストタイム","marks":{"5000m":"13:22.56"}}
+    ]},
+    {"title":"Honda 陸上競技部・選手プロフィール","url":"https://global.honda/jp/sports/track/player/reishi_yoshida/","sha256":"2b41cef05cfe26e4abb71d6696ebdd3fac4dfdb73aa44d486859edcc7fb64cf8","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-19-2","name":"吉田 礼志","universityId":"chuo-gakuin","locator":"吉田 礼志 ベストタイム","marks":{"marathon":"2:10:17"}}
+    ]},
+    {"title":"Honda 陸上競技部・選手プロフィール","url":"https://global.honda/jp/sports/track/player/chio_nishikawa/","sha256":"ab413c893ef45963a91207ca19a774ffdd217e9640f1189a1af0371762bde22e","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-11-2","name":"西川 千青","universityId":"daito-bunka","locator":"西川 千青 ベストタイム","marks":{"5000m":"13:44.70","10000m":"28:14.97"}}
+    ]},
+    {"title":"JFEスチール 陸上競技部・選手プロフィール","url":"https://www.jfe-steel.co.jp/works/west/kyoso/member/55.html","sha256":"0067be770ea8789d8cb2052b2d2709220a984a79e9554f6d77c35ee582d6da75","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-92cc0c87-8252-5c2a-b938-428a49d592f1","name":"岩崎 大洋","universityId":"university-7d80fb41aaf9","locator":"岩崎 大洋 自己ベスト記録","marks":{"5000m":"13:34.50","10000m":"28:18.49","half-marathon":"1:01:22","marathon":"2:08:25"}}
+    ]},
+    {"title":"JFEスチール 陸上競技部・選手プロフィール","url":"https://www.jfe-steel.co.jp/works/west/kyoso/member/58.html","sha256":"a2f381ededc137e5a22b0b0def3f3fad51e726d80fd5dbdece9a8180e2ec7968","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-185dd730-f72b-595e-b054-c995e23abfac","name":"腰塚 遥人","universityId":"toyo","locator":"腰塚 遥人 自己ベスト記録","marks":{"5000m":"13:45.84","10000m":"28:53.68","half-marathon":"1:02:25"}}
+    ]},
+    {"title":"JFEスチール 陸上競技部・選手プロフィール","url":"https://www.jfe-steel.co.jp/works/west/kyoso/member/59.html","sha256":"d9905973b3ced53b267e0351327d14388f1178fc7b4f9ef1fea1faff8b27b6b7","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-ebb62b02-011e-5d1b-89d4-2d33103c5619","name":"兒玉 陸斗","universityId":"university-73596fa0a655","locator":"兒玉 陸斗 自己ベスト記録","marks":{"5000m":"14:14.10","10000m":"28:44.60","half-marathon":"1:02:22","marathon":"2:18:52"}}
+    ]},
+    {"title":"JFEスチール 陸上競技部・選手プロフィール","url":"https://www.jfe-steel.co.jp/works/west/kyoso/member/60.html","sha256":"3c0c2e5707b0217e69c25799ff369b29b7a719685d874cfe18cd19d21f15b188","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-fd02c67b-4cee-50f5-91f6-bfe14a06e6a2","name":"寺嶌 渓一","universityId":"teikyo","locator":"寺嶌 渓一 自己ベスト記録","marks":{"5000m":"13:54.82","10000m":"28:49.24","half-marathon":"1:02:31"}}
+    ]},
+    {"title":"JFEスチール 陸上競技部・選手プロフィール","url":"https://www.jfe-steel.co.jp/works/west/kyoso/member/65.html","sha256":"19ca4e6e19e510e1fe28b3292c525d5620dbea5c89085afa8ba1effc0f3b842d","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-d759dab9-2bfe-56fa-8d8e-0052719db788","name":"大野 陽人","universityId":"daito-bunka","locator":"大野 陽人 自己ベスト記録","marks":{"5000m":"13:55.27","10000m":"28:35.92","half-marathon":"1:02:23","marathon":"2:10:44"}}
+    ]},
+    {"title":"JFEスチール 陸上競技部・選手プロフィール","url":"https://www.jfe-steel.co.jp/works/west/kyoso/member/68.html","sha256":"01fbf4c1225371c06a64fe35f6cfbb1eeb83ed730b6d16220f37d61ab9116d48","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-16-4","name":"大森 椋太","universityId":"nippon-sport-science","locator":"大森 椋太 自己ベスト記録","marks":{"half-marathon":"1:02:15"}}
+    ]},
+    {"title":"JFEスチール 陸上競技部・選手プロフィール","url":"https://www.jfe-steel.co.jp/works/west/kyoso/member/69.html","sha256":"c4bd1af3977896948fad4a1e4888f1d8962a82d2a566e3a12a92bbc4488d09bd","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-5c61eaa3-87d8-5234-828e-78472434a75b","name":"牛ノ濱 翔汰","universityId":"university-8a7ed3d98b20","locator":"牛ノ濱 翔汰 自己ベスト記録","marks":{"5000m":"14:06.68","10000m":"29:09.89","half-marathon":"1:03:24"}}
+    ]},
+    {"title":"JFEスチール 陸上競技部・選手プロフィール","url":"https://www.jfe-steel.co.jp/works/west/kyoso/member/70.html","sha256":"9e6df190f622d730525778c349d8f7107176f631cb72f50758e2f97a0227365d","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk25-21-2","name":"森川 蒼太","universityId":"university-f95b7ec36d5f","locator":"森川 蒼太 自己ベスト記録","marks":{"10000m":"28:35.20"}}
+    ]},
+    {"title":"JFEスチール 陸上競技部・選手プロフィール","url":"https://www.jfe-steel.co.jp/works/west/kyoso/member/73.html","sha256":"8f776fe1f9cc28cdfb5c7c2cfa11b2784bd29545b42ef70e7a8cf9cae2d48a74","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-4a652650-2d04-5804-9598-f3a6c4847319","name":"内山 壽頼","universityId":"university-b2d5153c27ef","locator":"内山 壽頼 自己ベスト記録","marks":{"5000m":"14:15.79","10000m":"28:57.38","half-marathon":"1:02:36"}}
+    ]},
+    {"title":"富士通 陸上競技部・選手プロフィール","url":"https://sports.jp.fujitsu.com/trackfield/athletes/yuhei-urano","sha256":"d74ea36e38fba56ae85cdb020d9c66f39c9f7fec7aa455e86b92f53d263b70e2","observedOn":"2026-12-26","asOf":"2026-11-21","kind":"individual","rows":[
+      {"athleteId":"athlete-iz19-09-3","name":"浦野 雄平","universityId":"kokugakuin","locator":"浦野 雄平 自己記録","marks":{"5000m":"13:29.37","10000m":"27:54.53","half-marathon":"1:02:02","marathon":"2:06:09"}}
+    ]},
+    {"title":"富士通 陸上競技部・選手プロフィール","url":"https://sports.jp.fujitsu.com/trackfield/athletes/kiseki-shiozawa","sha256":"8e73ca80a0ac0c18eb7e31b73efe7e1a090693224544ff22370679e1529cd956","observedOn":"2026-12-26","asOf":"2026-02-08","kind":"individual","rows":[
+      {"athleteId":"athlete-5afd31a8-a2bc-5979-ae67-fb3a5d436f34","name":"塩澤 稀夕","universityId":"tokai","locator":"塩澤 稀夕 自己記録","marks":{"5000m":"13:24.44","10000m":"27:56.72","half-marathon":"1:01:18"}}
+    ]},
+    {"title":"富士通 陸上競技部・選手プロフィール","url":"https://sports.jp.fujitsu.com/trackfield/athletes/takayuki-iida","sha256":"85c90ab938b18ae2380435f8685413779d5a9c84a3696779f68cfc4ed701864c","observedOn":"2026-12-26","asOf":"2025-06-11","kind":"individual","rows":[
+      {"athleteId":"athlete-4a25f460-7c61-5d5f-86f9-007b4701dae5","name":"飯田 貴之","universityId":"aoyama-gakuin","locator":"飯田 貴之 自己記録","marks":{"5000m":"13:39.14","10000m":"28:25.08","half-marathon":"1:01:30","marathon":"2:09:34"}}
+    ]},
+    {"title":"富士通 陸上競技部・選手プロフィール","url":"https://sports.jp.fujitsu.com/trackfield/athletes/tatsuya-iyoda","sha256":"c48cf25db61cf4ca8bd0453baba32ebe405320e8ca6ce5348c1b13a9d63fecfe","observedOn":"2026-12-26","asOf":"2026-04-11","kind":"individual","rows":[
+      {"athleteId":"athlete-64640699-7357-590c-96fd-99eb035b1287","name":"伊豫田 達弥","universityId":"juntendo","locator":"伊豫田 達弥 自己記録","marks":{"5000m":"13:29.64","10000m":"27:45.72","half-marathon":"1:01:32"}}
+    ]},
+    {"title":"富士通 陸上競技部・選手プロフィール","url":"https://sports.jp.fujitsu.com/trackfield/athletes/daiki-ozawa","sha256":"a3719dc799bd63ada8392f4979e50c5d421de5423cd651c19f2b8186a3a64ec6","observedOn":"2026-12-26","asOf":"2025-06-11","kind":"individual","rows":[
+      {"athleteId":"athlete-720a6959-a8ed-5c86-b494-5678e00c4777","name":"小澤 大輝","universityId":"university-07830b68b074","locator":"小澤 大輝 自己記録","marks":{"5000m":"13:33.20","10000m":"27:55.74","half-marathon":"1:01:15"}}
+    ]},
+    {"title":"富士通 陸上競技部・選手プロフィール","url":"https://sports.jp.fujitsu.com/trackfield/athletes/hibiki-aogaki","sha256":"87a34bf026c0540794c8ca18fc4c9012be7d5d3b297cd30e881ba908c87af470","observedOn":"2026-12-26","asOf":"2024-12-02","kind":"individual","rows":[
+      {"athleteId":"athlete-41e0cb1d-3cdd-5b27-8042-0524cf1b1545","name":"青柿 響","universityId":"komazawa","locator":"青柿 響 自己記録","marks":{"5000m":"13:47.77","10000m":"28:20.42"}}
+    ]},
+    {"title":"富士通 陸上競技部・選手プロフィール","url":"https://sports.jp.fujitsu.com/trackfield/athletes/yoshiteru-takatsuki","sha256":"08c534cb957381a2f60c1dfffb8f0ea27f023d0a08a34bb1c92ff8b4187a153c","observedOn":"2026-12-26","asOf":"2024-12-02","kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-15-7","name":"高槻 芳照","universityId":"university-dfbc7ad54b3f","locator":"高槻 芳照 自己記録","marks":{"5000m":"13:49.07"}}
+    ]},
+    {"title":"富士通 陸上競技部・選手プロフィール","url":"https://sports.jp.fujitsu.com/trackfield/athletes/koya-suzuki","sha256":"0f9c4109fd3509b49b378ef1a4e1557d8680a056ff7a100276742ea93a149b61","observedOn":"2026-12-26","asOf":"2025-04-09","kind":"individual","rows":[
+      {"athleteId":"athlete-e9fd4d73-ee51-5214-8bb9-5a7199cbf237","name":"鈴木 康也","universityId":"university-8a7ed3d98b20","locator":"鈴木 康也 自己記録","marks":{"5000m":"13:59.65","10000m":"28:37.68","half-marathon":"1:02:06"}}
+    ]},
+    {"title":"富士通 陸上競技部・選手プロフィール","url":"https://sports.jp.fujitsu.com/trackfield/athletes/itsuki-hirabayashi","sha256":"ac4c89d4875b8926a15031141a5821d2ebad699cbe2ec242fd27db4e8300bf3e","observedOn":"2026-12-26","asOf":"2025-06-11","kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-06-8","name":"平林 樹","universityId":"josai","locator":"平林 樹 自己記録","marks":{"1500m":"3:46.44","5000m":"13:36.56"}}
+    ]},
+    {"title":"三菱重工 陸上競技部・選手プロフィール","url":"https://www.mhi.com/marathon/jp/profile/runner/yamashita.html","sha256":"9e7d98e4910f48c5bad8e0c6d6c488746df7f611094040d53a018e0e4c073dbc","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-iz19-06-1","name":"山下 一貴","universityId":"komazawa","locator":"山下 一貴 自己ベスト","marks":{"5000m":"13:47.83","10000m":"28:31.89","half-marathon":"1:02:07","marathon":"2:05:51"}}
+    ]},
+    {"title":"三菱重工 陸上競技部・選手プロフィール","url":"https://www.mhi.com/marathon/jp/profile/runner/yoshioka.html","sha256":"84b4b54962362b635b56a8bf71b6dd2a00dd42bba544978510e8a27a2c28e3f0","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-35f24076-29ab-51d2-a2b9-344aa8db28ae","name":"吉岡 遼人","universityId":"ritsumeikan","locator":"吉岡 遼人 自己ベスト","marks":{"5000m":"13:39.95","10000m":"28:26.71","half-marathon":"1:02:10","marathon":"2:11:36"}}
+    ]},
+    {"title":"三菱重工 陸上競技部・選手プロフィール","url":"https://www.mhi.com/marathon/jp/profile/runner/matsukura.html","sha256":"4dabc26e5c550580582cdb3a7149ebf1b3f5cb46978d6f2387ab66ef930d082c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-c502e765-e9db-54fb-86e2-8ea349335994","name":"松倉 唯斗","universityId":"university-ae98ed970e35","locator":"松倉 唯斗 自己ベスト","marks":{"1500m":"3:45.59","3000m":"8:03.00","5000m":"13:27.14","10000m":"28:15.55"}}
+    ]},
+    {"title":"三菱重工 陸上競技部・選手プロフィール","url":"https://www.mhi.com/marathon/jp/profile/runner/kondo.html","sha256":"8f94f31960d99d88e16ebce42cb0f9349e085e5682635bcb2d4fd5bd9d203383","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-7ad195d6-1423-5a64-a4ec-36755ed4e75f","name":"近藤 亮太","universityId":"juntendo","locator":"近藤 亮太 自己ベスト","marks":{"5000m":"13:38.45","10000m":"28:16.14","half-marathon":"1:00:32","marathon":"2:05:39"}}
+    ]},
+    {"title":"三菱重工 陸上競技部・選手プロフィール","url":"https://www.mhi.com/marathon/jp/profile/runner/munakata.html","sha256":"e5303d54ecbc5e8c3752779723509aadacab4928bccb738f2e0cf387d6769a08","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-5aebbdff-4453-5254-876d-6bf2381a40e5","name":"宗像 聖","universityId":"tokyo-international","locator":"宗像 聖 自己ベスト","marks":{"1500m":"3:54.37","5000m":"13:57.22","10000m":"28:55.72","half-marathon":"1:03:18"}}
+    ]},
+    {"title":"三菱重工 陸上競技部・選手プロフィール","url":"https://www.mhi.com/marathon/jp/profile/runner/sugi.html","sha256":"38055c11ae9164373d5bed13ff5bd096c3adad10760b40494c04668223cffdbd","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-20-3","name":"杉 彩文海","universityId":"university-07830b68b074","locator":"杉 彩文海 自己ベスト","marks":{"5000m":"13:46.52","half-marathon":"1:02:20"}}
+    ]},
+    {"title":"三菱重工 陸上競技部・選手プロフィール","url":"https://www.mhi.com/marathon/jp/profile/runner/moriya.html","sha256":"859292f2b0a26156284ee8396ee77f39d4a9fb9ebe734dc96f8f4065e7b6d982","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-23-8","name":"守屋 和希","universityId":"kwansei-gakuin","locator":"守屋 和希 自己ベスト","marks":{"5000m":"13:57.14","10000m":"28:30.46","half-marathon":"1:00:59"}}
+    ]},
+    {"title":"三菱重工 陸上競技部・選手プロフィール","url":"https://www.mhi.com/marathon/jp/profile/runner/murakami.html","sha256":"7fc3de398997c832b2b7bfb41fa33145808732a8c45d7b363f1b91ca5dabfabb","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk25-18-3","name":"村上 大樹","universityId":"university-ae98ed970e35","locator":"村上 大樹 自己ベスト","marks":{"1500m":"3:57.86","3000m":"8:15.73","half-marathon":"1:02:25"}}
+    ]},
+    {"title":"三菱重工 陸上競技部・選手プロフィール","url":"https://www.mhi.com/marathon/jp/profile/runner/kobayashi.html","sha256":"1e61a9859eff90e777caa87ffe17591c0cc5d202471e8863677334117877964a","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-08-8","name":"小林 大晟","universityId":"teikyo","locator":"小林 大晟 自己ベスト","marks":{"1500m":"4:01.30","5000m":"14:03.41"}}
+    ]},
+    {"title":"三菱重工 陸上競技部・選手プロフィール","url":"https://www.mhi.com/marathon/jp/profile/runner/yamamoto.html","sha256":"60c30b98bc6e563d6e8a09016dfbe409ec73d530ee85e29083770b4de5cfd9b7","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj25-26-3","name":"山本 涼介","universityId":"university-a26b3cd4582e","locator":"山本 涼介 自己ベスト","marks":{"1500m":"3:58.67","3000m":"8:24.30","5000m":"13:55.54","10000m":"28:39.15","half-marathon":"1:02:26"}}
+    ]},
+    {"title":"三菱重工 陸上競技部・選手プロフィール","url":"https://www.mhi.com/marathon/jp/profile/runner/ito.html","sha256":"578c1fbf1a526a5d87e66c6ef9f8a21654d20ed3a84f68908b3a57c90fa8c9be","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-267a76e0-e73f-5247-ac0d-1c627359e30c","name":"伊東 夢翔","universityId":"chuo","locator":"伊東 夢翔 自己ベスト","marks":{"1500m":"3:52.17","3000m":"8:18.49","5000m":"13:55.51","10000m":"28:38.62","half-marathon":"1:03:08"}}
+    ]},
+    {"title":"クラフティア 陸上競技部・選手プロフィール","url":"https://www.kraftia.co.jp/marathon/member/male/chikara_yamano.html","sha256":"8dd4c328b543292016e49d1a31a8cd0a27027a9176880172b419c0aa9df84b0d","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-af7e85ce-24a6-5d4a-aab7-7aa1e2a3de35","name":"山野 力","universityId":"komazawa","locator":"山野 力 自己最高記録","marks":{"5000m":"13:40.68","10000m":"27:55.57","half-marathon":"1:00:40"}}
+    ]},
+    {"title":"クラフティア 陸上競技部・選手プロフィール","url":"https://www.kraftia.co.jp/marathon/member/male/akira_akasaki.html","sha256":"478476952750f3e2057355bd2958b43f3a1107f88dc49d41bf6c0ef5f21250a3","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-iz19-11-1","name":"赤﨑 暁","universityId":"university-73596fa0a655","locator":"赤﨑 暁 自己最高記録","marks":{"5000m":"13:27.79","10000m":"27:43.84","half-marathon":"1:01:46","marathon":"2:05:47"}}
+    ]},
+    {"title":"クラフティア 陸上競技部・選手プロフィール","url":"https://www.kraftia.co.jp/marathon/member/male/ryo_nishikubo.html","sha256":"6735bdc761b47ff113f86cfbf21eeb08272b3df8321e3ba8de325c67182181f9","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-71336b8c-0bf9-553a-9068-29514492b47c","name":"西久保 遼","universityId":"aoyama-gakuin","locator":"西久保 遼 自己最高記録","marks":{"5000m":"13:49.32","10000m":"28:21.02","marathon":"2:10:40"}}
+    ]},
+    {"title":"クラフティア 陸上競技部・選手プロフィール","url":"https://www.kraftia.co.jp/marathon/member/male/shunsuke_taira.html","sha256":"e397ba65b1f349f107841dce107ac2d47901763ffff4cd41673f3bb18b2dff81","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-8177b883-1db7-546e-89d0-9ae689216ef2","name":"平 駿介","universityId":"juntendo","locator":"平 駿介 自己最高記録","marks":{"5000m":"13:48.68","10000m":"28:43.42","half-marathon":"1:03:51"}}
+    ]},
+    {"title":"クラフティア 陸上競技部・選手プロフィール","url":"https://www.kraftia.co.jp/marathon/member/male/kento_yamauchi.html","sha256":"20bfa94a0946f574c52f38758c3ccda1d11b65b0cab7701e82f1b09a78563f65","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-03-5","name":"山内 健登","universityId":"aoyama-gakuin","locator":"山内 健登 自己最高記録","marks":{"5000m":"13:32.48","10000m":"28:20.77","half-marathon":"1:01:06"}}
+    ]},
+    {"title":"クラフティア 陸上競技部・選手プロフィール","url":"https://www.kraftia.co.jp/marathon/member/male/takanobu_igarashi.html","sha256":"b72d98da3ce4ce42bc1e3f98cd7755a86cf3a7e767593fe42a4f8e9a31fdef95","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-f8568990-918d-5b14-a74b-5c7fc2b8dfef","name":"五十嵐 喬信","universityId":"tokai","locator":"五十嵐 喬信 自己最高記録","marks":{"1500m":"3:45.16","5000m":"13:54.53","10000m":"28:44.38"}}
+    ]},
+    {"title":"クラフティア 陸上競技部・選手プロフィール","url":"https://www.kraftia.co.jp/marathon/member/male/masyu_nishimura.html","sha256":"914171060c68a619fbc929345b349b22d9892b25119461df7a2ff4778e03c33b","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-08-7","name":"西村 真周","universityId":"toyo","locator":"西村 真周 自己最高記録","marks":{"5000m":"13:43.63"}}
+    ]},
+    {"title":"GMOインターネットグループ 陸上競技部・選手プロフィール","url":"https://athletes.gmo.jp/athletes/%e5%90%89%e7%94%b0-%ef%a9%8f%e4%b9%9f/","sha256":"be20185867560f2e9f0131ce3337329abda62d54dcf980032526ac02ceaf7299","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-36171644-4681-597f-b6d2-88766b9a7e31","name":"吉田 祐也","universityId":"aoyama-gakuin","locator":"吉田 祐也 BEST RECORD & HISTORY","marks":{"5000m":"13:29.93","10000m":"27:45.85","half-marathon":"1:01:23","marathon":"2:05:16"}}
+    ]},
+    {"title":"GMOインターネットグループ 陸上競技部・選手プロフィール","url":"https://athletes.gmo.jp/athletes/%e4%bb%8a%e6%b1%9f%e3%80%80%e5%8b%87%e4%ba%ba/","sha256":"589b89d4276c0268ea35dda567de1ec79166470092ba868eb0691370c3a48cc5","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-34d9df97-4d20-5b9c-83f6-89f6fb660e96","name":"今江 勇人","universityId":"university-975bba728d79","locator":"今江 勇人 BEST RECORD & HISTORY","marks":{"5000m":"13:25.09","10000m":"27:33.84","half-marathon":"1:00:33","marathon":"2:07:56"}}
+    ]},
+    {"title":"GMOインターネットグループ 陸上競技部・選手プロフィール","url":"https://athletes.gmo.jp/athletes/%e5%b2%b8%e6%9c%ac-%e5%a4%a7%e7%b4%80/","sha256":"6e72552595f82e70faaa3a4a3445a9affacdd25790055f49213dfc8a20807908","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-5def5241-295c-5144-b062-544a080f75e8","name":"岸本 大紀","universityId":"aoyama-gakuin","locator":"岸本 大紀 BEST RECORD & HISTORY","marks":{"5000m":"13:32.80","10000m":"27:52.29","half-marathon":"1:03:49","marathon":"2:08:38"}}
+    ]},
+    {"title":"GMOインターネットグループ 陸上競技部・選手プロフィール","url":"https://athletes.gmo.jp/athletes/%e5%85%90%e7%8e%89-%e7%9c%9f%e8%bc%9d/","sha256":"0489d20111735c0adbb8c159f7e41e7514afaf5dc8dee8691bc6bf5a7c20204a","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-20-2","name":"児玉 真輝","universityId":"university-07830b68b074","locator":"児玉 真輝 BEST RECORD & HISTORY","marks":{"10000m":"28:12.73"}}
+    ]},
+    {"title":"GMOインターネットグループ 陸上競技部・選手プロフィール","url":"https://athletes.gmo.jp/athletes/%e9%88%b4%e6%9c%a8-%e5%a1%81%e4%ba%ba/","sha256":"bb072bdd5b38d1a1803406bdbfff463ad885d8fa94266bb1094ad8e7174b4715","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj19-01-4","name":"鈴木 塁人","universityId":"aoyama-gakuin","locator":"鈴木 塁人 BEST RECORD & HISTORY","marks":{"5000m":"13:29.21","10000m":"27:43.97","half-marathon":"1:01:45","marathon":"2:09:57"}}
+    ]},
+    {"title":"GMOインターネットグループ 陸上競技部・選手プロフィール","url":"https://athletes.gmo.jp/athletes/%e5%a4%aa%e7%94%b0-%e8%92%bc%e7%94%9f/","sha256":"633f29bbd1df0bb19b93bffd6ee7b3594f8712b613b88b8305752f55afdd885d","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-03-7","name":"太田 蒼生","universityId":"aoyama-gakuin","locator":"太田 蒼生 BEST RECORD & HISTORY","marks":{"marathon":"2:08:31"}}
+    ]},
+    {"title":"GMOインターネットグループ 陸上競技部・選手プロフィール","url":"https://athletes.gmo.jp/athletes/%e9%b6%b4%e5%b7%9d-%e6%ad%a3%e4%b9%9f/","sha256":"0d8a863724f9d0f3697adab030f2d3dc21fbfa99475d53d581fd81b421e4f017","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-03-2","name":"鶴川 正也","universityId":"aoyama-gakuin","locator":"鶴川 正也 BEST RECORD & HISTORY","marks":{"5000m":"13:17.64"}}
+    ]},
+    {"title":"JR東日本 陸上競技部・選手プロフィール","url":"https://www.jreast.co.jp/running/member/","sha256":"deb201f75ec5f9db353bf0b9a3eb2ddba07b4bc1d4c9a14e86b03fe6bb197b8a","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-ed98c7cf-60d3-533d-a0e2-63e918cf8e84","name":"竹井 祐貴","universityId":"university-a3923202960f","locator":"竹井 祐貴 Best Time","marks":{"5000m":"13:51.91","10000m":"28:32.16","half-marathon":"1:03:11","marathon":"2:06:24"}}
+    ]},
+    {"title":"JR東日本 陸上競技部・選手プロフィール","url":"https://www.jreast.co.jp/running/member/","sha256":"deb201f75ec5f9db353bf0b9a3eb2ddba07b4bc1d4c9a14e86b03fe6bb197b8a","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-86fcc94d-2efd-5c63-8ed0-797577532781","name":"工藤 大和","universityId":"university-8a7ed3d98b20","locator":"工藤 大和 Best Time","marks":{"5000m":"13:41.99","10000m":"28:53.11","half-marathon":"1:01:13"}}
+    ]},
+    {"title":"JR東日本 陸上競技部・選手プロフィール","url":"https://www.jreast.co.jp/running/member/","sha256":"deb201f75ec5f9db353bf0b9a3eb2ddba07b4bc1d4c9a14e86b03fe6bb197b8a","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-04-7","name":"吉田 凌","universityId":"soka","locator":"吉田 凌 Best Time","marks":{"marathon":"2:13:41"}}
+    ]},
+    {"title":"JR東日本 陸上競技部・選手プロフィール","url":"https://www.jreast.co.jp/running/member/","sha256":"deb201f75ec5f9db353bf0b9a3eb2ddba07b4bc1d4c9a14e86b03fe6bb197b8a","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk25-17-1","name":"新井 友裕","universityId":"university-3e43790d0363","locator":"新井 友裕 Best Time","marks":{"10000m":"28:19.99","half-marathon":"1:03:12"}}
+    ]},
+    {"title":"JR東日本 陸上競技部・選手プロフィール","url":"https://www.jreast.co.jp/running/member/","sha256":"deb201f75ec5f9db353bf0b9a3eb2ddba07b4bc1d4c9a14e86b03fe6bb197b8a","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-20-1","name":"西塚 璃純","universityId":"sapporo-gakuin","locator":"西塚 璃純 Best Time","marks":{"5000m":"13:56.83","10000m":"28:46.33"}}
+    ]},
+    {"title":"JR東日本 陸上競技部・選手プロフィール","url":"https://www.jreast.co.jp/running/member/","sha256":"deb201f75ec5f9db353bf0b9a3eb2ddba07b4bc1d4c9a14e86b03fe6bb197b8a","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-04-8","name":"野沢 悠真","universityId":"soka","locator":"野沢 悠真 Best Time","marks":{"5000m":"13:53.50"}}
+    ]},
+    {"title":"JR東日本 陸上競技部・選手プロフィール","url":"https://www.jreast.co.jp/running/member/","sha256":"deb201f75ec5f9db353bf0b9a3eb2ddba07b4bc1d4c9a14e86b03fe6bb197b8a","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-02-5","name":"金子 伊吹","universityId":"komazawa","locator":"金子 伊吹 Best Time","marks":{"10000m":"29:14.46","marathon":"2:12:18"}}
+    ]},
+    {"title":"JR東日本 陸上競技部・選手プロフィール","url":"https://www.jreast.co.jp/running/member/","sha256":"deb201f75ec5f9db353bf0b9a3eb2ddba07b4bc1d4c9a14e86b03fe6bb197b8a","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-16-4","name":"西脇 翔太","universityId":"teikyo","locator":"西脇 翔太 Best Time","marks":{"5000m":"13:30.75","10000m":"28:16.34","marathon":"2:08:19"}}
+    ]},
+    {"title":"JR東日本 陸上競技部・選手プロフィール","url":"https://www.jreast.co.jp/running/member/","sha256":"deb201f75ec5f9db353bf0b9a3eb2ddba07b4bc1d4c9a14e86b03fe6bb197b8a","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-iz23-09-1","name":"松永 伶","universityId":"university-29abf9102602","locator":"松永 伶 Best Time","marks":{"5000m":"13:31.52","10000m":"28:08.20"}}
+    ]},
+    {"title":"愛知製鋼 陸上競技部・選手プロフィール","url":"https://www.aichi-steel.co.jp/track/team/","sha256":"c85e15a32d36d6c863c9f53e3171206e7cd18c138e74a6a3b31984e7960b194c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-e47c182b-6266-50ab-bf71-1f8690aaf3ae","name":"山田 泰史","universityId":"university-a25d5ab444d1","locator":"山田 泰史 自己最高記録","marks":{"5000m":"13:37.12","10000m":"28:08.48","half-marathon":"1:01:48"}}
+    ]},
+    {"title":"愛知製鋼 陸上競技部・選手プロフィール","url":"https://www.aichi-steel.co.jp/track/team/","sha256":"c85e15a32d36d6c863c9f53e3171206e7cd18c138e74a6a3b31984e7960b194c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-49f9961d-cd3b-5bcc-bc2c-ebc4c376d4aa","name":"児玉 悠輔","universityId":"toyo","locator":"児玉 悠輔 自己最高記録","marks":{"5000m":"13:45.67","10000m":"28:25.03","half-marathon":"1:02:21"}}
+    ]},
+    {"title":"愛知製鋼 陸上競技部・選手プロフィール","url":"https://www.aichi-steel.co.jp/track/team/","sha256":"c85e15a32d36d6c863c9f53e3171206e7cd18c138e74a6a3b31984e7960b194c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-15-1","name":"西村 翔太","universityId":"nihon","locator":"西村 翔太 自己最高記録","marks":{"5000m":"13:47.63","10000m":"28:18.84","half-marathon":"1:01:08","marathon":"2:10:12"}}
+    ]},
+    {"title":"愛知製鋼 陸上競技部・選手プロフィール","url":"https://www.aichi-steel.co.jp/track/team/","sha256":"c85e15a32d36d6c863c9f53e3171206e7cd18c138e74a6a3b31984e7960b194c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-19-3","name":"伊藤 秀虎","universityId":"chuo-gakuin","locator":"伊藤 秀虎 自己最高記録","marks":{"5000m":"13:38.13"}}
+    ]},
+    {"title":"愛知製鋼 陸上競技部・選手プロフィール","url":"https://www.aichi-steel.co.jp/track/team/","sha256":"c85e15a32d36d6c863c9f53e3171206e7cd18c138e74a6a3b31984e7960b194c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk25-21-7","name":"栗原 舜","universityId":"university-2c4bae91e088","locator":"栗原 舜 自己最高記録","marks":{"5000m":"13:56.69"}}
+    ]},
+    {"title":"愛知製鋼 陸上競技部・選手プロフィール","url":"https://www.aichi-steel.co.jp/track/team/","sha256":"c85e15a32d36d6c863c9f53e3171206e7cd18c138e74a6a3b31984e7960b194c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-814f14e8-d594-5bf0-8fec-e8570eda5a0c","name":"田中 登馬","universityId":"kokugakuin","locator":"田中 登馬 自己最高記録","marks":{"5000m":"13:57.14","10000m":"28:45.92","half-marathon":"1:02:57"}}
+    ]},
+    {"title":"愛知製鋼 陸上競技部・選手プロフィール","url":"https://www.aichi-steel.co.jp/track/team/","sha256":"c85e15a32d36d6c863c9f53e3171206e7cd18c138e74a6a3b31984e7960b194c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-10-3","name":"田島 駿介","universityId":"nippon-sport-science","locator":"田島 駿介 自己最高記録","marks":{"10000m":"28:05.99"}}
+    ]},
+    {"title":"セキノ興産 陸上競技部・選手プロフィール","url":"https://www.sekino-reform.jp/rikujou/member/athlete/","sha256":"50e9fd0f8647a22ee2550ec108daa3fd2e95552ca318c95b6296969f98b04fd6","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-7ab9ea8a-d7bc-5dae-b670-b7c77dccd7e2","name":"鈴木 大海","universityId":"soka","locator":"鈴木 大海 自己ベスト","marks":{"5000m":"14:00.31","10000m":"28:47.27","half-marathon":"1:02:14"}}
+    ]},
+    {"title":"セキノ興産 陸上競技部・選手プロフィール","url":"https://www.sekino-reform.jp/rikujou/member/athlete/","sha256":"50e9fd0f8647a22ee2550ec108daa3fd2e95552ca318c95b6296969f98b04fd6","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-615095ff-2359-5bbd-9367-27e791afa871","name":"渡辺 一輝","universityId":"university-7d80fb41aaf9","locator":"渡辺 一輝 自己ベスト","marks":{"1500m":"3:50.86","5000m":"13:57.82","half-marathon":"1:03:50"}}
+    ]},
+    {"title":"セキノ興産 陸上競技部・選手プロフィール","url":"https://www.sekino-reform.jp/rikujou/member/athlete/","sha256":"50e9fd0f8647a22ee2550ec108daa3fd2e95552ca318c95b6296969f98b04fd6","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-fa5f6c8b-355f-5eff-a155-65ef9b8bd8c5","name":"杉岡 洸樹","universityId":"university-2937147a4e82","locator":"杉岡 洸樹 自己ベスト","marks":{"1500m":"3:52.14","5000m":"14:07.64","10000m":"29:22.68","half-marathon":"1:03:47"}}
+    ]},
+    {"title":"セキノ興産 陸上競技部・選手プロフィール","url":"https://www.sekino-reform.jp/rikujou/member/athlete/","sha256":"50e9fd0f8647a22ee2550ec108daa3fd2e95552ca318c95b6296969f98b04fd6","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-8b666dcc-6589-5aac-827d-9669424e3f12","name":"小島 准","universityId":"university-f95b7ec36d5f","locator":"小島 准 自己ベスト","marks":{"1500m":"3:49.81","5000m":"14:05.23","10000m":"28:48.59","half-marathon":"1:03:06"}}
+    ]},
+    {"title":"セキノ興産 陸上競技部・選手プロフィール","url":"https://www.sekino-reform.jp/rikujou/member/athlete/","sha256":"50e9fd0f8647a22ee2550ec108daa3fd2e95552ca318c95b6296969f98b04fd6","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-55b0b113-d0fa-5dfd-b329-2f1c9fe237ee","name":"矢板 慈生","universityId":"university-edcffdb6c28e","locator":"矢板 慈生 自己ベスト","marks":{"1500m":"4:03.43","5000m":"14:13.67","10000m":"28:48.55","half-marathon":"1:03:31"}}
+    ]},
+    {"title":"セキノ興産 陸上競技部・選手プロフィール","url":"https://www.sekino-reform.jp/rikujou/member/athlete/","sha256":"50e9fd0f8647a22ee2550ec108daa3fd2e95552ca318c95b6296969f98b04fd6","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-98fbe291-a987-54d3-8c35-ca6655291056","name":"渡邉 正紀","universityId":"tokyo-international","locator":"渡邉 正紀 自己ベスト","marks":{"1500m":"3:49.99","5000m":"14:06.82","10000m":"29:16.02","half-marathon":"1:04:39"}}
+    ]},
+    {"title":"セキノ興産 陸上競技部・選手プロフィール","url":"https://www.sekino-reform.jp/rikujou/member/athlete/","sha256":"50e9fd0f8647a22ee2550ec108daa3fd2e95552ca318c95b6296969f98b04fd6","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj25-16-5","name":"黒谷 優","universityId":"chuo-gakuin","locator":"黒谷 優 自己ベスト","marks":{"1500m":"3:49.99"}}
+    ]},
+    {"title":"セキノ興産 陸上競技部・選手プロフィール","url":"https://www.sekino-reform.jp/rikujou/member/athlete/","sha256":"50e9fd0f8647a22ee2550ec108daa3fd2e95552ca318c95b6296969f98b04fd6","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-1a71fa83-2e3a-576d-94c1-ab46be30b825","name":"江原 守平","universityId":"university-edcffdb6c28e","locator":"江原 守平 自己ベスト","marks":{"1500m":"4:01.81","5000m":"14:28.08","10000m":"29:08.97","half-marathon":"1:02:29"}}
+    ]},
+    {"title":"大阪ガス 陸上競技部・選手プロフィール","url":"https://www.osakagas.co.jp/company/efforts/sports_culture/trackfield/player/longdistance.html","sha256":"bae6ceef7a0a543de176a923f8178d7ad1431c7f0912f6d18e6aca49896f0a57","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-de44969d-6e04-5c62-bfdb-adde411dae55","name":"西 研人","universityId":"university-5fce171fb5bb","locator":"西 研人 自己ベスト","marks":{"3000m":"8:07.40","5000m":"13:43.66","10000m":"28:15.82","half-marathon":"1:01:09","marathon":"2:08:11"}}
+    ]},
+    {"title":"大阪ガス 陸上競技部・選手プロフィール","url":"https://www.osakagas.co.jp/company/efforts/sports_culture/trackfield/player/longdistance.html","sha256":"bae6ceef7a0a543de176a923f8178d7ad1431c7f0912f6d18e6aca49896f0a57","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-672a7362-f9a8-5214-8be6-8e674c5e4e6b","name":"井上 大輝","universityId":"chuo","locator":"井上 大輝 自己ベスト","marks":{"1500m":"3:42.72","5000m":"13:42.56","10000m":"28:22.56"}}
+    ]},
+    {"title":"大阪ガス 陸上競技部・選手プロフィール","url":"https://www.osakagas.co.jp/company/efforts/sports_culture/trackfield/player/longdistance.html","sha256":"bae6ceef7a0a543de176a923f8178d7ad1431c7f0912f6d18e6aca49896f0a57","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-f3026c67-0753-59af-8aa5-db94aaf6daef","name":"堀畑 佳吾","universityId":"tokyo-international","locator":"堀畑 佳吾 自己ベスト","marks":{"10000m":"28:24.81"}}
+    ]},
+    {"title":"大阪ガス 陸上競技部・選手プロフィール","url":"https://www.osakagas.co.jp/company/efforts/sports_culture/trackfield/player/longdistance.html","sha256":"bae6ceef7a0a543de176a923f8178d7ad1431c7f0912f6d18e6aca49896f0a57","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-fd86f9f6-51e8-5d79-848e-6e920e615656","name":"目片 将大","universityId":"aoyama-gakuin","locator":"目片 将大 自己ベスト","marks":{"5000m":"13:37.93","10000m":"28:19.53","half-marathon":"1:02:36"}}
+    ]},
+    {"title":"大阪ガス 陸上競技部・選手プロフィール","url":"https://www.osakagas.co.jp/company/efforts/sports_culture/trackfield/player/longdistance.html","sha256":"bae6ceef7a0a543de176a923f8178d7ad1431c7f0912f6d18e6aca49896f0a57","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-69283c30-7f82-52bc-8783-fd43bafb9387","name":"居田 優太","universityId":"chuo","locator":"居田 優太 自己ベスト","marks":{"5000m":"13:46.36","10000m":"28:46.35"}}
+    ]},
+    {"title":"大阪ガス 陸上競技部・選手プロフィール","url":"https://www.osakagas.co.jp/company/efforts/sports_culture/trackfield/player/longdistance.html","sha256":"bae6ceef7a0a543de176a923f8178d7ad1431c7f0912f6d18e6aca49896f0a57","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-cd6c563e-43f0-51fc-b48b-ef85e7469b30","name":"松尾 昂来","universityId":"tokai","locator":"松尾 昂来 自己ベスト","marks":{"5000m":"13:57.91","10000m":"28:21.80"}}
+    ]},
+    {"title":"大阪ガス 陸上競技部・選手プロフィール","url":"https://www.osakagas.co.jp/company/efforts/sports_culture/trackfield/player/longdistance.html","sha256":"bae6ceef7a0a543de176a923f8178d7ad1431c7f0912f6d18e6aca49896f0a57","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-08-2","name":"山中 博生","universityId":"teikyo","locator":"山中 博生 自己ベスト","marks":{"5000m":"13:51.11","10000m":"27:50.62"}}
+    ]},
+    {"title":"サンベルクス 陸上競技部・選手プロフィール","url":"https://sunbelx.com/athletes/","sha256":"67122ae2cdd38cbca19792585eebed1f390f9c5301d21e1efef11a0a73555f4b","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj19-03-1","name":"渡邉 奏太","universityId":"toyo","locator":"渡邉 奏太 ベストタイム","marks":{"5000m":"13:30.89","10000m":"28:24.50"}}
+    ]},
+    {"title":"サンベルクス 陸上競技部・選手プロフィール","url":"https://sunbelx.com/athletes/","sha256":"67122ae2cdd38cbca19792585eebed1f390f9c5301d21e1efef11a0a73555f4b","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-18-2","name":"新山 舜心","universityId":"university-622dc50c7aeb","locator":"新山 舜心 ベストタイム","marks":{"5000m":"13:54.81"}}
+    ]},
+    {"title":"サンベルクス 陸上競技部・選手プロフィール","url":"https://sunbelx.com/athletes/","sha256":"67122ae2cdd38cbca19792585eebed1f390f9c5301d21e1efef11a0a73555f4b","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj24-04-2","name":"吉田 響","universityId":"soka","locator":"吉田 響 ベストタイム","marks":{"marathon":"2:09:35"}}
+    ]},
+    {"title":"サンベルクス 陸上競技部・選手プロフィール","url":"https://sunbelx.com/athletes/","sha256":"67122ae2cdd38cbca19792585eebed1f390f9c5301d21e1efef11a0a73555f4b","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-c9af0e03-ba8a-58b3-8d5b-c6668cfa556c","name":"越 陽汰","universityId":"tokai","locator":"越 陽汰 ベストタイム","marks":{"5000m":"13:46.71","10000m":"27:58.02","half-marathon":"1:03:38"}}
+    ]},
+    {"title":"サンベルクス 陸上競技部・選手プロフィール","url":"https://sunbelx.com/athletes/","sha256":"67122ae2cdd38cbca19792585eebed1f390f9c5301d21e1efef11a0a73555f4b","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-d9e3da3c-73a9-5289-9c32-c9c45ae16213","name":"松田 朋樹","universityId":"university-cb115db7600f","locator":"松田 朋樹 ベストタイム","marks":{"5000m":"14:03.50","10000m":"28:48.93","half-marathon":"1:03:40"}}
+    ]},
+    {"title":"サンベルクス 陸上競技部・選手プロフィール","url":"https://sunbelx.com/athletes/","sha256":"67122ae2cdd38cbca19792585eebed1f390f9c5301d21e1efef11a0a73555f4b","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-68871029-b9c5-5d4b-b4df-2767ee3da01e","name":"町田 康誠","universityId":"university-622dc50c7aeb","locator":"町田 康誠 ベストタイム","marks":{"5000m":"13:49.28","10000m":"28:39.82","half-marathon":"1:01:50","marathon":"2:08:17"}}
+    ]},
+    {"title":"サンベルクス 陸上競技部・選手プロフィール","url":"https://sunbelx.com/athletes/","sha256":"67122ae2cdd38cbca19792585eebed1f390f9c5301d21e1efef11a0a73555f4b","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-1bf91d1b-198b-5a72-85fa-cfaeb37aadd3","name":"藤本 雄大","universityId":"teikyo","locator":"藤本 雄大 ベストタイム","marks":{"5000m":"13:59.87","10000m":"28:56.71","half-marathon":"1:02:26"}}
+    ]},
+    {"title":"SUBARU 陸上競技部・選手プロフィール","url":"https://www.subaru.co.jp/sports/athletics/member/kobayashiayumu/index.html","sha256":"af3d8fcd90a91867a9ddd20f03d1ae99c464f961c169a7e353757ac894bf103c","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-1e759120-e7d5-5d0c-b695-5d9bcdfae3f3","name":"小林歩","universityId":"komazawa","locator":"小林歩 ベストタイム","marks":{"5000m":"13:22.17","10000m":"27:28.13","half-marathon":"1:00:44"}}
+    ]},
+    {"title":"SUBARU 陸上競技部・選手プロフィール","url":"https://www.subaru.co.jp/sports/athletics/member/nagata/index.html","sha256":"3066e9bc68969ebe2df3d93f874770581510db3e35107fc1762b80f0802efcaf","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-c16b168d-e6ef-5cf9-8c73-1189514fe168","name":"長田駿佑","universityId":"tokai","locator":"長田駿佑 ベストタイム","marks":{"5000m":"13:53.62","10000m":"28:40.46","half-marathon":"1:02:13","marathon":"2:07:53"}}
+    ]},
+    {"title":"SUBARU 陸上競技部・選手プロフィール","url":"https://www.subaru.co.jp/sports/athletics/member/yamamoto/index.html","sha256":"e8d56b14deef20f251abe5da057a5f49f12e36edd7e00c703b12123d65f46c8e","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-11-8","name":"山本唯翔","universityId":"josai","locator":"山本唯翔 ベストタイム","marks":{"5000m":"13:44.77","10000m":"27:58.05","marathon":"2:09:01"}}
+    ]},
+    {"title":"SUBARU 陸上競技部・選手プロフィール","url":"https://www.subaru.co.jp/sports/athletics/member/namiki/index.html","sha256":"4601d1e146cf9f0c0c94da8b558f4a14bcce5bab126d5c8e7760cb0cdc8ca0a4","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-15-4","name":"並木寧音","universityId":"university-dfbc7ad54b3f","locator":"並木寧音 ベストタイム","marks":{"5000m":"13:43.03","10000m":"27:49.62","half-marathon":"1:00:29"}}
+    ]},
+    {"title":"SUBARU 陸上競技部・選手プロフィール","url":"https://www.subaru.co.jp/sports/athletics/member/miura/index.html","sha256":"7a787f9cde7d89200081bfb572f79410e7d81b363de167b6acfd362189b25ca4","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-04-2","name":"三浦龍司","universityId":"juntendo","locator":"三浦龍司 ベストタイム","marks":{"1500m":"3:36.59","10000m":"28:05.49"}}
+    ]},
+    {"title":"SUBARU 陸上競技部・選手プロフィール","url":"https://www.subaru.co.jp/sports/athletics/member/horikoshi/index.html","sha256":"f0f7a4384f1ee9d8da22c4d63c255396e03a42cba9bd8481b1e6ce34ebe98853","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-aj23-04-5","name":"堀越翔人","universityId":"juntendo","locator":"堀越翔人 ベストタイム","marks":{"5000m":"13:55.63"}}
+    ]},
+    {"title":"SUBARU 陸上競技部・選手プロフィール","url":"https://www.subaru.co.jp/sports/athletics/member/shirakawa/index.html","sha256":"b4687175a5d8060e9a9f22e9e8bd6123f961ffe320432ec4564c4d0be5b61195","observedOn":"2026-12-26","asOf":null,"kind":"individual","rows":[
+      {"athleteId":"athlete-hk24-13-9","name":"白川陽大","universityId":"chuo","locator":"白川陽大 ベストタイム","marks":{"marathon":"2:08:48"}}
     ]}
   ]
 }

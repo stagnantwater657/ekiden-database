@@ -5,7 +5,7 @@ import httpReviews from "../scripts/official_http.json" with { type: "json" };
 import teamReviews from "../scripts/official_teams.json" with { type: "json" };
 import xReviews from "../scripts/official_x.json" with { type: "json" };
 import { canonicalAthleteId } from "./athlete-merges.ts";
-import { specification, type MeetSpecification } from "./best-performances.ts";
+import { specification, validMark, type MeetSpecification } from "./best-performances.ts";
 import { researchChecks } from "./research-checks.ts";
 
 type Store = typeof results;
@@ -53,20 +53,6 @@ function additions({ batches, results, schemaVersion }: Store) {
       recent.push(row);
   }
   return owners.size ? [] : recent;
-}
-
-// Match the v3 document importer's printed precision, including tenths and
-// thousandths on the track. A split or annotated net time cannot be parsed.
-function validMark(row: Finish) {
-  if (!Number.isSafeInteger(row.timeMilliseconds) || row.timeMilliseconds <= 0) return false;
-  if (row.surface === "road") {
-    const time = /^(\d{1,2}):([0-5]\d):([0-5]\d)$/.exec(row.timeOriginal);
-    return time && row.precision === "second" &&
-      (Number(time[1]) * 3600 + Number(time[2]) * 60 + Number(time[3])) * 1000 === row.timeMilliseconds;
-  }
-  const time = /^(\d{1,2}):([0-5]\d)\.(\d{1,3})$/.exec(row.timeOriginal);
-  return time && row.precision === ["", "decisecond", "centisecond", "millisecond"][time[3].length] &&
-    (Number(time[1]) * 60 + Number(time[2])) * 1000 + Number(time[3].padEnd(3, "0")) === row.timeMilliseconds;
 }
 
 // Rebind the public row to the two IDs produced by the reviewed document

@@ -371,7 +371,8 @@ test("ordinary finishes share one university link in the athlete profile", async
   await expect(basics).not.toContainText(/普通比赛所属大学|大学经历|当前所属大学/);
   const pb = page.getByRole("region", { name: "个人 PB" });
   await expect(pb.locator(".pb-time")).toHaveText(Array(6).fill("—"));
-  await expect(pb).not.toContainText(/\d+:\d{2}/);
+  await expect(pb.locator("[data-pb-slot]")).toHaveText(Array(6).fill("—"));
+  await expect(pb.getByRole("group", { name: "本站最佳" }).filter({ hasText: /\d+:\d{2}/ }).first()).toBeVisible();
   const table = page.getByRole("table", {name: "普通比赛成绩"});
   for (const record of records) {
     const row = table.locator(`[data-performance-id="${record.id}"]`);

@@ -8,6 +8,7 @@ import { athleteArchive } from "../lib/profiles.ts";
 import { additions, officialRosterRole } from "../lib/roster-registry.ts";
 import { normalizeName } from "../lib/identity.ts";
 import { parseSchoolClaim, parseTime } from "../lib/pb-marks.ts";
+import { performanceBests } from "../lib/performance-bests.ts";
 import { indexDeclarations, profileBests, type Sheet } from "../lib/profile-bests.ts";
 
 const db = mergedCatalog(database);
@@ -120,4 +121,35 @@ test("ordinary-only, role and unresolved identity holds remain empty", () => {
   const athlete = profile("athlete-aj26-03-1");
   assert.equal(profileBests(athlete)[2].best?.time, "13:47.73");
   assert.ok(profileBests({...athlete, needsReview:true}).every(s => !s.best && !s.indoor));
+});
+
+test("season stats require a result, not a roster timestamp, and never write back into PB", () => {
+  const id = "athlete-aj25-02-7";
+  const published = profileBests(profile(id));
+  const indoor = performanceBests(id, [], [], "2026-12-26", published)
+    .find(row => row.event === "5000m" && row.spec === "indoor")!;
+  assert.equal(indoor.seasons[2023][0].time, "13:09.45");
+  assert.equal(indoor.years[2024][0].date, "2024-01-26");
+  assert.equal(indoor.seasons[2024], undefined);
+  const schoolId = "athlete-aj26-03-1";
+  const official = profileBests(profile(schoolId));
+  const before = structuredClone(official);
+  const rows = races.results.filter(r => r.athleteId === schoolId);
+  const stats = performanceBests(schoolId, rows, [], "2026-12-26", official);
+  assert.equal(stats.find(r => r.event === "5000m")!.best[0].time, "13:49.89");
+  assert.equal(stats.find(r => r.event === "1500m"), undefined);
+  assert.equal(official.find(r => r.event === "5000m")!.best?.time, "13:47.73");
+  assert.deepEqual(official, before);
+});
+
+test("a published PB corroborated by an archived race is a single performance", () => {
+  const id = "athlete-aj24-03-4";
+  const runs = races.results.filter(r => r.athleteId === id);
+  const rows = performanceBests(id, runs, [], "2026-12-26", profileBests(profile(id)));
+  const marathon = rows.find(r => r.event === "marathon")!;
+  assert.equal(marathon.best.length, 1);
+  assert.equal(marathon.best[0].time, "2:06:05");
+  assert.equal(marathon.seasons[2024][0].date, "2025-02-24");
+  assert.equal(marathon.years[2026][0].time, "2:07:03");
+  assert.equal(marathon.seasons[2026], undefined);
 });

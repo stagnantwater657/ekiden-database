@@ -11,6 +11,12 @@ import {
 } from "../lib/query";
 import { Empty, Sources } from "./database";
 import { ResultBadges } from "./result-badges";
+import { raceMetadata } from "../lib/race-profile";
+import { SectionBoard } from "./section-board";
+import { sectionLeaders } from "../lib/section-leaders";
+
+const seasonLabel = (year: number) => `${year}–${String(year + 1).slice(-2)}`;
+
 export async function Results({
   params,
   path = "/results",
@@ -20,9 +26,28 @@ export async function Results({
   path?: string;
   scope?: Partial<Filters>;
 }) {
-  const filters = { ...parseFilters(params), ...scope };
+  const filters = {
+    ...parseFilters(params),
+    ...scope,
+    ...(params.display === "editions" ? { display: "editions" } : {}),
+  };
   const repository = getRepository();
   const catalog = await repository.catalog();
+  // Edition links are precise bookmarks. When editing one, expose the race
+  // and calendar year instead of silently submitting a second year constraint.
+  const linked = catalog.editions.find((e) => e.id === filters.edition);
+  const fields = {
+    ...filters,
+    race: filters.race || linked?.raceId || "",
+    year: filters.year || String(linked?.year ?? ""),
+  };
+  const givenYear = catalog.editions.find((e) =>
+    e.raceId === fields.race && String(e.year) === fields.year,
+  );
+  const conflictingSeason = givenYear && filters.season &&
+    String(givenYear.seasonYear) !== filters.season;
+  const conflictingEdition = filters.edition && (!linked ||
+    linked.raceId !== fields.race || String(linked.year) !== fields.year);
   const labels: [SortKey, string][] = [
     ["section", "区间"],
     ["rank", "区间顺位"],
@@ -34,8 +59,10 @@ export async function Results({
     ["default", "视图默认排序"],
     ...labels,
     ["finalRank", "大学综合排名"],
-    ["race", "赛事"],
-    ["year", "年份"],
+    // Older bookmarks can still specify these keys; the view keeps editions grouped.
+    ...(filters.sort === "race" || filters.sort === "year"
+      ? [[filters.sort, "按届次分组"] as [SortKey, string]]
+      : []),
   ];
   const athlete = filters.athlete
     ? catalog.athletes.find((a) => a.id === filters.athlete)
@@ -60,7 +87,17 @@ export async function Results({
   const requested =
     conditions.length > 0 || Boolean(params.sort || params.pageSize || params.page);
   const isTeamPage = Boolean(scope.team);
-  const result = requested ? await repository.search(filters) : null;
+  const crossYear = !isTeamPage && filters.race && /^[1-9]\d*$/.test(filters.section)
+    && !filters.season && !filters.year && !filters.edition && !filters.team
+    && !filters.university && !filters.athlete && !filters.q;
+  const mode = params.display === "results" ? "results" : "athletes";
+  const ranking = crossYear
+    ? sectionLeaders(catalog, filters.race, Number(filters.section), mode)
+    : null;
+  // A page number or an explicit sort can also come from an older paginated URL.
+  const board = filters.view === "section" && filters.sort === "default"
+    && !filters.display && !params.page ? ranking : null;
+  const result = requested && !board ? await repository.search(filters) : null;
   const rows = result?.rows ?? [];
   const pageGroups = [
     ...new Map(rows.map((row) => [row.edition.id, row.edition])).values(),
@@ -78,14 +115,14 @@ export async function Results({
         {label}
         <select
           name={name}
-          defaultValue={String(filters[name])}
+          defaultValue={String(fields[name])}
           className="min-w-0 border border-[var(--line)] bg-[var(--surface)] p-2"
         >
           <option value="">全部</option>
-          {filters[name] &&
-            !options.some((o) => o.id === String(filters[name])) && (
-              <option value={String(filters[name])}>
-                未收录：{filters[name]}
+          {fields[name] &&
+            !options.some((o) => o.id === String(fields[name])) && (
+              <option value={String(fields[name])}>
+                未收录：{fields[name]}
               </option>
             )}
           {options.map((option) => (
@@ -107,50 +144,53 @@ export async function Results({
         ).map(([view, label]) => (
           <Link
             key={view}
-            aria-current={filters.view === view ? "page" : undefined}
+            aria-current={!board && filters.view === view ? "page" : undefined}
             href={queryHref(
               path,
-              requested ? switchView(filters, view) : { view },
+              requested ? {
+                ...switchView(filters, view),
+                ...(ranking ? { display: "editions" } : {}),
+              } : { view },
             )}
           >
             {label}
           </Link>
         ))}
+        {ranking && (
+          <Link aria-current={board ? "page" : undefined}
+            href={queryHref(path, { race: filters.race, section: filters.section })}>
+            区间历代 100 杰
+          </Link>
+        )}
       </nav>
       <form
         key={JSON.stringify(filters)}
-        action={path}
+        action={isTeamPage ? path : path + "#matches"}
         method="get"
         className="filter-panel"
       >
         <input type="hidden" name="view" value={filters.view} />
+        {board && mode === "results" && <input type="hidden" name="display" value="results" />}
+        {ranking && !board && <input type="hidden" name="display" value="editions" />}
         {Object.entries(scope).map(([key, value]) => (
           <input key={key} type="hidden" name={key} value={String(value)} />
         ))}
-        {filters.edition && !scope.edition && (
-          <input type="hidden" name="edition" value={filters.edition} />
-        )}
-        {filters.athlete && !scope.athlete && (
-          <input type="hidden" name="athlete" value={filters.athlete} />
-        )}
         {select("race", "赛事", catalog.races)}
-        {select(
-          "season",
-          "赛季",
-          [...new Set(catalog.editions.map((e) => e.seasonYear))].map(
-            (year) => ({ id: String(year), name: String(year) }),
-          ),
-        )}
-        {select("team", "队伍（含选拔队）", catalog.teams)}
         {select(
           "year",
           "年份",
-          [...new Set(catalog.editions.map((e) => e.year))].map((year) => ({
+          [...new Set(catalog.editions.map((e) => e.year))].sort((a, b) => b - a).map((year) => ({
             id: String(year),
-            name: String(year),
+            name: `${year} 年`,
           })),
         )}
-        {select("university", "大学", catalog.universities)}
+        {select(
+          "season",
+          "赛季",
+          [...new Set(catalog.editions.map((e) => e.seasonYear))].sort((a, b) => b - a).map(
+            (year) => ({ id: String(year), name: seasonLabel(year) }),
+          ),
+        )}
         {select(
           "section",
           "区间",
@@ -158,6 +198,9 @@ export async function Results({
             .sort((a, b) => a - b)
             .map((n) => ({ id: String(n), name: `${n}区` })),
         )}
+        {select("team", "队伍（含选拔队）", catalog.teams)}
+        {select("university", "大学", catalog.universities)}
+        {filters.athlete && select("athlete", "指定选手", athlete ? [athlete] : [])}
         <label className="grid gap-2 text-sm">
           选手姓名
           <input
@@ -168,7 +211,7 @@ export async function Results({
             className="min-w-0 border border-[var(--line)] bg-[var(--surface)] p-2"
           />
         </label>
-        <label className="grid gap-2 text-sm">
+        {!board && <label className="grid gap-2 text-sm">
           排序
           <select
             name="sort"
@@ -181,8 +224,8 @@ export async function Results({
               </option>
             ))}
           </select>
-        </label>
-        <label className="grid gap-2 text-sm">
+        </label>}
+        {!board && <label className="grid gap-2 text-sm">
           方向（仅手动排序）
           <select
             name="direction"
@@ -192,8 +235,8 @@ export async function Results({
             <option value="asc">升序</option>
             <option value="desc">降序</option>
           </select>
-        </label>
-        <label className="grid gap-2 text-sm">
+        </label>}
+        {!board && <label className="grid gap-2 text-sm">
           每页
           <select
             name="pageSize"
@@ -206,7 +249,7 @@ export async function Results({
               </option>
             ))}
           </select>
-        </label>
+        </label>}
         <div className="flex items-center gap-5">
           <button className="px-5 py-2" type="submit">
             应用筛选
@@ -217,6 +260,18 @@ export async function Results({
         </div>
       </form>
     </>
+  );
+  const teamEditionLinks = isTeamPage && result && (
+    <ul className="flex max-h-60 flex-wrap gap-x-5 gap-y-1 overflow-y-auto">
+      {result.editions.map((edition) => (
+        <li key={edition.id}>
+          <Link className="archive-link" prefetch={false} href={`/editions/${edition.id}`}>
+            {edition.race.name} · {edition.year} · 第 {edition.number} 届
+          </Link>
+          {edition.date.length === 10 && ` · ${edition.date}`}
+        </li>
+      ))}
+    </ul>
   );
   const teamContext =
     isTeamPage && result && (
@@ -235,16 +290,12 @@ export async function Results({
             ? "（跨赛事或届次，按届次分组展示，不合并排名）"
             : ""}
         </p>
-        <ul className="flex flex-wrap gap-x-5 gap-y-1">
-          {result.editions.map((edition) => (
-            <li key={edition.id}>
-              <Link className="archive-link" href={`/editions/${edition.id}`}>
-                {edition.race.name} · {edition.year} · 第 {edition.number} 届
-              </Link>{" "}
-              · {edition.date}
-            </li>
-          ))}
-        </ul>
+        {result.editions.length > 8 ? (
+          <details>
+            <summary className="cursor-pointer">查看全部届次</summary>
+            {teamEditionLinks}
+          </details>
+        ) : teamEditionLinks}
         {(filters.edition || filters.athlete) && (
           <Link className="inline-block underline" href="/results?page=1">
             查询全部成绩
@@ -252,8 +303,51 @@ export async function Results({
         )}
       </aside>
     );
+  const editionLinks = !isTeamPage && result && result.editions.length > 1
+    ? [...result.editions].sort((a, b) => b.date.localeCompare(a.date)).map((e) => (
+        <Link
+          key={e.id}
+          prefetch={false}
+          className="rounded border border-[var(--line)] px-3 py-2 font-semibold hover:border-[var(--brand)]"
+          href={queryHref(path, { ...filters, edition: "", race: e.raceId, year: String(e.year), page: 1 })}
+        >
+          {filters.race ? null : `${raceMetadata.find((r) => r.raceId === e.raceId)?.nameZh ?? e.race.name} `}
+          {e.year}
+        </Link>
+      ))
+    : [];
   const matches = result && (
     <>
+      {editionLinks.length > 0 && (
+        <nav aria-label="直达届次" className="mt-5 flex flex-wrap items-center gap-2 text-sm">
+          {editionLinks.slice(0, 8)}
+          {editionLinks.length > 8 && (
+            <details className="w-full">
+              <summary className="cursor-pointer text-[var(--brand)]">更早届次 · {editionLinks.length - 8} 届</summary>
+              <div className="mt-3 flex max-h-60 flex-wrap gap-2 overflow-y-auto">{editionLinks.slice(8)}</div>
+            </details>
+          )}
+        </nav>
+      )}
+      {result.total === 0 && (conflictingEdition || conflictingSeason) && (
+        <div className="mt-5 flex flex-wrap items-center gap-3 text-sm">
+          {conflictingSeason && givenYear ? (
+            <>
+              <p>{fields.year} 年{raceMetadata.find((r) => r.raceId === fields.race)?.nameZh}属于 {seasonLabel(givenYear.seasonYear)} 赛季。</p>
+              <Link className="archive-link" href={queryHref(path, { ...fields, edition: "", season: "", page: 1 })}>
+                按 {fields.year} 年查询
+              </Link>
+              <Link className="archive-link" href={queryHref(path, { ...fields, edition: "", year: "", page: 1 })}>
+                保留赛季，清除年份
+              </Link>
+            </>
+          ) : (
+            <Link className="archive-link" href={queryHref(path, { ...fields, edition: "", page: 1 })}>
+              原链接的届次与筛选条件不符，按所选条件重查
+            </Link>
+          )}
+        </div>
+      )}
       <div className="my-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-[var(--muted)]">
         <p role="status">共 {result.total} 条成绩</p>
         {!isTeamPage && athlete && (
@@ -271,7 +365,7 @@ export async function Results({
           )
         )}
       </div>
-      {result.total === 0 ? (
+      {result.total === 0 ? conflictingEdition || conflictingSeason ? null : (
         <Empty>
           {catalog.results.length
             ? "筛选无结果，请调整条件或重置筛选。"
@@ -329,7 +423,9 @@ export async function Results({
                         href={`/editions/${group.edition.id}`}
                       >
                         {group.rows[0].race.name} · {group.edition.year} · 第{" "}
-                        {group.edition.number} 届 · {group.edition.date}
+                        {group.edition.number} 届
+                        {group.edition.date.length === 10 && ` · ${group.edition.date}`}
+                        {group.edition.historical && " · 历史档案"}
                       </Link>
                     </th>
                   </tr>
@@ -344,8 +440,8 @@ export async function Results({
                           section: String(row.section.number),
                         })}
                       >
-                        {row.section.number}区 · {row.section.distanceKm ?? "—"}{" "}
-                        km
+                        {row.section.number}区
+                        {row.section.distanceKm !== null && ` · ${row.section.distanceKm} km`}
                       </Link>
                     </td>
                     <td className="w-28 px-4 py-3 numeric">
@@ -431,8 +527,19 @@ export async function Results({
   return (
     <section className="mt-8" aria-label="区间成绩查询">
       {controls}
-      {teamContext}
-      {matches}
+      <div id="matches">
+        {board && (
+          <SectionBoard
+            board={board}
+            raceId={filters.race}
+            section={filters.section}
+            mode={mode}
+            universities={catalog.universities}
+          />
+        )}
+        {teamContext}
+        {matches}
+      </div>
     </section>
   );
 }

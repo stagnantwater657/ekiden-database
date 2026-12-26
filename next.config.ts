@@ -4,7 +4,7 @@ import merges from "./data/registry/athlete-merges.json" with { type: "json" };
 const config: NextConfig = {
   output: "standalone",
   outputFileTracingIncludes: {
-    "/*": ["./data/performances/results.json", "./data/registry/ordinary-athletes.json"],
+    "/*": ["./data/performances/results.json", "./data/registry/ordinary-athletes.json", "./data/history/archive.json"],
   },
   poweredByHeader: false,
   // Resolve retired links before streaming the page, including for non-browser clients.

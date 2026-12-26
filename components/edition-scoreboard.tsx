@@ -45,6 +45,9 @@ export function RankMovement({ value }: { value: number | null }) {
  * never shown here; it stays a 区間新 badge on the results table below.
  */
 function PriorRecord({ record }: { record: PriorSectionRecord | null }) {
+  if (record?.status === "not-applicable") {
+    return <p className="source-note">{record.note ?? "本届无适用的赛前纪录。"}</p>;
+  }
   if (!record || record.status !== "verified") {
     return (
       <>
@@ -148,6 +151,8 @@ export function SectionSwitcher({
   );
 }
 function FinalResults({ board }: { board: Scoreboard }) {
+  const standings = [...board.finalRows, ...board.specialRows];
+  const hasStages = standings.some(({ entry }) => entry.stages?.length);
   return (
     <>
       <div className="scoreboard-header">
@@ -199,9 +204,11 @@ function FinalResults({ board }: { board: Scoreboard }) {
         <Empty>暂无核验通过的正式综合排名。</Empty>
       )}
       {board.specialRows.length > 0 && (
-        <section className="archive-section" aria-label="参考及特殊状态">
+        <section className="archive-section" aria-label={board.edition.historical ? "未收录正式综合名次的队伍" : "参考及特殊状态"}>
           <h3 className="section-heading text-base">
-            参考成绩与特殊状态 <small>不计入正式综合排名</small>
+            {board.edition.historical
+              ? "未收录正式综合名次的队伍"
+              : <>参考成绩与特殊状态 <small>不计入正式综合排名</small></>}
           </h3>
           <div className="table-scroll">
             <table className="archive-table">
@@ -229,7 +236,7 @@ function FinalResults({ board }: { board: Scoreboard }) {
           </div>
         </section>
       )}
-      {board.race.id === "hakone" && (
+      {board.race.id === "hakone" && hasStages && (
         <section className="archive-section">
           <h3 className="section-heading text-base">
             往路与复路 <small>官方分路用时</small>
@@ -244,7 +251,7 @@ function FinalResults({ board }: { board: Scoreboard }) {
                 </tr>
               </thead>
               <tbody>
-                {[...board.finalRows, ...board.specialRows].map((row) => (
+                {standings.map((row) => (
                   <tr key={row.entry.id}>
                     <td>
                       <TeamLink row={row} />
@@ -268,9 +275,7 @@ function FinalResults({ board }: { board: Scoreboard }) {
               </tbody>
             </table>
           </div>
-          <p className="source-note mt-3">
-            采用已核验的官方往、复路用时；分路排名未收录，不由总排名替代。
-          </p>
+          <p className="source-note mt-3">仅展示已核验的官方往路和复路用时。</p>
         </section>
       )}
     </>
@@ -285,8 +290,14 @@ export function EditionScoreboard({
   final?: boolean;
   query?: QueryParams;
 }) {
-  const order = parseScoreboardSort(query);
+  const historical = board.edition.historical;
+  const showCumulative = !historical || board.cumulativeMode === "official";
+  const requestedOrder = parseScoreboardSort(query);
+  const order = !showCumulative && requestedOrder.sort !== "rank"
+    ? parseScoreboardSort({})
+    : requestedOrder;
   const rows = sortScoreboardRows(board.rows, order);
+  const hasSectionRanks = rows.some((row) => row.rank != null);
   const winners = board.rows.filter((row) => getResultHonors(row.id)?.sectionAward);
   const sortHeader = (key: ScoreboardSort["sort"], label: string) => (
     <th scope="col" aria-sort={order.sort === key ? (order.direction === "asc" ? "ascending" : "descending") : "none"}>
@@ -297,7 +308,7 @@ export function EditionScoreboard({
     </th>
   );
   const champion = board.finalRows.find((row) => row.entry.finalRank === 1);
-  const isCalculated = board.cumulativeMode === "calculated";
+  const isCalculated = showCumulative && board.cumulativeMode === "calculated";
   return (
     <>
       <header className="broadcast-panel">
@@ -306,7 +317,7 @@ export function EditionScoreboard({
             RACE ARCHIVE / {board.race.name} ↗
           </Link>
           <span className="text-[10px] tracking-widest text-[var(--muted)]">
-            OFFICIAL RESULTS
+            {historical ? "历史档案" : "OFFICIAL RESULTS"}
           </span>
         </div>
         <h1 className="broadcast-title">
@@ -316,14 +327,25 @@ export function EditionScoreboard({
           </span>
         </h1>
         <p className="broadcast-meta">
-          <time dateTime={board.edition.date}>{board.edition.date}</time>
-          {board.edition.endDate && ` — ${board.edition.endDate}`}{" "}
-          <span aria-hidden="true"> / </span> {board.edition.seasonYear} 赛季{" "}
-          <span aria-hidden="true"> / </span> {board.sections.length} 区间 ·{" "}
-          {board.edition.distanceKm} km <span aria-hidden="true"> / </span>{" "}
+          {board.edition.date.length === 10 && (
+            <>
+              <time dateTime={board.edition.date}>{board.edition.date}</time>
+              {board.edition.endDate && ` — ${board.edition.endDate}`}
+              <span aria-hidden="true"> / </span>
+            </>
+          )}
+          {board.edition.seasonYear} 赛季{" "}
+          <span aria-hidden="true"> / </span> {board.sections.length} 区间
+          {board.edition.distanceKm != null && ` · ${board.edition.distanceKm} km`}
+          <span aria-hidden="true"> / </span>{historical && "已收录 "}
           {board.finalRows.length + board.specialRows.length} 支队伍
         </p>
-        <div className="broadcast-champion">
+        {historical && (
+          <p className="mt-3 text-sm leading-6">
+            本届按官方档案收录，部分队伍或区间的资料可能不全。未核实的成绩与名次留空。
+          </p>
+        )}
+        {(champion || !historical) && <div className="broadcast-champion">
           <div>
             <small>OVERALL WINNER / 优胜</small>
             {champion ? (
@@ -340,7 +362,7 @@ export function EditionScoreboard({
               {formatTime(champion?.entry.totalTimeSeconds ?? null)}
             </span>
           </div>
-        </div>
+        </div>}
       </header>
       <SectionSwitcher board={board} final={final} query={query} />
       {final ? (
@@ -350,26 +372,36 @@ export function EditionScoreboard({
           <div className="scoreboard-header">
             <h2>
               第 {board.section.number} 区{" "}
-              <span className="ml-2 text-sm font-normal text-[var(--muted)]">
-                {board.section.distanceKm ?? "—"} km
-              </span>
+              {board.section.distanceKm != null && (
+                <span className="ml-2 text-sm font-normal text-[var(--muted)]">
+                  {board.section.distanceKm} km
+                </span>
+              )}
             </h2>
-            <p>{board.rows.length} 条区间记录 · 按{order.sort === "rank" ? "区间顺位" : order.sort === "cumulative" ? "累计用时" : "顺位变化"}{order.direction === "asc" ? "升序" : "降序"}排列</p>
+            <p>
+              {board.rows.length} 条区间记录
+              {order.sort === "rank" && !hasSectionRanks
+                ? " · 区间顺位尚未收录"
+                : ` · 按${order.sort === "rank" ? "区间顺位" : order.sort === "cumulative" ? "累计用时" : "顺位变化"}${order.direction === "asc" ? "升序" : "降序"}排列`}
+            </p>
           </div>
           <div className="mb-4 flex flex-wrap justify-between gap-3">
             <p className="source-note">
               <span className="font-bold text-[var(--ink)]">
-                {board.cumulativeLabel}
+                {showCumulative ? board.cumulativeLabel : "官方区间成绩"}
               </span>
               {isCalculated && " · 推算顺位，不代表官方通過順位"}
             </p>
-            <Link
-              className="archive-link text-xs"
-              href={`/results?edition=${board.edition.id}&section=${board.section.number}`}
-            >
-              在高级检索中查看 ↗
-            </Link>
+            <div className="flex flex-wrap gap-4 text-sm">
+              <Link className="archive-link" href={`/results?race=${board.race.id}&section=${board.section.number}#leaders`}>
+                本区历代 100 杰 ↗
+              </Link>
+              <Link className="archive-link" href={`/results?edition=${board.edition.id}&section=${board.section.number}`}>
+                在高级检索中查看 ↗
+              </Link>
+            </div>
           </div>
+          {(!historical || winners.length > 0 || board.priorRecord?.status === "verified") && (
           <section className="section-overview" aria-label="本区间成绩概览">
             <div>
               <h3>区间赏</h3>
@@ -387,6 +419,7 @@ export function EditionScoreboard({
               <PriorRecord record={board.priorRecord} />
             </div>
           </section>
+          )}
           {board.rows.length ? (
             <div
               className="table-scroll"
@@ -394,21 +427,23 @@ export function EditionScoreboard({
               role="region"
               aria-label="区间成绩表"
             >
-              <table className="archive-table scoreboard-table">
+              <table className={showCumulative ? "archive-table scoreboard-table" : "archive-table w-full"}>
                 <caption className="sr-only">
-                  第{board.section.number}区成绩，累计数据口径：
-                  {board.cumulativeLabel}
+                  第{board.section.number}区成绩
+                  {showCumulative && ` · ${board.cumulativeLabel}`}
                 </caption>
                 <thead>
                   <tr>
-                    {sortHeader("rank", "区间顺位")}
+                    {hasSectionRanks ? sortHeader("rank", "区间顺位") : <th scope="col">区间顺位</th>}
                     <th>大学 / 队伍</th>
                     <th>选手</th>
                     <th>区间成绩</th>
-                    <th>{isCalculated ? "计算综合顺位" : "综合顺位"}</th>
-                    {sortHeader("movement", "顺位变化")}
-                    {sortHeader("cumulative", isCalculated ? "计算累计用时" : "累计用时")}
-                    <th>与领先队差</th>
+                    {showCumulative && <>
+                      <th>{isCalculated ? "计算综合顺位" : "综合顺位"}</th>
+                      {sortHeader("movement", "顺位变化")}
+                      {sortHeader("cumulative", isCalculated ? "计算累计用时" : "累计用时")}
+                      <th>与领先队差</th>
+                    </>}
                   </tr>
                 </thead>
                 <tbody>
@@ -436,7 +471,9 @@ export function EditionScoreboard({
                           <span className="special-status">
                             {row.entry.rankingEligibility === "official"
                               ? "选拔队 · 正式排名资格"
-                              : "选拔队 · 参考成绩"}
+                              : row.entry.status === "reference" || row.entry.rankingEligibility === "reference"
+                                ? "选拔队 · 参考成绩"
+                                : "选拔队"}
                           </span>
                         )}
                       </td>
@@ -464,19 +501,21 @@ export function EditionScoreboard({
                           </span>
                         )}
                       </td>
-                      <td className="numeric">{row.cumulative.rank ?? "—"}</td>
-                      <td>
-                        <RankMovement value={row.cumulative.movement} />
-                      </td>
-                      <td
-                        className="numeric"
-                        title={row.cumulative.locator ?? undefined}
-                      >
-                        {formatTime(row.cumulative.timeSeconds)}
-                      </td>
-                      <td className="numeric">
-                        {formatGap(row.cumulative.gapSeconds)}
-                      </td>
+                      {showCumulative && <>
+                        <td className="numeric">{row.cumulative.rank ?? "—"}</td>
+                        <td>
+                          <RankMovement value={row.cumulative.movement} />
+                        </td>
+                        <td
+                          className="numeric"
+                          title={row.cumulative.locator ?? undefined}
+                        >
+                          {formatTime(row.cumulative.timeSeconds)}
+                        </td>
+                        <td className="numeric">
+                          {formatGap(row.cumulative.gapSeconds)}
+                        </td>
+                      </>}
                     </tr>
                   ))}
                 </tbody>

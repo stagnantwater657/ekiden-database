@@ -13,7 +13,11 @@ import { getRepository, validateDatabase } from "../lib/repository.ts";
 
 test("the published catalog resolves the approved IDs without changing the archive or any race facts", async () => {
   const before = structuredClone(database);
-  const db = await getRepository().catalog();
+  const published = await getRepository().catalog();
+  const db = mergedCatalog(database);
+  // The older archive is append-only. Every reviewed row must survive unchanged.
+  for (const key of ["athletes", "results", "identities", "editions", "entries", "sections"] as const)
+    assert.deepEqual(published[key].slice(0, db[key].length), db[key]);
   validateDatabase(db);
   const aliases = new Map(manifest.groups.flatMap(g =>
     [...g.sameSchoolIds, ...g.selectionIds].map(id => [id, g.primaryId] as const)));
@@ -122,7 +126,9 @@ test("reviewed cards preserve every race, school roster and bookmark without dup
   assert.equal(debut.university?.id, "josai");
   assert.deepEqual(matches("アロン キプランガット"), ["athlete-iz26-10-3"]);
   assert.equal(matches("森下翔太").length, 2);
-  assert.equal(matches("佐藤匠").length, 2);
+  const namesakes = matches("佐藤匠");
+  assert.equal(namesakes.length, 3);
+  assert.ok(namesakes.includes("athlete-history-hk-5576"));
   assert.deepEqual(matches("Tyler Berg"), ["athlete-iz24-21-3"]);
 });
 

@@ -10,7 +10,7 @@ export default async function Page({
     <>
       <Heading
         eyebrow="ADVANCED SEARCH / CROSS REFERENCE"
-        description="按赛事、年份、大学、区间与姓名交叉检索。筛选、排序及分页均保存在网址中，可直接分享。"
+        description="只选赛事和区间，查看区间历代 100 杰。选年份查当届成绩，箱根 1 月的比赛归入上一年开始的赛季。"
       >
         高级成绩检索
       </Heading>

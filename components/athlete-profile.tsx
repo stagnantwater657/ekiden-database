@@ -125,12 +125,19 @@ function PersonalBests({ profile }: { profile: AthleteArchive }) {
 export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
   const { athlete, rosterAffiliations, universities, supplement } = profile;
   const results = athletePerformances(athlete.id);
+  const hasHistoricalStarts = profile.groups.some(({ rows }) =>
+    rows.some(({ edition }) => edition.historical),
+  );
   const schoolIds = new Set([
     ...rosterAffiliations.map(entry => entry.university.id),
     ...universities.map(entry => entry.university.id),
     ...results.filter(r => r.status === "finished" && r.timeMilliseconds > 0).map(r => r.universityId),
   ]);
   const schools = registry.universities.filter(u => schoolIds.has(u.id));
+  // Earlier institutions can exist only in the historical catalog.
+  for (const { university } of universities) {
+    if (!schools.some(school => school.id === university.id)) schools.push(university);
+  }
   const role = officialRosterRole(athlete.id);
   const fact = (field: string) => {
     const item = officialRosterFact(athlete.id, field);
@@ -186,6 +193,11 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
         <h2 id="athlete-history" className="section-heading">
           三大驿传战绩
         </h2>
+        {hasHistoricalStarts && (
+          <p className="source-note mb-4">
+            历史档案只统计本站已收录的出场。点击区间可查看当届原始成绩与来源。
+          </p>
+        )}
         <div className="space-y-8">
           {profile.groups.map(({ race, rows }) => (
             <section key={race.id} aria-labelledby={`history-${race.id}`}>
@@ -221,7 +233,7 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
                         <th scope="col" className="text-right">
                           距离
                         </th>
-                        {profile.showTeams && <th scope="col">当届代表队伍</th>}
+                        {(profile.showTeams || hasHistoricalStarts) && <th scope="col">当届代表队伍</th>}
                         <th scope="col" className="text-right">
                           区间顺位
                         </th>
@@ -240,6 +252,9 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
                             >
                               第 {row.edition.number} 回
                             </Link>
+                            {row.edition.historical && (
+                              <span className="ml-2 text-xs text-[var(--muted)]">历史档案</span>
+                            )}
                           </td>
                           <td className="font-mono tabular-nums">
                             {row.edition.year}
@@ -259,7 +274,7 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
                               ? "—"
                               : `${row.section.distanceKm} km`}
                           </td>
-                          {profile.showTeams && (
+                          {(profile.showTeams || hasHistoricalStarts) && (
                             <td>
                               <Link
                                 className="archive-link whitespace-nowrap"
@@ -277,6 +292,9 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
                                   选拔队
                                 </span>
                               )}
+                              {hasHistoricalStarts && row.grade && (
+                                <span className="ml-2 text-xs text-[var(--muted)]">{row.grade}年</span>
+                              )}
                             </td>
                           )}
                           <td className="text-right font-mono tabular-nums">
@@ -287,6 +305,9 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
                               <span className="font-mono font-semibold tabular-nums">
                                 {formatTime(row.timeSeconds)}
                               </span>
+                              {row.edition.historical && row.status === "reference" && (
+                                <span className="text-xs text-[var(--muted)]">参考成绩</span>
+                              )}
                               <ResultBadges resultId={row.id} />
                             </div>
                           </td>

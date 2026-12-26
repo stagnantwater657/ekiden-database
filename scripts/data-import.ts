@@ -7,6 +7,8 @@ import { validatePresentation } from "../lib/presentation.ts";
 import { validateAthleteProfiles } from "../lib/athlete-facts.ts";
 import { assembleDatabase } from "../lib/data-assembly.ts";
 import { validateDatabase } from "../lib/repository.ts";
+import { withHistory } from "../lib/history.ts";
+import { mergedCatalog } from "../lib/athlete-merges.ts";
 import {
   mergeRegistry,
   validateImport,
@@ -57,6 +59,7 @@ if (args[0] === "--input") {
     throw new Error("Invalid edition ID");
   registry = mergeRegistry(registry, input.registry);
   database = validateImport(registry, batches, input.batch);
+  withHistory(mergedCatalog(database), read("data/history/archive.json"));
   if (!batches.some((batch) => batch.edition.id === input.batch.edition.id)) batches.push(input.batch);
   if (args.includes("--write")) {
     const id = input.batch.edition.id;
@@ -87,6 +90,7 @@ import { assembleDatabase } from '../lib/data-assembly.ts';\nimport type { Regis
   }
 }
 validateDatabase(database);
+if (!args.length) withHistory(mergedCatalog(database), read("data/history/archive.json"));
 validatePresentation(database);
 validateAthleteProfiles(database);
 validateSectionRecords(database);

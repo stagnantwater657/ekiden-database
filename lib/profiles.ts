@@ -1,4 +1,6 @@
-import { additions as roster, officialRosterFact, officialRosterRole, rosterProfile } from "./roster-registry.ts";
+import { additions as roster, officialRosterRole, rosterProfile } from "./roster-registry.ts";
+import { athleteNameMatcher, representedUniversityId } from "./athlete-search.ts";
+import { normalizeName } from "./identity.ts";
 import { ordinaryResultsStore as ordinary } from "./ordinary-data.ts";
 import { canonicalAthleteId } from "./athlete-merges.ts";
 import type { Performance } from "./best-performances.ts";
@@ -23,15 +25,39 @@ import { getResultHonors } from "./scoreboard.ts";
 
 const raceOrder = ["hakone", "all-japan", "izumo"];
 
-function historyRows(db: Database, results = db.results): ResultRow[] {
-  const entries = new Map(db.entries.map((item) => [item.id, item]));
-  const editions = new Map(db.editions.map((item) => [item.id, item]));
-  const sections = new Map(db.sections.map((item) => [item.id, item]));
-  const races = new Map(db.races.map((item) => [item.id, item]));
-  const teams = new Map(db.teams.map((item) => [item.id, item]));
-  const universities = new Map(db.universities.map((item) => [item.id, item]));
-  const athletes = new Map(db.athletes.map((item) => [item.id, item]));
-  const sources = new Map(db.sources.map((item) => [item.id, item]));
+function buildHistoryIndex(db: Database) {
+  const byId = <T extends { id: string }>(items: T[]) =>
+    new Map(items.map((item) => [item.id, item]));
+  return {
+    entries: byId(db.entries),
+    editions: byId(db.editions),
+    sections: byId(db.sections),
+    races: byId(db.races),
+    teams: byId(db.teams),
+    universities: byId(db.universities),
+    athletes: byId(db.athletes),
+    sources: byId(db.sources),
+    resultsByAthlete: Map.groupBy(db.results, (result) => result.athleteId),
+    needsReview: new Set(db.identities
+      .filter((identity) => identity.status === "needs-review")
+      .map((identity) => identity.athleteId)),
+  };
+}
+
+// Each immutable catalog has its own athlete IDs after identity merges.
+type HistoryIndex = ReturnType<typeof buildHistoryIndex>;
+const historyIndexes = new WeakMap<Database, HistoryIndex>();
+
+function historyIndex(db: Database): HistoryIndex {
+  const cached = historyIndexes.get(db);
+  if (cached) return cached;
+  const index = buildHistoryIndex(db);
+  historyIndexes.set(db, index);
+  return index;
+}
+
+function historyRows(index: HistoryIndex, results: Database["results"]): ResultRow[] {
+  const { entries, editions, sections, races, teams, universities, athletes, sources } = index;
   return results
     .map((result) => {
       const entry = entries.get(result.entryId)!;
@@ -75,10 +101,7 @@ function rowSourceIds(rows: ResultRow[]): (string | null | undefined)[] {
   ]);
 }
 
-/** A historical affiliation is an observed start, never a current roster claim. */
-export function representedUniversityId(row: ResultRow): string | null {
-  return row.representingUniversityId ?? row.entry.universityId;
-}
+export { representedUniversityId };
 
 export interface AthleteArchive {
   athlete: Athlete;
@@ -97,10 +120,11 @@ export function athleteArchive(
   db: Database,
   athleteId: string,
 ): AthleteArchive | null {
-  const athlete = db.athletes.find((item) => item.id === athleteId);
+  const index = historyIndex(db);
+  const athlete = index.athletes.get(athleteId);
   if (!athlete) return null;
   const supplement = athleteSupplementFor(athleteId);
-  const rows = historyRows(db).filter((row) => row.athleteId === athleteId);
+  const rows = historyRows(index, index.resultsByAthlete.get(athleteId) ?? []);
   const universities = db.universities
     .flatMap((university) => {
       const starts = rows.filter(
@@ -147,10 +171,7 @@ export function athleteArchive(
     showTeams:
       new Set(rows.map((row) => row.team.id)).size > 1 ||
       rows.some((row) => row.team.kind !== "university"),
-    needsReview: db.identities.some(
-      (identity) =>
-        identity.athleteId === athleteId && identity.status === "needs-review",
-    ),
+    needsReview: index.needsReview.has(athleteId),
     sources: sourceReferences(db, [
       athlete.sourceId,
       ...rowSourceIds(rows),
@@ -181,7 +202,7 @@ export function universityArchive(
 ): UniversityArchive | null {
   const university = db.universities.find((item) => item.id === universityId);
   if (!university) return null;
-  const rows = historyRows(db).filter(
+  const rows = historyRows(historyIndex(db), db.results).filter(
     (row) => representedUniversityId(row) === universityId,
   );
   // A selection runner's home university does not inherit the selection team's result.
@@ -257,15 +278,9 @@ export function officialRosterAthletes(db: Database, universityId: string) {
   return db.athletes.filter(athlete => ids.has(athlete.id));
 }
 
-function directoryName(value: string) {
-  return value.normalize("NFKC").replace(/\s+/g, "").toLowerCase();
-}
-
 export function searchAthleteDirectory(db: Database, query: string) {
-  const key = directoryName(query);
-  return db.athletes.filter(athlete =>
-    [athlete.name, ...(athlete.aliases ?? []), String(officialRosterFact(athlete.id, "reading")?.raw ?? "")].some(name => directoryName(name).includes(key)),
-  ).sort((a, b) => a.name.localeCompare(b.name, "ja") || a.id.localeCompare(b.id));
+  return db.athletes.filter(athleteNameMatcher(db, query))
+    .sort((a, b) => a.name.localeCompare(b.name, "ja") || a.id.localeCompare(b.id));
 }
 
 const directoryRaceNames = new Map([
@@ -311,8 +326,9 @@ export function athleteDirectoryRows(
     }
   }
 
-  const results = db.results.filter(result => byId.has(result.athleteId));
-  for (const start of historyRows(db, results)) {
+  const index = historyIndex(db);
+  const results = [...byId.keys()].flatMap(id => index.resultsByAthlete.get(id) ?? []);
+  for (const start of historyRows(index, results)) {
     const race = directoryRaceNames.get(start.race.id) ?? start.race.name;
     const schoolId = representedUniversityId(start);
     const school = schoolId && universities.get(schoolId);
@@ -340,11 +356,11 @@ export function athleteDirectoryRows(
 
 /** Rank the complete match set before pagination. Ties keep the name and ID order. */
 export function rankedDirectoryMatches(db: Database, query: string) {
-  const key = directoryName(query);
+  const key = normalizeName(query);
   if (!key) return [];
   const rows = athleteDirectoryRows(db, searchAthleteDirectory(db, query));
   return rows.map(({ athlete, schools, starts, finishedCount }) => {
-    const name = directoryName(athlete.name);
+    const name = normalizeName(athlete.name);
     const match = name === key ? 2 : name.startsWith(key) ? 1 : 0;
     const raced = starts.length > 0 || finishedCount > 0;
     return { athlete, schools: [...schools], match, raced };

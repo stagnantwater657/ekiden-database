@@ -1,0 +1,153 @@
+.board {
+  margin-block: 24px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #091423;
+  font-variant-numeric: tabular-nums;
+  scroll-margin-top: 12px;
+}
+.heading,
+.board footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px 24px;
+}
+.heading {
+  background: var(--track), var(--hero);
+}
+.heading h2 {
+  font-size: 22px;
+  font-weight: 800;
+}
+.heading h2 span {
+  color: var(--brand);
+  font-size: 16px;
+  margin-left: 6px;
+}
+.heading p, .board footer {
+  color: #b6cbe2;
+  font-size: 13px;
+}
+.heading p {
+  margin-top: 5px;
+}
+.heading nav {
+  display: flex;
+  padding: 3px;
+  background: #061425;
+  border-radius: 8px;
+}
+.heading nav a {
+  padding: 9px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #bdcee1;
+  font-weight: 700;
+}
+.heading nav a[aria-current] {
+  color: white;
+  background: var(--primary);
+}
+.board table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.board tr {
+  border-bottom: 1px solid #1b2b42;
+}
+.board :is(th, td) {
+  padding: 13px 16px;
+}
+.board thead th {
+  font-weight: 500;
+  font-size: 13px;
+  background: #11223a;
+  color: #b6cbe2;
+}
+.board tbody tr:hover {
+  background: #10233b;
+}
+.board thead th:first-child, .place {
+  text-align: center;
+  width: 80px;
+}
+.place {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--muted);
+}
+.board tr[data-place="1"] .place { color: #ffcf67; }
+.board tr[data-place="2"] .place { color: #d7e6f6; }
+.board tr[data-place="3"] .place { color: #ffac7e; }
+.board tr:is([data-place="1"], [data-place="2"], [data-place="3"]) {
+  background: linear-gradient(90deg, #153056, transparent 72%);
+}
+.name, .school {
+  overflow-wrap: anywhere;
+}
+.school small {
+  display: block;
+  color: var(--muted);
+}
+.grade, .edition span {
+  color: var(--muted);
+}
+.edition span {
+  margin-left: 5px;
+  font-size: 13px;
+}
+.time {
+  font-size: 17px;
+  font-weight: 700;
+  color: #73dafa;
+}
+.grade, .edition, .position { white-space: nowrap; }
+.position { width: 19%; }
+@media (max-width: 960px) {
+  .board :is(th, td) { padding: 12px 8px; }
+  .board thead th:first-child { width: 54px; }
+  .edition span { display: none; }
+}
+@media (max-width: 760px) {
+  .heading, .board footer { padding: 16px; }
+  .heading { background: var(--hero); }
+  .heading h2 { font-size: 18px; }
+  .heading h2 span { font-size: 14px; margin-left: 2px; }
+  .heading nav { width: 100%; }
+  .heading nav a { flex: 1; text-align: center; }
+  .board thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .board table, .board tbody { display: block; }
+  .board tbody tr {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr) auto auto;
+    grid-template-areas:
+      "place name grade time"
+      "place school edition position";
+    align-items: center;
+    gap: 5px 8px;
+    padding: 12px 10px 12px 4px;
+    font-size: 13px;
+  }
+  .board :is(th, td) { padding: 0; width: auto; }
+  .place { grid-area: place; font-size: 14px; }
+  .name { grid-area: name; font-size: 15px; }
+  .grade { grid-area: grade; text-align: right; }
+  .time { grid-area: time; font-size: 16px; text-align: right; }
+  .school { grid-area: school; color: #c3d4ec; }
+  .edition { grid-area: edition; }
+  .position { grid-area: position; text-align: right; }
+  .position > span:first-child::before { content: "区间"; }
+  .position :global(.result-badges) { display: none; }
+}

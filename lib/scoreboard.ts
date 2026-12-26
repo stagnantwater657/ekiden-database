@@ -141,6 +141,7 @@ export function buildEditionScoreboard(
   const supplement = supplements.find((item) => item.editionId === editionId);
   const hasOfficial = !!supplement?.cumulative.length;
   const canCalculate =
+    !edition.historical &&
     !hasOfficial &&
     ["all-japan", "izumo"].includes(race.id) &&
     officialEntries.length > 0 &&

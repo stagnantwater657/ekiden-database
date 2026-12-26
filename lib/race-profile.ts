@@ -47,8 +47,9 @@ export const officialSectionRecords =
 
 /** Observed schedule only: adding a different date cannot preserve a stale claim. */
 export function observedSchedule(dates: string[]): string {
-  if (!dates.length) return "尚未收录";
-  const unique = [...new Set(dates.map((date) => date.slice(5)))].sort();
+  const fullDates = dates.filter((date) => /^\d{4}-\d{2}-\d{2}$/.test(date));
+  if (!fullDates.length) return "尚未收录";
+  const unique = [...new Set(fullDates.map((date) => date.slice(5)))].sort();
   const months = [...new Set(unique.map((date) => Number(date.slice(0, 2))))];
   if (unique.length === 1) {
     const [month, day] = unique[0].split("-").map(Number);

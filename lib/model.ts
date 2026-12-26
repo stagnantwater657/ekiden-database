@@ -28,7 +28,9 @@ export interface Edition extends Sourced {
   date: string;
   endDate?: string;
   officialName: string;
-  distanceKm: number;
+  distanceKm: number | null;
+  // Partial section archives are read-only and can have year-only dates.
+  historical?: true;
 }
 export interface Section extends Sourced {
   editionId: string;

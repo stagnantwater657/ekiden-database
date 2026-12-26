@@ -49,12 +49,9 @@ export default async function Page({
               </dd>
             </div>
             <div>
-              <dt>通常举办日期</dt>
+              <dt>已收录比赛日期</dt>
               <dd>
                 {profile.schedule}
-                <span className="ml-2 text-xs text-[var(--muted)]">
-                  已收录届次
-                </span>
               </dd>
             </div>
             <div>
@@ -77,7 +74,7 @@ export default async function Page({
                 <dt>当前总距离</dt>
                 <dd>
                   {latest?.distanceKm ?? "—"}
-                  <span className="ml-2 text-sm font-normal">km</span>
+                  {latest?.distanceKm != null && <span className="ml-2 text-sm font-normal">km</span>}
                 </dd>
               </div>
               <div className="metric">
@@ -107,7 +104,7 @@ export default async function Page({
           </div>
         </div>
         <p className="source-note mt-5">
-          日期范围依据本站已收录赛事，不代表未来赛程；区间与距离采用最新已核验届次，其他届次请查看各自成绩页。
+          日期范围只统计已确认月日的比赛。区间与距离采用最新已核验届次，历年路线请查看各届成绩页。
         </p>
       </section>
       <section className="archive-section" aria-labelledby="race-course">
@@ -149,6 +146,13 @@ export default async function Page({
                           <Link className="archive-link" href={`/editions/${section.editionId}?section=${section.number}`}>
                             {section.number}区
                           </Link>
+                          {section.distanceKm !== null && (
+                            <Link className="archive-link ml-3 text-xs" prefetch={false}
+                              aria-label={`${section.number}区历代 100 杰`}
+                              href={`/results?race=${race.id}&section=${section.number}#leaders`}>
+                              百杰 ↗
+                            </Link>
+                          )}
                         </th>
                         <td className="tabular-nums" rowSpan={records.length}>
                           {section.distanceKm === null ? "—" : `${section.distanceKm} km`}
@@ -207,6 +211,7 @@ export default async function Page({
                       <td>
                         <Link
                           className="archive-link"
+                          prefetch={false}
                           href={`/editions/${edition.id}`}
                         >
                           第{edition.number}回
@@ -252,12 +257,16 @@ export default async function Page({
             跨届高级检索 →
           </Link>
         </div>
+        {archive.some(({ edition }) => edition.historical) && (
+          <p className="source-note mt-3">历史档案列出官方资料中可核实的队伍和区间成绩，部分届次的记录可能不全。</p>
+        )}
         {archive.length ? (
           <ol className="mt-4 divide-y divide-[var(--line)] border-y border-[var(--line)]">
             {archive.map(({ edition, teams, results }) => (
               <li key={edition.id}>
                 <Link
                   className="group grid grid-cols-[auto_1fr_auto] items-center gap-4 py-4 sm:gap-7"
+                  prefetch={false}
                   href={`/editions/${edition.id}`}
                 >
                   <span className="text-2xl font-black tabular-nums">
@@ -268,9 +277,14 @@ export default async function Page({
                       第{edition.number}回
                     </span>
                     <p className="mt-1 text-xs text-[var(--muted)]">
-                      <time dateTime={edition.date}>{edition.date}</time>
-                      {edition.endDate && ` — ${edition.endDate}`} ·{" "}
+                      {edition.date.length === 10 && (
+                        <>
+                          <time dateTime={edition.date}>{edition.date}</time>
+                          {edition.endDate && ` — ${edition.endDate}`} ·{" "}
+                        </>
+                      )}
                       {edition.seasonYear}赛季
+                      {edition.historical && " · 历史档案"}
                     </p>
                   </div>
                   <span className="text-right text-xs leading-6 text-[var(--muted)]">

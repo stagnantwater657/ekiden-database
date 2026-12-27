@@ -1,3 +1,4 @@
+import { SiteNav } from "./site-nav";
 import Link from "next/link";
 export function SiteHeader() {
   return (
@@ -12,12 +13,7 @@ export function SiteHeader() {
             <span className="wordmark-caption">日本大学驿传 · 资料档案</span>
           </span>
         </Link>
-        <nav aria-label="主导航" className="site-nav">
-          <Link href="/races">赛事年鉴</Link>
-          <Link href="/athletes">选手档案</Link>
-          <Link href="/universities">大学档案</Link>
-          <Link href="/results">高级检索 ↗</Link>
-        </nav>
+        <SiteNav />
       </div>
     </header>
   );

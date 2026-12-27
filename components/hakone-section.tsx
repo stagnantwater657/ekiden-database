@@ -44,7 +44,7 @@ export async function HakoneSection({section, params, legacy=false}:{
       </div>
       <div className="race-note leg-board-note">
         <span>{board.years[0]}–{board.years.at(-1)} 年 · {board.resultCount} 条区间成绩 · {board.athleteCount} 人</span>
-        <span>每人最快一次 · {school?.name??"含并列"} {rows.length} 人</span>
+        <span>仅计全队完赛 · 每人最快一次 · {school?.name??"含并列"} {rows.length} 人</span>
         <a href="https://www.hakone-ekiden.jp/record/section-ranking.php" target="_blank" rel="noreferrer">官方统计范围 ↗</a>
         <Link href={"/results?race=hakone&section="+section+"#leaders"}>高级检索 ↗</Link>
       </div>

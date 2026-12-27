@@ -21,6 +21,7 @@ test("Hakone course guides preserve direct links, record attribution and older e
   await archive.getByRole("button",{name:"查看"}).click();
   await expect(archive.getByRole("article").last()).toContainText("1920");
   await expect(page.locator("#hundred")).toContainText("2017–2026");
+  await expect(page.locator("#hundred")).toContainText("仅计全队完赛 · 每人最快一次");
   await expect(page.locator("#hundred tbody tr")).toHaveCount(100);
 });
 

@@ -9,7 +9,7 @@ import { RaceIcon } from "./race-icon";
 const pages = [
   ["/compare","大学对比"],
   ["/compare/athletes","选手对比"],
-  ["/compare/sections","区间百杰"],
+  ["/compare/sections/5","区间百杰"],
   ["/compare/lineup","模拟布阵"],
 ];
 const archive = [
@@ -60,7 +60,7 @@ export function SiteNav(){
   const here=usePathname();
   return <>
     <nav className="site-nav" aria-label="主导航">
-      {pages.map(([href,label])=><Link key={href} prefetch={false} href={href} aria-current={here===href?"page":undefined}>{label}</Link>)}
+      {pages.map(([href,label])=><Link key={href} prefetch={false} href={href} aria-current={here===href||(href==="/compare/sections/5" && here.startsWith("/compare/sections"))?"page":undefined}>{label}</Link>)}
     </nav>
     <div className="race-tools">
       <QuickSearch/>

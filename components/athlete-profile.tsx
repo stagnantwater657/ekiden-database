@@ -4,7 +4,7 @@ import { officialRosterFact, officialRosterRole } from "../lib/roster-registry";
 import { OrdinaryPerformances } from "./ordinary-performances";
 import { athletePerformances } from "../lib/performance-results";
 import { corporatePerformances, corporateTeams } from "../lib/corporate-results";
-import type { Performance } from "../lib/best-performances";
+import { validMark, type Performance } from "../lib/best-performances";
 import meetData from "../data/performances/meet-specifications.json";
 import Link from "next/link";
 import type { Source } from "../lib/model";
@@ -149,6 +149,12 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
   }
   const role = officialRosterRole(athlete.id);
   const corporateRows = profile.needsReview || role ? [] : corporatePerformances(athlete.id);
+  const individual = [...results, ...corporateRows];
+  const hasRelay = profile.starts > 0;
+  const finishes = hasRelay ? [] : individual.filter(r =>
+    r.status === "finished" && validMark(r) && (r.dateEnd ?? r.date) <= japaneseDay());
+  const seasons = hasRelay ? profile.seasons : [...new Set(finishes.flatMap(r =>
+    r.dateEnd && seasonYear(r.dateEnd) !== seasonYear(r.date) ? [] : [seasonYear(r.date)]))];
   const employers = corporateRows.length ? corporateTeams(athlete.id) : [];
   const fact = (field: string) => {
     const item = officialRosterFact(athlete.id, field);
@@ -162,14 +168,18 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
         <Link className="eyebrow" href="/athletes">← 选手档案</Link>
         <div className="athlete-title-row">
           <h1 className="archive-title" lang="ja">{athlete.name}</h1>
-          <Link className="athlete-search" href={queryHref("/results", { athlete: athlete.id })}>
-            高级检索 ↗
-          </Link>
+          {hasRelay ? (
+            <Link className="athlete-search" href={queryHref("/results", { athlete: athlete.id })}>
+              驿传检索 ↗
+            </Link>
+          ) : individual.length > 0 && (
+            <a className="athlete-search" href="#ordinary-results">赛事经历 ↓</a>
+          )}
         </div>
         <dl className="athlete-stats">
-          <div><dt>驿传出场</dt><dd>{profile.starts}</dd></div>
-          <div><dt>参赛赛季</dt><dd>{profile.seasons.length}</dd></div>
-          <div><dt>赛季范围</dt><dd>{profile.seasons.length ? yearRange(profile.seasons) : "—"}</dd></div>
+          <div><dt>{hasRelay ? "驿传出场" : "个人完赛"}</dt><dd>{hasRelay ? profile.starts : finishes.length}</dd></div>
+          <div><dt>{hasRelay ? "驿传赛季" : "参赛赛季"}</dt><dd>{seasons.length}</dd></div>
+          <div><dt>赛季范围</dt><dd>{seasons.length ? yearRange(seasons) : "—"}</dd></div>
         </dl>
       </header>
       <section className="archive-section" aria-labelledby="athlete-facts">
@@ -199,7 +209,7 @@ export function AthleteProfile({ profile }: { profile: AthleteArchive }) {
           {hometown && <div><dt>出身地</dt><dd>{hometown}</dd></div>}
         </dl>
       </section>
-      <PersonalBests profile={profile} results={[...results, ...corporateRows]} />
+      <PersonalBests profile={profile} results={individual} />
       <section className="archive-section" aria-labelledby="athlete-history">
         <h2 id="athlete-history" className="section-heading">
           三大驿传战绩

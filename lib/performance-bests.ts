@@ -92,7 +92,7 @@ export function performanceBests(
       const spec = event.endsWith("marathon") ? "road" : pb.indoor ? "indoor" : "unknown";
       add(event, spec, {
         id: "pb/" + key, date: pb.achievedOn, time: pb.time, ms: pb.timeMilliseconds,
-        meet: pb.meet, url: pb.url, locator: pb.locator,
+        meet: pb.meet, url: pb.resultUrl ?? pb.url, locator: pb.resultLocator ?? pb.locator,
       });
     }
   }

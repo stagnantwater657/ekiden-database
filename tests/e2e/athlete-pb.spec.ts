@@ -10,6 +10,28 @@ const firstBatch = [
 
 const events = ["1500m", "3000m", "5000m", "10000m", "半马", "全马"];
 
+test("ordinary-only athletes open their own results and show real seasons", async ({ page }) => {
+  await page.goto("/athletes/athlete-55b0b113-d0fa-5dfd-b329-2f1c9fe237ee");
+  const header = page.locator(".athlete-hero");
+  await expect(header.getByRole("link", { name: /驿传检索/ })).toHaveCount(0);
+  await expect(header.locator("dd")).toHaveText(["46", "6", "2021—2026"]);
+  await header.getByRole("link", { name: /赛事经历/ }).click();
+  await expect(page).toHaveURL(/#ordinary-results$/);
+  await expect(page.getByRole("table", { name: "实业团时期比赛成绩" }).locator("tbody tr")).toHaveCount(4);
+  await page.getByRole("button", { name: /大学\s*42/ }).click();
+  await expect(page.getByRole("table", { name: "普通比赛成绩" }).locator("tbody tr")).toHaveCount(42);
+  await expect(header.locator("dd").first()).toHaveText("46");
+});
+
+test("an alumni result opens the original meet sheet and the relay link keeps the athlete filter", async ({ page }) => {
+  await page.goto("/athletes/athlete-aj23-15-2");
+  await expect(page.getByRole("link", { name: /驿传检索/ })).toHaveAttribute("href", /athlete=athlete-aj23-15-2/);
+  const pb = page.getByRole("region", { name: "个人 PB" });
+  await pb.getByRole("button", { name: /3000m 本站最佳 7:57.25/ }).click();
+  await expect(pb.getByRole("link", { name: /7:57.25 · 成绩来源/ })).toHaveAttribute("href", /\.pdf#page=7$/);
+  await expect(pb.getByText("p.7 M-3000m 決勝 6058 1位")).toBeVisible();
+});
+
 test("selected athletes have six PB slots and retain their race history", async ({ page }) => {
   for (const id of firstBatch) {
     await page.goto(`/athletes/${id}`);

@@ -2,10 +2,17 @@ import Link from "next/link";
 import { universityFinishers } from "../lib/performance-results";
 import type { UniversityArchive } from "../lib/profiles";
 import { yearRange } from "../lib/profiles";
-import { formatTime, queryHref } from "../lib/query";
+import { formatTime, queryHref, type QueryParams } from "../lib/query";
+import type { SchoolRanking } from "../lib/university-season-bests";
 import { ProfileSources } from "./athlete-profile";
 import { Empty } from "./database";
-export function UniversityProfile({ profile }: { profile: UniversityArchive }) {
+import { UniversitySeasonBests } from "./university-season-bests";
+
+export function UniversityProfile({ profile, rankings, searchParams }: {
+  profile: UniversityArchive;
+  rankings: SchoolRanking[];
+  searchParams: QueryParams;
+}) {
   const { university, performances } = profile;
   const finishers = universityFinishers(university.id);
   return (
@@ -18,7 +25,7 @@ export function UniversityProfile({ profile }: { profile: UniversityArchive }) {
               {university.name}
             </h1>
             <p className="archive-lead">
-              大学队历届表现与历史选手 · 仅统计本站已收录赛事
+              大学队历届表现、赛季最佳与选手名册 · 仅统计本站已收录赛事
             </p>
           </div>
           <Link
@@ -51,7 +58,16 @@ export function UniversityProfile({ profile }: { profile: UniversityArchive }) {
             </dd>
           </div>
         </dl>
+        <nav className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm text-[var(--brand)]" aria-label="大学档案导航">
+          <a className="archive-link" href="#university-season-bests">大学赛季最佳</a>
+          <a className="archive-link" href="#university-overview">三大驿传概况</a>
+          <a className="archive-link" href="#university-history">历届综合表现</a>
+          <a className="archive-link" href="#university-athletes">历史参赛选手</a>
+          {profile.rosterAthletes.length > 0 && <a className="archive-link" href="#official-roster">官方名册</a>}
+          {finishers.length > 0 && <a className="archive-link" href="#ordinary-finishers">普通比赛参赛选手</a>}
+        </nav>
       </header>
+      <UniversitySeasonBests universityId={university.id} rankings={rankings} params={searchParams} />
       <section
         className="archive-section"
         aria-labelledby="university-overview"

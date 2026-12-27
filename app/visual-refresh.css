@@ -1,0 +1,456 @@
+/* Shared by the original dashboard and archive routes. Keep the comparison
+   workspace independent, including its typography and control states. */
+:is(#hakone-home, .classic-pages:not(:has(.race-lab))) {
+  --paper: #070e1b;
+  --surface: #101c2d;
+  --line: #25354b;
+  --muted: #a2b5ce;
+  --ink: #f1f6ff;
+  --brand: #60caff;
+  --panel-fill: linear-gradient(125deg, #101f33, #0d192a 77%);
+  --panel-radius: 15px;
+  --control-fill: #0a1424;
+  --row-hover: #192e48;
+  --number-face: "Bahnschrift", Arial, "Microsoft YaHei", sans-serif;
+  --hero: radial-gradient(ellipse 55% 140% at 95% 85%, #174064, transparent),
+    linear-gradient(105deg, #0f2037, #102844);
+  color: var(--ink);
+  font-family: Arial, "Microsoft YaHei", "Yu Gothic UI", "Noto Sans CJK SC", sans-serif;
+  font-variant-numeric: tabular-nums;
+
+  & :is(h1, h2, h3) {
+    font-family: "Microsoft YaHei UI", "Microsoft YaHei", "Yu Gothic UI", sans-serif;
+  }
+  & .eyebrow {
+    color: var(--brand);
+    font-size: 12px;
+    letter-spacing: .08em;
+  }
+  & .archive-section { margin-top: 28px; }
+  & .section-heading {
+    gap: 6px 12px;
+    padding: 0 0 0 14px;
+    margin-bottom: 14px;
+    border: 0;
+    font-size: 18px;
+    letter-spacing: .015em;
+  }
+  & .section-heading::before {
+    width: 5px;
+    height: .9em;
+    top: .3em;
+    transform: skew(-16deg);
+    border-radius: 1px;
+  }
+  & .section-heading small { letter-spacing: .035em; }
+  & .home-race {
+    --race-accent: var(--brand);
+    border-radius: var(--panel-radius);
+    padding: clamp(17px, 2vw, 24px);
+    background: linear-gradient(116deg, transparent 0 76%, #65bfff0b 76% 77%,
+        transparent 77% 79%, #65bfff0b 79% 84%, transparent 84%),
+      var(--panel-fill);
+  }
+  & .home-race[href="/races/all-japan"] { --race-accent: #61e2c2; }
+  & .home-race[href="/races/hakone"] { --race-accent: #ffcd70; }
+  & .home-race .eyebrow,
+  & .home-race > span:last-child,
+  & .home-race > div:last-child > span:last-child { color: var(--race-accent); }
+  & .home-race :is(h2, h3) {
+    margin-top: 18px;
+    font-size: clamp(21px, 2.2vw, 26px);
+    letter-spacing: .01em;
+  }
+  & .home-race:hover { border-color: var(--race-accent); }
+
+  /* Preserve the mobile results cards and horizontal scrolling of wide tables. */
+  & .table-scroll {
+    background: var(--panel-fill);
+    border-radius: var(--panel-radius);
+    scrollbar-width: thin;
+    scrollbar-color: #3a5574 transparent;
+  }
+  & .archive-table thead th {
+    color: #abc0d9;
+    background: #142439;
+    letter-spacing: .01em;
+  }
+  & .archive-table tbody th[scope="row"] { background: transparent; }
+  & .archive-table .table-group th {
+    background: #152b45;
+    color: #b2e3ff;
+  }
+  & .archive-table tr:hover > :is(td, th[scope="row"]) { background: var(--row-hover); }
+  & .archive-table :is([aria-sort="ascending"], [aria-sort="descending"]) {
+    color: var(--brand);
+    background: #18304c;
+  }
+  & .archive-table .score-sort:hover,
+  & .table-scroll a:hover { color: var(--brand); }
+  & :is(.time, .numeric, .archive-table .tabular-nums, .rank-value) {
+    font-family: var(--number-face);
+  }
+  & .result-badge { border-radius: 4px; }
+  & :is(.table-scroll, .hk-scroll) :focus-visible { outline-offset: 1px; }
+
+  @media (min-width: 768px) {
+    & .archive-table thead th { padding-block: 9px; }
+    & .archive-table tbody :is(td, th) { padding-block: 11px; }
+    & .archive-table .time { font-size: 16px; }
+  }
+  @media (max-width: 767px) {
+    --panel-radius: 12px;
+    & .archive-section { margin-top: 22px; }
+    & .section-heading { margin-bottom: 12px; font-size: 17px; }
+    & .section-heading small { font-size: 11px; }
+    & .archive-table:not(.performance-table) { font-size: 13px; }
+    & .archive-table thead th { font-size: 12px; }
+  }
+}
+
+/* Home dashboard */
+main#hakone-home {
+  --cyan: var(--brand);
+  --apricot: #ffcd70;
+  --mint: #49e0bc;
+
+  & .coverage { padding-block: 18px; color: var(--muted); }
+  & .coverage dd { font: 600 clamp(22px, 2.1vw, 28px)/1.22 var(--number-face); font-variant-numeric: tabular-nums; }
+  & .hakone-hero {
+    border-radius: var(--panel-radius);
+    border: 1px solid #33435d;
+  }
+  & .hero-copy h1 { font-size: clamp(33px, 4vw, 49px); }
+  & .hero-copy div b { font-family: var(--number-face); }
+  & .hk-heading { margin: 26px 0 14px; }
+  & .hk-heading h2,
+  & #ek-watch { font-size: 19px; letter-spacing: .015em; }
+  & :is(.hk-box, .hk-dialog, [aria-labelledby="ek-bulletin"]) {
+    background: var(--panel-fill);
+    border-color: var(--line);
+    border-radius: var(--panel-radius);
+  }
+  & .season-team {
+    background: radial-gradient(ellipse at 100% 90%, #1d716a38, transparent 66%),
+      var(--panel-fill);
+  }
+  & :is(.season-pair strong, .donut b, .school-row strong, .hk-names strong,
+    .news-line time, .corrected b, #ek-watch ~ div strong, #ek-articles time) {
+    font-family: var(--number-face);
+    font-weight: 600;
+  }
+  & :is(#ek-relay-stars, #ek-track-stars) > a {
+    background: var(--panel-fill);
+    border-radius: var(--panel-radius);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  & :is(#ek-relay-stars, #ek-track-stars) > a:hover {
+    background: var(--row-hover);
+    box-shadow: inset 0 0 0 1px var(--accent);
+  }
+  & .hk-tabs {
+    border: 1px solid var(--line);
+    background: var(--control-fill);
+    border-radius: 10px;
+    gap: 3px;
+    padding: 4px;
+  }
+  & .hk-tabs button[aria-pressed="true"] {
+    background: #1b395b;
+    color: #dff5ff;
+    box-shadow: inset 0 0 0 1px #345980;
+  }
+  & .hk-heading .hk-tabs button[aria-pressed="true"] {
+    background: #7ad2ff;
+    color: #071931;
+    box-shadow: none;
+  }
+  & .hk-heading .hk-tabs button[aria-pressed="true"] small { color: #123e5d; }
+  & select {
+    max-width: 100%;
+    min-height: 37px;
+    background: var(--control-fill);
+    border-radius: 8px;
+    border-color: #2e435d;
+  }
+  & .hk-bars { height: 8px; }
+  & .school-row { border-color: var(--line); }
+  & .school-row > span:first-child { text-align: center; }
+  & .school-row[aria-pressed="true"] {
+    background: #14324c;
+    box-shadow: inset 3px 0 var(--brand);
+    color: var(--brand);
+  }
+  & .school-head { min-height: 36px; }
+  & .hk-more { font-size: 13px; font-weight: 500; color: #9bd4fa; }
+  & .hk-more::after {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border: solid currentColor;
+    border-width: 0 1px 1px 0;
+    margin-left: 10px;
+    transform: translateY(-3px) rotate(45deg);
+  }
+  & .hk-more[aria-expanded="true"]::after { transform: rotate(225deg); }
+  & .hk-dialog { box-shadow: 0 28px 120px #0009; }
+  & .hk-dialog::backdrop { background: #020914b5; backdrop-filter: blur(5px); }
+  & .hk-dialog header { background: #13243a; }
+  & .hk-scroll { scrollbar-width: thin; scrollbar-color: #3a5574 transparent; }
+
+  @media (min-width: 821px) {
+    & .hk-heading .hk-tabs button {
+      padding: 7px 16px;
+      min-width: 85px;
+      font-size: 14px;
+    }
+    & .school-row:not(.school-head) { min-height: 44px; font-size: 14px; }
+    & .hk-names li > * { padding-block: 12px; font-size: 14px; }
+  }
+  @media (max-width: 600px) {
+    & .coverage { padding-block: 14px; }
+    & .hk-heading { gap: 10px; margin: 21px 0 12px; }
+    & .hk-heading h2, & #ek-watch { font-size: 17px; }
+    & .hk-tabs button { min-width: 0; }
+    & .hk-grid, & .season-grid { gap: 12px; }
+    & .school-row { min-height: 44px; }
+    & .hk-names strong { font-size: 15px; }
+  }
+}
+
+/* Race, university and athlete records */
+.classic-pages:not(:has(.race-lab)) {
+  & .archive-header {
+    border: 0;
+    padding-block: 26px 0;
+  }
+  & :is(.broadcast-title, .archive-title) {
+    margin-top: 7px;
+    font-size: clamp(23px, 2.3vw, 30px);
+    letter-spacing: .015em;
+    line-height: 1.35;
+  }
+  & .archive-lead { margin-top: 7px; font-size: 13px; }
+  & .archive-header > .archive-link:last-child { color: var(--brand); }
+  & .archive-header > p[lang] { margin-top: 6px; font-size: 16px; }
+  & :is(.broadcast-panel, .athlete-hero, :where(#leaders) > header) {
+    background: linear-gradient(90deg, #0f2037 12%, #0f203720 85%), var(--track), var(--hero);
+  }
+  & :is(.broadcast-panel, .athlete-hero) {
+    padding: clamp(16px, 2vw, 26px);
+    margin-top: 24px;
+    border: 1px solid #304864;
+    border-radius: var(--panel-radius);
+  }
+  & .athlete-title-row { margin: 9px 0 18px; }
+  & .athlete-title-row .archive-title { margin: 0; }
+  & .athlete-stats dd { font-family: var(--number-face); }
+  & .broadcast-champion {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-color: #52708b80;
+    gap: 12px;
+  }
+  & .broadcast-champion .time { color: #8ddaff; letter-spacing: 0; }
+  & .broadcast-meta { color: #bfd0e4; margin-top: 9px; }
+  & .scoreboard-header h2 { font-size: 19px; }
+  & .section-switcher { gap: 6px; margin-top: 18px; border: 0; }
+  & .section-switcher a {
+    border: 1px solid #273a54;
+    border-radius: 9px;
+    background: #13233a;
+    color: #b8cce1;
+    padding: 11px 10px;
+  }
+  & .section-switcher a[aria-current] {
+    color: white;
+    border-color: #49beff;
+    background: #19466a;
+  }
+  & :is(.section-overview, .profile-facts, .filter-panel, .metric-grid, #leaders,
+    [aria-labelledby="university-overview"] > div > div,
+    [aria-labelledby="university-season-bests"] > div:has(nav)) {
+    background: var(--panel-fill);
+    border: 1px solid var(--line);
+    border-radius: var(--panel-radius);
+  }
+  & .section-overview { padding: 16px 18px; }
+  & .section-overview h3 { color: var(--brand); font-size: 14px; }
+  & .profile-facts { padding-inline: 18px; gap: 0 24px; }
+  & .profile-facts > div { padding: 13px 0; font-size: 14px; }
+  & .profile-facts > div:last-child { border: 0; }
+  & .metric-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    padding-block: 16px;
+    margin-top: 18px;
+  }
+  & .metric {
+    padding: 0 18px;
+    background: none;
+  }
+  & .metric + .metric { border-left: 1px solid var(--line); }
+  & .metric dd {
+    margin-top: 4px;
+    font: 600 26px/1.25 var(--number-face);
+    font-variant-numeric: tabular-nums;
+    color: var(--brand);
+  }
+  & .metric dd span { color: var(--muted); }
+  & [aria-labelledby="race-overview"] .metric-grid { margin-top: 0; }
+  & [aria-label="大学档案导航"] { gap: 6px; margin-top: 12px; }
+  & [aria-label="大学档案导航"] a {
+    font-size: 13px;
+    padding: 8px 10px;
+    color: #afd9fa;
+    background: #12243b;
+    border-radius: 7px;
+  }
+  & [aria-labelledby="university-overview"] > div > div > a { color: var(--brand); }
+  & [aria-labelledby="university-season-bests"] table {
+    background: var(--panel-fill);
+    border-radius: 10px;
+  }
+  & [aria-labelledby="university-season-bests"] thead th { background: #142439; }
+  & [aria-labelledby="university-season-bests"] tbody td:nth-child(3),
+  & [aria-labelledby="athlete-pb"] :is(.pb-time, button strong),
+  & #leaders tr[data-place] td:is(:first-child, :nth-child(6)) {
+    font-family: var(--number-face);
+    font-weight: 600;
+  }
+  & [aria-labelledby="athlete-pb"] .pb-time[aria-label] { font-weight: 400; }
+  & [aria-labelledby="athlete-pb"] > [aria-hidden],
+  & [aria-label="历年最佳"] > div:first-child { background: #142439; }
+  & :is(#ordinary-results, #athlete-pb, #race-editions, #race-course) { margin: 0; }
+  & [aria-labelledby="ordinary-results"] > div:first-child {
+    padding-bottom: 0;
+    margin-bottom: 14px;
+    border: 0;
+  }
+  & :is(.source-note, .source-reference, .query-context) { overflow-wrap: anywhere; }
+  & .empty-state {
+    border-radius: var(--panel-radius);
+    background: #0d192a;
+    text-align: center;
+  }
+
+  /* Directory rows and search controls */
+  & [aria-label="选手名录"] > h1 { font-size: clamp(22px, 2.5vw, 27px); }
+  & [aria-label="选手名录"] form { background: var(--control-fill); }
+  & [aria-label="选手名录"] input { background: transparent; }
+  & :is([aria-label="选手名录"] > ul, [aria-labelledby="race-editions"] > ol,
+    .section-heading + .grid:has(> a > div > h3),
+    [aria-labelledby="ordinary-finishers"] ul, [aria-labelledby="official-roster"] ul) {
+    margin-top: 12px;
+    gap: 0 12px;
+    background: var(--panel-fill);
+    border: 1px solid var(--line);
+    border-radius: var(--panel-radius);
+    padding-inline: 8px;
+  }
+  & [aria-label="选手名录"] li:last-child { border-bottom: 0; }
+  & [aria-labelledby="race-editions"] li > a,
+  & .section-heading + .grid > a:has(> div > h3),
+  & :is([aria-labelledby="ordinary-finishers"], [aria-labelledby="official-roster"]) li {
+    padding: 13px 10px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+  & .section-heading + .grid > a > div > p { font-size: 12px; margin-top: 4px; }
+  & .section-heading + .grid > a > span[aria-hidden] { color: var(--brand); font-size: 15px; }
+  & :is([aria-label="选手名录"] li, [aria-labelledby="race-editions"] li,
+    .section-heading + .grid) > a:not(.home-race):hover {
+    background: var(--row-hover);
+    color: var(--brand);
+    text-decoration: none;
+  }
+  & [aria-label="区间成绩查询"] { margin-top: 22px; }
+  & .filter-panel label { min-width: 0; }
+  & :is(.filter-panel, .performance-filters) :is(input, select) {
+    background: var(--control-fill);
+    border: 1px solid #2e435d;
+    border-radius: 8px;
+    min-height: 40px;
+    min-width: 0;
+    max-width: 100%;
+  }
+  & .filter-panel > div:last-child { align-self: end; gap: 14px; }
+  & .filter-panel > div:last-child a { white-space: nowrap; }
+  & .query-context { border-radius: 0 10px 10px 0; }
+  & :is(.athlete-search, .pagination a, [aria-label="直达届次"] a, #athlete-pb + button) {
+    background: #162841;
+    color: #d6e6fa;
+    border: 1px solid #2c425e;
+    border-radius: 8px;
+    font-size: 13px;
+  }
+  & :is(.athlete-search, .pagination a, [aria-label="直达届次"] a, #athlete-pb + button):hover {
+    background: #203959;
+    border-color: var(--brand);
+    text-decoration: none;
+  }
+  & :is(.view-tabs, #leaders nav, [aria-label="参赛阶段"], [aria-label="历年最佳"] [role="group"]) {
+    background: var(--control-fill);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 4px;
+    gap: 3px;
+    max-width: 100%;
+  }
+  & .view-tabs { width: fit-content; }
+  & .view-tabs a {
+    color: var(--muted);
+    padding: 8px 14px;
+    font-size: 13px;
+    border: none;
+    border-radius: 6px;
+    text-align: center;
+  }
+  & :is(.view-tabs a[aria-current], [aria-label="选手名录"] form button, .filter-panel button) {
+    color: #06182b;
+    background: #7ad2ff;
+    font-weight: 700;
+    border-radius: 7px;
+    min-height: 37px;
+  }
+  & :is([aria-label="选手名录"] form button, .filter-panel button):hover { background: #a2e0ff; }
+  & :is([aria-labelledby="university-season-bests"] nav, #leaders nav) a[aria-current],
+  & :is([aria-label="参赛阶段"], [aria-label="历年最佳"]) button[aria-pressed="true"] {
+    background: #1b395b;
+    color: #dff5ff;
+    box-shadow: inset 0 0 0 1px #345980;
+  }
+  & [aria-label="参赛阶段"] button[aria-pressed="true"] span { background: #0f2239; }
+
+  @media (min-width: 768px) {
+    & .profile-facts:not(.profile-facts-single) > div:nth-last-child(2):nth-child(odd) { border: 0; }
+    & .filter-panel > div:last-child { grid-column: span 2; }
+  }
+  @media (max-width: 767px) {
+    & .archive-header:not(.athlete-hero) { padding-top: 18px; }
+    & :is(.broadcast-panel, .athlete-hero) {
+      margin-top: 16px;
+      background: linear-gradient(90deg, #0f2037 10%, #0f203771),
+        url("/track.svg") right -70px top / auto 65% no-repeat, var(--hero);
+    }
+    & .athlete-stats dd { font-size: 16px; }
+    & .section-switcher a { padding: 10px 7px; }
+    & .profile-facts { padding-inline: 12px; }
+    & .metric-grid { padding-block: 12px; }
+    & .metric-grid > .metric:last-child { grid-column: auto; }
+    & .metric { padding-inline: 7px; text-align: center; }
+    & .metric dt { font-size: clamp(11px, 3.2vw, 13px); }
+    & .metric dd { font-size: clamp(18px, 5vw, 23px); }
+    & .metric dd span { font-size: 12px; margin-left: 3px; }
+    & .view-tabs { width: 100%; }
+    & .view-tabs a { flex: auto; padding-inline: 6px; font-size: 12px; }
+    & .filter-panel { padding: 12px; gap: 12px 10px; }
+    & .filter-panel :is(input, select) { padding-inline: 6px; }
+    & .filter-panel input { font-size: 16px; }
+    & .performance-filters label { min-width: 0; }
+    & .performance-table tr:hover > td { background: transparent; }
+    & .performance-table tr:hover { background: var(--row-hover); }
+    & [aria-label="大学档案导航"] a { font-size: 12px; padding-inline: 8px; }
+  }
+}

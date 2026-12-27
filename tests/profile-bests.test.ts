@@ -142,6 +142,59 @@ test("season stats require a result, not a roster timestamp, and never write bac
   assert.deepEqual(official, before);
 });
 
+test("race details link to the supporting official page without replacing the PB declaration", () => {
+  const id = "athlete-aj23-15-2";
+  const official = profileBests(profile(id));
+  const pb = slot(id, "3000m").best!;
+  const series = performanceBests(id, [], [], "2026-12-26", official).find(s => s.event === "3000m")!;
+  assert.equal(pb.time, "7:57.25");
+  assert.match(pb.url, /sports\.jp\.fujitsu\.com/);
+  for (const mark of [series.best[0], series.years[2024][0], series.seasons[2023][0]]) {
+    assert.equal(mark.url, pb.resultUrl);
+    assert.match(mark.url, /\.pdf#page=7$/);
+    assert.equal(mark.locator, "p.7 M-3000m 決勝 6058 1位");
+  }
+});
+
+test("undated team PBs have no inferred year and exclude unofficial, road and steeplechase marks", () => {
+  const id = "athlete-0092dc99-caaf-5743-a03e-9c4c8de2dff9";
+  const published = profileBests(profile(id));
+  assert.equal(slot(id, "1500m").best?.time, "4:00.77");
+  assert.equal(slot(id, "3000m").best, null);
+  assert.equal(slot(id, "half-marathon").best, null);
+  assert.equal(slot(id, "10000m").best?.time, "28:50.30");
+  assert.equal(performanceBests(id, [], [], "2026-12-27", published).length, 0);
+  const kujima = "athlete-6741163e-5391-5ad8-b987-dfeb0ae05058";
+  assert.equal(slot(kujima, "3000m").best?.time, "8:35.79");
+  assert.equal(slot(kujima, "half-marathon").best?.time, "1:04:23");
+});
+
+test("dated team declarations alone do not create a race, and half and full stay distinct", () => {
+  const kojima = "athlete-0405867c-738b-5b82-bbc7-59704fb2ff0f";
+  const pb = slot(kojima, "10000m").best!;
+  assert.equal(pb.time, "28:55.42");
+  assert.equal(pb.achievedOn, "2020-10-25");
+  assert.equal(pb.resultUrl, undefined);
+  assert.deepEqual(performanceBests(kojima, [], [], "2026-12-27", profileBests(profile(kojima))), []);
+  const shimatsu = "athlete-16caf062-bb17-5cd2-b024-675722d0696a";
+  assert.equal(slot(shimatsu, "half-marathon").best?.time, "1:01:03");
+  assert.equal(slot(shimatsu, "marathon").best?.time, "2:18:28");
+});
+
+test("each JAAF PB points to the race and season specific to its distance", () => {
+  const id = "athlete-iz19-05-3";
+  const published = profileBests(profile(id));
+  const series = performanceBests(id, [], [], "2026-12-27", published);
+  const ten = series.find(s => s.event === "10000m")!;
+  const five = series.find(s => s.event === "5000m")!;
+  assert.equal(ten.seasons[2023][0].time, "27:13.04");
+  assert.equal(ten.years[2023][0].date, "2023-12-10");
+  assert.match(ten.best[0].url, /1749-7\.pdf#page=4$/);
+  assert.equal(five.seasons[2026][0].time, "13:24.97");
+  assert.equal(five.years[2026][0].date, "2026-05-04");
+  assert.match(five.best[0].url, /goldengames\.jp\/result\/2026result\.pdf#page=1$/);
+});
+
 test("a published PB corroborated by an archived race is a single performance", () => {
   const id = "athlete-aj24-03-4";
   const runs = races.results.filter(r => r.athleteId === id);

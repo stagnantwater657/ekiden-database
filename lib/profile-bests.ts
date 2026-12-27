@@ -19,6 +19,7 @@ export type ProfileMark = {
   faster?: ProfileMark;
   earlier?: ProfileMark;
   resultUrl?: string;
+  resultLocator?: string;
 };
 type Candidate = ProfileMark & {
   timeMilliseconds: number;
@@ -94,6 +95,7 @@ export function indexDeclarations(sheets: readonly Sheet[]) {
           url: url.endsWith(".pdf") && /^p\.\d+/.test(row.locator)
             ? url + "#page=" + row.locator.slice(2).split(" ")[0] : url,
           observedOn, asOf: asOf ?? undefined, achievedOn: finish?.date ?? row.achievedOn, resultUrl: finish?.source.url ?? row.support?.url,
+          resultLocator: finish?.source.pointer ?? row.support?.locator,
           meet: finish?.meetName ?? row.meet, source: title, locator: row.name + " · " + row.locator});
         index.set(row.athleteId, records);
       }

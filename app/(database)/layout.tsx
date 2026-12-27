@@ -7,7 +7,7 @@ export default function DatabaseLayout({
   return (
     <>
       <SiteHeader />
-      <main className="site-width pb-8">{children}</main>
+      <main className="site-width classic-pages pb-8">{children}</main>
     </>
   );
 }

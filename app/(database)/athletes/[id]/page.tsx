@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { FavoriteButton } from "../../../../components/race-favorites";
 import { notFound, permanentRedirect } from "next/navigation";
 import { canonicalAthleteId } from "../../../../lib/athlete-merges";
 import { AthleteProfile } from "../../../../components/athlete-profile";
@@ -14,5 +16,11 @@ export default async function Page({
   if (id !== primaryId) permanentRedirect(`/athletes/${primaryId}`);
   const profile = athleteArchive(db, primaryId);
   if (!profile) notFound();
-  return <AthleteProfile profile={profile} />;
+  return <>
+    <div className="archive-actions">
+      <Link href={"/compare/athletes?left="+encodeURIComponent(primaryId)}>加入选手对比 ↗</Link>
+      <FavoriteButton id={primaryId} kind="athlete" name={profile.athlete.name}/>
+    </div>
+    <AthleteProfile profile={profile} />
+  </>;
 }

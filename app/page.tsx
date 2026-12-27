@@ -5,6 +5,7 @@ import { SeasonBoard } from "../components/season-board";
 import { seasonSchools } from "../lib/season-schools";
 import "./home.css";
 import Link from "next/link";
+import { RaceIcon } from "../components/race-icon";
 import { SiteHeader } from "../components/site-shell";
 import { getRepository } from "../lib/repository";
 import { formatTime } from "../lib/query";
@@ -66,6 +67,12 @@ export default async function Home() {
             </a>
           </div>
         </section>
+        <nav className="home-shortcuts" aria-label="箱根专题">
+          <Link href="/compare"><RaceIcon name="chart" />大学实力对比 <small>20 校</small></Link>
+          <Link href="/compare/athletes" prefetch={false}><RaceIcon name="runners" />选手对比 <small>生涯轨迹</small></Link>
+          <Link href="/compare/sections/5" prefetch={false}><RaceIcon name="medal" />区间百杰 <small>10 区间</small></Link>
+          <Link href="/compare/lineup"><RaceIcon name="jersey" />模拟布阵 <small>16 选 10</small></Link>
+        </nav>
         <HakoneDashboard>
           <SeasonSpotlight />
         </HakoneDashboard>

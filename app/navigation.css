@@ -1,0 +1,81 @@
+:root { --race-num: "Bahnschrift", Arial, sans-serif; --race-title: "Microsoft YaHei UI", "Microsoft YaHei", sans-serif; }
+body { background: radial-gradient(ellipse 90% 540px at 50% 4%,#0e1c33,transparent),#070e1b; min-height:100vh; }
+.site-width {max-width:1296px}
+.site-header {background:#08111f;border-bottom:1px solid #26354a}
+.site-header-inner {display:flex;min-height:69px;gap:20px;flex-direction:row;align-items:center;justify-content:space-between;white-space:nowrap;padding-block:0}
+.site-header .wordmark{gap:9px}
+.site-header .wordmark-icon{width:33px;height:33px;background:linear-gradient(140deg,#76e5ff,#329bff);color:#061931;font:900 22px "Yu Gothic UI",sans-serif}
+.wordmark .wordmark-title{font:italic 900 19px Arial;letter-spacing:-.7px}
+.wordmark .wordmark-caption{display:none}
+.site-header nav{display:flex;font-size:14px;font-weight:600;gap:clamp(14px,1.6vw,26px);align-items:stretch}
+.site-header .site-nav{width:auto}
+.site-header nav a,.site-header .site-nav a:last-child {color:#b7cce3;display:flex;align-items:center;position:relative;padding:22px 0;line-height:25px}
+.site-header nav a:hover,.site-header nav a[aria-current],.site-header .site-nav a:last-child[aria-current]{color:white;text-decoration:none}
+.site-header nav a[aria-current]:after{content:"";height:3px;position:absolute;bottom:0;inset-inline:0;background:var(--brand);box-shadow:0 -3px 18px #43c9ffe6}
+.site-header .archive-nav{order:2;font-size:13px}
+.site-header .archive-nav a{color:#98afc8}
+.site-header .race-tools{order:3;gap:16px;display:flex;align-items:center;font-weight:bold;font-size:13px}
+.fast-open,.star-nav,.archive-actions,.home-shortcuts a,.race-heading,.race-heading h2,.fast-field,.fast-list a{display:flex;align-items:center;gap:8px}
+.fast-open{padding:7px 10px;background:#101f32;color:#b0c6de;border:1px solid #2b405d;border-radius:8px}
+.fast-open kbd{font:12px/18px Arial;padding-inline:6px;border-radius:4px;background:#21334b;border:1px solid #3a4c61}
+.star-nav[aria-current],.star-nav:hover,.race-star:is(:hover,[aria-pressed=true]){color:var(--gold)}
+.race-star{color:#a9bfd4;padding:5px;display:inline-grid;place-items:center;flex:none}
+.race-star[aria-pressed=true] svg{fill:currentColor}
+.archive-actions{justify-content:flex-end;font-weight:bold;font-size:13px;gap:18px;padding-top:14px;color:var(--brand)}
+.archive-actions+.archive-header{padding-top:2px}
+.home-shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 6px}
+.home-shortcuts a{--mark:#68d2ff;background:linear-gradient(118deg,color-mix(in srgb,var(--mark) 10%,#0c182a),#0e1b2d 94%);border:1px solid #273e55;border-radius:11px;padding:16px;font-size:15px;font-weight:700}
+.home-shortcuts a:nth-child(2){--mark:#64e5bc}.home-shortcuts a:nth-child(3){--mark:#ffbc71}.home-shortcuts a:nth-child(4){--mark:#b5a5ff}
+.home-shortcuts svg,.home-shortcuts a:hover{color:var(--mark);text-decoration:none}
+.home-shortcuts a:hover{border-color:var(--mark)}
+.home-shortcuts small{margin-left:auto;font-size:12px;color:#a4bad1;font-weight:400}
+.race-heading{justify-content:space-between;gap:8px;padding:18px 20px}
+.race-heading h2{font:700 18px var(--race-title)}
+.race-heading svg{color:var(--brand)}
+.race-modal{width:min(504px,94vw);margin:auto;color:#edf6ff;padding:0;background:#101e31;border:1px solid #394c65;border-radius:15px;max-height:85dvh;overflow:auto;box-shadow:0 28px 120px #000a;white-space:normal}
+.race-modal::backdrop{background:#020914ba;backdrop-filter:blur(5px)}
+.fast-field{margin:0 18px 12px;padding:7px;border-radius:9px;border:1px solid #35506e;background:#081525}
+.fast-field input{width:0;flex:1;padding:6px 8px}
+.fast-field button{border-radius:6px;background:#21436a;color:#deefff;padding:6px 10px;font-size:13px}
+.fast-list{height:min(50vh,440px);overflow-y:auto;overscroll-behavior:contain;padding:0 18px 18px;scrollbar-width:thin}
+.fast-list a{border-bottom:1px solid var(--line);padding:12px 4px;justify-content:space-between;text-decoration:none}
+.fast-list small{color:#a7bbd2;font-size:12px}
+@media (max-width:1160px){.fast-open span,.fast-open kbd,.star-nav span{display:none}.fast-open{padding:6px;border:none;background:none}.site-header .race-tools{gap:9px}.wordmark .wordmark-title{font-size:16px}.site-header nav{font-size:13px}}
+@media (max-width:1000px){
+  .site-header-inner{flex-wrap:wrap;gap:0 18px}
+  .site-header .site-nav{order:4;width:100%;justify-content:space-around;gap:4px;border-top:1px solid #223248;font-size:14px}
+  .site-header .site-nav a,.site-header .site-nav a:last-child{padding-block:10px}
+  .site-header .archive-nav a{padding-block:15px}
+  .home-shortcuts{grid-template-columns:1fr 1fr}
+}
+@media(max-width:740px){
+  .site-header-inner{padding:12px 16px 0}
+  .site-header .archive-nav,.site-header .site-nav{gap:0;width:100%;justify-content:space-between}
+  .site-header .archive-nav{order:5;border-top:1px solid var(--line);font-size:12px}
+  .site-header .site-nav{border:0;font-size:13px;margin-top:6px}
+  .site-header .archive-nav a{padding-block:6px}
+  .site-header .race-tools{gap:18px}
+  .home-shortcuts{gap:8px;margin-top:12px}
+  .home-shortcuts a{font-size:13px;padding:11px;gap:6px}
+  .home-shortcuts small{font-size:10px}
+}
+@media(max-width:435px){.home-shortcuts small{display:none}.site-width{padding-inline:13px}.site-header .site-nav{font-size:13px}}
+
+.team-archive{position:relative}
+.team-archive .archive-kit{position:absolute;top:12px;right:6px;width:142px;isolation:isolate}
+.team-archive .archive-kit:before{content:"";position:absolute;inset:-6% -3% 0 -40%;background:radial-gradient(ellipse at 60% 50%,color-mix(in srgb,var(--school-accent) 27%,transparent),transparent 68%);z-index:-1;pointer-events:none}
+.archive-kit svg{width:100%;transform:rotate(8deg);filter:drop-shadow(4px 4px 7px #0007)}
+.archive-kit:hover svg{transform:rotate(4deg)}
+.team-archive>.archive-header>div:first-child,.team-archive>.archive-actions{padding-right:185px}
+.team-archive .archive-actions{justify-content:start}
+.team-archive .archive-header .eyebrow{color:var(--school-accent)}
+@media(max-width:740px){
+  .team-archive .archive-kit{top:39px;right:4px;width:94px}
+  .team-archive>.archive-header>div:first-child{padding-right:98px;gap:6px}
+  .team-archive>.archive-actions{padding-right:0}
+  .team-archive .archive-lead{font-size:12px}
+}
+@media(max-width:360px){
+  .team-archive .archive-kit{width:78px}
+  .team-archive>.archive-header>div:first-child{padding-right:80px}
+}

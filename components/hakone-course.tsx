@@ -1,13 +1,10 @@
-import { stations } from "../lib/compare-schools";
+import { guides, type GuideRace } from "../lib/section-guide";
+import { relayCourses, type CourseLeg } from "./relay-courses";
 
 // Original schematic, not GPS or sampled altitudes. Coordinates are viewBox units.
 // The course descriptions, course maps and broadcast checkpoints are listed in
 // data/research/batches/2026-12-27-hakone-course.md.
-type Leg = {
-  title: string; note: string; path: string;
-  marker: [number, number, string]; report: string;
-};
-export const course: Leg[] = [
+const course: (CourseLeg & { report: string })[] = [
   {
     title: "大集团起跑",
     note: "从东京市中心出发，经品川向南。大段平路利于跟跑，过了 17 公里，六乡桥的起伏常让第一集团分开。",
@@ -70,20 +67,28 @@ export const course: Leg[] = [
   },
 ];
 
-export function CourseProfile({leg, distance}:{leg:number;distance:number}) {
-  const guide=course[leg-1];
+export function CourseProfile({race, leg, distance}:{race:GuideRace;leg:number;distance:number}) {
+  const guide = race==="hakone" ? course[leg-1] : relayCourses[race].legs[leg-1];
+  const {stops:stations, course:source} = guides[race];
+  const route = race==="hakone" ? (leg<=5?"往路":"复路") : relayCourses[race].label;
+  const reference = race==="hakone"
+    ? ([1,5,6].includes(leg) ? source : "https://www.ntv.co.jp/hakone/articles/"+course[leg-1].report+".html")
+    : relayCourses[race].reference;
   const [x,y,caption]=guide.marker;
   const start=stations[leg-1], end=stations[leg];
+  const diagram=guide.landmarkOnly?"沿途示意":"地势示意";
   const markerIsHigh=y<55;
   const labelY=markerIsHigh?y+44:y-34;
+  // Only the label shifts inward at the edge, keeping the marker on the line.
+  const labelLeft="clamp(60px,"+x/4.8+"%,calc(100% - 60px))";
   return <div className="leg-profile">
     <div className="leg-profile-line">
-      <span>{leg<=5?"往路":"复路"}　{leg} 区　{distance.toFixed(1)} km</span>
-      <a href="https://www.hakone-ekiden.jp/course/" target="_blank" rel="noreferrer">官方路线 ↗</a>
+      <span>{route}　{leg} 区　{distance.toFixed(1)} km</span>
+      <a href={source} target="_blank" rel="noreferrer">官方路线 ↗</a>
     </div>
     <h2>{start} → {end}</h2>
     <p><strong>{guide.title}</strong>　{guide.note}</p>
-    <figure aria-label={guide.title+"地势示意"}>
+    <figure aria-label={guide.title+diagram}>
       <div className="leg-graph">
         <svg viewBox="0 0 480 120" preserveAspectRatio="none" aria-hidden="true">
           <defs>
@@ -93,14 +98,17 @@ export function CourseProfile({leg, distance}:{leg:number;distance:number}) {
             </linearGradient>
           </defs>
           {[25,50,75,100].map(n=><path d={"M0 "+n+"H480"} stroke="#7ca2cd" strokeOpacity=".22" strokeDasharray="2 4" key={n}/>)}
+          {guide.landmarkOnly && <path className="leg-scenery" d={race==="all-japan"
+            ? "M0 89 V79 H28 V72 H67 V81 H93 V65 H132 V89 H254 V77 H273 V48 H280 V76 H289 V31 H297 V77 H314 V58 H339 V25 H346 V58 H358 V78 H384 V66 L400 77 V66 L416 77 V66 L432 77 H480 V89 Z"
+            : "M0 89 L45 61 67 66 98 47 142 70 168 75 204 87 277 83 321 63 339 67 371 39 394 53 408 48 452 67 480 59 V89 Z"}/>}
           <path d={guide.path+" V120 H0 Z"} fill="url(#land)"/>
           <path d={guide.path} stroke="currentColor" fill="none" strokeWidth="2.8" strokeLinejoin="round" vectorEffect="non-scaling-stroke"/>
           <path d={"M"+x+" "+y+" V"+labelY} stroke="currentColor" strokeDasharray="3 2"/>
         </svg>
         <i style={{left:x/4.8+"%",top:y/1.2+"%"}}/>
-        <a style={{left:x/4.8+"%",top:labelY/1.2+"%"}} href={leg===5||leg===6||leg===1?"https://www.hakone-ekiden.jp/course/":"https://www.ntv.co.jp/hakone/articles/"+guide.report+".html"} target="_blank" rel="noreferrer">{caption} ↗</a>
+        <a style={{left:labelLeft,top:labelY/1.2+"%"}} href={reference} target="_blank" rel="noreferrer">{caption} ↗</a>
       </div>
-      <figcaption><b>{start}</b>地势示意 · 非等比<b>{end}</b></figcaption>
+      <figcaption><b>{start}</b>{diagram} · 非等比<b>{end}</b></figcaption>
     </figure>
   </div>;
 }

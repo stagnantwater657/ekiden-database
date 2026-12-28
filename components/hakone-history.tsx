@@ -1,17 +1,18 @@
 import Link from "next/link";
 import { representedUniversityId } from "../lib/athlete-search";
 import { formatTime, type QueryParams } from "../lib/query";
-import type { HakoneLegHistory, HakoneLegRunner } from "../lib/hakone-leg-history";
+import type { GuideRace } from "../lib/section-guide";
+import type { LegHistoryData, LegRunner } from "../lib/hakone-leg-history";
 import { RaceIcon } from "./race-icon";
 import { CourseProfile } from "./hakone-course";
 
-export function LegOverview({ history }: {history: HakoneLegHistory}) {
+export function LegOverview({ history, race }: {history: LegHistoryData; race: GuideRace}) {
   const {sectionNumber:leg,distanceKm,records,latest}=history;
-  return <div className="leg-overview" data-way={leg<=5?"out":"back"}>
-    <CourseProfile leg={leg} distance={distanceKm} />
-    <section className="leg-record" aria-label="区间纪录">
+  return <div className="leg-overview" data-way={race==="hakone" && leg>5?"back":"out"}>
+    <CourseProfile race={race} leg={leg} distance={distanceKm} />
+    <section className="leg-record" aria-label="区间纪录" data-shared={records.length>1 || undefined}>
       <div className="leg-profile-line">
-        <h2><RaceIcon name="medal" size={20}/>区间纪录</h2><small>截至第 {latest.number} 回</small>
+        <h2><RaceIcon name="medal" size={20}/>区间纪录</h2><small>{records.length>1 && "并列 · "}截至第 {latest.number} 回</small>
       </div>
       {records.length===0 && <p>暂无官方纪录</p>}
       {records.map(r=><div key={r.id} className="leg-holder">
@@ -28,7 +29,7 @@ export function LegOverview({ history }: {history: HakoneLegHistory}) {
   </div>;
 }
 
-function Contender({row, schools}:{row:HakoneLegRunner;schools:Map<string,string>}) {
+function Contender({row, schools}:{row:LegRunner;schools:Map<string,string>}) {
   const universityId=representedUniversityId(row);
   const team=(universityId && schools.get(universityId)) || row.team.name;
   return <div className="leg-contender">
@@ -48,13 +49,12 @@ function Contender({row, schools}:{row:HakoneLegRunner;schools:Map<string,string
 }
 
 const groupSize=5;
-export function LegHistory({ history, params, schools }:{
-  history:HakoneLegHistory; params:QueryParams;schools:Map<string,string>;
+export function LegHistory({ history, params, schools, path }:{
+  path:string; history:LegHistoryData; params:QueryParams;schools:Map<string,string>;
 }) {
   const {sectionNumber,years}=history;
   const groups=Array.from({length:Math.ceil(years.length/groupSize)},(_,i)=>years.slice(i*groupSize,(i+1)*groupSize));
   const index=typeof params.group==="string" && /^[0-9]+$/.test(params.group) && Number(params.group)<groups.length?Number(params.group):0;
-  const path="/compare/sections/"+sectionNumber;
   const school=typeof params.school==="string" && schools.has(params.school)?params.school:null;
   function href(i:number) {
     const query = new URLSearchParams();

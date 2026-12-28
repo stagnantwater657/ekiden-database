@@ -5,6 +5,7 @@ import io
 import json
 from pathlib import Path
 import subprocess
+import sys
 import tempfile
 import unittest
 from unittest import mock
@@ -65,6 +66,8 @@ class SourceTests(unittest.TestCase):
         self.state = self.base.root
         (self.state / "source-builds").mkdir()
         self.patches = self.base.patches
+        self.patches.enter_context(mock.patch.object(source, "DISK_DIR", self.state / "maintenance"))
+        self.patches.enter_context(mock.patch.object(source, "RUNTIME_MODE", self.state / "runtime"))
         self.patches.enter_context(mock.patch.object(source, "MIN_DISK", 0))
         self.patches.enter_context(mock.patch.object(source, "load_config", return_value=CONFIG))
         self.patches.enter_context(mock.patch.object(source, "read_token", return_value=None))
@@ -163,6 +166,7 @@ class SourceTests(unittest.TestCase):
     def test_low_disk_and_unavailable_base_image(self):
         with mock.patch.object(source, "MIN_DISK", 10**30), self.assertRaisesRegex(source.SourceError, "SOURCE_DISK_LOW"):
             source.run(self.api, SHA)
+        self.fetch.assert_not_called()
         self.verify.side_effect = source.SourceError("BUILD_IMAGE_UNAVAILABLE")
         with self.assertRaisesRegex(source.SourceError, "BUILD_IMAGE_UNAVAILABLE"):
             source.run(self.api, SHA)
@@ -191,6 +195,184 @@ class SourceTests(unittest.TestCase):
             self.assertEqual(self.api.parse_args([verb, SHA]), (verb, SHA))
             result = subprocess.run(["bash", str(path)], env={"SSH_ORIGINAL_COMMAND": verb+" "+SHA}, capture_output=True)
             self.assertEqual(result.returncode, 0)
+
+
+class DiskHookTests(unittest.TestCase):
+    def setUp(self):
+        floor = source.MIN_DISK
+        self.assertEqual(floor, 12 * 1024**3)
+        self.h = SourceTests()
+        self.addCleanup(self.h.doCleanups)
+        self.h.setUp()
+        self.api, self.state, stack = self.h.api, self.h.state, self.h.patches
+        self.event = stack.enter_context(mock.patch.object(self.api, "disk_event", create=True))
+        stack.enter_context(mock.patch.object(source, "MIN_DISK", floor))
+        self.usage = stack.enter_context(mock.patch.object(source.shutil, "disk_usage"))
+        self.usage.return_value.free = source.MIN_DISK
+        self.directory = source.DISK_DIR
+        self.directory.mkdir(mode=0o700)
+        (self.directory / "disk_inventory.py").write_text("value = 1\n")
+        (self.directory / "disk_maintenance.py").write_text("from disk_inventory import value\n")
+        (self.directory / "disk_live.py").write_text(
+            "import disk_inventory, disk_maintenance, sys\n"
+            "def on_deployment(api, stage, sha, record):\n"
+            "    assert disk_inventory.value == disk_maintenance.value == 1\n"
+            "    print('private-output', file=sys.stderr)\n"
+            "    print('private-output')\n"
+            "    api.disk_event(stage, sha, record)\n")
+        # Simulate an isolated root-owned installation in a private temp directory.
+        stack.enter_context(mock.patch.dict(sys.modules))
+        for name in source.DISK_MODULES:
+            sys.modules.pop(name, None)
+            (self.directory / (name + ".py")).chmod(0o600)
+        isolated = mock.Mock(modules=sys.modules)
+        isolated.flags.isolated = True
+        stack.enter_context(mock.patch.object(source, "sys", isolated))
+        lstat = Path.lstat
+        self.owner = 0
+        def installed(path):
+            info = lstat(path)
+            if path in self.directory.parents:
+                return mock.Mock(st_uid=0, st_mode=info.st_mode & ~0o022)
+            if path == self.directory or path.parent == self.directory:
+                return mock.Mock(st_uid=self.owner, st_mode=info.st_mode, st_nlink=info.st_nlink)
+            return info
+        stack.enter_context(mock.patch.object(Path, "lstat", installed))
+
+    def runtime(self):
+        helper = mock.Mock()
+        helper.Release.return_value.prepare.return_value = self.state
+        self.h.patches.enter_context(mock.patch.object(source, "runtime_module", return_value=helper))
+        self.h.patches.enter_context(mock.patch.object(source, "TRUSTED_DOCKERFILE", mock.Mock()))
+        self.h.patches.enter_context(mock.patch.object(source, "use_runtime", return_value=True))
+        return helper.Release
+
+    def test_deploy_orders_both_hooks_and_uses_activated_record(self):
+        release = self.runtime()
+        events = []
+        self.usage.return_value.free -= 1
+        def observe(stage, sha, record):
+            if stage == "pre":
+                events.append(list((self.state / "source-builds").iterdir()))
+                self.usage.return_value.free += 1
+            events.append((stage, sha, record, self.api.read_record("current")))
+        self.event.side_effect = observe
+        order = mock.Mock()
+        for name, action in [("admit", self.h.fetch), ("verify", self.h.verify), ("release", release),
+                             ("hook", self.event), ("measure", self.usage), ("prepare", release.return_value.prepare)]:
+            order.attach_mock(action, name)
+        source.run(self.api, SHA)
+        self.assertEqual([call[0] for call in order.method_calls],
+                         ["admit", "verify", "release", "hook", "measure", "prepare", "admit", "hook"])
+        current = self.api.read_record("current")
+        self.assertEqual(events, [[], ("pre", SHA, None, None), ("post", SHA, current, current)])
+        self.usage.assert_called_once_with(self.state)
+        self.assertFalse(set(source.DISK_MODULES).intersection(sys.modules))
+
+    def test_health_handler_cannot_swallow_operator_stop(self):
+        sig = source.signal.SIGTERM
+        def consume_stop(*args):
+            try:
+                source.signal.getsignal(sig)(sig, None)
+            except self.api.Rejected:
+                pass
+        self.event.side_effect = consume_stop
+        handlers = {sig: self.api.interrupted}
+
+        def replace(key, handler):
+            prior = handlers.get(key)
+            handlers[key] = handler
+            return prior
+
+        with mock.patch.object(source.signal, "signal", side_effect=replace), mock.patch.object(
+                source.signal, "getsignal", side_effect=handlers.get):
+            with self.assertRaises(self.api.TransferRejected) as err:
+                source.run(self.api, SHA)
+            self.assertEqual(err.exception.code, "OPERATION_INTERRUPTED")
+            self.assertIs(source.signal.getsignal(sig), self.api.interrupted)
+            self.h.download.assert_not_called()
+
+    def test_rejected_admission_builder_or_runtime_cannot_trigger_maintenance(self):
+        release = self.runtime()
+        for step in (self.h.fetch, self.h.verify, release):
+            step.side_effect = source.SourceError("SOURCE_FETCH_FAILED")
+            with self.assertRaises(source.SourceError):
+                source.run(self.api, SHA)
+            step.side_effect = None
+        self.event.assert_not_called()
+        release.return_value.prepare.assert_not_called()
+        self.h.download.assert_not_called()
+
+    def test_build_only_keeps_initial_floor_and_skips_both_hooks(self):
+        self.usage.return_value.free -= 1
+        with self.assertRaisesRegex(source.SourceError, "SOURCE_DISK_LOW"):
+            source.run(self.api, SHA, build_only=True)
+        self.h.fetch.assert_not_called()
+        self.usage.return_value.free += 1
+        source.run(self.api, SHA, build_only=True)
+        self.event.assert_not_called()
+
+    def test_failed_health_rolls_back_without_post(self):
+        previous = self.h.base.seed_current()
+        self.h.base.fail_health = True
+        with self.assertRaisesRegex(source.SourceError, "SOURCE_HEALTH_FAILED"):
+            source.run(self.api, SHA)
+        self.event.assert_called_once_with("pre", SHA, None)
+        self.assertEqual(self.api.read_record("current"), previous)
+
+    def test_maintenance_error_keeps_real_floor_and_success_without_output(self):
+        self.event.side_effect = OSError("private-error")
+        self.usage.return_value.free -= 1
+        capture = io.StringIO()
+        with contextlib.redirect_stdout(capture), contextlib.redirect_stderr(capture):
+            with self.assertRaisesRegex(source.SourceError, "SOURCE_DISK_LOW"):
+                source.run(self.api, SHA)
+            self.event.assert_called_once_with("pre", SHA, None)
+            self.h.download.assert_not_called()
+            self.usage.return_value.free += 1
+            source.run(self.api, SHA)
+        self.assertEqual(self.event.call_count, 3)
+        self.assertEqual(self.api.read_record("current")["image_id"], ID)
+        self.assertIn("source_complete", capture.getvalue())
+        self.assertNotIn("private-", capture.getvalue())
+
+    def test_dispatcher_interrupt_is_never_suppressed(self):
+        for stage in ("pre", "post"):
+            def interrupt(when, *_):
+                if when == stage:
+                    self.api.interrupted(None, None)
+            self.event.side_effect = interrupt
+            with self.assertRaises(self.api.TransferRejected) as caught:
+                source.run(self.api, SHA)
+            self.assertEqual(caught.exception.code, "OPERATION_INTERRUPTED")
+            self.assertFalse(set(source.DISK_MODULES).intersection(sys.modules))
+
+    def test_reject_untrusted_installation_and_preserve_initial_gate(self):
+        self.assertTrue(source.disk_available())
+        source.sys.flags.isolated = False
+        self.assertFalse(source.disk_available())
+        source.sys.flags.isolated = True
+        self.owner = 1000
+        self.assertFalse(source.disk_available())
+        self.owner = 0
+        for item in [self.directory, *self.directory.iterdir()]:
+            mode = item.stat().st_mode
+            item.chmod(mode | 0o022)
+            self.assertFalse(source.disk_available())
+            item.chmod(mode)
+        live = self.directory / "disk_live.py"
+        target = live.rename(self.state / "other.py")
+        self.assertFalse(source.disk_available())
+        live.hardlink_to(target)
+        self.assertFalse(source.disk_available())
+        live.unlink()
+        live.symlink_to(target)
+        self.assertFalse(source.disk_available())
+        self.usage.return_value.free -= 1
+        with self.assertRaisesRegex(source.SourceError, "SOURCE_DISK_LOW"):
+            source.run(self.api, SHA)
+        self.h.fetch.assert_not_called()
+        self.event.assert_not_called()
 
 
 class LowLevelTests(unittest.TestCase):

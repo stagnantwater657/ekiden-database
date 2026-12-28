@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Sources } from "../../../../components/database";
+import { guidePath, isGuideRace } from "../../../../lib/section-guide";
 import { getRaceProfile } from "../../../../lib/race-profile";
 import { formatTime } from "../../../../lib/query";
 import { getRepository } from "../../../../lib/repository";
@@ -146,6 +147,12 @@ export default async function Page({
                           <Link className="archive-link" href={`/editions/${section.editionId}?section=${section.number}`}>
                             {section.number}区
                           </Link>
+                          {isGuideRace(race.id) && (
+                            <Link className="archive-link ml-3 text-xs" prefetch={false}
+                              aria-label={`${section.number}区图鉴`} href={guidePath(race.id, section.number)}>
+                              图鉴 ↗
+                            </Link>
+                          )}
                           {section.distanceKm !== null && (
                             <Link className="archive-link ml-3 text-xs" prefetch={false}
                               aria-label={`${section.number}区历代 100 杰`}

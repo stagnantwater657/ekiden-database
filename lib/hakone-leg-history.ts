@@ -4,12 +4,12 @@ import { getRaceProfile, type OfficialSectionRecord } from "./race-profile.ts";
 import { getResultHonors, type ResultHonors } from "./scoreboard.ts";
 import { sectionLeaders } from "./section-leaders.ts";
 
-export interface HakoneLegRecord extends OfficialSectionRecord {
+export interface LegRecord extends OfficialSectionRecord {
   grade: string | null;
   source: Source | null;
 }
 
-export interface HakoneLegRunner extends ResultRow {
+export interface LegRunner extends ResultRow {
   rank: number;
   timeSeconds: number;
   /** Seconds behind the official first place in this leg, never a cumulative gap. */
@@ -17,29 +17,31 @@ export interface HakoneLegRunner extends ResultRow {
   honors: ResultHonors | null;
 }
 
-export interface HakoneLegYear {
+export interface LegYear {
   edition: Edition;
   section: Section;
   comparable: boolean;
-  runners: HakoneLegRunner[];
+  runners: LegRunner[];
   /** First to second, zero for joint leaders. Missing places are never filled. */
   leadSeconds: number | null;
 }
 
-export interface HakoneLegHistory {
+export interface LegHistoryData {
+  raceId: string;
   sectionNumber: number;
   latest: Edition;
   distanceKm: number;
-  firstEligibleEdition: number;
-  records: HakoneLegRecord[];
-  years: HakoneLegYear[];
+  /** Hakone sets a start edition per leg. Other races use the recorded distance. */
+  firstEligibleEdition: number | null;
+  records: LegRecord[];
+  years: LegYear[];
 }
 
 function byId<T extends { id: string }>(items: T[]) {
   return new Map(items.map((item) => [item.id, item]));
 }
 
-function setGaps(year: HakoneLegYear) {
+function setGaps(year: LegYear) {
   const { runners } = year;
   runners.sort((a, b) => a.rank - b.rank || a.id.localeCompare(b.id));
   const [leader, next] = runners;
@@ -53,29 +55,32 @@ function setGaps(year: HakoneLegYear) {
 }
 
 /** Preserve each edition's printed individual places, including ties and incomplete archives. */
-export function hakoneLegHistory(
+export function raceLegHistory(
   db: Database,
+  raceId: string,
   sectionNumber: number,
   records?: OfficialSectionRecord[],
-): HakoneLegHistory | null {
-  const ranking = sectionLeaders(db, "hakone", sectionNumber, "results");
-  if (!ranking?.firstEligibleEdition) return null;
+): LegHistoryData | null {
+  const ranking = sectionLeaders(db, raceId, sectionNumber, "results");
+  if (!ranking) return null;
   const { distanceKm, firstEligibleEdition } = ranking;
-  const profile = getRaceProfile(db, "hakone", records);
+  const profile = getRaceProfile(db, raceId, records);
   const current = profile?.sections.find((s) => s.number === sectionNumber);
   if (!profile?.latest || !current) return null;
 
   // The cross-edition top 100 omits older routes and slower editions. Read the
-  // entire archive once, without constructing 102 cumulative team scoreboards.
+  // entire archive once, without constructing cumulative team scoreboards.
   const sections = new Map(db.sections
     .filter((s) => s.number === sectionNumber)
     .map((s) => [s.editionId, s]));
-  const bySection = new Map<string, HakoneLegYear>();
+  const bySection = new Map<string, LegYear>();
   for (const edition of profile.editions) {
     const section = sections.get(edition.id);
     if (!section) continue;
-    const comparable = edition.number >= firstEligibleEdition &&
-      (section.distanceKm === distanceKm || (edition.historical === true && section.distanceKm === null));
+    // Match sectionLeaders: only Hakone's official window covers missing distances.
+    const comparable = (firstEligibleEdition === null || edition.number >= firstEligibleEdition) &&
+      (section.distanceKm === distanceKm ||
+        (firstEligibleEdition !== null && edition.historical === true && section.distanceKm === null));
     bySection.set(section.id, { edition, section, comparable, runners: [], leadSeconds: null });
   }
 
@@ -116,12 +121,35 @@ export function hakoneLegHistory(
     .filter((record) => record.courseVersion === profile.courseVersion?.id && record.distanceKm === distanceKm)
     .map((record) => {
       const athleteId = record.athleteId && canonicalAthleteId(record.athleteId);
-      const year = years.find((y) => y.edition.id === record.editionId);
+      const year = years.find((y) => y.comparable && y.edition.id === record.editionId &&
+        y.edition.year === record.year && y.edition.number === record.editionNumber);
       const start = year?.runners.find((r) => r.id === record.resultId && r.athleteId === athleteId &&
         r.athlete.name === record.holderName && r.entry.universityId === record.universityId &&
         r.timeSeconds === record.timeSeconds);
       const source = profile.sources.find((s) => s.id === record.sourceId) ?? null;
-      return { ...record, athleteId, grade: start?.grade ?? null, source };
+      return {
+        ...record, resultId: start?.id ?? null, athleteId: start?.athleteId ?? null,
+        grade: start?.grade ?? null, source,
+      };
     });
-  return { sectionNumber, latest: profile.latest, distanceKm, firstEligibleEdition, records: holders, years };
+  return { raceId, sectionNumber, latest: profile.latest, distanceKm, firstEligibleEdition, records: holders, years };
+}
+
+// Keep the Hakone entry point and its non-null start edition for existing callers.
+export type HakoneLegRecord = LegRecord;
+export type HakoneLegRunner = LegRunner;
+export type HakoneLegYear = LegYear;
+export type HakoneLegHistory = LegHistoryData & {
+  raceId: "hakone";
+  firstEligibleEdition: number;
+};
+
+export function hakoneLegHistory(
+  db: Database,
+  sectionNumber: number,
+  records?: OfficialSectionRecord[],
+): HakoneLegHistory | null {
+  const history = raceLegHistory(db, "hakone", sectionNumber, records);
+  if (!history || history.firstEligibleEdition === null) return null;
+  return { ...history, raceId: "hakone", firstEligibleEdition: history.firstEligibleEdition };
 }

@@ -3,6 +3,11 @@ import merges from "./data/registry/athlete-merges.json" with { type: "json" };
 
 const config: NextConfig = {
   output: "standalone",
+  // The guide is already compiled into a server chunk. Its three dynamic
+  // imports also trace the original TSX, which must stay out of the runtime.
+  outputFileTracingExcludes: {
+    "/compare/sections/**": ["./components/hakone-section.tsx"],
+  },
   outputFileTracingIncludes: {
     "/*": ["./data/performances/results.json", "./data/registry/ordinary-athletes.json", "./data/history/archive.json"],
   },

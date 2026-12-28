@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { University } from "../lib/model";
+import { guidePath, isGuideRace, yearRanges } from "../lib/section-guide";
 import { raceMetadata } from "../lib/race-profile";
 import { formatTime, queryHref } from "../lib/query";
 import type { sectionLeaders } from "../lib/section-leaders";
@@ -8,18 +9,6 @@ import { ResultBadges } from "./result-badges";
 import styles from "./section-board.module.css";
 
 type Board = NonNullable<ReturnType<typeof sectionLeaders>>;
-
-function yearRanges(years: number[]) {
-  if (!years.length) return "暂无符合条件的年份";
-  const ranges: [number, number][] = [];
-  for (const year of years) {
-    const last = ranges.at(-1);
-    if (last && last[1] + 1 === year) last[1] = year;
-    else ranges.push([year, year]);
-  }
-  if (ranges.length > 4) return `${years[0]}–${years.at(-1)} 年间共 ${years.length} 届`;
-  return ranges.map(([a, b]) => a === b ? a : `${a}–${b}`).join("、");
-}
 
 export function SectionBoard({ board, raceId, section, mode, universities }: {
   board: Board;
@@ -103,7 +92,13 @@ export function SectionBoard({ board, raceId, section, mode, universities }: {
       {!board.rows.length && <p className="p-5">该区间暂无符合条件的成绩。</p>}
       <footer>
         <span>{raceId !== "hakone" && "同区同里程跨届统计，路线可能有变。"}并列第 100 名全部保留。</span>
-        <Link className="archive-link" href={`/races/${raceId}#race-course`}>查看官方区间纪录 ↗</Link>
+        <div className="flex flex-wrap gap-4">
+          {isGuideRace(raceId) &&
+            <Link className="archive-link" prefetch={false} href={guidePath(raceId, Number(section))}>
+              查看{section}区图鉴 ↗
+            </Link>}
+          <Link className="archive-link" href={`/races/${raceId}#race-course`}>查看官方区间纪录 ↗</Link>
+        </div>
       </footer>
     </section>
   );

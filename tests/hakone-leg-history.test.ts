@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { hakoneLegHistory } from "../lib/hakone-leg-history.ts";
+import { hakoneLegHistory, raceLegHistory } from "../lib/hakone-leg-history.ts";
 import { officialSectionRecords } from "../lib/race-profile.ts";
 import { getRepository } from "../lib/repository.ts";
+import { sectionLeaders } from "../lib/section-leaders.ts";
 
 const db = await getRepository().catalog();
 const legs = Array.from({ length: 10 }, (_, index) => hakoneLegHistory(db, index + 1)!);
@@ -113,4 +114,96 @@ test("equal times preserve distinct printed ranks and never promote unranked or 
   assert.equal(latest.runners[0].status, undefined);
   assert.equal(latest.leadSeconds, 0);
   assert.deepEqual(results, before);
+});
+
+const allJapan = Array.from({ length: 8 }, (_, i) => raceLegHistory(db, "all-japan", i + 1)!);
+const izumo = Array.from({ length: 6 }, (_, i) => raceLegHistory(db, "izumo", i + 1)!);
+
+test("each guide keeps its own editions, course records and comparable years", () => {
+  assert.deepEqual(raceLegHistory(db, "hakone", 1), legs[0]);
+  for (const [raceId, histories, sourceId, count] of [
+    ["all-japan", allJapan, "iuau-aj26-results", 25],
+    ["izumo", izumo, "iuau-iz26-results", 24],
+  ] as const) {
+    for (const [i, leg] of histories.entries()) {
+      assert.equal(leg.raceId, raceId);
+      assert.equal(leg.latest.id, raceId + "-2026");
+      assert.equal(leg.firstEligibleEdition, null);
+      assert.equal(leg.years.length, count);
+      assert.ok(leg.records.length > 0);
+      for (const record of leg.records) {
+        assert.equal(record.source?.id, sourceId);
+        assert.equal(record.raceId, raceId);
+        assert.equal(record.courseEditionId, leg.latest.id);
+        assert.equal(record.sectionNumber, i + 1);
+        assert.equal(record.distanceKm, leg.distanceKm);
+      }
+      for (const row of leg.years) {
+        assert.equal(row.edition.raceId, raceId);
+        assert.equal(row.section.number, i + 1);
+        assert.ok(row.runners.every((r) => r.race.id === raceId && r.entry.editionId === row.edition.id &&
+          r.sectionId === row.section.id && r.source.id === r.sourceId));
+      }
+      const board = sectionLeaders(db, raceId, i + 1, "results")!;
+      assert.deepEqual(leg.years.filter((y) => y.comparable).map((y) => y.edition.year), board.years.toReversed());
+    }
+    assert.equal(raceLegHistory(db, raceId, histories.length + 1), null);
+  }
+  assert.equal(raceLegHistory(db, "unknown", 1), null);
+});
+
+test("All Japan preserves both record holders, reference gaps and incomplete archives", () => {
+  assert.deepEqual(allJapan.map((leg) => leg.records[0].timeSeconds),
+    [1618, 1851, 1965, 1983, 2071, 2201, 2971, 3332]);
+  assert.deepEqual(allJapan.map((leg) => leg.years.filter((y) => y.comparable).length),
+    [9, 9, 9, 9, 9, 9, 9, 25]);
+  const second = allJapan[1];
+  assert.deepEqual(second.records.map((r) => [r.holderName, r.timeSeconds, r.grade]),
+    [["増子 陽太", 1851, "1"], ["楠岡 由浩", 1851, "4"]]);
+  const joint = second.years[0];
+  assert.equal(joint.leadSeconds, 0);
+  assert.deepEqual(joint.runners.map((r) => [r.rank, r.gapSeconds, r.honors?.sectionAward]),
+    [[1, 0, true], [1, 0, true], [3, 6, false]]);
+  assert.equal(joint.runners[2].honors?.sectionRecord, true);
+  const reference = allJapan[0].years.find((y) => y.edition.year === 2018)!;
+  assert.deepEqual(reference.runners.map((r) => [r.rank, r.gapSeconds]), [[2, null], [3, null]]);
+  assert.equal(reference.leadSeconds, null);
+  assert.deepEqual(allJapan[0].years.at(-1)!.runners, []);
+  assert.equal(allJapan[3].records[0].grade, null);
+  assert.equal(allJapan[6].records[0].grade, "4");
+});
+
+test("Izumo keeps official selections and older routes, with gaps in the comparable years", () => {
+  assert.deepEqual(izumo.map((leg) => leg.records[0].timeSeconds), [1350, 927, 1376, 1030, 1055, 1697]);
+  assert.deepEqual(izumo.map((leg) => leg.years.filter((y) => y.comparable).length), [24, 24, 19, 16, 16, 24]);
+  assert.ok(izumo[0].years.every((y) => ![2014, 2020].includes(y.edition.year)));
+  assert.equal(izumo[1].records[0].athleteId, null);
+  const third = izumo[2].years;
+  assert.deepEqual([2008, 2009, 2015].map((year) => third.find((y) => y.edition.year === year)!.comparable),
+    [true, false, true]);
+  const old = izumo[3].years.find((y) => y.edition.year === 2003)!;
+  assert.equal(old.comparable, false);
+  assert.deepEqual(old.runners.map((r) => r.rank), [1, 1, 3, 3]);
+  const guest = izumo[4].years[0].runners[1];
+  assert.equal(guest.athleteId, "athlete-iz25-21-5");
+  assert.equal(guest.team.kind, "overseas-selection");
+  assert.equal(guest.university, null);
+  assert.equal(guest.gapSeconds, 1);
+});
+
+test("unknown distances and cross-race links never qualify by matching the leg number", () => {
+  const old = izumo[0].years.at(-1)!;
+  const sections = db.sections.map((s) => s.id === old.section.id ? { ...s, distanceKm: null } : s);
+  const history = raceLegHistory({ ...db, sections }, "izumo", 1)!;
+  assert.equal(history.years.at(-1)!.comparable, false);
+  assert.deepEqual(history.years.at(-1)!.runners.map((r) => r.rank), [1, 2, 3]);
+  const record = izumo[3].records[0];
+  const sameAthlete = allJapan[2].records[0];
+  assert.equal(record.athleteId, sameAthlete.athleteId);
+  const wrongLink = { ...record, resultId: sameAthlete.resultId };
+  const inputs = [sameAthlete, wrongLink];
+  const before = structuredClone(inputs);
+  const result = raceLegHistory(db, "izumo", 4, inputs)!;
+  assert.deepEqual(result.records.map((r) => [r.id, r.resultId, r.athleteId, r.grade]), [[record.id, null, null, null]]);
+  assert.deepEqual(inputs, before);
 });

@@ -99,6 +99,9 @@ jobs:
           node-version: "24"
       - name: Offline source deployment tests
         run: |
+          python3 -B tests/disk_maintenance_test.py
+          python3 -B tests/disk_live_test.py
+          python3 -B tests/release_history_test.py
           python3 tests/source_deployment_test.py
           python3 tests/source_download_test.py
           python3 -B tests/production_diagnostics_test.py

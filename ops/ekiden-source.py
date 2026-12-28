@@ -10,8 +10,10 @@ from pathlib import Path, PurePosixPath
 import re
 import resource
 import shutil
+import signal
 import secrets
 import stat
+import sys
 import time
 import subprocess
 import tarfile
@@ -27,6 +29,8 @@ TRUSTED_DOCKERFILE = Path("/etc/ekiden/source-Dockerfile")
 TOKEN = Path("/etc/ekiden/github-read-token")
 POLICY = Path("/usr/local/libexec/ekiden-source-policy.py")
 RUNTIME_MODE = Path("/etc/ekiden/runtime-v1.enabled")
+DISK_DIR = Path("/usr/local/libexec/ekiden-maintenance")
+DISK_MODULES = ("disk_inventory", "disk_maintenance", "disk_live")
 BUILDER = "ekiden-source"
 CONTAINER = "buildx_buildkit_ekiden-source0"
 MEMORY = 1536 * 1024 * 1024
@@ -613,10 +617,68 @@ def image_config_digest(api, tag, sha, directory):
         archive.unlink(missing_ok=True)
 
 
+def disk_available():
+    """Only an isolated dispatcher with a complete, root-managed install opts in."""
+    if not sys.flags.isolated:
+        return False
+    try:
+        for directory in (*reversed(DISK_DIR.parents), DISK_DIR):
+            info = directory.lstat()
+            if not stat.S_ISDIR(info.st_mode) or info.st_uid != 0 or info.st_mode & 0o022:
+                return False
+        for name in DISK_MODULES:
+            info = (DISK_DIR / (name + ".py")).lstat()
+            if (not stat.S_ISREG(info.st_mode) or info.st_nlink != 1
+                    or info.st_uid != 0 or info.st_mode & 0o022):
+                return False
+    except OSError:
+        return False
+    return True
+
+
+def disk_hook(api, stage, sha, record=None):
+    """Run inside the dispatcher's existing deployment lock, without changing sys.path."""
+    stopped = []
+
+    def interrupt(signum, frame):
+        stopped.append(signum)
+        api.interrupted(signum, frame)
+
+    try:
+        if not disk_available() or any(name in sys.modules for name in DISK_MODULES):
+            return
+        with contextlib.ExitStack() as cleanup, contextlib.redirect_stdout(None), contextlib.redirect_stderr(None):
+            # The existing healthy() converts Rejected into False. Preserve a
+            # real operator interrupt even when that check consumes its exception.
+            for sig in (signal.SIGHUP, signal.SIGTERM, signal.SIGINT):
+                previous = signal.getsignal(sig)
+                if previous is api.interrupted:
+                    cleanup.callback(signal.signal, sig, previous)
+                    signal.signal(sig, interrupt)
+            for name in DISK_MODULES:
+                path = DISK_DIR / (name + ".py")
+                spec = importlib.util.spec_from_file_location(name, path)
+                module = importlib.util.module_from_spec(spec)
+                cleanup.callback(sys.modules.pop, name, None)
+                sys.modules[name] = module
+                # Read only the verified sources, never a sibling package or cached bytecode.
+                exec(compile(path.read_bytes(), str(path), "exec"), module.__dict__)
+            module.on_deployment(api, stage, sha, record)
+    except Exception as error:
+        # Optional maintenance cannot acknowledge a deployment or expose private details.
+        if getattr(error, "code", None) == "OPERATION_INTERRUPTED":
+            raise
+    finally:
+        if stopped:
+            api.interrupted(stopped[0], None)
+
+
 def run(api, sha, build_only=False):
     fail(re.fullmatch(r"[0-9a-f]{40}", sha), "INVALID_SOURCE_SHA")
     fail(not (api.STATE / "current").exists() or (api.STATE / "current.json").exists(), "SOURCE_MIGRATION_REQUIRED")
-    fail(shutil.disk_usage(api.STATE).free >= MIN_DISK, "SOURCE_DISK_LOW")
+    maintain = not build_only and disk_available()
+    if not maintain:
+        fail(shutil.disk_usage(api.STATE).free >= MIN_DISK, "SOURCE_DISK_LOW")
     config = load_config()
     policy = load_policy()
     token = read_token()
@@ -625,15 +687,20 @@ def run(api, sha, build_only=False):
     api.stage("source_fetch")
     admit()
     verify_builder(api, config)
+    runtime = use_runtime()
+    if runtime:
+        with runtime_checks():
+            release = runtime_module("runtime_release").Release(
+                runtime_module("runtime_artifact"), runtime_module("runtime_delta"),
+                lambda path: policy.github_json(path, token), token, sha,
+                config["node_image"], TRUSTED_DOCKERFILE.read_bytes(), validate_lock)
+    if maintain:
+        disk_hook(api, "pre", sha)
+        fail(shutil.disk_usage(api.STATE).free >= MIN_DISK, "SOURCE_DISK_LOW")
     with tempfile.TemporaryDirectory(prefix="source-", dir=api.STATE / "source-builds") as temporary:
         directory = Path(temporary)
-        release = None
-        if use_runtime():
+        if runtime:
             with runtime_checks():
-                release = runtime_module("runtime_release").Release(
-                    runtime_module("runtime_artifact"), runtime_module("runtime_delta"),
-                    lambda path: policy.github_json(path, token), token, sha,
-                    config["node_image"], TRUSTED_DOCKERFILE.read_bytes(), validate_lock)
                 context = release.prepare(api.STATE, directory)
         else:
             archive = download_source(sha, directory, token)
@@ -663,7 +730,7 @@ def run(api, sha, build_only=False):
         api.engine("image", "tag", info["Id"], record["ref"])
         # Never publish or activate a superseded build, even if another run succeeded.
         admit()
-        if release:
+        if runtime:
             with runtime_checks():
                 fail(use_runtime(), "SOURCE_CONFIG_INVALID")
                 release.recheck()
@@ -676,4 +743,6 @@ def run(api, sha, build_only=False):
                 api.activate(record)
             except Exception:
                 raise SourceError("SOURCE_HEALTH_FAILED") from None
+            if maintain:
+                disk_hook(api, "post", sha, record)
             api.stage("source_complete")

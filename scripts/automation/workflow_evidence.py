@@ -1,5 +1,7 @@
 """Evaluate GitHub Actions evidence shared by the handoff, relay and supervisor."""
 
+from datetime import datetime
+
 REPO = "stagnantwater657/ekiden-database"
 WEB = f"https://github.com/{REPO}"
 FAILURES = {"failure", "cancelled", "timed_out", "action_required", "startup_failure", "stale"}
@@ -53,10 +55,103 @@ def run_state(row):
     return "unknown"
 
 
-def scope_state(row, branch, head):
+def recovery_pr(remote):
+    # A commit's checks can be shared by PRs against different base branches.
+    # Require the same unambiguous association on collection and on replay.
+    if not remote or "workflow_scope" not in remote:
+        return None
+    pr, candidates = remote.get("pr"), remote.get("branch_prs")
+    if (not isinstance(pr, dict) or not isinstance(candidates, list) or len(candidates) >= 100
+            or not all(isinstance(p, dict) and p.get("headRefOid") for p in candidates)):
+        return None
+    matches = [p for p in candidates if p["headRefOid"] == pr.get("headRefOid")]
+    if (len(matches) == 1 and positive_int(matches[0].get("number"))
+            and all(matches[0].get(k) == pr.get(k) for k in ("number", "state", "url", "baseRefName"))):
+        return pr
+    return None
+
+
+def merged_job_path(row, pr, branch, head):
+    """Only an explicit empty association on the exact merged PR can be repaired."""
+    run, attempt = row.get("databaseId"), row.get("runAttempt")
+    if (row.get("event") != "pull_request" or row.get("pullRequests") != []
+            or not positive_int(run) or not positive_int(attempt)
+            or row.get("repository") != REPO or row.get("headRepository") != REPO
+            or row.get("headBranch") != branch or row.get("headSha") != head
+            or row.get("url") != f"{WEB}/actions/runs/{run}"
+            or not isinstance(pr, dict) or pr.get("state") != "MERGED" or pr.get("isDraft") is not False
+            or pr.get("isCrossRepository") is not False or pr.get("baseRefName") != "main"
+            or pr.get("headRefName") != branch or pr.get("headRefOid") != head
+            or not positive_int(pr.get("number")) or not positive_int(row.get("taskPullRequest"))
+            or pr["number"] != row["taskPullRequest"] or pr.get("url") != f"{WEB}/pull/{pr['number']}"):
+        return None
+    try:
+        datetime.strptime(pr.get("mergedAt"), "%Y-%m-%dT%H:%M:%SZ")
+    except (TypeError, ValueError):
+        return None
+    checks = pr.get("statusCheckRollup")
+    if (not isinstance(checks, list) or not 0 < len(checks) < 100
+            or not any(isinstance(c, dict) and isinstance(c.get("detailsUrl"), str)
+                       and c["detailsUrl"].startswith(row["url"] + "/job/") for c in checks)):
+        return None
+    return f"repos/{REPO}/actions/runs/{run}/attempts/{attempt}/jobs?per_page=100"
+
+
+def job_evidence(response):
+    """Retain only matching fields, never steps, runner identities or logs."""
+    jobs = response.get("jobs") if isinstance(response, dict) else None
+    if not isinstance(jobs, list) or not all(isinstance(j, dict) for j in jobs):
+        return None
+    fields = ("id", "run_id", "run_attempt", "head_sha", "head_branch", "html_url",
+              "name", "workflow_name", "status", "conclusion")
+    return {"total_count": response.get("total_count"),
+            "jobs": [{field: j.get(field) for field in fields} for j in jobs]}
+
+
+def merged_jobs_match(row, pr, branch, head):
+    # Recheck the two independent sources on every archive read. A run link,
+    # a matching SHA or a cached success flag alone is not a PR association.
+    proof = row.get("jobEvidence")
+    if not isinstance(proof, dict) or not merged_job_path(row, pr, branch, head):
+        return False
+    jobs = proof.get("jobs")
+    if (not isinstance(jobs, list) or not positive_int(proof.get("total_count"))
+            or not 0 < len(jobs) == proof["total_count"] < 100):
+        return False
+    prefix = row["url"] + "/job/"
+    checks = {}
+    for check in pr["statusCheckRollup"]:
+        if not isinstance(check, dict):
+            return False
+        url = check.get("detailsUrl")
+        if isinstance(url, str) and url.startswith(prefix):
+            if check.get("__typename") != "CheckRun" or url in checks:
+                return False
+            checks[url] = check
+    for job in jobs:
+        if (not isinstance(job, dict) or not positive_int(job.get("id"))
+                or not positive_int(job.get("run_id")) or job["run_id"] != row["databaseId"]
+                or not positive_int(job.get("run_attempt")) or job["run_attempt"] != row["runAttempt"]
+                or job.get("head_sha") != head or job.get("head_branch") != branch
+                or job.get("html_url") != prefix + str(job["id"])):
+            return False
+        check = checks.pop(job["html_url"], None)
+        if (not check or not all(isinstance(job.get(k), str) and job[k].strip()
+                                 for k in ("name", "workflow_name", "status", "conclusion"))
+                or check.get("name") != job["name"]
+                or not check.get("workflowName") == job["workflow_name"] == row.get("name")
+                or job["status"] != "completed" or check.get("status") != "COMPLETED"
+                or check.get("conclusion") != job["conclusion"].upper()):
+            return False
+    return not checks
+
+
+def scope_state(row, branch, head, pr=None):
     """Classify rows before using their state or identity in a notification."""
     if not isinstance(row, dict):
         return "unknown"
+    if "jobEvidence" in row:
+        return "scoped" if merged_jobs_match(row, pr, branch, head) else "unknown"
     for key, expected in (("headBranch", branch), ("headSha", head),
                           ("headRepository", REPO), ("repository", REPO)):
         value = row.get(key)
@@ -84,7 +179,7 @@ def scope_state(row, branch, head):
     return "unknown"
 
 
-def workflow_facts(runs, branch, head):
+def workflow_facts(runs, branch, head, remote=None):
     """Return aggregate state and effective failed (run id, attempt) identities."""
     if not isinstance(runs, list):
         return "unknown", ()
@@ -97,8 +192,9 @@ def workflow_facts(runs, branch, head):
         return "unknown", ()
     states = set()
     latest = {}
+    pr = recovery_pr(remote)
     for row in runs:
-        scope = scope_state(row, branch, head)
+        scope = scope_state(row, branch, head, pr)
         if scope != "scoped":
             if scope == "unknown":
                 states.add("unknown")
@@ -129,9 +225,9 @@ def workflow_facts(runs, branch, head):
     return aggregate, tuple(sorted(failures))
 
 
-def workflow_ci(runs, branch, head):
+def workflow_ci(runs, branch, head, remote=None):
     """Phase C relay's existing interface to branch evidence."""
-    return workflow_facts(runs, branch, head)[0]
+    return workflow_facts(runs, branch, head, remote)[0]
 
 
 def scoped_receipt(remote):
@@ -171,7 +267,7 @@ def archived_ci(remote, task_id, branch, head):
                or (row.get("event") == "pull_request" and row.get("taskPullRequest") != number)
                for row in runs):
             return unverified
-    state, failures = workflow_facts(runs, branch, head)
+    state, failures = workflow_facts(runs, branch, head, remote)
     if state in ("failed", "pending"):
         return pr, pr_ci, (state, failures)
     # Early Phase B snapshots neither bound the source repository nor attested

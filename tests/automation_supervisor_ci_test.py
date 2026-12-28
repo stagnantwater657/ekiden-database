@@ -28,9 +28,16 @@ class WorkflowTests(unittest.TestCase):
                      "head_sha": self.head, "status": "completed", "conclusion": "success",
                      "pull_requests": []}, **changes)
 
-    def snapshot(self, rows, total=None, prs=()):
+    def snapshot(self, rows, total=None, prs=(), jobs=None):
         def response(root, args):
             if args[0] == "api":
+                if "/jobs?" in args[-1]:
+                    self.assertIsNotNone(jobs, "Unexpected job lookup")
+                    self.assertEqual(args, ["api", "--method", "GET",
+                                            f"repos/{REPO}/actions/runs/41/attempts/2/jobs?per_page=100"])
+                    if isinstance(jobs, ValueError):
+                        raise jobs
+                    return jobs
                 self.assertIn(f"repos/{REPO}/actions/runs?head_sha={self.head}", args[-1])
                 return {"workflow_runs": rows, "total_count": len(rows) if total is None else total}
             return list(prs) if "--head" in args else []
@@ -48,6 +55,145 @@ class WorkflowTests(unittest.TestCase):
         a = self.record(previous)
         b = self.record(following, 2)
         return changes_since([a, b], digest(a))["events"]
+
+    def merged_ci(self):
+        run = self.raw(41, 2, event="pull_request")
+        checks, jobs = [], []
+        for job_id, name in ((702, "lint"), (703, "test")):
+            url = f"{run['html_url']}/job/{job_id}"
+            checks.append({"__typename": "CheckRun", "detailsUrl": url, "name": name, "workflowName": "CI",
+                           "status": "COMPLETED", "conclusion": "SUCCESS"})
+            jobs.append(dict(id=job_id, run_id=41, run_attempt=2, html_url=url, head_sha=self.head,
+                             head_branch=self.branch, workflow_name="CI", name=name,
+                             status="completed", conclusion="success"))
+        pr = dict(self.pr, headRefName=self.branch, headRefOid=self.head, state="MERGED",
+                  isDraft=False, mergedAt="2026-03-20T10:02:03Z", statusCheckRollup=checks)
+        return run, pr, {"total_count": len(jobs), "jobs": jobs[::-1]}
+
+    def test_merged_pr_recovery_requires_archived_attempt_jobs(self):
+        self.spec["target"] = "merged"
+        run, pr, jobs = self.merged_ci()
+        # Recreate the old receipt without invoking the new job lookup.
+        old = self.snapshot([dict(run, pull_requests=[{"number": pr["number"]}])], prs=[pr])
+        old["runs"][0]["pullRequests"] = []
+        old["workflow_ci"] = "unknown"
+        self.assertEqual(self.record(old)["status"], "blocked")
+
+        remote = self.snapshot([run], prs=[pr], jobs=jobs)
+        self.assertEqual(remote["runs"][0]["pullRequests"], [])
+        self.assertEqual(remote["workflow_ci"], "passed")
+        self.assertEqual(archived_ci(remote, self.spec["task_id"], self.branch, self.head),
+                         (pr, "passed", ("passed", ())))
+        record = self.record(remote)
+        self.assertEqual(record["status"], "completed")
+        self.assertTrue(record["technical_complete"])
+        event, = self.delta(old, remote)
+        self.assertEqual((event["status"], event["workflow_ci"], event["failed_attempts"]),
+                         ("completed", "passed", []))
+        self.assertEqual(self.delta(remote, self.snapshot([run], prs=[pr], jobs=jobs)), [])
+
+        for changes in ({"detailsUrl": f"{WEB}/actions/runs/42/job/703"},
+                        {"detailsUrl": f"{WEB}/actions/runs/41/job/704"},
+                        {"detailsUrl": jobs["jobs"][0]["html_url"] + "?extra"},
+                        {"__typename": "StatusContext"}, {"workflowName": "other"}, {"name": "other"}):
+            with self.subTest(changes=changes):
+                tampered = copy.deepcopy(remote)
+                tampered["pr"]["statusCheckRollup"][1].update(changes)
+                self.assertEqual(self.record(tampered)["status"], "blocked")
+                observed = self.snapshot([run], prs=[tampered["pr"]], jobs=jobs)
+                self.assertEqual(self.record(observed)["status"], "blocked")
+        stale = copy.deepcopy(remote)
+        stale["runs"][0]["runAttempt"] += 1
+        self.assertEqual(self.record(stale)["status"], "blocked")
+        self.assertEqual(self.record(dict(old, workflow_ci="passed"))["status"], "blocked")
+
+    def test_merged_pr_job_lookup_never_overrides_source_or_explicit_membership(self):
+        run, pr, _ = self.merged_ci()
+        for changes in ({"state": "OPEN"}, {"state": "CLOSED"}, {"isDraft": True}, {"mergedAt": None},
+                        {"isCrossRepository": True}, {"headRefName": "other"}, {"headRefOid": "c" * 40},
+                        {"baseRefName": "release"}):
+            with self.subTest(changes=changes):
+                remote = self.snapshot([run], prs=[dict(pr, **changes)])
+                self.assertEqual(self.record(remote)["status"], "blocked")
+        missing = run.copy()
+        del missing["pull_requests"]
+        for row in (missing, dict(run, pull_requests=None)):
+            self.assertEqual(self.record(self.snapshot([row], prs=[pr]))["status"], "blocked")
+        other = dict(run, conclusion="failure", pull_requests=[{"number": 38}])
+        self.assertEqual(self.snapshot([other], prs=[pr])["workflow_ci"], "none")
+        for changes in ({"head_repository": {"full_name": "fork/repo"}}, {"head_branch": "other"},
+                        {"head_sha": "c" * 40}, {"event": "pull_request_target"}):
+            with self.subTest(changes=changes):
+                self.assertEqual(self.snapshot([dict(run, **changes)], prs=[pr])["workflow_ci"], "none")
+
+    def test_merged_pr_requires_unique_head_across_base_branches_and_archive(self):
+        run, pr, jobs = self.merged_ci()
+        other = dict(pr, number=38, url=f"{WEB}/pull/38", baseRefName="release")
+        ambiguous = self.snapshot([run], prs=[pr, other])  # No job lookup allowed.
+        self.assertEqual(self.record(ambiguous)["status"], "blocked")
+
+        remote = self.snapshot([run], prs=[pr], jobs=jobs)
+        self.assertEqual(self.record(remote)["status"], "completed")
+        original, = remote["branch_prs"]
+        different = dict(original, number=other["number"], url=other["url"])
+        for rows in ([], [different], [original, different]):
+            with self.subTest(branch_prs=rows):
+                self.assertEqual(self.record(dict(remote, branch_prs=rows))["status"], "blocked")
+
+    def test_merged_pr_job_lookup_error_does_not_hide_push_failure(self):
+        run, pr, _ = self.merged_ci()
+        unknown = self.snapshot([run], prs=[pr], jobs=ValueError("Jobs unavailable"))
+        self.assertEqual(self.record(unknown)["status"], "blocked")
+        push = self.raw(52, 3, conclusion="failure")
+        failed = self.snapshot([run, push], prs=[pr], jobs=ValueError("Jobs unavailable"))
+        self.assertEqual(self.record(failed)["status"], "failed")
+        event, = self.delta(unknown, failed)
+        self.assertEqual(event["workflow_ci"], "failed")
+        self.assertEqual(event["failed_attempts"], [{"run_id": 52, "attempt": 3}])
+
+    def test_merged_pr_requires_complete_consistent_attempt_jobs(self):
+        run, pr, jobs = self.merged_ci()
+        first, second = jobs["jobs"]
+        for changes in ({"id": 704}, {"run_id": 42}, {"run_attempt": 1}, {"head_sha": "c" * 40},
+                        {"head_branch": "other"}, {"workflow_name": "other"}, {"name": "other"},
+                        {"html_url": first["html_url"]}, {"status": "queued"}, {"conclusion": "failure"}):
+            with self.subTest(changes=changes):
+                response = dict(jobs, jobs=[first, dict(second, **changes)])
+                remote = self.snapshot([run], prs=[pr], jobs=response)
+                self.assertEqual(self.record(remote)["status"], "blocked")
+        for response in (dict(jobs, total_count=3), dict(jobs, jobs=[first, first]),
+                         dict(total_count=1, jobs=[first]), dict(total_count=0, jobs=[])):
+            with self.subTest(response=response):
+                self.assertEqual(self.record(self.snapshot([run], prs=[pr], jobs=response))["status"], "blocked")
+
+    def test_merged_pr_failure_retains_attempt_despite_successful_push(self):
+        run, pr, jobs = self.merged_ci()
+        passed = self.snapshot([run], prs=[pr], jobs=jobs)
+        run, pr, jobs = self.merged_ci()
+        run["conclusion"] = jobs["jobs"][0]["conclusion"] = "failure"
+        pr["statusCheckRollup"][1]["conclusion"] = "FAILURE"
+        failed = self.snapshot([self.raw(), run], prs=[pr], jobs=jobs)
+        self.assertEqual(self.record(failed)["status"], "failed")
+        event, = self.delta(passed, failed)
+        self.assertEqual(event["workflow_ci"], "failed")
+        self.assertEqual(event["failed_attempts"], [{"run_id": 41, "attempt": 2}])
+
+    def test_merged_pr_relay_agrees_with_archived_workflow(self):
+        import tempfile
+        from automation_phase_c_test import inputs
+        from relay_event import project
+        from task_store import publish
+
+        self.spec, self.obs = inputs()
+        self.branch, self.head = self.spec["branch"], self.obs["git"]["head"]
+        run, pr, jobs = self.merged_ci()
+        self.obs["github"] = self.snapshot([run], prs=[pr], jobs=jobs)
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            record = publish(root, lambda history: build_handoff(self.spec, self.obs, history))
+            _, _, (state, _) = archived_ci(record["github_status"], self.spec["task_id"], self.branch, self.head)
+            self.assertEqual(state, "passed")
+            self.assertEqual(project(root, record, digest(record))["ci"], state)
 
     def test_foreign_repository_or_head_branch_or_irrelevant_event_is_silent(self):
         clean = self.snapshot([])

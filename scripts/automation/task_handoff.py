@@ -15,7 +15,8 @@ sys.dont_write_bytecode = True
 from task_decision import build_handoff, text, validate_spec
 from task_store import check_id, digest as record_digest, load_history, publish, regular, restore
 
-from workflow_evidence import REPO, checks_state, scoped_runs, workflow_ci
+from workflow_evidence import (REPO, checks_state, job_evidence, merged_job_path,
+                               recovery_pr, scoped_runs, workflow_ci)
 
 BASE = "docs/automation"
 PRIVATE = BASE + "/.local"
@@ -240,19 +241,29 @@ def github_snapshot(root, spec, local):
         if not isinstance(values["branch_prs"], list) or len(values["branch_prs"]) >= 100:
             raise ValueError("Incomplete task pull request evidence")
         branches = [pr for pr in values["branch_prs"] if pr["isCrossRepository"] is False
-                    and pr["headRefName"] == local["branch"] and pr["baseRefName"] == "main"]
-        exact = [pr for pr in branches if pr["headRefOid"] == local["head"]]
+                    and pr["headRefName"] == local["branch"]]
+        exact = [pr for pr in branches if pr["baseRefName"] == "main" and pr["headRefOid"] == local["head"]]
         if len(exact) > 1:
             raise ValueError("Ambiguous task pull request")
         pr = next(iter(exact), None)
         runs = scoped_runs(values["runs"], pr)
         scope = {"repository": REPO, "task_id": spec["task_id"], "branch": local["branch"],
                  "head": local["head"], "total_count": values["runs"]["total_count"]}
-        result.update(runs=runs, workflow_scope=scope, workflow_ci=workflow_ci(runs, local["branch"], local["head"]),
+        result.update(runs=runs, workflow_scope=scope,
                       open_prs=values["open_prs"], issues=[values[f"issue_{n}"] for n in issue_numbers],
                       previous_pr=values.get("previous_pr"))
         result.update(available=True, pr=pr, ci=checks_state(pr), branch_prs=[
-            {"number":x["number"],"state":x["state"],"headRefOid":x["headRefOid"],"url":x["url"]} for x in branches])
+            {k:x[k] for k in ("number", "state", "headRefOid", "url", "baseRefName")} for x in branches])
+        candidate = recovery_pr(result)
+        for row in runs:
+            path = merged_job_path(row, candidate, local["branch"], local["head"])
+            if path:
+                try:
+                    row["jobEvidence"] = job_evidence(gh_json(root, ["api", "--method", "GET", path]))
+                except (OSError, ValueError, subprocess.SubprocessError):
+                    # Keep other runs' known failures, but never infer this association.
+                    row["jobEvidence"] = None
+        result["workflow_ci"] = workflow_ci(runs, local["branch"], local["head"], result)
     except (OSError, KeyError, TypeError, ValueError, AttributeError, subprocess.SubprocessError) as err:
         result["error"] = str(err)
     return result

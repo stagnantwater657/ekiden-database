@@ -10,6 +10,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 
 sys.dont_write_bytecode = True
 from task_decision import build_handoff, text, validate_spec
@@ -23,6 +24,7 @@ PRIVATE = BASE + "/.local"
 SOURCE_FILES = ("task_handoff.py", "task_decision.py", "task_store.py", "workflow_evidence.py")
 TEST = "tests/automation_phase_b_test.py"
 DEFAULT_TASK = PRIVATE + "/tasks/phase-c.json"
+GH_RETRY_DELAYS = (1, 2)
 
 
 def run(root, args, timeout=30):
@@ -202,12 +204,49 @@ def git_snapshot(root, spec):
             "fingerprint": sha(json.dumps(signed, sort_keys=True, ensure_ascii=True).encode())}
 
 
+def transient_gh_error(stderr):
+    """Classify locally. Never copy CLI diagnostics into the private archive."""
+    message = stderr.decode("utf-8", "replace").lower()
+    if re.search(r"rate[ -]?limit|retry[ -]?after|bad credentials|authenticat|permission denied|"
+                 r"forbidden|unauthorized|access denied|x509|certificate|context cancel{1,2}ed", message):
+        return False
+    statuses = re.findall(r"\bhttp(?:/\d(?:\.\d)?)?\s+(\d{3})\b", message)
+    if statuses:
+        return all(code in {"408", "500", "502", "503", "504"} for code in statuses)
+    return bool(re.search(
+        r"\beof\b|\btimeout\b|timed out|context deadline exceeded|connection (?:reset|refused|aborted)|"
+        r"forcibly closed by the remote host|broken pipe|network is unreachable|"
+        r"temporary failure in name resolution|no such host|error connecting to api\.github\.com", message))
+
+
 def gh_json(root, args):
-    selection = ["--hostname", "github.com"] if args[0] == "api" else ["--repo", REPO]
-    result = run(root, ["gh", *args, *selection], timeout=25)
-    if result.returncode:
-        raise ValueError(f"gh {args[0]} {args[1]} exited {result.returncode}")
-    return json.loads(result.stdout.decode("utf-8"))
+    # Retry one read, never a snapshot, a test suite, a publication or a write.
+    if args[:2] in (["pr", "list"], ["pr", "view"], ["issue", "view"]):
+        selection = ["--repo", REPO]
+        label = " ".join(args[:2])
+    elif len(args) == 4 and args[:3] == ["api", "--method", "GET"] and not args[3].startswith("-"):
+        selection = ["--hostname", "github.com"]
+        label = "api GET"
+    else:
+        raise ValueError("Unsupported GitHub handoff query")
+
+    for attempt, delay in enumerate((*GH_RETRY_DELAYS, None), start=1):
+        try:
+            result = run(root, ["gh", *args, *selection], timeout=25)
+        except (subprocess.TimeoutExpired, TimeoutError, ConnectionError):
+            reason = "transport timeout or disconnect"
+        except OSError:
+            raise ValueError(f"gh {label} could not start") from None
+        else:
+            if result.returncode == 0:
+                return json.loads(result.stdout.decode("utf-8"))
+            reason = f"exit {result.returncode}"
+            if result.returncode != 1 or not transient_gh_error(result.stderr):
+                break
+        if delay is None:
+            break
+        time.sleep(delay)
+    raise ValueError(f"gh {label} failed ({reason}, attempts={attempt})")
 
 
 def verify_origin(root):

@@ -1,8 +1,10 @@
 """Offline cross-component CI evidence tests. No GitHub writes or production data."""
 import copy
+import json
 from pathlib import Path
+from subprocess import CompletedProcess, TimeoutExpired
 import unittest
-from unittest.mock import patch
+from unittest.mock import call, patch
 
 from automation_phase_b_test import accepted_inputs
 from supervisor_review import changes_since
@@ -69,6 +71,95 @@ class WorkflowTests(unittest.TestCase):
         pr = dict(self.pr, headRefName=self.branch, headRefOid=self.head, state="MERGED",
                   isDraft=False, mergedAt="2026-03-20T10:02:03Z", statusCheckRollup=checks)
         return run, pr, {"total_count": len(jobs), "jobs": jobs[::-1]}
+
+    def test_gh_retries_transient_read_failures(self):
+        errors = [b'Post "https://api.github.com/graphql": EOF', b"read: connection reset by peer",
+                  b"net/http: TLS handshake timeout"]
+        errors.extend(f"gh: request failed (HTTP {code})".encode() for code in (408, 500, 502, 503, 504))
+        for args in (["pr", "list", "--json", "number"], ["pr", "view", "37", "--json", "number"],
+                     ["issue", "view", "42", "--json", "number"],
+                     ["api", "--method", "GET", f"repos/{REPO}/actions/runs"]):
+            selection = ["--hostname", "github.com"] if args[0] == "api" else ["--repo", REPO]
+            cmd = ["gh", *args, *selection]
+            success = CompletedProcess(cmd, 0, b'{"number": 37}', b"")
+            failures = [CompletedProcess(cmd, 1, b"", err) for err in errors] + [TimeoutExpired(cmd, 25)]
+            for failure in failures:
+                with self.subTest(args=args, failure=failure), patch.object(task_handoff.time, "sleep") as sleep, \
+                        patch.object(task_handoff, "run", side_effect=[failure, success]) as run:
+                    self.assertEqual(task_handoff.gh_json(Path("."), args), {"number": 37})
+                    self.assertEqual(run.call_args_list, [call(Path("."), cmd, timeout=25)] * 2)
+                    sleep.assert_called_once_with(1)
+
+    def test_gh_stops_on_permanent_errors_invalid_json_and_cancellation(self):
+        args = ["pr", "list", "--json", "number"]
+        errors = [b"API rate limit exceeded", b"permission denied", b"x509: certificate signed by unknown authority",
+                  b"gh: retry after 30 seconds (HTTP 503)", b"gh: Retry-After: 30 (HTTP 503)", b"unknown error"]
+        errors.extend(f"gh: request failed (HTTP {code})".encode() for code in (401, 403, 404, 422, 429))
+        failures = [CompletedProcess(args, 1, b"", err) for err in errors]
+        failures.extend([CompletedProcess(args, 0, b"invalid JSON", b"EOF"),
+                         CompletedProcess(args, 2, b"", b"EOF"), KeyboardInterrupt()])
+        for failure in failures:
+            with self.subTest(failure=failure), patch.object(task_handoff.time, "sleep") as sleep, \
+                    patch.object(task_handoff, "run", side_effect=[failure]) as run:
+                with self.assertRaises(KeyboardInterrupt if isinstance(failure, KeyboardInterrupt) else ValueError):
+                    task_handoff.gh_json(Path("."), args)
+                run.assert_called_once()
+                sleep.assert_not_called()
+
+    def test_gh_rejects_write_commands_before_execution(self):
+        for args in (["api", "--method", "POST", f"repos/{REPO}/issues"], ["pr", "merge", "37"],
+                     ["api", "--method", "GET", "-XPOST"]):
+            with self.subTest(args=args), patch.object(task_handoff, "run") as run, \
+                    patch.object(task_handoff.time, "sleep") as sleep:
+                with self.assertRaises(ValueError):
+                    task_handoff.gh_json(Path("."), args)
+                run.assert_not_called()
+                sleep.assert_not_called()
+
+    def test_gh_exhausted_timeouts_are_bounded_and_redacted(self):
+        args = ["issue", "view", "42", "--json", "number"]
+        errors = [TimeoutExpired(args, 25, stderr=b"private-diagnostic") for _ in range(3)]
+        with patch.object(task_handoff.time, "sleep") as sleep, \
+                patch.object(task_handoff, "run", side_effect=errors) as run:
+            with self.assertRaises(ValueError) as raised:
+                task_handoff.gh_json(Path("."), args)
+            self.assertNotIn("private-diagnostic", str(raised.exception))
+            self.assertEqual(run.call_count, 3)
+            self.assertEqual(sleep.call_args_list, [call(1), call(2)])
+
+    def test_snapshot_retries_only_the_failed_query_and_keeps_known_failures(self):
+        self.spec["target"] = "merged"
+        run, pr, jobs = self.merged_ci()
+        for query, failures, expected in (("runs", 2, "completed"), ("runs", 3, "blocked"),
+                                          ("jobs", 2, "completed"), ("jobs", 3, "failed")):
+            rows = [run]
+            if expected == "failed":
+                rows.append(self.raw(52, 3, conclusion="failure"))
+            responses = {"branch": [pr], "open": [], "runs": {"workflow_runs": rows, "total_count": len(rows)},
+                         "jobs": jobs}
+            calls = []
+
+            def response(root, cmd, timeout):
+                self.assertEqual(timeout, 25)
+                if cmd[1] == "api":
+                    key = "jobs" if "/jobs?" in cmd[4] else "runs"
+                else:
+                    key = "branch" if "--head" in cmd else "open"
+                calls.append(key)
+                if key == query and calls.count(key) <= failures:
+                    return CompletedProcess(cmd, 1, b"", b"gh: private-diagnostic (HTTP 503)")
+                return CompletedProcess(cmd, 0, json.dumps(responses[key]).encode(), b"")
+
+            with self.subTest(query=query, failures=failures), patch.object(task_handoff.time, "sleep") as sleep, \
+                    patch.object(task_handoff, "run", side_effect=response), \
+                    patch.object(task_handoff, "git", return_value=(WEB + ".git").encode()):
+                remote = task_handoff.github_snapshot(Path("."), self.spec, self.obs["git"])
+                record = self.record(remote)
+                self.assertEqual(record["status"], expected)
+                self.assertNotIn("private-diagnostic", json.dumps(record))
+                self.assertEqual(sleep.call_args_list, [call(1), call(2)])
+                queries = ["branch", "open", "runs"] + ([] if expected == "blocked" else ["jobs"])
+                self.assertCountEqual(calls, queries + [query, query])
 
     def test_merged_pr_recovery_requires_archived_attempt_jobs(self):
         self.spec["target"] = "merged"

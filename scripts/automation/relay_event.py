@@ -225,7 +225,7 @@ def project(base, record, source_digest):
     if status != "blocked" or accepted:
         require(verified is accepted and evaluated == status, "Status differs from the archived evidence")
     pr, ci = remote["pr"], remote["ci"]
-    branch_ci = workflow_ci(remote.get("runs"), branch, head)
+    branch_ci = workflow_ci(remote.get("runs"), branch, head, remote)
     if "workflow_ci" in remote:
         require(remote["workflow_ci"] == branch_ci, "Branch CI differs from archived workflow runs")
     if pr is not None:

@@ -46,6 +46,12 @@ CLI 已保存 JSONL 时，可在任务单登记 `cli_thread_id`，并给已知�
 
 对于要求 PR 或合并的任务，先冻结静态任务单和实际交付，再在同一 HEAD 上取指纹和收签。相对 HEAD 只更新回合事件、角色状态/回报和签收，且未暂存时，采集器如实列入 `git.receipt_changes`。重新分配文件、修改授权或实现、暂存任务单都会重新触发交付检查。`finish` 正常退出表示交接已成功落盘；调用方应读 `status`、`reason`、`technical_complete` 决定停在哪里。
 
+### 合并后工作流缺少 PR 关联
+
+优先使用 GitHub 工作流记录里的 PR 编号。仅当同仓库、同分支、同提交的唯一 PR 已合并到 main，且对应的 `pull_request` 运行明确返回 `pull_requests: []` 时，才按运行编号和尝试次数[只读查询本次作业](https://docs.github.com/en/rest/actions/workflow-jobs#list-jobs-for-a-workflow-run-attempt)。逐项比对 PR 检查详情链接、作业编号、工作流名、作业名、分支、提交与执行结果。失败和进行中的检查仍按原规则处理。缺字段、归属冲突、列表不全或无法核实时不认定通过。
+
+私有交接保留原始空列表和精简的作业证据，排除步骤、运行器信息与日志。恢复旧任务时，在原任务工作树用修复后的 `task_handoff.py` 对原私有目录执行 `finish`，再用 `show` 复读。新证据追加到历史，已有快照保持原样。单独执行 `show` 不联网补证。Supervisor 和 Relay 使用同一组证据重新核对归属。
+
 ## 文件、验证与边界
 
 - [任务单](tasks/phase-b.json)保存本轮输入、实际委派和签收。最新交接在 `task-handoff.json`；`history/` 保存历次事实，`outbox/` 保存每个来源任务最多一份的提案。运行 `show` 可在新会话直接获得可复制全文。

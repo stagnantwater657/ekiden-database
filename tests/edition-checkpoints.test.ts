@@ -109,3 +109,17 @@ test("archive ranks come from the correct checkpoint, including a pre-withdrawal
   assert.ok(outbound.rows.some(r => r.cumulative.timeSeconds));
   assert.ok(outbound.rows.every(r => r.cumulative.rank === null));
 });
+
+test("history checkpoint JSON retains exact rank and time pairs", () => {
+  assert.match(checkpoints.reviewedAt, /^\d{4}-\d{2}-\d{2}$/);
+  const validEditions = new Set(archive.editions.map(e => e.id));
+  for (const [editionId, points] of Object.entries(checkpoints.editions)) {
+    assert.ok(validEditions.has(editionId), editionId);
+    for (const [id, pair] of Object.entries(points)) {
+      assert.ok(Array.isArray(pair) && pair.length === 2, id);
+      const [place, seconds] = pair;
+      assert.ok(place === null || (Number.isInteger(place) && place > 0), id);
+      assert.ok(Number.isInteger(seconds) && seconds > 0, id);
+    }
+  }
+});

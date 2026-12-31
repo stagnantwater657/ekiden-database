@@ -154,8 +154,10 @@ test("committed coverage report is reproducible and every result is counted once
   assert.deepEqual(JSON.parse(readFileSync(new URL("../data/reports/presentation.json",import.meta.url),"utf8")),report);
   assert.equal(report.totals.editions,22);
   assert.equal(report.totals.results,4084);
-  assert.equal(report.totals.priorRecordsVerified,144);
-  assert.equal(report.totals.priorRecordsUnverified,32);
+  assert.equal(report.totals.officialCumulative,4068);
+  assert.equal(report.totals.missingCumulative,16);
+  assert.equal(report.totals.priorRecordsVerified,176);
+  assert.equal(report.totals.priorRecordsUnverified,0);
   for (const year of [2019, 2020, 2021, 2022]) {
     const row = report.editions.find((edition) => edition.editionId === `all-japan-${year}`)!;
     assert.equal(row.cumulative.official, row.results);

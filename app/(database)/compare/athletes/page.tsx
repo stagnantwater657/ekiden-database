@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { canonicalAthleteId } from "../../../../lib/athlete-merges";
+import { publishedAthleteId } from "../../../../lib/published-cards";
 import CompareAthletes from "../../../../components/compare-athletes";
 import { compareAthletes } from "../../../../lib/compare-athletes";
 import type { QueryParams } from "../../../../lib/query";
@@ -13,7 +13,7 @@ export default async function CompareAthletesPage({ searchParams }: { searchPara
   const data = compareAthletes(db, params, asOf);
   for (const side of ["left", "right"] as const) {
     const requested = params[side];
-    if (requested && (typeof requested !== "string" || canonicalAthleteId(requested.trim()) !== data[side].id)) {
+    if (requested && (typeof requested !== "string" || publishedAthleteId(db, requested.trim()) !== data[side].id)) {
       return <>
         <div className="race-title"><h1>选手对比</h1></div>
         <section className="race-panel race-empty">选手未收录、身份待核或双方为同一人。

@@ -1,18 +1,90 @@
 {
   "editionId": "hakone-2021",
-  "reviewedAt": "2026-12-20",
+  "reviewedAt": "2026-12-30",
   "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9",
   "sourceId": "hakone-2021-results",
   "cumulativeRankingBasis": "official-overall-elapsed",
   "cumulative": [
     {
+      "resultId": "hk21-result-08-1",
+      "entryId": "hk21-entry-08",
+      "timeSeconds": 3827,
+      "rank": 15,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 8 駒澤大学 · 総合順位 15 · 総合タイム 1:03:47",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-08-2",
+      "entryId": "hk21-entry-08",
+      "timeSeconds": 7874,
+      "rank": 8,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 8 駒澤大学 · 総合順位 8 · 総合タイム 2:11:14",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-08-3",
+      "entryId": "hk21-entry-08",
+      "timeSeconds": 11616,
+      "rank": 3,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 8 駒澤大学 · 総合順位 3 · 総合タイム 3:13:36",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-08-4",
+      "entryId": "hk21-entry-08",
+      "timeSeconds": 15465,
+      "rank": 2,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 8 駒澤大学 · 総合順位 2 · 総合タイム 4:17:45",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-08-5",
       "entryId": "hk21-entry-08",
       "timeSeconds": 19829,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 1, 駒澤大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 3,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 8 駒澤大学 · 総合順位 3 · 総合タイム 5:30:29 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 1, 駒澤大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-08-6",
+      "entryId": "hk21-entry-08",
+      "timeSeconds": 23285,
+      "rank": 2,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 8 駒澤大学 · 総合順位 2 · 総合タイム 6:28:05",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-08-7",
+      "entryId": "hk21-entry-08",
+      "timeSeconds": 27120,
+      "rank": 2,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 8 駒澤大学 · 総合順位 2 · 総合タイム 7:32:00",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-08-8",
+      "entryId": "hk21-entry-08",
+      "timeSeconds": 31008,
+      "rank": 2,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 8 駒澤大学 · 総合順位 2 · 総合タイム 8:36:48",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-08-9",
+      "entryId": "hk21-entry-08",
+      "timeSeconds": 35212,
+      "rank": 2,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 8 駒澤大学 · 総合順位 2 · 総合タイム 9:46:52",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-08-10",
@@ -24,13 +96,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-09-1",
+      "entryId": "hk21-entry-09",
+      "timeSeconds": 3795,
+      "rank": 3,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 9 創価大学 · 総合順位 3 · 総合タイム 1:03:15",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-09-2",
+      "entryId": "hk21-entry-09",
+      "timeSeconds": 7833,
+      "rank": 2,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 9 創価大学 · 総合順位 2 · 総合タイム 2:10:33",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-09-3",
+      "entryId": "hk21-entry-09",
+      "timeSeconds": 11594,
+      "rank": 2,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 9 創価大学 · 総合順位 2 · 総合タイム 3:13:14",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-09-4",
+      "entryId": "hk21-entry-09",
+      "timeSeconds": 15363,
+      "rank": 1,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 9 創価大学 · 総合順位 1 · 総合タイム 4:16:03",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-09-5",
       "entryId": "hk21-entry-09",
       "timeSeconds": 19688,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 2, 創価大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 1,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 9 創価大学 · 総合順位 1 · 総合タイム 5:28:08 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 2, 創価大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-09-6",
+      "entryId": "hk21-entry-09",
+      "timeSeconds": 23217,
+      "rank": 1,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 9 創価大学 · 総合順位 1 · 総合タイム 6:26:57",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-09-7",
+      "entryId": "hk21-entry-09",
+      "timeSeconds": 27009,
+      "rank": 1,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 9 創価大学 · 総合順位 1 · 総合タイム 7:30:09",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-09-8",
+      "entryId": "hk21-entry-09",
+      "timeSeconds": 30919,
+      "rank": 1,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 9 創価大学 · 総合順位 1 · 総合タイム 8:35:19",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-09-9",
+      "entryId": "hk21-entry-09",
+      "timeSeconds": 35013,
+      "rank": 1,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 9 創価大学 · 総合順位 1 · 総合タイム 9:43:33",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-09-10",
@@ -42,13 +186,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-10-1",
+      "entryId": "hk21-entry-10",
+      "timeSeconds": 3804,
+      "rank": 9,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 10 東洋大学 · 総合順位 9 · 総合タイム 1:03:24",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-10-2",
+      "entryId": "hk21-entry-10",
+      "timeSeconds": 7839,
+      "rank": 5,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 10 東洋大学 · 総合順位 5 · 総合タイム 2:10:39",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-10-3",
+      "entryId": "hk21-entry-10",
+      "timeSeconds": 11674,
+      "rank": 5,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 10 東洋大学 · 総合順位 5 · 総合タイム 3:14:34",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-10-4",
+      "entryId": "hk21-entry-10",
+      "timeSeconds": 15493,
+      "rank": 5,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 10 東洋大学 · 総合順位 5 · 総合タイム 4:18:13",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-10-5",
       "entryId": "hk21-entry-10",
       "timeSeconds": 19822,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 3, 東洋大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 2,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 10 東洋大学 · 総合順位 2 · 総合タイム 5:30:22 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 3, 東洋大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-10-6",
+      "entryId": "hk21-entry-10",
+      "timeSeconds": 23427,
+      "rank": 4,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 10 東洋大学 · 総合順位 4 · 総合タイム 6:30:27",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-10-7",
+      "entryId": "hk21-entry-10",
+      "timeSeconds": 27321,
+      "rank": 4,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 10 東洋大学 · 総合順位 4 · 総合タイム 7:35:21",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-10-8",
+      "entryId": "hk21-entry-10",
+      "timeSeconds": 31176,
+      "rank": 3,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 10 東洋大学 · 総合順位 3 · 総合タイム 8:39:36",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-10-9",
+      "entryId": "hk21-entry-10",
+      "timeSeconds": 35384,
+      "rank": 3,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 10 東洋大学 · 総合順位 3 · 総合タイム 9:49:44",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-10-10",
@@ -60,13 +276,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-01-1",
+      "entryId": "hk21-entry-01",
+      "timeSeconds": 3798,
+      "rank": 6,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 6 · 総合タイム 1:03:18",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-01-2",
+      "entryId": "hk21-entry-01",
+      "timeSeconds": 7907,
+      "rank": 13,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 13 · 総合タイム 2:11:47",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-01-3",
+      "entryId": "hk21-entry-01",
+      "timeSeconds": 11795,
+      "rank": 11,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 11 · 総合タイム 3:16:35",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-01-4",
+      "entryId": "hk21-entry-01",
+      "timeSeconds": 15584,
+      "rank": 10,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 10 · 総合タイム 4:19:44",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-01-5",
       "entryId": "hk21-entry-01",
       "timeSeconds": 20143,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 4, 青山学院大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 12,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 12 · 総合タイム 5:35:43 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 4, 青山学院大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-01-6",
+      "entryId": "hk21-entry-01",
+      "timeSeconds": 23636,
+      "rank": 10,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 10 · 総合タイム 6:33:56",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-01-7",
+      "entryId": "hk21-entry-01",
+      "timeSeconds": 27430,
+      "rank": 7,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 7 · 総合タイム 7:37:10",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-01-8",
+      "entryId": "hk21-entry-01",
+      "timeSeconds": 31299,
+      "rank": 5,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 5 · 総合タイム 8:41:39",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-01-9",
+      "entryId": "hk21-entry-01",
+      "timeSeconds": 35459,
+      "rank": 4,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 4 · 総合タイム 9:50:59",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-01-10",
@@ -78,13 +366,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-02-1",
+      "entryId": "hk21-entry-02",
+      "timeSeconds": 3785,
+      "rank": 2,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 2 東海大学 · 総合順位 2 · 総合タイム 1:03:05",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-02-2",
+      "entryId": "hk21-entry-02",
+      "timeSeconds": 7835,
+      "rank": 3,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 2 東海大学 · 総合順位 3 · 総合タイム 2:10:35",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-02-3",
+      "entryId": "hk21-entry-02",
+      "timeSeconds": 11560,
+      "rank": 1,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 2 東海大学 · 総合順位 1 · 総合タイム 3:12:40",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-02-4",
+      "entryId": "hk21-entry-02",
+      "timeSeconds": 15503,
+      "rank": 6,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 2 東海大学 · 総合順位 6 · 総合タイム 4:18:23",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-02-5",
       "entryId": "hk21-entry-02",
       "timeSeconds": 19895,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 5, 東海大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 5,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 2 東海大学 · 総合順位 5 · 総合タイム 5:31:35 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 5, 東海大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-02-6",
+      "entryId": "hk21-entry-02",
+      "timeSeconds": 23420,
+      "rank": 3,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 2 東海大学 · 総合順位 3 · 総合タイム 6:30:20",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-02-7",
+      "entryId": "hk21-entry-02",
+      "timeSeconds": 27275,
+      "rank": 3,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 2 東海大学 · 総合順位 3 · 総合タイム 7:34:35",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-02-8",
+      "entryId": "hk21-entry-02",
+      "timeSeconds": 31273,
+      "rank": 4,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 2 東海大学 · 総合順位 4 · 総合タイム 8:41:13",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-02-9",
+      "entryId": "hk21-entry-02",
+      "timeSeconds": 35495,
+      "rank": 5,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 2 東海大学 · 総合順位 5 · 総合タイム 9:51:35",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-02-10",
@@ -96,13 +456,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-07-1",
+      "entryId": "hk21-entry-07",
+      "timeSeconds": 3797,
+      "rank": 5,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 7 早稲田大学 · 総合順位 5 · 総合タイム 1:03:17",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-07-2",
+      "entryId": "hk21-entry-07",
+      "timeSeconds": 7894,
+      "rank": 10,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 7 早稲田大学 · 総合順位 10 · 総合タイム 2:11:34",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-07-3",
+      "entryId": "hk21-entry-07",
+      "timeSeconds": 11703,
+      "rank": 8,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 7 早稲田大学 · 総合順位 8 · 総合タイム 3:15:03",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-07-4",
+      "entryId": "hk21-entry-07",
+      "timeSeconds": 15486,
+      "rank": 3,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 7 早稲田大学 · 総合順位 3 · 総合タイム 4:18:06",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-07-5",
       "entryId": "hk21-entry-07",
       "timeSeconds": 20112,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 6, 早稲田大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 11,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 7 早稲田大学 · 総合順位 11 · 総合タイム 5:35:12 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 6, 早稲田大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-07-6",
+      "entryId": "hk21-entry-07",
+      "timeSeconds": 23647,
+      "rank": 11,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 7 早稲田大学 · 総合順位 11 · 総合タイム 6:34:07",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-07-7",
+      "entryId": "hk21-entry-07",
+      "timeSeconds": 27509,
+      "rank": 10,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 7 早稲田大学 · 総合順位 10 · 総合タイム 7:38:29",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-07-8",
+      "entryId": "hk21-entry-07",
+      "timeSeconds": 31404,
+      "rank": 9,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 7 早稲田大学 · 総合順位 9 · 総合タイム 8:43:24",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-07-9",
+      "entryId": "hk21-entry-07",
+      "timeSeconds": 35572,
+      "rank": 7,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 7 早稲田大学 · 総合順位 7 · 総合タイム 9:52:52",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-07-10",
@@ -114,13 +546,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-11-1",
+      "entryId": "hk21-entry-11",
+      "timeSeconds": 3811,
+      "rank": 10,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 11 順天堂大学 · 総合順位 10 · 総合タイム 1:03:31",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-11-2",
+      "entryId": "hk21-entry-11",
+      "timeSeconds": 7896,
+      "rank": 11,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 11 順天堂大学 · 総合順位 11 · 総合タイム 2:11:36",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-11-3",
+      "entryId": "hk21-entry-11",
+      "timeSeconds": 11701,
+      "rank": 7,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 11 順天堂大学 · 総合順位 7 · 総合タイム 3:15:01",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-11-4",
+      "entryId": "hk21-entry-11",
+      "timeSeconds": 15516,
+      "rank": 7,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 11 順天堂大学 · 総合順位 7 · 総合タイム 4:18:36",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-11-5",
       "entryId": "hk21-entry-11",
       "timeSeconds": 20011,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 7, 順天堂大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 7,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 11 順天堂大学 · 総合順位 7 · 総合タイム 5:33:31 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 7, 順天堂大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-11-6",
+      "entryId": "hk21-entry-11",
+      "timeSeconds": 23497,
+      "rank": 5,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 11 順天堂大学 · 総合順位 5 · 総合タイム 6:31:37",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-11-7",
+      "entryId": "hk21-entry-11",
+      "timeSeconds": 27417,
+      "rank": 6,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 11 順天堂大学 · 総合順位 6 · 総合タイム 7:36:57",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-11-8",
+      "entryId": "hk21-entry-11",
+      "timeSeconds": 31349,
+      "rank": 6,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 11 順天堂大学 · 総合順位 6 · 総合タイム 8:42:29",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-11-9",
+      "entryId": "hk21-entry-11",
+      "timeSeconds": 35586,
+      "rank": 8,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 11 順天堂大学 · 総合順位 8 · 総合タイム 9:53:06",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-11-10",
@@ -132,13 +636,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-04-1",
+      "entryId": "hk21-entry-04",
+      "timeSeconds": 3815,
+      "rank": 13,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 4 帝京大学 · 総合順位 13 · 総合タイム 1:03:35",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-04-2",
+      "entryId": "hk21-entry-04",
+      "timeSeconds": 7911,
+      "rank": 14,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 4 帝京大学 · 総合順位 14 · 総合タイム 2:11:51",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-04-3",
+      "entryId": "hk21-entry-04",
+      "timeSeconds": 11687,
+      "rank": 6,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 4 帝京大学 · 総合順位 6 · 総合タイム 3:14:47",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-04-4",
+      "entryId": "hk21-entry-04",
+      "timeSeconds": 15527,
+      "rank": 8,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 4 帝京大学 · 総合順位 8 · 総合タイム 4:18:47",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-04-5",
       "entryId": "hk21-entry-04",
       "timeSeconds": 19839,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 8, 帝京大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 4,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 4 帝京大学 · 総合順位 4 · 総合タイム 5:30:39 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 8, 帝京大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-04-6",
+      "entryId": "hk21-entry-04",
+      "timeSeconds": 23630,
+      "rank": 9,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 4 帝京大学 · 総合順位 9 · 総合タイム 6:33:50",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-04-7",
+      "entryId": "hk21-entry-04",
+      "timeSeconds": 27498,
+      "rank": 9,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 4 帝京大学 · 総合順位 9 · 総合タイム 7:38:18",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-04-8",
+      "entryId": "hk21-entry-04",
+      "timeSeconds": 31404,
+      "rank": 9,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 4 帝京大学 · 総合順位 9 · 総合タイム 8:43:24",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-04-9",
+      "entryId": "hk21-entry-04",
+      "timeSeconds": 35569,
+      "rank": 6,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 4 帝京大学 · 総合順位 6 · 総合タイム 9:52:49",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-04-10",
@@ -150,13 +726,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-03-1",
+      "entryId": "hk21-entry-03",
+      "timeSeconds": 3812,
+      "rank": 12,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 3 國學院大學 · 総合順位 12 · 総合タイム 1:03:32",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-03-2",
+      "entryId": "hk21-entry-03",
+      "timeSeconds": 7966,
+      "rank": 15,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 3 國學院大學 · 総合順位 15 · 総合タイム 2:12:46",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-03-3",
+      "entryId": "hk21-entry-03",
+      "timeSeconds": 11800,
+      "rank": 12,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 3 國學院大學 · 総合順位 12 · 総合タイム 3:16:40",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-03-4",
+      "entryId": "hk21-entry-03",
+      "timeSeconds": 15687,
+      "rank": 12,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 3 國學院大學 · 総合順位 12 · 総合タイム 4:21:27",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-03-5",
       "entryId": "hk21-entry-03",
       "timeSeconds": 20092,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 9, 國學院大學, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 9,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 3 國學院大學 · 総合順位 9 · 総合タイム 5:34:52 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 9, 國學院大學, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-03-6",
+      "entryId": "hk21-entry-03",
+      "timeSeconds": 23611,
+      "rank": 8,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 3 國學院大學 · 総合順位 8 · 総合タイム 6:33:31",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-03-7",
+      "entryId": "hk21-entry-03",
+      "timeSeconds": 27468,
+      "rank": 8,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 3 國學院大學 · 総合順位 8 · 総合タイム 7:37:48",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-03-8",
+      "entryId": "hk21-entry-03",
+      "timeSeconds": 31387,
+      "rank": 8,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 3 國學院大學 · 総合順位 8 · 総合タイム 8:43:07",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-03-9",
+      "entryId": "hk21-entry-03",
+      "timeSeconds": 35647,
+      "rank": 9,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 3 國學院大學 · 総合順位 9 · 総合タイム 9:54:07",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-03-10",
@@ -168,13 +816,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-05-1",
+      "entryId": "hk21-entry-05",
+      "timeSeconds": 3825,
+      "rank": 14,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 14 · 総合タイム 1:03:45",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-05-2",
+      "entryId": "hk21-entry-05",
+      "timeSeconds": 7774,
+      "rank": 1,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 1 · 総合タイム 2:09:34",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-05-3",
+      "entryId": "hk21-entry-05",
+      "timeSeconds": 11620,
+      "rank": 4,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 4 · 総合タイム 3:13:40",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-05-4",
+      "entryId": "hk21-entry-05",
+      "timeSeconds": 15490,
+      "rank": 4,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 4 · 総合タイム 4:18:10",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-05-5",
       "entryId": "hk21-entry-05",
       "timeSeconds": 19926,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 10, 東京国際大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 6,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 6 · 総合タイム 5:32:06 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 10, 東京国際大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-05-6",
+      "entryId": "hk21-entry-05",
+      "timeSeconds": 23595,
+      "rank": 7,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 7 · 総合タイム 6:33:15",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-05-7",
+      "entryId": "hk21-entry-05",
+      "timeSeconds": 27385,
+      "rank": 5,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 5 · 総合タイム 7:36:25",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-05-8",
+      "entryId": "hk21-entry-05",
+      "timeSeconds": 31373,
+      "rank": 7,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 7 · 総合タイム 8:42:53",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-05-9",
+      "entryId": "hk21-entry-05",
+      "timeSeconds": 35660,
+      "rank": 10,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 10 · 総合タイム 9:54:20",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-05-10",
@@ -186,13 +906,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-06-1",
+      "entryId": "hk21-entry-06",
+      "timeSeconds": 3846,
+      "rank": 16,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 6 明治大学 · 総合順位 16 · 総合タイム 1:04:06",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-06-2",
+      "entryId": "hk21-entry-06",
+      "timeSeconds": 8034,
+      "rank": 17,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 6 明治大学 · 総合順位 17 · 総合タイム 2:13:54",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-06-3",
+      "entryId": "hk21-entry-06",
+      "timeSeconds": 11917,
+      "rank": 17,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 6 明治大学 · 総合順位 17 · 総合タイム 3:18:37",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-06-4",
+      "entryId": "hk21-entry-06",
+      "timeSeconds": 15749,
+      "rank": 14,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 6 明治大学 · 総合順位 14 · 総合タイム 4:22:29",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-06-5",
       "entryId": "hk21-entry-06",
       "timeSeconds": 20163,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 11, 明治大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 14,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 6 明治大学 · 総合順位 14 · 総合タイム 5:36:03 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 11, 明治大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-06-6",
+      "entryId": "hk21-entry-06",
+      "timeSeconds": 23749,
+      "rank": 13,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 6 明治大学 · 総合順位 13 · 総合タイム 6:35:49",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-06-7",
+      "entryId": "hk21-entry-06",
+      "timeSeconds": 27633,
+      "rank": 13,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 6 明治大学 · 総合順位 13 · 総合タイム 7:40:33",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-06-8",
+      "entryId": "hk21-entry-06",
+      "timeSeconds": 31472,
+      "rank": 12,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 6 明治大学 · 総合順位 12 · 総合タイム 8:44:32",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-06-9",
+      "entryId": "hk21-entry-06",
+      "timeSeconds": 35698,
+      "rank": 11,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 6 明治大学 · 総合順位 11 · 総合タイム 9:54:58",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-06-10",
@@ -204,13 +996,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-12-1",
+      "entryId": "hk21-entry-12",
+      "timeSeconds": 3857,
+      "rank": 17,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 17 · 総合タイム 1:04:17",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-12-2",
+      "entryId": "hk21-entry-12",
+      "timeSeconds": 8035,
+      "rank": 18,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 18 · 総合タイム 2:13:55",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-12-3",
+      "entryId": "hk21-entry-12",
+      "timeSeconds": 11937,
+      "rank": 18,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 18 · 総合タイム 3:18:57",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-12-4",
+      "entryId": "hk21-entry-12",
+      "timeSeconds": 15771,
+      "rank": 18,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 18 · 総合タイム 4:22:51",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-12-5",
       "entryId": "hk21-entry-12",
       "timeSeconds": 20357,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 12, 中央大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 19,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 19 · 総合タイム 5:39:17 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 12, 中央大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-12-6",
+      "entryId": "hk21-entry-12",
+      "timeSeconds": 23882,
+      "rank": 19,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 19 · 総合タイム 6:38:02 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-12-7",
+      "entryId": "hk21-entry-12",
+      "timeSeconds": 27729,
+      "rank": 17,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 17 · 総合タイム 7:42:09 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-12-8",
+      "entryId": "hk21-entry-12",
+      "timeSeconds": 31637,
+      "rank": 14,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 14 · 総合タイム 8:47:17 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-12-9",
+      "entryId": "hk21-entry-12",
+      "timeSeconds": 35845,
+      "rank": 12,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 12 · 総合タイム 9:57:25 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-12-10",
@@ -222,13 +1086,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-14-1",
+      "entryId": "hk21-entry-14",
+      "timeSeconds": 3796,
+      "rank": 4,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 14 神奈川大学 · 総合順位 4 · 総合タイム 1:03:16",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-14-2",
+      "entryId": "hk21-entry-14",
+      "timeSeconds": 7849,
+      "rank": 7,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 14 神奈川大学 · 総合順位 7 · 総合タイム 2:10:49",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-14-3",
+      "entryId": "hk21-entry-14",
+      "timeSeconds": 11714,
+      "rank": 9,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 14 神奈川大学 · 総合順位 9 · 総合タイム 3:15:14",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-14-4",
+      "entryId": "hk21-entry-14",
+      "timeSeconds": 15561,
+      "rank": 9,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 14 神奈川大学 · 総合順位 9 · 総合タイム 4:19:21",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-14-5",
       "entryId": "hk21-entry-14",
       "timeSeconds": 20020,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 13, 神奈川大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 8,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 14 神奈川大学 · 総合順位 8 · 総合タイム 5:33:40 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 13, 神奈川大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-14-6",
+      "entryId": "hk21-entry-14",
+      "timeSeconds": 23586,
+      "rank": 6,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 14 神奈川大学 · 総合順位 6 · 総合タイム 6:33:06",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-14-7",
+      "entryId": "hk21-entry-14",
+      "timeSeconds": 27533,
+      "rank": 11,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 14 神奈川大学 · 総合順位 11 · 総合タイム 7:38:53",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-14-8",
+      "entryId": "hk21-entry-14",
+      "timeSeconds": 31470,
+      "rank": 11,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 14 神奈川大学 · 総合順位 11 · 総合タイム 8:44:30",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-14-9",
+      "entryId": "hk21-entry-14",
+      "timeSeconds": 35937,
+      "rank": 15,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 14 神奈川大学 · 総合順位 15 · 総合タイム 9:58:57",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-14-10",
@@ -240,13 +1176,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-16-1",
+      "entryId": "hk21-entry-16",
+      "timeSeconds": 3802,
+      "rank": 8,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 16 日本体育大学 · 総合順位 8 · 総合タイム 1:03:22",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-16-2",
+      "entryId": "hk21-entry-16",
+      "timeSeconds": 7836,
+      "rank": 4,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 16 日本体育大学 · 総合順位 4 · 総合タイム 2:10:36",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-16-3",
+      "entryId": "hk21-entry-16",
+      "timeSeconds": 11716,
+      "rank": 10,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 16 日本体育大学 · 総合順位 10 · 総合タイム 3:15:16",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-16-4",
+      "entryId": "hk21-entry-16",
+      "timeSeconds": 15647,
+      "rank": 11,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 16 日本体育大学 · 総合順位 11 · 総合タイム 4:20:47",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-16-5",
       "entryId": "hk21-entry-16",
       "timeSeconds": 20198,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 14, 日本体育大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 15,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 16 日本体育大学 · 総合順位 15 · 総合タイム 5:36:38 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 14, 日本体育大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-16-6",
+      "entryId": "hk21-entry-16",
+      "timeSeconds": 23820,
+      "rank": 16,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 16 日本体育大学 · 総合順位 16 · 総合タイム 6:37:00",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-16-7",
+      "entryId": "hk21-entry-16",
+      "timeSeconds": 27685,
+      "rank": 14,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 16 日本体育大学 · 総合順位 14 · 総合タイム 7:41:25",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-16-8",
+      "entryId": "hk21-entry-16",
+      "timeSeconds": 31711,
+      "rank": 16,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 16 日本体育大学 · 総合順位 16 · 総合タイム 8:48:31",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-16-9",
+      "entryId": "hk21-entry-16",
+      "timeSeconds": 35900,
+      "rank": 14,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 16 日本体育大学 · 総合順位 14 · 総合タイム 9:58:20",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-16-10",
@@ -258,13 +1266,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-19-1",
+      "entryId": "hk21-entry-19",
+      "timeSeconds": 3811,
+      "rank": 11,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 19 拓殖大学 · 総合順位 11 · 総合タイム 1:03:31",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-19-2",
+      "entryId": "hk21-entry-19",
+      "timeSeconds": 7848,
+      "rank": 6,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 19 拓殖大学 · 総合順位 6 · 総合タイム 2:10:48",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-19-3",
+      "entryId": "hk21-entry-19",
+      "timeSeconds": 11813,
+      "rank": 13,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 19 拓殖大学 · 総合順位 13 · 総合タイム 3:16:53",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-19-4",
+      "entryId": "hk21-entry-19",
+      "timeSeconds": 15731,
+      "rank": 13,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 19 拓殖大学 · 総合順位 13 · 総合タイム 4:22:11",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-19-5",
       "entryId": "hk21-entry-19",
       "timeSeconds": 20101,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 15, 拓殖大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 10,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 19 拓殖大学 · 総合順位 10 · 総合タイム 5:35:01 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 15, 拓殖大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-19-6",
+      "entryId": "hk21-entry-19",
+      "timeSeconds": 23765,
+      "rank": 14,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 19 拓殖大学 · 総合順位 14 · 総合タイム 6:36:05",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-19-7",
+      "entryId": "hk21-entry-19",
+      "timeSeconds": 27686,
+      "rank": 15,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 19 拓殖大学 · 総合順位 15 · 総合タイム 7:41:26",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-19-8",
+      "entryId": "hk21-entry-19",
+      "timeSeconds": 31663,
+      "rank": 15,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 19 拓殖大学 · 総合順位 15 · 総合タイム 8:47:43",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-19-9",
+      "entryId": "hk21-entry-19",
+      "timeSeconds": 35954,
+      "rank": 16,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 19 拓殖大学 · 総合順位 16 · 総合タイム 9:59:14",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-19-10",
@@ -276,13 +1356,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-13-1",
+      "entryId": "hk21-entry-13",
+      "timeSeconds": 3801,
+      "rank": 7,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 7 · 総合タイム 1:03:21",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-13-2",
+      "entryId": "hk21-entry-13",
+      "timeSeconds": 7893,
+      "rank": 9,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 9 · 総合タイム 2:11:33",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-13-3",
+      "entryId": "hk21-entry-13",
+      "timeSeconds": 11821,
+      "rank": 14,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 14 · 総合タイム 3:17:01",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-13-4",
+      "entryId": "hk21-entry-13",
+      "timeSeconds": 15761,
+      "rank": 16,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 16 · 総合タイム 4:22:41",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-13-5",
       "entryId": "hk21-entry-13",
       "timeSeconds": 20144,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 16, 城西大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 13,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 13 · 総合タイム 5:35:44 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 16, 城西大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-13-6",
+      "entryId": "hk21-entry-13",
+      "timeSeconds": 23695,
+      "rank": 12,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 12 · 総合タイム 6:34:55",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-13-7",
+      "entryId": "hk21-entry-13",
+      "timeSeconds": 27597,
+      "rank": 12,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 12 · 総合タイム 7:39:57",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-13-8",
+      "entryId": "hk21-entry-13",
+      "timeSeconds": 31635,
+      "rank": 13,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 13 · 総合タイム 8:47:15",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-13-9",
+      "entryId": "hk21-entry-13",
+      "timeSeconds": 35898,
+      "rank": 13,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 13 · 総合タイム 9:58:18",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-13-10",
@@ -294,13 +1446,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-18-1",
+      "entryId": "hk21-entry-18",
+      "timeSeconds": 3780,
+      "rank": 1,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 18 法政大学 · 総合順位 1 · 総合タイム 1:03:00",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-18-2",
+      "entryId": "hk21-entry-18",
+      "timeSeconds": 8019,
+      "rank": 16,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 18 法政大学 · 総合順位 16 · 総合タイム 2:13:39",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-18-3",
+      "entryId": "hk21-entry-18",
+      "timeSeconds": 11902,
+      "rank": 16,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 18 法政大学 · 総合順位 16 · 総合タイム 3:18:22",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-18-4",
+      "entryId": "hk21-entry-18",
+      "timeSeconds": 15751,
+      "rank": 15,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 18 法政大学 · 総合順位 15 · 総合タイム 4:22:31",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-18-5",
       "entryId": "hk21-entry-18",
       "timeSeconds": 20234,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 17, 法政大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 16,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 18 法政大学 · 総合順位 16 · 総合タイム 5:37:14 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 17, 法政大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-18-6",
+      "entryId": "hk21-entry-18",
+      "timeSeconds": 23849,
+      "rank": 17,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 18 法政大学 · 総合順位 17 · 総合タイム 6:37:29",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-18-7",
+      "entryId": "hk21-entry-18",
+      "timeSeconds": 27803,
+      "rank": 18,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 18 法政大学 · 総合順位 18 · 総合タイム 7:43:23",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-18-8",
+      "entryId": "hk21-entry-18",
+      "timeSeconds": 31772,
+      "rank": 18,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 18 法政大学 · 総合順位 18 · 総合タイム 8:49:32",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-18-9",
+      "entryId": "hk21-entry-18",
+      "timeSeconds": 36112,
+      "rank": 17,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 18 法政大学 · 総合順位 17 · 総合タイム 10:01:52",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-18-10",
@@ -312,13 +1536,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-15-1",
+      "entryId": "hk21-entry-15",
+      "timeSeconds": 3874,
+      "rank": 18,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 15 国士舘大学 · 総合順位 18 · 総合タイム 1:04:34",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-15-2",
+      "entryId": "hk21-entry-15",
+      "timeSeconds": 7903,
+      "rank": 12,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 15 国士舘大学 · 総合順位 12 · 総合タイム 2:11:43",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-15-3",
+      "entryId": "hk21-entry-15",
+      "timeSeconds": 11885,
+      "rank": 15,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 15 国士舘大学 · 総合順位 15 · 総合タイム 3:18:05",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-15-4",
+      "entryId": "hk21-entry-15",
+      "timeSeconds": 15763,
+      "rank": 17,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 15 国士舘大学 · 総合順位 17 · 総合タイム 4:22:43",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-15-5",
       "entryId": "hk21-entry-15",
       "timeSeconds": 20268,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 18, 国士舘大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 17,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 15 国士舘大学 · 総合順位 17 · 総合タイム 5:37:48 · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 18, 国士舘大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-15-6",
+      "entryId": "hk21-entry-15",
+      "timeSeconds": 23808,
+      "rank": 15,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 15 国士舘大学 · 総合順位 15 · 総合タイム 6:36:48",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-15-7",
+      "entryId": "hk21-entry-15",
+      "timeSeconds": 27727,
+      "rank": 16,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 15 国士舘大学 · 総合順位 16 · 総合タイム 7:42:07",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-15-8",
+      "entryId": "hk21-entry-15",
+      "timeSeconds": 31742,
+      "rank": 17,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 15 国士舘大学 · 総合順位 17 · 総合タイム 8:49:02",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-15-9",
+      "entryId": "hk21-entry-15",
+      "timeSeconds": 36133,
+      "rank": 18,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 15 国士舘大学 · 総合順位 18 · 総合タイム 10:02:13",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-15-10",
@@ -330,13 +1626,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-17-1",
+      "entryId": "hk21-entry-17",
+      "timeSeconds": 3904,
+      "rank": 20,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 20 · 総合タイム 1:05:04",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-17-2",
+      "entryId": "hk21-entry-17",
+      "timeSeconds": 8123,
+      "rank": 19,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 19 · 総合タイム 2:15:23",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-17-3",
+      "entryId": "hk21-entry-17",
+      "timeSeconds": 12036,
+      "rank": 19,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 19 · 総合タイム 3:20:36",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-17-4",
+      "entryId": "hk21-entry-17",
+      "timeSeconds": 15771,
+      "rank": 19,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 19 · 総合タイム 4:22:51",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-17-5",
       "entryId": "hk21-entry-17",
       "timeSeconds": 20318,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 19, 山梨学院大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 18,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 18 · 総合タイム 5:38:38 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 19, 山梨学院大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-17-6",
+      "entryId": "hk21-entry-17",
+      "timeSeconds": 23864,
+      "rank": 18,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 18 · 総合タイム 6:37:44 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-17-7",
+      "entryId": "hk21-entry-17",
+      "timeSeconds": 27839,
+      "rank": 19,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 19 · 総合タイム 7:43:59 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-17-8",
+      "entryId": "hk21-entry-17",
+      "timeSeconds": 31917,
+      "rank": 19,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 19 · 総合タイム 8:51:57 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-17-9",
+      "entryId": "hk21-entry-17",
+      "timeSeconds": 36294,
+      "rank": 19,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 19 · 総合タイム 10:04:54 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-17-10",
@@ -348,13 +1716,85 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-20-1",
+      "entryId": "hk21-entry-20",
+      "timeSeconds": 3899,
+      "rank": 19,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 20 専修大学 · 総合順位 19 · 総合タイム 1:04:59",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-20-2",
+      "entryId": "hk21-entry-20",
+      "timeSeconds": 8189,
+      "rank": 20,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 20 専修大学 · 総合順位 20 · 総合タイム 2:16:29",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-20-3",
+      "entryId": "hk21-entry-20",
+      "timeSeconds": 12191,
+      "rank": 20,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 20 専修大学 · 総合順位 20 · 総合タイム 3:23:11",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-20-4",
+      "entryId": "hk21-entry-20",
+      "timeSeconds": 16241,
+      "rank": 20,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 20 専修大学 · 総合順位 20 · 総合タイム 4:30:41",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-20-5",
       "entryId": "hk21-entry-20",
       "timeSeconds": 20996,
-      "rank": null,
-      "sourceId": "hakone-2021-results",
-      "locator": "第97回大会一覧, rank row 20, 専修大学, 往路タイム",
-      "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+      "rank": 20,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 20 専修大学 · 総合順位 20 · 総合タイム 5:49:56 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2021-results (第97回大会一覧, rank row 20, 専修大学, 往路タイム)",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0083d2652883c97fcc8b67ed576cb692eb4bac776437e05786360a8d627c5891"
+    },
+    {
+      "resultId": "hk21-result-20-6",
+      "entryId": "hk21-entry-20",
+      "timeSeconds": 24613,
+      "rank": 20,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 20 専修大学 · 総合順位 20 · 総合タイム 6:50:13 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-20-7",
+      "entryId": "hk21-entry-20",
+      "timeSeconds": 28640,
+      "rank": 20,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 20 専修大学 · 総合順位 20 · 総合タイム 7:57:20 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-20-8",
+      "entryId": "hk21-entry-20",
+      "timeSeconds": 32673,
+      "rank": 20,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 20 専修大学 · 総合順位 20 · 総合タイム 9:04:33 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-20-9",
+      "entryId": "hk21-entry-20",
+      "timeSeconds": 37011,
+      "rank": 20,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 20 専修大学 · 総合順位 20 · 総合タイム 10:16:51 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-20-10",
@@ -366,6 +1806,42 @@
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
     },
     {
+      "resultId": "hk21-result-21-1",
+      "entryId": "hk21-entry-21",
+      "timeSeconds": 3806,
+      "rank": null,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 1:03:26",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 757841f1482deaaea5ba85b733a8d738993966a2a3657a24584139677dc98df9"
+    },
+    {
+      "resultId": "hk21-result-21-2",
+      "entryId": "hk21-entry-21",
+      "timeSeconds": 8104,
+      "rank": null,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 2:15:04",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 e6f39f98ac648d7b3519caac5b2893604c79efed8dafe7a47ef8ebf590ef7448"
+    },
+    {
+      "resultId": "hk21-result-21-3",
+      "entryId": "hk21-entry-21",
+      "timeSeconds": 12035,
+      "rank": null,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 3:20:35",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 76aaba0abdff232954e4f6c8ff659c5602542006df34e6d184825173b1384eab"
+    },
+    {
+      "resultId": "hk21-result-21-4",
+      "entryId": "hk21-entry-21",
+      "timeSeconds": 15968,
+      "rank": null,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 4:26:08",
+      "revision": "記録速報 2021/01/03 14:07:11, SHA-256 406ef542c0f610a15cdec58b3e84f0c8d1570c9246af603dd2ba520ff38b40a5"
+    },
+    {
       "resultId": "hk21-result-21-5",
       "entryId": "hk21-entry-21",
       "timeSeconds": 20746,
@@ -373,6 +1849,42 @@
       "sourceId": "hakone-2021-results",
       "locator": "第97回大会一覧, rank row 21, 関東学生連合, 往路タイム",
       "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9"
+    },
+    {
+      "resultId": "hk21-result-21-6",
+      "entryId": "hk21-entry-21",
+      "timeSeconds": 24350,
+      "rank": null,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 6:45:50 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 526b6f6e3cbd0cbf9da9d7e02e16cbfabc478f057922117f3db8f4f2732ddcbc"
+    },
+    {
+      "resultId": "hk21-result-21-7",
+      "entryId": "hk21-entry-21",
+      "timeSeconds": 28244,
+      "rank": null,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 7:50:44 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 3c42d699ba9806af0eb08a1b671b278cf1d3c47d62896171d705fdf0d3d23a60"
+    },
+    {
+      "resultId": "hk21-result-21-8",
+      "entryId": "hk21-entry-21",
+      "timeSeconds": 32200,
+      "rank": null,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 8:56:40 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:10, SHA-256 0df6068328e4539d91aae074b88b4463f71df00a2aa08436d9fe5f5ea91e6fb1"
+    },
+    {
+      "resultId": "hk21-result-21-9",
+      "entryId": "hk21-entry-21",
+      "timeSeconds": 36440,
+      "rank": null,
+      "sourceId": "ntv-hk21-sokuhou",
+      "locator": "第97回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 10:07:20 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2021/01/03 14:07:09, SHA-256 47deee25d49c32deec276f7f3f3ab55ca1d8ab9ffa6b8a80f0aa290622faa586"
     },
     {
       "resultId": "hk21-result-21-10",
@@ -475,8 +1987,7 @@
     }
   ],
   "notes": [
-    "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
-    "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
-    "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+    "关东学生联合队作为参考队，仅列累计用时。",
+    "以交接点综合成绩计算顺位变化与差距，往路及终点用时已与主办方档案核对。"
   ]
 }

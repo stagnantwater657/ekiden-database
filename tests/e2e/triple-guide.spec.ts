@@ -21,7 +21,7 @@ test("the three race guides switch without carrying a school, edition group or l
   await expect(page).toHaveURL(/\/compare\/sections\/izumo\/1$/);
   await expect(page.locator(".section-tabs a")).toHaveCount(6);
   await expect(page.locator(".leg-history article").first()).toContainText("2026");
-  await expect(page.locator(".leg-holder h3 a")).toHaveCount(0);
+  await expect(page.locator(".leg-holder h3 a")).toHaveAttribute("href", "/athletes/athlete-history-d692fbac3116fcd0");
   await race.getByRole("link",{name:"箱根驿传"}).click();
   await expect(page).toHaveURL(/\/compare\/sections\/5$/);
   await expect(page.locator(".section-tabs a")).toHaveCount(10);

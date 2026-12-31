@@ -1,4 +1,6 @@
+import { historicalPresentation, linkArchivedHolder } from "./history-checkpoints.ts";
 import { allSources, editionPresentations, honorFacts } from "./presentation.ts";
+import { linkedPrior } from "./record-links.ts";
 import { priorRecordFor } from "./prior-records.ts";
 import type { PriorSectionRecord } from "./prior-records.ts";
 import type { EditionPresentation } from "./presentation-model.ts";
@@ -138,7 +140,10 @@ export function buildEditionScoreboard(
   const officialEntries = entries.filter((entry) =>
     eligible(entry, teams.get(entry.teamId)!),
   );
-  const supplement = supplements.find((item) => item.editionId === editionId);
+  const archived = edition.historical && supplements === editionPresentations
+    ? historicalPresentation(edition, sections, entries, results, sourceMap.get(edition.sourceId)!)
+    : undefined;
+  const supplement = archived?.supplement ?? supplements.find((item) => item.editionId === editionId);
   const hasOfficial = !!supplement?.cumulative.length;
   const canCalculate =
     !edition.historical &&
@@ -323,7 +328,7 @@ export function buildEditionScoreboard(
       }),
     )
     .sort((a, b) => a.entry.id.localeCompare(b.entry.id));
-  const priorRecord = priorRecordFor(edition.id, section.number);
+  const priorRecord = linkedPrior(db, linkArchivedHolder(db, priorRecordFor(edition.id, section.number)));
   const sourceIds = new Set([
     edition.sourceId,
     ...(priorRecord?.sourceId ? [priorRecord.sourceId] : []),
@@ -340,6 +345,8 @@ export function buildEditionScoreboard(
     ...(supplement?.cumulative.map((point) => point.sourceId) ?? []),
     ...(supplement?.honors.map((fact) => fact.sourceId) ?? []),
   ]);
+  const hasPoints = rows.some(row => row.cumulative.mode === "official");
+  const sectionMode = hasOfficial && !hasPoints ? "unavailable" : cumulativeMode;
   return {
     edition,
     race,
@@ -348,16 +355,20 @@ export function buildEditionScoreboard(
     rows,
     finalRows,
     specialRows,
-    cumulativeMode: hasOfficial && !rows.some((row) => row.cumulative.mode === "official") ? "unavailable" : cumulativeMode,
-    cumulativeLabel: hasOfficial && rows.some((row) => row.cumulative.mode === "official")
+    cumulativeMode: sectionMode,
+    cumulativeLabel: hasPoints
       ? "官方累计成绩"
       : canCalculate
         ? "按区间用时计算"
         : "累计成绩尚待核验",
     priorRecord,
-    sources: allSources(db).filter((source) => sourceIds.has(source.id)),
+    sources: [
+      ...allSources(db).filter((source) => sourceIds.has(source.id)),
+      ...(archived?.sources.filter(source =>
+        rows.some(row => row.cumulative.sourceId === source.id)) ?? []),
+    ],
     notes: [
-      ...(hasOfficial
+      ...(hasPoints
         ? [
             "累计时间与综合顺位采用已核验的官方资料；顺位变化和领先差仅由相同口径的官方值计算。参考队不赋予综合顺位，未核验站点留空；有效累计用时不等同于赛道上的通过顺序。",
           ]
@@ -367,7 +378,7 @@ export function buildEditionScoreboard(
             "累计时间为完整区间用时之和；计算顺位仅比较正式队伍，显示秒数相同按并列处理，不是官方通過順位。参考队不参与计算。",
           ]
         : []),
-      ...(cumulativeMode === "unavailable"
+      ...(sectionMode === "unavailable"
         ? [
             race.id === "hakone"
               ? "箱根包含往返路与繰り上げスタート等计时口径；未核验官方逐区间累计资料前不推算累计顺位或时间。"

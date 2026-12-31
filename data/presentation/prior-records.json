@@ -1,7 +1,7 @@
 {
-  "reviewedAt": "2026-11-15",
+  "reviewedAt": "2026-12-30",
   "raceNotes": {
-    "hakone": "第100–102回沿用第93回起的箱根路线（4/5区自第93回调整），三届距离与2026年现行路线一致；紀錄行取自各届公式記録『過去区間最高記録』。",
+    "hakone": "第96–102回按各届公式记录「過去区間最高記録」核对比赛开始时的纪录，沿用第93回调整后的4、5区路线。",
     "all-japan": "第55–58回使用当前8区间106.8km路线；紀錄表为各届成績表p.2大会記録（上段），纪录保持届次一并保留。",
     "izumo": "第35–38回使用45.1km、6区间路线；第35回PDF本身未印区間紀錄表，采用第36回官方表并在第35回无区間新前提下引用。"
   },
@@ -2723,14 +2723,25 @@
       "sectionNumber": 1,
       "courseEditionId": "hakone-2020",
       "courseVersion": "hakone-2020-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3666,
+      "holders": [
+        {
+          "holderName": "佐藤 悠基",
+          "universityName": "東海大学",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2007,
+          "editionNumber": 83,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2020-full",
+      "locator": "第96回 往復総合公式記録 p.1 往路「過去区間最高記録」第1区（21.3km），佐藤 悠基（東海大）1時間1分6秒（H19）",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2020-s2-prior",
@@ -2739,14 +2750,25 @@
       "sectionNumber": 2,
       "courseEditionId": "hakone-2020",
       "courseVersion": "hakone-2020-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3964,
+      "holders": [
+        {
+          "holderName": "モグス",
+          "universityName": "山梨学院大学",
+          "universityId": "university-ae98ed970e35",
+          "athleteId": null,
+          "year": 2009,
+          "editionNumber": 85,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2020-full",
+      "locator": "第96回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），モグス（山梨学大）1時間6分4秒（H21）",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2020-s3-prior",
@@ -2755,14 +2777,25 @@
       "sectionNumber": 3,
       "courseEditionId": "hakone-2020",
       "courseVersion": "hakone-2020-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3686,
+      "holders": [
+        {
+          "holderName": "森田 歩希",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 95,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2020-full",
+      "locator": "第96回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），森田 歩希（青学大）1時間1分26秒（H31）",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2020-s4-prior",
@@ -2771,14 +2804,25 @@
       "sectionNumber": 4,
       "courseEditionId": "hakone-2020",
       "courseVersion": "hakone-2020-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3654,
+      "holders": [
+        {
+          "holderName": "相澤 晃",
+          "universityName": "東洋大学",
+          "universityId": "toyo",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 95,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2020-full",
+      "locator": "第96回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），相澤 晃（東洋大）1時間0分54秒（H31）",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2020-s5-prior",
@@ -2787,14 +2831,25 @@
       "sectionNumber": 5,
       "courseEditionId": "hakone-2020",
       "courseVersion": "hakone-2020-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 4254,
+      "holders": [
+        {
+          "holderName": "浦野 雄平",
+          "universityName": "國學院大學",
+          "universityId": "kokugakuin",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 95,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2020-full",
+      "locator": "第96回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），浦野 雄平（國學院大）1時間10分54秒（H31）",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2020-s6-prior",
@@ -2830,14 +2885,25 @@
       "sectionNumber": 7,
       "courseEditionId": "hakone-2020",
       "courseVersion": "hakone-2020-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3736,
+      "holders": [
+        {
+          "holderName": "林 奎介",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": null,
+          "year": 2018,
+          "editionNumber": 94,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2020-full",
+      "locator": "第96回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），林 奎介（青学大）1時間2分16秒（H30）",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2020-s8-prior",
@@ -2846,14 +2912,25 @@
       "sectionNumber": 8,
       "courseEditionId": "hakone-2020",
       "courseVersion": "hakone-2020-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3829,
+      "holders": [
+        {
+          "holderName": "小松 陽平",
+          "universityName": "東海大学",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 95,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2020-full",
+      "locator": "第96回 往復総合公式記録 p.1 復路「過去区間最高記録」第8区（21.4km），小松 陽平（東海大）1時間3分49秒（H31）",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2020-s9-prior",
@@ -2862,14 +2939,25 @@
       "sectionNumber": 9,
       "courseEditionId": "hakone-2020",
       "courseVersion": "hakone-2020-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 4081,
+      "holders": [
+        {
+          "holderName": "篠藤 淳",
+          "universityName": "中央学院大学",
+          "universityId": "chuo-gakuin",
+          "athleteId": null,
+          "year": 2008,
+          "editionNumber": 84,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2020-full",
+      "locator": "第96回 往復総合公式記録 p.1 復路「過去区間最高記録」第9区（23.1km），篠藤 淳（中央学大）1時間8分1秒（H20）",
+      "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2020-s10-prior",
@@ -3121,14 +3209,25 @@
       "sectionNumber": 1,
       "courseEditionId": "hakone-2021",
       "courseVersion": "hakone-2021-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3666,
+      "holders": [
+        {
+          "holderName": "佐藤 悠基",
+          "universityName": "東海大学",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2007,
+          "editionNumber": 83,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2021-full",
+      "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第1区（21.3km），佐藤 悠基（東海大）1時間1分6秒（H19）",
+      "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2021-s2-prior",
@@ -3137,14 +3236,25 @@
       "sectionNumber": 2,
       "courseEditionId": "hakone-2021",
       "courseVersion": "hakone-2021-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3957,
+      "holders": [
+        {
+          "holderName": "相澤 晃",
+          "universityName": "東洋大学",
+          "universityId": "toyo",
+          "athleteId": "athlete-iz19-05-3",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-03-2"
+        }
+      ],
+      "sourceId": "hakone-2021-full",
+      "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），相澤 晃（東洋大）1時間5分57秒（R02）",
+      "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2021-s3-prior",
@@ -3153,14 +3263,25 @@
       "sectionNumber": 3,
       "courseEditionId": "hakone-2021",
       "courseVersion": "hakone-2021-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3565,
+      "holders": [
+        {
+          "holderName": "ヴィンセント",
+          "universityName": "東京国際大学",
+          "universityId": "tokyo-international",
+          "athleteId": "athlete-hk20-11-3",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-11-3"
+        }
+      ],
+      "sourceId": "hakone-2021-full",
+      "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+      "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2021-s4-prior",
@@ -3169,14 +3290,25 @@
       "sectionNumber": 4,
       "courseEditionId": "hakone-2021",
       "courseVersion": "hakone-2021-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3630,
+      "holders": [
+        {
+          "holderName": "吉田 祐也",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": "athlete-36171644-4681-597f-b6d2-88766b9a7e31",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-02-4"
+        }
+      ],
+      "sourceId": "hakone-2021-full",
+      "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+      "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2021-s5-prior",
@@ -3185,14 +3317,25 @@
       "sectionNumber": 5,
       "courseEditionId": "hakone-2021",
       "courseVersion": "hakone-2021-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 4225,
+      "holders": [
+        {
+          "holderName": "宮下 隼人",
+          "universityName": "東洋大学",
+          "universityId": "toyo",
+          "athleteId": "athlete-8b6b9504-80bb-5a65-90de-8bcfacc05e77",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-03-5"
+        }
+      ],
+      "sourceId": "hakone-2021-full",
+      "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+      "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2021-s6-prior",
@@ -3228,14 +3371,25 @@
       "sectionNumber": 7,
       "courseEditionId": "hakone-2021",
       "courseVersion": "hakone-2021-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3700,
+      "holders": [
+        {
+          "holderName": "阿部 弘輝",
+          "universityName": "明治大学",
+          "universityId": "university-07830b68b074",
+          "athleteId": "athlete-hk20-14-7",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-14-7"
+        }
+      ],
+      "sourceId": "hakone-2021-full",
+      "locator": "第97回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+      "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2021-s8-prior",
@@ -3244,14 +3398,25 @@
       "sectionNumber": 8,
       "courseEditionId": "hakone-2021",
       "courseVersion": "hakone-2021-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3829,
+      "holders": [
+        {
+          "holderName": "小松 陽平",
+          "universityName": "東海大学",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 95,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2021-full",
+      "locator": "第97回 往復総合公式記録 p.1 復路「過去区間最高記録」第8区（21.4km），小松 陽平（東海大）1時間3分49秒（H31）",
+      "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2021-s9-prior",
@@ -3260,14 +3425,25 @@
       "sectionNumber": 9,
       "courseEditionId": "hakone-2021",
       "courseVersion": "hakone-2021-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 4081,
+      "holders": [
+        {
+          "holderName": "篠藤 淳",
+          "universityName": "中央学院大学",
+          "universityId": "chuo-gakuin",
+          "athleteId": null,
+          "year": 2008,
+          "editionNumber": 84,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2021-full",
+      "locator": "第97回 往復総合公式記録 p.1 復路「過去区間最高記録」第9区（23.1km），篠藤 淳（中央学大）1時間8分1秒（H20）",
+      "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2021-s10-prior",
@@ -3681,14 +3857,25 @@
       "sectionNumber": 1,
       "courseEditionId": "hakone-2022",
       "courseVersion": "hakone-2022-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3666,
+      "holders": [
+        {
+          "holderName": "佐藤 悠基",
+          "universityName": "東海大学",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2007,
+          "editionNumber": 83,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2022-full",
+      "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第1区（21.3km），佐藤 悠基（東海大）1時間1分6秒（H19）",
+      "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2022-s2-prior",
@@ -3697,14 +3884,25 @@
       "sectionNumber": 2,
       "courseEditionId": "hakone-2022",
       "courseVersion": "hakone-2022-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3949,
+      "holders": [
+        {
+          "holderName": "ヴィンセント",
+          "universityName": "東京国際大学",
+          "universityId": "tokyo-international",
+          "athleteId": "athlete-hk20-11-3",
+          "year": 2021,
+          "editionNumber": 97,
+          "editionId": "hakone-2021",
+          "resultId": "hk21-result-05-2"
+        }
+      ],
+      "sourceId": "hakone-2022-full",
+      "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），ヴィンセント（東国大）1時間5分49秒（R03）",
+      "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2022-s3-prior",
@@ -3713,14 +3911,25 @@
       "sectionNumber": 3,
       "courseEditionId": "hakone-2022",
       "courseVersion": "hakone-2022-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3565,
+      "holders": [
+        {
+          "holderName": "ヴィンセント",
+          "universityName": "東京国際大学",
+          "universityId": "tokyo-international",
+          "athleteId": "athlete-hk20-11-3",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-11-3"
+        }
+      ],
+      "sourceId": "hakone-2022-full",
+      "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+      "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2022-s4-prior",
@@ -3729,14 +3938,25 @@
       "sectionNumber": 4,
       "courseEditionId": "hakone-2022",
       "courseVersion": "hakone-2022-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3630,
+      "holders": [
+        {
+          "holderName": "吉田 祐也",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": "athlete-36171644-4681-597f-b6d2-88766b9a7e31",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-02-4"
+        }
+      ],
+      "sourceId": "hakone-2022-full",
+      "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+      "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2022-s5-prior",
@@ -3745,14 +3965,25 @@
       "sectionNumber": 5,
       "courseEditionId": "hakone-2022",
       "courseVersion": "hakone-2022-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 4225,
+      "holders": [
+        {
+          "holderName": "宮下 隼人",
+          "universityName": "東洋大学",
+          "universityId": "toyo",
+          "athleteId": "athlete-8b6b9504-80bb-5a65-90de-8bcfacc05e77",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-03-5"
+        }
+      ],
+      "sourceId": "hakone-2022-full",
+      "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+      "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2022-s6-prior",
@@ -3788,14 +4019,25 @@
       "sectionNumber": 7,
       "courseEditionId": "hakone-2022",
       "courseVersion": "hakone-2022-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3700,
+      "holders": [
+        {
+          "holderName": "阿部 弘輝",
+          "universityName": "明治大学",
+          "universityId": "university-07830b68b074",
+          "athleteId": "athlete-hk20-14-7",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-14-7"
+        }
+      ],
+      "sourceId": "hakone-2022-full",
+      "locator": "第98回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+      "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2022-s8-prior",
@@ -3804,14 +4046,25 @@
       "sectionNumber": 8,
       "courseEditionId": "hakone-2022",
       "courseVersion": "hakone-2022-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3829,
+      "holders": [
+        {
+          "holderName": "小松 陽平",
+          "universityName": "東海大学",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 95,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2022-full",
+      "locator": "第98回 往復総合公式記録 p.1 復路「過去区間最高記録」第8区（21.4km），小松 陽平（東海大）1時間3分49秒（H31）",
+      "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2022-s9-prior",
@@ -3820,14 +4073,25 @@
       "sectionNumber": 9,
       "courseEditionId": "hakone-2022",
       "courseVersion": "hakone-2022-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 4081,
+      "holders": [
+        {
+          "holderName": "篠藤 淳",
+          "universityName": "中央学院大学",
+          "universityId": "chuo-gakuin",
+          "athleteId": null,
+          "year": 2008,
+          "editionNumber": 84,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2022-full",
+      "locator": "第98回 往復総合公式記録 p.1 復路「過去区間最高記録」第9区（23.1km），篠藤 淳（中央学大）1時間8分1秒（H20）",
+      "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2022-s10-prior",
@@ -4251,14 +4515,25 @@
       "sectionNumber": 1,
       "courseEditionId": "hakone-2023",
       "courseVersion": "hakone-2023-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3640,
+      "holders": [
+        {
+          "holderName": "吉居 大和",
+          "universityName": "中央大学",
+          "universityId": "chuo",
+          "athleteId": "athlete-aj23-07-3",
+          "year": 2022,
+          "editionNumber": 98,
+          "editionId": "hakone-2022",
+          "resultId": "hk22-result-12-1"
+        }
+      ],
+      "sourceId": "hakone-2023-full",
+      "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第1区（21.3km），吉居 大和（中大）1時間0分40秒（R04）",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2023-s2-prior",
@@ -4267,14 +4542,25 @@
       "sectionNumber": 2,
       "courseEditionId": "hakone-2023",
       "courseVersion": "hakone-2023-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3949,
+      "holders": [
+        {
+          "holderName": "ヴィンセント",
+          "universityName": "東京国際大学",
+          "universityId": "tokyo-international",
+          "athleteId": "athlete-hk20-11-3",
+          "year": 2021,
+          "editionNumber": 97,
+          "editionId": "hakone-2021",
+          "resultId": "hk21-result-05-2"
+        }
+      ],
+      "sourceId": "hakone-2023-full",
+      "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），ヴィンセント（東国大）1時間5分49秒（R03）",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2023-s3-prior",
@@ -4283,14 +4569,25 @@
       "sectionNumber": 3,
       "courseEditionId": "hakone-2023",
       "courseVersion": "hakone-2023-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3565,
+      "holders": [
+        {
+          "holderName": "ヴィンセント",
+          "universityName": "東京国際大学",
+          "universityId": "tokyo-international",
+          "athleteId": "athlete-hk20-11-3",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-11-3"
+        }
+      ],
+      "sourceId": "hakone-2023-full",
+      "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2023-s4-prior",
@@ -4299,14 +4596,25 @@
       "sectionNumber": 4,
       "courseEditionId": "hakone-2023",
       "courseVersion": "hakone-2023-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3630,
+      "holders": [
+        {
+          "holderName": "吉田 祐也",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": "athlete-36171644-4681-597f-b6d2-88766b9a7e31",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-02-4"
+        }
+      ],
+      "sourceId": "hakone-2023-full",
+      "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2023-s5-prior",
@@ -4315,14 +4623,25 @@
       "sectionNumber": 5,
       "courseEditionId": "hakone-2023",
       "courseVersion": "hakone-2023-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 4225,
+      "holders": [
+        {
+          "holderName": "宮下 隼人",
+          "universityName": "東洋大学",
+          "universityId": "toyo",
+          "athleteId": "athlete-8b6b9504-80bb-5a65-90de-8bcfacc05e77",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-03-5"
+        }
+      ],
+      "sourceId": "hakone-2023-full",
+      "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2023-s6-prior",
@@ -4358,14 +4677,25 @@
       "sectionNumber": 7,
       "courseEditionId": "hakone-2023",
       "courseVersion": "hakone-2023-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3700,
+      "holders": [
+        {
+          "holderName": "阿部 弘輝",
+          "universityName": "明治大学",
+          "universityId": "university-07830b68b074",
+          "athleteId": "athlete-hk20-14-7",
+          "year": 2020,
+          "editionNumber": 96,
+          "editionId": "hakone-2020",
+          "resultId": "hk20-result-14-7"
+        }
+      ],
+      "sourceId": "hakone-2023-full",
+      "locator": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2023-s8-prior",
@@ -4374,14 +4704,25 @@
       "sectionNumber": 8,
       "courseEditionId": "hakone-2023",
       "courseVersion": "hakone-2023-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 3829,
+      "holders": [
+        {
+          "holderName": "小松 陽平",
+          "universityName": "東海大学",
+          "universityId": "tokai",
+          "athleteId": null,
+          "year": 2019,
+          "editionNumber": 95,
+          "editionId": null,
+          "resultId": null
+        }
+      ],
+      "sourceId": "hakone-2023-full",
+      "locator": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第8区（21.4km），小松 陽平（東海大）1時間3分49秒（H31）",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2023-s9-prior",
@@ -4390,14 +4731,25 @@
       "sectionNumber": 9,
       "courseEditionId": "hakone-2023",
       "courseVersion": "hakone-2023-official-route",
-      "status": "unverified",
-      "timeSeconds": null,
-      "holders": [],
-      "sourceId": null,
-      "locator": null,
-      "revision": null,
-      "reviewedAt": null,
-      "note": "本届官方档案未同时核实比赛开始前纪录的保持者、用时及创造届次。"
+      "status": "verified",
+      "timeSeconds": 4035,
+      "holders": [
+        {
+          "holderName": "中村 唯翔",
+          "universityName": "青山学院大学",
+          "universityId": "aoyama-gakuin",
+          "athleteId": "athlete-aa8e9299-1565-5460-9e32-c44a57b47017",
+          "year": 2022,
+          "editionNumber": 98,
+          "editionId": "hakone-2022",
+          "resultId": "hk22-result-04-9"
+        }
+      ],
+      "sourceId": "hakone-2023-full",
+      "locator": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第9区（23.1km），中村 唯翔（青学大）1時間7分15秒（R04）",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+      "reviewedAt": "2026-12-30",
+      "note": null
     },
     {
       "id": "hakone-2023-s10-prior",

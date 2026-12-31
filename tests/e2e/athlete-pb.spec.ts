@@ -199,3 +199,19 @@ test("published PB and archive marks stay distinct on a narrow screen", async ({
   await expect(panel.getByRole("button", { name: /2026 年最佳 13:57.30/ })).toBeVisible();
   await expect(panel.getByRole("button", { name: /2025 年最佳 13:49.89/ })).toBeVisible();
 });
+
+test("a faster finish with unspecified venue stays separate from verified PB evidence", async ({ page }) => {
+  await page.setViewportSize({width: 390, height: 844});
+  await page.goto("/athletes/athlete-aj24-12-7");
+  const slot = page.locator('[data-pb-slot="10000m"] .pb-mark').filter({ hasText: "27:44.48" });
+  const summary = slot.locator("summary");
+  await expect(summary.locator(".pb-time")).toHaveText("27:40.98");
+  await expect(summary).toContainText("场地未标");
+  await expect(summary).toContainText("已核实 PB");
+  await expect(summary).toContainText("27:44.48");
+  await summary.click();
+  await expect(slot.getByRole("link", { name: /27:40.98 · 完赛来源/ })).toHaveAttribute("href", /^https?:/);
+  await expect(slot).toContainText("未核为 PB");
+  await expect(slot.getByText("已核实 PB 27:44.48", { exact: true })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});

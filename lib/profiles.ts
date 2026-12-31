@@ -3,6 +3,7 @@ import { athleteNameMatcher, representedUniversityId } from "./athlete-search.ts
 import { normalizeName } from "./identity.ts";
 import { ordinaryResultsStore as ordinary } from "./ordinary-data.ts";
 import { canonicalAthleteId } from "./athlete-merges.ts";
+import { publishedAthleteId, publishedAthletes } from "./published-cards.ts";
 import type { Performance } from "./best-performances.ts";
 import { allSources } from "./presentation.ts";
 import {
@@ -118,8 +119,9 @@ export interface AthleteArchive {
 
 export function athleteArchive(
   db: Database,
-  athleteId: string,
+  id: string,
 ): AthleteArchive | null {
+  const athleteId = publishedAthleteId(db, id);
   const index = historyIndex(db);
   const athlete = index.athletes.get(athleteId);
   if (!athlete) return null;
@@ -279,7 +281,7 @@ export function officialRosterAthletes(db: Database, universityId: string) {
 }
 
 export function searchAthleteDirectory(db: Database, query: string) {
-  return db.athletes.filter(athleteNameMatcher(db, query))
+  return publishedAthletes(db).filter(athleteNameMatcher(db, query))
     .sort((a, b) => a.name.localeCompare(b.name, "ja") || a.id.localeCompare(b.id));
 }
 
@@ -355,6 +357,13 @@ export function athleteDirectoryRows(
 }
 
 /** Rank the complete match set before pagination. Ties keep the name and ID order. */
+// The navigation search accepts universities as well as athletes. Keep the
+// two result types separate, including distinct schools with similar names.
+export function universityDirectoryMatches(db: Database, query: string) {
+  const key = normalizeName(query).replace(/大学$/, "大");
+  return key ? db.universities.filter(u => normalizeName(u.name).replace(/大学$/, "大") === key) : [];
+}
+
 export function rankedDirectoryMatches(db: Database, query: string) {
   const key = normalizeName(query);
   if (!key) return [];

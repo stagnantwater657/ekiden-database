@@ -99,8 +99,22 @@ def _regular(page, number, e, failures, state):
             if not active or not re.match(r"^\d+ ",line) or not re.search(TIME,line):
                 continue
             loc=f"page/{number}/column/{c}/line/{n}"
+            # One extracted line spans two ranked rows. The fifth runner
+            # represents a company. Keep only the sixth-ranked university row.
+            if (e["sha256"] == "42ebc74f4fda78e1fcb62524ed3bf3cd54729549e6454590da894efcfaa7700e"
+                    and loc == "page/35/column/1/line/17"):
+                prefix = "5 14 2053 イエゴ エバンス サンベルクス 13:33.99 "
+                if line != prefix + "6 8 3514 ジェームズ ブヌカ 駿河台大学 13:35.38" or heat != 19:
+                    raise ValueError("Unexpected joined NSSU finish")
+                line = line[len(prefix):]
             m=re.fullmatch(r"(\d+) \d+ (\d+) (.+) ("+TIME+r")(.*)",line)
-            if not m or (fields:=_finish_fields(m[3])) is None:
+            fields = _finish_fields(m[3]) if m else None
+            if m and not fields and e["layout"] == "rescan-track20-nssu":
+                # Two Shinshu graduate athletes are printed with a bare (M).
+                graduate = re.fullmatch(r"(坪井 響己|野部 勇貴)\(M\) (信州大学)", m[3])
+                if graduate:
+                    fields = graduate.groups()
+            if not fields:
                 failures.append({"locator":loc,"reason":"unreadable_finish_fields","printed":line})
                 continue
             row=_row(*fields,m[4],m[1],heat,loc,bib=m[2])

@@ -69,6 +69,12 @@ class MergeTests(unittest.TestCase):
                     else:
                         self.assertEqual((match, reason), (None, 'CONTRADICTION'))
                         for start in original['document_history'].get(aid, []):
+                            if 'source_row' not in start:
+                                # A retired relay abbreviation has no reusable ordinary document.
+                                self.assertTrue(start['edition_id'])
+                                self.assertTrue(start['result_id'])
+                                self.assertIsNone(ids.decision(dict(entry, source_id=start['result_id'])))
+                                continue
                             sha, pointer = start['source_row']
                             exact = dict(entry, source_file_sha256=sha, source_record_pointer=pointer)
                             self.assertEqual(ids.decision(exact)['athlete_id'], primary)

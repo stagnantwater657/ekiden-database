@@ -4,8 +4,10 @@ Never writes registry, editions, athlete profiles, PBs or source snapshots.
 import argparse, copy, datetime, hashlib, json, os, pathlib, re, tempfile
 if __package__:
  from .identity_matching import canonical_context, ordinary_context
+ from .reviewed_attempts import attempt_key, distinct_attempts
 else:
  from identity_matching import canonical_context, ordinary_context
+ from reviewed_attempts import attempt_key, distinct_attempts
 EVENTS={'5000m':('track',5000),'10000m':('track',10000),'half-marathon':('road',21097.5),'5km':('road',5000),'10km':('road',10000),'marathon':('road',42195)}
 def load(p):return json.loads(pathlib.Path(p).read_text(encoding='utf-8-sig'))
 def digest(v):return hashlib.sha256(json.dumps(v,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
@@ -14,11 +16,15 @@ def pointer(v,p):
  for token in p.split('/')[1:]:
   token=token.replace('~1','/').replace('~0','~');v=v[int(token)] if isinstance(v,list) else v[token]
  return v
-def natural(r):return (r['athleteId'],r['meetId'],r['date'],r['event'],str(r['heat']),r['round'])
+def natural(r):
+ base=(r['athleteId'],r['meetId'],r['date'],r['event'],str(r['heat']),r['round'])
+ attempt=attempt_key(r)
+ return (*base,attempt) if attempt else base
 def finish_conflict(a,b):
  # The first date of a meet interval is only a lower bound. A source with
  # a precise day inside that interval can still describe the same finish.
  if a['date']>b.get('dateEnd',b['date']) or b['date']>a.get('dateEnd',a['date']):return False
+ if distinct_attempts((a,b)):return False
  return (a['timeMilliseconds']==b['timeMilliseconds'] or
          (a['meetId'],str(a['heat']),a['round'])==(b['meetId'],str(b['heat']),b['round']))
 def empty():return {'schemaVersion':1,'results':[],'batches':[]}
@@ -80,8 +86,10 @@ def convert(m,athletes,universities,verify_sources=True,*,documents=None):
                 and r.get('round')=='final')
                or (layout=='rescan-road-hakodate' and r.get('round')=='unknown'
                    and event in ('half-marathon','marathon'))))
+  # The catalogue also verifies the exact page bytes and reparses this locator.
+  prefix='/html/' if layout=='http-html-matsudo' else '/pdf/'
   if (not r['source_url'].startswith('http://') or not is_document or type(documents) is not Catalogue
-      or r.get('source_format')!=FORMAT or not r['source_record_pointer'].startswith('/pdf/')
+      or r.get('source_format')!=FORMAT or not r['source_record_pointer'].startswith(prefix)
       or (not single and (type(r.get('heat')) is not int or r['heat']<=0))):raise ValueError('Unverified HTTP result')
  if is_document:
   if not verify_sources or documents is None:raise ValueError('Verified document catalogue required')

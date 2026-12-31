@@ -13,6 +13,12 @@ import re
 from urllib.parse import parse_qsl, unquote, urlsplit
 
 
+if __package__:
+    from . import reviewed_http_html
+else:
+    import reviewed_http_html
+
+
 TRACK = {"5000m": 5000, "10000m": 10000}
 ROAD = {"half-marathon": 21097.5, "marathon": 42195}
 HASH = re.compile(r"[a-f0-9]{64}")
@@ -149,7 +155,7 @@ def x_rows(path, data, entry):
 
 
 def validate(entry):
-    """Return the required PDF heading variant only for a reviewed HTTP partition."""
+    """Return the expected heading variant only for a reviewed HTTP partition."""
     require(isinstance(entry, dict) and set(entry) in (FIELDS, FIELDS | {"date_end"}),
             "Invalid catalogue fields")
     require(all(isinstance(v, str) and v.strip() for k, v in entry.items() if k != "pages"),
@@ -200,6 +206,9 @@ def validate(entry):
             all(type(p) is int and 1 <= p <= 5000 for p in pages) and
             pages == sorted(set(pages)) and bool(pages) == kind.endswith("-pdf"),
             "Invalid approved page range")
+    html_variant = reviewed_http_html.review(entry)
+    if html_variant is not None:
+        return html_variant
     if entry["url"].startswith("http://"):
         # R11 pins the organizer's exact result files and event partitions
         # independently of the input catalogue. Only the local path may vary.
@@ -408,10 +417,28 @@ def _rescan(data, entry):
             from rescan_athletics import parse
     else:
         raise ValueError("Unknown reviewed result layout")
-    return parse(data, entry)
+    if __package__:
+        from .recovered_finishes20 import supplement
+    else:
+        from recovered_finishes20 import supplement
+    if "2020-07-28" <= entry["date"] <= "2020-11-30":
+        if __package__:
+            from .jaaf_transition20 import parse_reviewed, review_for
+        else:
+            from jaaf_transition20 import parse_reviewed, review_for
+        review = review_for(metadata)
+        if review is not None:
+            return supplement(data, entry, parse_reviewed(data, entry, parse, review))
+    if __package__:
+        from . import reviewed_hiu20
+    else:
+        import reviewed_hiu20
+    return reviewed_hiu20.supplement(data, entry, supplement(data, entry, parse(data, entry)))
 
 
 def parse_bytes(data, e):
+    if e["layout"] == "http-html-matsudo":
+        return reviewed_http_html.parse(data, e)
     require(e["kind"] != "x-image", "Use Catalogue to verify X image and transcript")
     if e["layout"].startswith(("rescan-", "team-rescan-")):
         return _rescan(data, e)
@@ -676,7 +703,7 @@ class Catalogue:
             require(sha256(data) == entry["sha256"], "Source hash mismatch")
             index = {}
             variant = self._http_variants[key]
-            column_rows = _reviewed_column_rows(data, entry, variant) if variant is not None else {}
+            column_rows = _reviewed_column_rows(data, entry, variant) if variant is not None and entry["kind"] == "track-pdf" else {}
             if entry["kind"] == "x-image":
                 parsed = x_rows(path, data, entry)
             elif entry["layout"] == "rescan-track-setagaya23-transcript":

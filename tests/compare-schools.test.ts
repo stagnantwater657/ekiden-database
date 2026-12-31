@@ -10,7 +10,7 @@ test("Hakone 103 pairs all 20 school kits with distinct official references", ()
     assert.match(kitSource(team.name)?.url ?? "", /^https:\/\/www\.hakone-ekiden\.jp\/_assets\/\d+\/img_univ_\d+\.jpg$/);
     assert.equal(team.runners.length, 16);
   }
-  assert.equal(squads.flatMap(t => t.runners).filter(p => p.athleteId).length, 315);
+  assert.equal(squads.flatMap(t => t.runners).filter(p => p.athleteId).length, 319);
   assert.equal(normalizeSchool("法政大学"), "法政大");
   assert.equal(normalizeSchool("専修大学"), "専修大");
   assert.equal(normalizeSchool("未收录大学"), "未收录大学");

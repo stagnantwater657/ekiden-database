@@ -1806,6 +1806,386 @@
           ]
         }
       ]
+    },
+    {
+      "primaryId": "athlete-aj22-05-8",
+      "name": "ルカ ムセンビ",
+      "universityId": "tokyo-international",
+      "retired": [
+        {
+          "id": "athlete-aj19-13-8",
+          "name": "ルカ・ムセンビ",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        },
+        {
+          "id": "athlete-aj20-04-8",
+          "name": "L.ムセンビ",
+          "sourceId": "all-japan-2020-results",
+          "reuse": false
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj21-11-3",
+      "name": "イェゴン ヴィンセント",
+      "universityId": "tokyo-international",
+      "retired": [
+        {
+          "id": "athlete-iz21-13-6",
+          "name": "YEGON Vincent",
+          "sourceId": "izumo-2021-results",
+          "reuse": true
+        },
+        {
+          "id": "athlete-hk20-11-3",
+          "name": "ビンセント",
+          "sourceId": "hakone-2020-team-94",
+          "reuse": false
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj21-25-1",
+      "name": "アニーダ サレー",
+      "universityId": "university-cbd863bd7858",
+      "retired": [
+        {
+          "id": "athlete-aj19-25-4",
+          "name": "アニーダ・サレー",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        },
+        {
+          "id": "athlete-iz19-20-1",
+          "name": "Ahnida Saleh",
+          "sourceId": "iuau-iz19-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aj21-09-1",
+      "name": "ローレンス グレ",
+      "universityId": "sapporo-gakuin",
+      "retired": [
+        {
+          "id": "athlete-aj19-09-7",
+          "name": "ローレンス・グレ",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        },
+        {
+          "id": "athlete-aj20-09-1",
+          "name": "L.グレ",
+          "sourceId": "all-japan-2020-results",
+          "reuse": false
+        },
+        {
+          "id": "athlete-iz19-01-1",
+          "name": "Lawrence NGURE",
+          "sourceId": "iuau-iz19-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-e1deb44f-29dc-5d5f-87c4-70cf404232bb",
+      "name": "フィリップ ムルワ",
+      "universityId": "soka",
+      "retired": [
+        {
+          "id": "athlete-iz22-09-3",
+          "name": "フィリップ ムルワ",
+          "sourceId": "izumo-2022-results",
+          "reuse": true
+        },
+        {
+          "id": "athlete-iz21-05-3",
+          "name": "PHILIP Mulwa",
+          "sourceId": "izumo-2021-results",
+          "reuse": true
+        },
+        {
+          "id": "athlete-hk21-09-2",
+          "name": "ムルワ",
+          "sourceId": "hakone-2021-team-92",
+          "reuse": false
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-0ad611a2-afc0-5227-a862-5852272d57ac",
+      "name": "上村 直也",
+      "universityId": "kogakkan",
+      "retired": [
+        {
+          "id": "athlete-iz19-14-1",
+          "name": "上村 直也",
+          "sourceId": "iuau-iz19-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-108d4863-c632-5505-b726-e15e01916b99",
+      "name": "井川 龍人",
+      "universityId": "waseda",
+      "retired": [
+        {
+          "id": "athlete-aj19-15-1",
+          "name": "井川 龍人",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-1973c1a9-1b41-5a2f-aca1-9f6142bdf7a1",
+      "name": "名村 樹哉",
+      "universityId": "nippon-sport-science",
+      "retired": [
+        {
+          "id": "athlete-aj20-16-6",
+          "name": "名村 樹哉",
+          "sourceId": "all-japan-2020-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-34e62cc3-7c66-52f5-8fc3-29ac60e266cc",
+      "name": "髙橋 達彦",
+      "universityId": "university-73596fa0a655",
+      "retired": [
+        {
+          "id": "athlete-iz19-11-2",
+          "name": "髙橋 達彦",
+          "sourceId": "iuau-iz19-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-3eb468b7-f3d7-504f-9295-e199b2121e1d",
+      "name": "吉原 遼太郎",
+      "universityId": "university-73596fa0a655",
+      "retired": [
+        {
+          "id": "athlete-aj19-12-5",
+          "name": "吉原 遼太郎",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-4330c446-18ea-518a-9c49-ab4fdf6b47ca",
+      "name": "原 田 宗 広",
+      "universityId": "juntendo",
+      "retired": [
+        {
+          "id": "athlete-hk20-08-1",
+          "name": "原田 宗広",
+          "sourceId": "hakone-2020-team-21",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-482eb129-cd41-576f-87c3-1b7b44d966e5",
+      "name": "中谷 雄飛",
+      "universityId": "waseda",
+      "retired": [
+        {
+          "id": "athlete-aj19-15-3",
+          "name": "中谷 雄飛",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-563f4c02-92a4-5b04-a645-e5a2f6d666fa",
+      "name": "嶋津 雄大",
+      "universityId": "soka",
+      "retired": [
+        {
+          "id": "athlete-iz22-09-6",
+          "name": "嶋津 雄大",
+          "sourceId": "izumo-2022-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-59f49c99-79dd-5e91-a159-a468dc15e032",
+      "name": "山口 賢助",
+      "universityId": "waseda",
+      "retired": [
+        {
+          "id": "athlete-aj20-06-8",
+          "name": "山口 賢助",
+          "sourceId": "all-japan-2020-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-745e4dde-c25c-57e2-bfbc-e023122d4806",
+      "name": "鈴木 翔也",
+      "universityId": "kogakkan",
+      "retired": [
+        {
+          "id": "athlete-aj19-19-4",
+          "name": "鈴木 翔也",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-7e44dd09-5da4-55b3-905f-39089a0df2f7",
+      "name": "福 田 悠 一",
+      "universityId": "soka",
+      "retired": [
+        {
+          "id": "athlete-hk20-15-4",
+          "name": "福田 悠一",
+          "sourceId": "hakone-2020-team-92",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-890cd21c-7f4e-552e-8ae1-35c526ac754e",
+      "name": "鈴木 創士",
+      "universityId": "waseda",
+      "retired": [
+        {
+          "id": "athlete-aj19-15-6",
+          "name": "鈴木 創士",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-8ef71248-acec-528a-b174-c9860ead3341",
+      "name": "石川 佳樹",
+      "universityId": "university-73596fa0a655",
+      "retired": [
+        {
+          "id": "athlete-hk20-09-5",
+          "name": "石川 佳樹",
+          "sourceId": "hakone-2020-team-26",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-aac0093c-3c5e-5659-9103-7ed0dc832835",
+      "name": "吉田 匠",
+      "universityId": "waseda",
+      "retired": [
+        {
+          "id": "athlete-aj19-15-8",
+          "name": "吉田 匠",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-ab3936f2-9780-5562-9402-f74eb62dc9a1",
+      "name": "小袖 英人",
+      "universityId": "university-07830b68b074",
+      "retired": [
+        {
+          "id": "athlete-aj19-14-1",
+          "name": "小袖 英人",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-da9af3f1-aae6-5005-ba4d-edef10889e76",
+      "name": "前田 義弘",
+      "universityId": "toyo",
+      "retired": [
+        {
+          "id": "athlete-aj19-03-6",
+          "name": "前田 義弘",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-eab92148-4ed6-57e3-bd06-e179b925589c",
+      "name": "手嶋 杏丞",
+      "universityId": "university-07830b68b074",
+      "retired": [
+        {
+          "id": "athlete-aj19-14-2",
+          "name": "手嶋 杏丞",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-fd3ff5a4-b226-5dac-9166-9235dd6d3479",
+      "name": "太田 直希",
+      "universityId": "waseda",
+      "retired": [
+        {
+          "id": "athlete-aj19-15-5",
+          "name": "太田 直希",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-e7da251c-1ab5-5e29-8dca-2885e0e5ff2b",
+      "name": "太田 哲朗",
+      "universityId": "nippon-sport-science",
+      "retired": [
+        {
+          "id": "athlete-aj19-16-8",
+          "name": "太田 哲朗",
+          "sourceId": "all-japan-2019-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-b6161d19-a432-5d19-b2d9-5ea8d82065df",
+      "name": "服部 大暉",
+      "universityId": "university-96e731540e16",
+      "retired": [
+        {
+          "id": "athlete-iz19-15-3",
+          "name": "服部 大暉",
+          "sourceId": "iuau-iz19-results",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "primaryId": "athlete-c6f3867c-53e8-5c80-9b6a-c7c0292dabe5",
+      "name": "石津 佳晃",
+      "universityId": "soka",
+      "retired": [
+        {
+          "id": "athlete-hk20-15-9",
+          "name": "石津 佳晃",
+          "sourceId": "hakone-2020-team-92",
+          "reuse": true
+        }
+      ]
     }
   ],
   "guestReturns": [

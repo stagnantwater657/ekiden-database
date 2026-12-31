@@ -175,7 +175,7 @@ export default async function Page({
                         {record ? record.universityId ? <Link className="archive-link" href={`/universities/${record.universityId}`}>{record.universityName}</Link> : record.universityName : "—"}
                       </td>
                       <td className="tabular-nums">
-                        {record ? record.editionId ? <Link className="archive-link" href={`/editions/${record.editionId}`}>{record.year} · 第{record.editionNumber}回</Link> : `${record.year} · 第${record.editionNumber}回` : "—"}
+                        {record ? record.editionId ? <Link className="archive-link" href={`/editions/${record.editionId}?section=${record.sectionNumber}`}>{record.year} · 第{record.editionNumber}回</Link> : `${record.year} · 第${record.editionNumber}回` : "—"}
                       </td>
                     </tr>
                   ));

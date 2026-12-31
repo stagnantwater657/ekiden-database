@@ -173,7 +173,7 @@ function Sash({ sash, side, id }: { sash: KitDesign["sash"]; side: Side; id: str
           const y = 6 + 108 * t - 7 * t * t;
           const angle = Math.atan2(98 + 88 * t, 108 - 14 * t) * 180 / Math.PI;
           return (
-            <text key={index} y="4.8" transform={`translate(${right ? 210 - x : x} ${y}) rotate(${right ? angle : -angle})`}>
+            <text key={index} y="4.8" transform={`translate(${right ? 210 - x : x} ${y}) rotate(${(right ? angle : -angle).toFixed(5)})`}>
               {glyph}
             </text>
           );

@@ -35,8 +35,8 @@ test("the published catalog resolves the approved IDs without changing the archi
       reviewedOld.add(old.id);
     }
   }
-  assert.equal(reviewed.size, 65);
-  assert.equal(reviewedOld.size, 77);
+  assert.equal(reviewed.size, 65 + 26);
+  assert.equal(reviewedOld.size, 77 + 33);
   const guestStarts = new Set<string>();
   for (const { appearances } of manifest.guestReturns) {
     for (const r of appearances) {
@@ -45,7 +45,7 @@ test("the published catalog resolves the approved IDs without changing the archi
     }
   }
   assert.equal(guestStarts.size, 14);
-  assert.equal(aliases.size, 130);
+  assert.equal(aliases.size, 130 + 33);
   for (const id of aliases.keys()) {
     assert.ok(!athleteSupplementFor(id) && !rosterProfile(id) && !officialProfile(id), id);
   }
@@ -87,6 +87,7 @@ test("the published catalog resolves the approved IDs without changing the archi
 test("reviewed cards preserve every race, school roster and bookmark without duplicate finishes", async () => {
   const db = await getRepository().catalog();
   const before = structuredClone(performances.results);
+  const coreIds = new Set(database.results.map(r => r.id));
   for (const g of manifest.reviewedGroups) {
     const { primaryId, universityId } = g;
     const ids = new Set([primaryId, ...g.retired.map(r => r.id)]);
@@ -96,7 +97,9 @@ test("reviewed cards preserve every race, school roster and bookmark without dup
     const raw = before.filter(r => ids.has(r.athleteId));
     const finishes = athletePerformances(primaryId);
     assert.equal(row.finishedCount, raw.length);
-    assert.equal(row.starts.length, database.results.filter(r => ids.has(r.athleteId)).length);
+    const historical = db.results.filter(r => r.athleteId === primaryId &&
+      !coreIds.has(r.id));
+    assert.equal(row.starts.length, database.results.filter(r => ids.has(r.athleteId)).length + historical.length);
     const school = universityFinishers(universityId).filter(a => ids.has(a.id));
     assert.deepEqual(school, raw.length ? [{ id: primaryId, name: row.athlete.name, finishes: raw.length }] : []);
     const expected = new Map(raw.map(r => [r.id, r]));
@@ -162,8 +165,8 @@ test("reviewed groups reject overlapping cards and mismatched school, DNS and se
   reject(g => { g[0].retired[0].sourceId = "other"; }, /Mismatched/);
   reject(g => { g[16].retired[0].dns!.locator += "1"; }, /DNS/);
   reject(g => { g[17].retired[0].reuse = true; }, /DNS/);
-  reject(g => { g.at(-1)!.retired[0].selection![0].resultId = "wrong"; }, /school evidence/);
-  reject(g => { g.at(-1)!.retired[0].selection![0].universityId = "josai"; }, /school evidence/);
+  reject(g => { g.find(x => x.primaryId === "athlete-aj23-10-8")!.retired[0].selection![0].resultId = "wrong"; }, /school evidence/);
+  reject(g => { g.find(x => x.primaryId === "athlete-aj23-10-8")!.retired[0].selection![0].universityId = "josai"; }, /school evidence/);
 });
 
 test("every retired ID resolves through direct search, bookmarked filters and ordinary results", async () => {

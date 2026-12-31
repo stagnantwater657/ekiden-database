@@ -1,18 +1,90 @@
 {
   "editionId": "hakone-2023",
-  "reviewedAt": "2026-12-20",
+  "reviewedAt": "2026-12-30",
   "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4",
   "sourceId": "hakone-2023-results",
   "cumulativeRankingBasis": "official-overall-elapsed",
   "cumulative": [
     {
+      "resultId": "hk23-result-03-1",
+      "entryId": "hk23-entry-03",
+      "timeSeconds": 3773,
+      "rank": 2,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 3 駒澤大学 · 総合順位 2 · 総合タイム 1:02:53",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-03-2",
+      "entryId": "hk23-entry-03",
+      "timeSeconds": 7767,
+      "rank": 2,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 3 駒澤大学 · 総合順位 2 · 総合タイム 2:09:27",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-03-3",
+      "entryId": "hk23-entry-03",
+      "timeSeconds": 11485,
+      "rank": 2,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 3 駒澤大学 · 総合順位 2 · 総合タイム 3:11:25",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-03-4",
+      "entryId": "hk23-entry-03",
+      "timeSeconds": 15145,
+      "rank": 1,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 3 駒澤大学 · 総合順位 1 · 総合タイム 4:12:25",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-03-5",
       "entryId": "hk23-entry-03",
       "timeSeconds": 19390,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 1, 駒澤大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 1,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 3 駒澤大学 · 総合順位 1 · 総合タイム 5:23:10 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 1, 駒澤大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-03-6",
+      "entryId": "hk23-entry-03",
+      "timeSeconds": 22892,
+      "rank": 1,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 3 駒澤大学 · 総合順位 1 · 総合タイム 6:21:32",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-03-7",
+      "entryId": "hk23-entry-03",
+      "timeSeconds": 26690,
+      "rank": 1,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 3 駒澤大学 · 総合順位 1 · 総合タイム 7:24:50",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-03-8",
+      "entryId": "hk23-entry-03",
+      "timeSeconds": 30567,
+      "rank": 1,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 3 駒澤大学 · 総合順位 1 · 総合タイム 8:29:27",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-03-9",
+      "entryId": "hk23-entry-03",
+      "timeSeconds": 34673,
+      "rank": 1,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 3 駒澤大学 · 総合順位 1 · 総合タイム 9:37:53",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-03-10",
@@ -24,13 +96,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-06-1",
+      "entryId": "hk23-entry-06",
+      "timeSeconds": 3782,
+      "rank": 4,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 6 中央大学 · 総合順位 4 · 総合タイム 1:03:02",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-06-2",
+      "entryId": "hk23-entry-06",
+      "timeSeconds": 7764,
+      "rank": 1,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 6 中央大学 · 総合順位 1 · 総合タイム 2:09:24",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-06-3",
+      "entryId": "hk23-entry-06",
+      "timeSeconds": 11475,
+      "rank": 1,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 6 中央大学 · 総合順位 1 · 総合タイム 3:11:15",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-06-4",
+      "entryId": "hk23-entry-06",
+      "timeSeconds": 15184,
+      "rank": 3,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 6 中央大学 · 総合順位 3 · 総合タイム 4:13:04",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-06-5",
       "entryId": "hk23-entry-06",
       "timeSeconds": 19420,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 2, 中央大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 2,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 6 中央大学 · 総合順位 2 · 総合タイム 5:23:40 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 2, 中央大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-06-6",
+      "entryId": "hk23-entry-06",
+      "timeSeconds": 22939,
+      "rank": 2,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 6 中央大学 · 総合順位 2 · 総合タイム 6:22:19",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-06-7",
+      "entryId": "hk23-entry-06",
+      "timeSeconds": 26734,
+      "rank": 2,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 6 中央大学 · 総合順位 2 · 総合タイム 7:25:34",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-06-8",
+      "entryId": "hk23-entry-06",
+      "timeSeconds": 30632,
+      "rank": 2,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 6 中央大学 · 総合順位 2 · 総合タイム 8:30:32",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-06-9",
+      "entryId": "hk23-entry-06",
+      "timeSeconds": 34766,
+      "rank": 2,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 6 中央大学 · 総合順位 2 · 総合タイム 9:39:26",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-06-10",
@@ -42,13 +186,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-01-1",
+      "entryId": "hk23-entry-01",
+      "timeSeconds": 3784,
+      "rank": 7,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 7 · 総合タイム 1:03:04",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-01-2",
+      "entryId": "hk23-entry-01",
+      "timeSeconds": 7768,
+      "rank": 3,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 3 · 総合タイム 2:09:28",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-01-3",
+      "entryId": "hk23-entry-01",
+      "timeSeconds": 11511,
+      "rank": 3,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 3 · 総合タイム 3:11:51",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-01-4",
+      "entryId": "hk23-entry-01",
+      "timeSeconds": 15146,
+      "rank": 2,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 2 · 総合タイム 4:12:26",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-01-5",
       "entryId": "hk23-entry-01",
       "timeSeconds": 19513,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 3, 青山学院大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 3,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 3 · 総合タイム 5:25:13 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 3, 青山学院大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-01-6",
+      "entryId": "hk23-entry-01",
+      "timeSeconds": 23316,
+      "rank": 7,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 7 · 総合タイム 6:28:36",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-01-7",
+      "entryId": "hk23-entry-01",
+      "timeSeconds": 27129,
+      "rank": 8,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 8 · 総合タイム 7:32:09",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-01-8",
+      "entryId": "hk23-entry-01",
+      "timeSeconds": 31019,
+      "rank": 8,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 8 · 総合タイム 8:36:59",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-01-9",
+      "entryId": "hk23-entry-01",
+      "timeSeconds": 35066,
+      "rank": 3,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 1 青山学院大学 · 総合順位 3 · 総合タイム 9:44:26",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-01-10",
@@ -60,13 +276,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-08-1",
+      "entryId": "hk23-entry-08",
+      "timeSeconds": 3796,
+      "rank": 12,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 8 國學院大學 · 総合順位 12 · 総合タイム 1:03:16",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-08-2",
+      "entryId": "hk23-entry-08",
+      "timeSeconds": 7848,
+      "rank": 6,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 8 國學院大學 · 総合順位 6 · 総合タイム 2:10:48",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-08-3",
+      "entryId": "hk23-entry-08",
+      "timeSeconds": 11575,
+      "rank": 4,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 8 國學院大學 · 総合順位 4 · 総合タイム 3:12:55",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-08-4",
+      "entryId": "hk23-entry-08",
+      "timeSeconds": 15283,
+      "rank": 5,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 8 國學院大學 · 総合順位 5 · 総合タイム 4:14:43",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-08-5",
       "entryId": "hk23-entry-08",
       "timeSeconds": 19630,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 4, 國學院大學, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 4,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 8 國學院大學 · 総合順位 4 · 総合タイム 5:27:10 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 4, 國學院大學, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-08-6",
+      "entryId": "hk23-entry-08",
+      "timeSeconds": 23229,
+      "rank": 4,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 8 國學院大學 · 総合順位 4 · 総合タイム 6:27:09",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-08-7",
+      "entryId": "hk23-entry-08",
+      "timeSeconds": 27030,
+      "rank": 3,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 8 國學院大學 · 総合順位 3 · 総合タイム 7:30:30",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-08-8",
+      "entryId": "hk23-entry-08",
+      "timeSeconds": 30962,
+      "rank": 3,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 8 國學院大學 · 総合順位 3 · 総合タイム 8:36:02",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-08-9",
+      "entryId": "hk23-entry-08",
+      "timeSeconds": 35116,
+      "rank": 7,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 8 國學院大學 · 総合順位 7 · 総合タイム 9:45:16",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-08-10",
@@ -78,13 +366,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-02-1",
+      "entryId": "hk23-entry-02",
+      "timeSeconds": 3783,
+      "rank": 6,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 2 順天堂大学 · 総合順位 6 · 総合タイム 1:03:03",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-02-2",
+      "entryId": "hk23-entry-02",
+      "timeSeconds": 7874,
+      "rank": 9,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 2 順天堂大学 · 総合順位 9 · 総合タイム 2:11:14",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-02-3",
+      "entryId": "hk23-entry-02",
+      "timeSeconds": 11616,
+      "rank": 8,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 2 順天堂大学 · 総合順位 8 · 総合タイム 3:13:36",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-02-4",
+      "entryId": "hk23-entry-02",
+      "timeSeconds": 15442,
+      "rank": 11,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 2 順天堂大学 · 総合順位 11 · 総合タイム 4:17:22",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-02-5",
       "entryId": "hk23-entry-02",
       "timeSeconds": 19661,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 5, 順天堂大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 6,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 2 順天堂大学 · 総合順位 6 · 総合タイム 5:27:41 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 5, 順天堂大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-02-6",
+      "entryId": "hk23-entry-02",
+      "timeSeconds": 23336,
+      "rank": 8,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 2 順天堂大学 · 総合順位 8 · 総合タイム 6:28:56",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-02-7",
+      "entryId": "hk23-entry-02",
+      "timeSeconds": 27120,
+      "rank": 7,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 2 順天堂大学 · 総合順位 7 · 総合タイム 7:32:00",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-02-8",
+      "entryId": "hk23-entry-02",
+      "timeSeconds": 30977,
+      "rank": 6,
+      "sourceId": "hakone-2023-full",
+      "locator": "PDF p.1 復路表 順天堂大学 第8区下段 総合順位・総合記録 ⑥ 8時間36分17秒（順天堂大学・創価大学 同順位）",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341"
+    },
+    {
+      "resultId": "hk23-result-02-9",
+      "entryId": "hk23-entry-02",
+      "timeSeconds": 35196,
+      "rank": 8,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 2 順天堂大学 · 総合順位 8 · 総合タイム 9:46:36",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-02-10",
@@ -96,13 +456,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-14-1",
+      "entryId": "hk23-entry-14",
+      "timeSeconds": 3803,
+      "rank": 14,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 14 早稲田大学 · 総合順位 14 · 総合タイム 1:03:23",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-14-2",
+      "entryId": "hk23-entry-14",
+      "timeSeconds": 7888,
+      "rank": 14,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 14 早稲田大学 · 総合順位 14 · 総合タイム 2:11:28",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-14-3",
+      "entryId": "hk23-entry-14",
+      "timeSeconds": 11606,
+      "rank": 5,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 14 早稲田大学 · 総合順位 5 · 総合タイム 3:13:26",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-14-4",
+      "entryId": "hk23-entry-14",
+      "timeSeconds": 15344,
+      "rank": 6,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 14 早稲田大学 · 総合順位 6 · 総合タイム 4:15:44",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-14-5",
       "entryId": "hk23-entry-14",
       "timeSeconds": 19653,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 6, 早稲田大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 5,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 14 早稲田大学 · 総合順位 5 · 総合タイム 5:27:33 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 6, 早稲田大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-14-6",
+      "entryId": "hk23-entry-14",
+      "timeSeconds": 23191,
+      "rank": 3,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 14 早稲田大学 · 総合順位 3 · 総合タイム 6:26:31",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-14-7",
+      "entryId": "hk23-entry-14",
+      "timeSeconds": 27043,
+      "rank": 4,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 14 早稲田大学 · 総合順位 4 · 総合タイム 7:30:43",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-14-8",
+      "entryId": "hk23-entry-14",
+      "timeSeconds": 30963,
+      "rank": 4,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 14 早稲田大学 · 総合順位 4 · 総合タイム 8:36:03",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-14-9",
+      "entryId": "hk23-entry-14",
+      "timeSeconds": 35115,
+      "rank": 6,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 14 早稲田大学 · 総合順位 6 · 総合タイム 9:45:15",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-14-10",
@@ -114,13 +546,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-10-1",
+      "entryId": "hk23-entry-10",
+      "timeSeconds": 3780,
+      "rank": 3,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 10 法政大学 · 総合順位 3 · 総合タイム 1:03:00",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-10-2",
+      "entryId": "hk23-entry-10",
+      "timeSeconds": 7853,
+      "rank": 7,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 10 法政大学 · 総合順位 7 · 総合タイム 2:10:53",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-10-3",
+      "entryId": "hk23-entry-10",
+      "timeSeconds": 11625,
+      "rank": 10,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 10 法政大学 · 総合順位 10 · 総合タイム 3:13:45",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-10-4",
+      "entryId": "hk23-entry-10",
+      "timeSeconds": 15364,
+      "rank": 8,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 10 法政大学 · 総合順位 8 · 総合タイム 4:16:04",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-10-5",
       "entryId": "hk23-entry-10",
       "timeSeconds": 19733,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 7, 法政大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 8,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 10 法政大学 · 総合順位 8 · 総合タイム 5:28:53 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 7, 法政大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-10-6",
+      "entryId": "hk23-entry-10",
+      "timeSeconds": 23291,
+      "rank": 5,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 10 法政大学 · 総合順位 5 · 総合タイム 6:28:11",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-10-7",
+      "entryId": "hk23-entry-10",
+      "timeSeconds": 27117,
+      "rank": 6,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 10 法政大学 · 総合順位 6 · 総合タイム 7:31:57",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-10-8",
+      "entryId": "hk23-entry-10",
+      "timeSeconds": 30973,
+      "rank": 5,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 10 法政大学 · 総合順位 5 · 総合タイム 8:36:13",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-10-9",
+      "entryId": "hk23-entry-10",
+      "timeSeconds": 35099,
+      "rank": 5,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 10 法政大学 · 総合順位 5 · 総合タイム 9:44:59",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-10-10",
@@ -132,13 +636,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-07-1",
+      "entryId": "hk23-entry-07",
+      "timeSeconds": 3782,
+      "rank": 5,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 7 創価大学 · 総合順位 5 · 総合タイム 1:03:02",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-07-2",
+      "entryId": "hk23-entry-07",
+      "timeSeconds": 7831,
+      "rank": 5,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 7 創価大学 · 総合順位 5 · 総合タイム 2:10:31",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-07-3",
+      "entryId": "hk23-entry-07",
+      "timeSeconds": 11609,
+      "rank": 6,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 7 創価大学 · 総合順位 6 · 総合タイム 3:13:29",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-07-4",
+      "entryId": "hk23-entry-07",
+      "timeSeconds": 15349,
+      "rank": 7,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 7 創価大学 · 総合順位 7 · 総合タイム 4:15:49",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-07-5",
       "entryId": "hk23-entry-07",
       "timeSeconds": 19755,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 8, 創価大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 10,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 7 創価大学 · 総合順位 10 · 総合タイム 5:29:15 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 8, 創価大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-07-6",
+      "entryId": "hk23-entry-07",
+      "timeSeconds": 23307,
+      "rank": 6,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 7 創価大学 · 総合順位 6 · 総合タイム 6:28:27",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-07-7",
+      "entryId": "hk23-entry-07",
+      "timeSeconds": 27070,
+      "rank": 5,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 7 創価大学 · 総合順位 5 · 総合タイム 7:31:10",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-07-8",
+      "entryId": "hk23-entry-07",
+      "timeSeconds": 30977,
+      "rank": 6,
+      "sourceId": "hakone-2023-full",
+      "locator": "PDF p.1 復路表 創価大学 第8区下段 総合順位・総合記録 ⑥ 8時間36分17秒（順天堂大学・創価大学 同順位）",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341"
+    },
+    {
+      "resultId": "hk23-result-07-9",
+      "entryId": "hk23-entry-07",
+      "timeSeconds": 35080,
+      "rank": 4,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 7 創価大学 · 総合順位 4 · 総合タイム 9:44:40",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-07-10",
@@ -150,13 +726,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-13-1",
+      "entryId": "hk23-entry-13",
+      "timeSeconds": 3793,
+      "rank": 11,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 11 · 総合タイム 1:03:13",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-13-2",
+      "entryId": "hk23-entry-13",
+      "timeSeconds": 7919,
+      "rank": 15,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 15 · 総合タイム 2:11:59",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-13-3",
+      "entryId": "hk23-entry-13",
+      "timeSeconds": 11680,
+      "rank": 13,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 13 · 総合タイム 3:14:40",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-13-4",
+      "entryId": "hk23-entry-13",
+      "timeSeconds": 15544,
+      "rank": 13,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 13 · 総合タイム 4:19:04",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-13-5",
       "entryId": "hk23-entry-13",
       "timeSeconds": 19748,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 9, 城西大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 9,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 9 · 総合タイム 5:29:08 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 9, 城西大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-13-6",
+      "entryId": "hk23-entry-13",
+      "timeSeconds": 23380,
+      "rank": 10,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 10 · 総合タイム 6:29:40",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-13-7",
+      "entryId": "hk23-entry-13",
+      "timeSeconds": 27218,
+      "rank": 9,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 9 · 総合タイム 7:33:38",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-13-8",
+      "entryId": "hk23-entry-13",
+      "timeSeconds": 31153,
+      "rank": 10,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 10 · 総合タイム 8:39:13",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-13-9",
+      "entryId": "hk23-entry-13",
+      "timeSeconds": 35304,
+      "rank": 10,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 13 城西大学 · 総合順位 10 · 総合タイム 9:48:24",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-13-10",
@@ -168,13 +816,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-04-1",
+      "entryId": "hk23-entry-04",
+      "timeSeconds": 3820,
+      "rank": 17,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 4 東洋大学 · 総合順位 17 · 総合タイム 1:03:40",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-04-2",
+      "entryId": "hk23-entry-04",
+      "timeSeconds": 8024,
+      "rank": 19,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 4 東洋大学 · 総合順位 19 · 総合タイム 2:13:44",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-04-3",
+      "entryId": "hk23-entry-04",
+      "timeSeconds": 11777,
+      "rank": 16,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 4 東洋大学 · 総合順位 16 · 総合タイム 3:16:17",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-04-4",
+      "entryId": "hk23-entry-04",
+      "timeSeconds": 15561,
+      "rank": 14,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 4 東洋大学 · 総合順位 14 · 総合タイム 4:19:21",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-04-5",
       "entryId": "hk23-entry-04",
       "timeSeconds": 19842,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 10, 東洋大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 11,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 4 東洋大学 · 総合順位 11 · 総合タイム 5:30:42 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 10, 東洋大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-04-6",
+      "entryId": "hk23-entry-04",
+      "timeSeconds": 23455,
+      "rank": 11,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 4 東洋大学 · 総合順位 11 · 総合タイム 6:30:55",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-04-7",
+      "entryId": "hk23-entry-04",
+      "timeSeconds": 27330,
+      "rank": 12,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 4 東洋大学 · 総合順位 12 · 総合タイム 7:35:30",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-04-8",
+      "entryId": "hk23-entry-04",
+      "timeSeconds": 31186,
+      "rank": 11,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 4 東洋大学 · 総合順位 11 · 総合タイム 8:39:46",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-04-9",
+      "entryId": "hk23-entry-04",
+      "timeSeconds": 35302,
+      "rank": 9,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 4 東洋大学 · 総合順位 9 · 総合タイム 9:48:22",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-04-10",
@@ -186,13 +906,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-05-1",
+      "entryId": "hk23-entry-05",
+      "timeSeconds": 3789,
+      "rank": 10,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 10 · 総合タイム 1:03:09",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-05-2",
+      "entryId": "hk23-entry-05",
+      "timeSeconds": 7875,
+      "rank": 10,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 10 · 総合タイム 2:11:15",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-05-3",
+      "entryId": "hk23-entry-05",
+      "timeSeconds": 11639,
+      "rank": 12,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 12 · 総合タイム 3:13:59",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-05-4",
+      "entryId": "hk23-entry-05",
+      "timeSeconds": 15239,
+      "rank": 4,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 4 · 総合タイム 4:13:59",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-05-5",
       "entryId": "hk23-entry-05",
       "timeSeconds": 19669,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 11, 東京国際大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 7,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 7 · 総合タイム 5:27:49 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 11, 東京国際大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-05-6",
+      "entryId": "hk23-entry-05",
+      "timeSeconds": 23378,
+      "rank": 9,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 9 · 総合タイム 6:29:38",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-05-7",
+      "entryId": "hk23-entry-05",
+      "timeSeconds": 27239,
+      "rank": 11,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 11 · 総合タイム 7:33:59",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-05-8",
+      "entryId": "hk23-entry-05",
+      "timeSeconds": 31231,
+      "rank": 12,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 12 · 総合タイム 8:40:31",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-05-9",
+      "entryId": "hk23-entry-05",
+      "timeSeconds": 35378,
+      "rank": 11,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 5 東京国際大学 · 総合順位 11 · 総合タイム 9:49:38",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-05-10",
@@ -204,13 +996,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-12-1",
+      "entryId": "hk23-entry-12",
+      "timeSeconds": 3764,
+      "rank": 1,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 12 明治大学 · 総合順位 1 · 総合タイム 1:02:44",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-12-2",
+      "entryId": "hk23-entry-12",
+      "timeSeconds": 7887,
+      "rank": 13,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 12 明治大学 · 総合順位 13 · 総合タイム 2:11:27",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-12-3",
+      "entryId": "hk23-entry-12",
+      "timeSeconds": 11612,
+      "rank": 7,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 12 明治大学 · 総合順位 7 · 総合タイム 3:13:32",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-12-4",
+      "entryId": "hk23-entry-12",
+      "timeSeconds": 15380,
+      "rank": 10,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 12 明治大学 · 総合順位 10 · 総合タイム 4:16:20",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-12-5",
       "entryId": "hk23-entry-12",
       "timeSeconds": 19889,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 12, 明治大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 12,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 12 明治大学 · 総合順位 12 · 総合タイム 5:31:29 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 12, 明治大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-12-6",
+      "entryId": "hk23-entry-12",
+      "timeSeconds": 23462,
+      "rank": 12,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 12 明治大学 · 総合順位 12 · 総合タイム 6:31:02",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-12-7",
+      "entryId": "hk23-entry-12",
+      "timeSeconds": 27225,
+      "rank": 10,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 12 明治大学 · 総合順位 10 · 総合タイム 7:33:45",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-12-8",
+      "entryId": "hk23-entry-12",
+      "timeSeconds": 31131,
+      "rank": 9,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 12 明治大学 · 総合順位 9 · 総合タイム 8:38:51",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-12-9",
+      "entryId": "hk23-entry-12",
+      "timeSeconds": 35384,
+      "rank": 12,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 12 明治大学 · 総合順位 12 · 総合タイム 9:49:44",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-12-10",
@@ -222,13 +1086,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-09-1",
+      "entryId": "hk23-entry-09",
+      "timeSeconds": 3810,
+      "rank": 16,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 9 帝京大学 · 総合順位 16 · 総合タイム 1:03:30",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-09-2",
+      "entryId": "hk23-entry-09",
+      "timeSeconds": 7963,
+      "rank": 16,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 9 帝京大学 · 総合順位 16 · 総合タイム 2:12:43",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-09-3",
+      "entryId": "hk23-entry-09",
+      "timeSeconds": 11815,
+      "rank": 17,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 9 帝京大学 · 総合順位 17 · 総合タイム 3:16:55",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-09-4",
+      "entryId": "hk23-entry-09",
+      "timeSeconds": 15587,
+      "rank": 15,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 9 帝京大学 · 総合順位 15 · 総合タイム 4:19:47",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-09-5",
       "entryId": "hk23-entry-09",
       "timeSeconds": 19940,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 13, 帝京大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 14,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 9 帝京大学 · 総合順位 14 · 総合タイム 5:32:20 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 13, 帝京大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-09-6",
+      "entryId": "hk23-entry-09",
+      "timeSeconds": 23598,
+      "rank": 14,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 9 帝京大学 · 総合順位 14 · 総合タイム 6:33:18",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-09-7",
+      "entryId": "hk23-entry-09",
+      "timeSeconds": 27497,
+      "rank": 15,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 9 帝京大学 · 総合順位 15 · 総合タイム 7:38:17",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-09-8",
+      "entryId": "hk23-entry-09",
+      "timeSeconds": 31389,
+      "rank": 14,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 9 帝京大学 · 総合順位 14 · 総合タイム 8:43:09",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-09-9",
+      "entryId": "hk23-entry-09",
+      "timeSeconds": 35586,
+      "rank": 13,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 9 帝京大学 · 総合順位 13 · 総合タイム 9:53:06",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-09-10",
@@ -240,13 +1176,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-17-1",
+      "entryId": "hk23-entry-17",
+      "timeSeconds": 3785,
+      "rank": 8,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 8 · 総合タイム 1:03:05",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-17-2",
+      "entryId": "hk23-entry-17",
+      "timeSeconds": 7827,
+      "rank": 4,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 4 · 総合タイム 2:10:27",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-17-3",
+      "entryId": "hk23-entry-17",
+      "timeSeconds": 11698,
+      "rank": 14,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 14 · 総合タイム 3:14:58",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-17-4",
+      "entryId": "hk23-entry-17",
+      "timeSeconds": 15464,
+      "rank": 12,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 12 · 総合タイム 4:17:44",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-17-5",
       "entryId": "hk23-entry-17",
       "timeSeconds": 20019,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 14, 山梨学院大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 16,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 16 · 総合タイム 5:33:39 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 14, 山梨学院大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-17-6",
+      "entryId": "hk23-entry-17",
+      "timeSeconds": 23612,
+      "rank": 15,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 15 · 総合タイム 6:33:32 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-17-7",
+      "entryId": "hk23-entry-17",
+      "timeSeconds": 27450,
+      "rank": 14,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 14 · 総合タイム 7:37:30 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-17-8",
+      "entryId": "hk23-entry-17",
+      "timeSeconds": 31375,
+      "rank": 13,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 13 · 総合タイム 8:42:55 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-17-9",
+      "entryId": "hk23-entry-17",
+      "timeSeconds": 35653,
+      "rank": 15,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 17 山梨学院大学 · 総合順位 15 · 総合タイム 9:54:13 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-17-10",
@@ -258,13 +1266,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-19-1",
+      "entryId": "hk23-entry-19",
+      "timeSeconds": 3847,
+      "rank": 19,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 19 東海大学 · 総合順位 19 · 総合タイム 1:04:07",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-19-2",
+      "entryId": "hk23-entry-19",
+      "timeSeconds": 7876,
+      "rank": 11,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 19 東海大学 · 総合順位 11 · 総合タイム 2:11:16",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-19-3",
+      "entryId": "hk23-entry-19",
+      "timeSeconds": 11617,
+      "rank": 9,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 19 東海大学 · 総合順位 9 · 総合タイム 3:13:37",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-19-4",
+      "entryId": "hk23-entry-19",
+      "timeSeconds": 15368,
+      "rank": 9,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 19 東海大学 · 総合順位 9 · 総合タイム 4:16:08",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-19-5",
       "entryId": "hk23-entry-19",
       "timeSeconds": 19900,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 15, 東海大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 13,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 19 東海大学 · 総合順位 13 · 総合タイム 5:31:40 · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 15, 東海大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-19-6",
+      "entryId": "hk23-entry-19",
+      "timeSeconds": 23486,
+      "rank": 13,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 19 東海大学 · 総合順位 13 · 総合タイム 6:31:26",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-19-7",
+      "entryId": "hk23-entry-19",
+      "timeSeconds": 27406,
+      "rank": 13,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 19 東海大学 · 総合順位 13 · 総合タイム 7:36:46",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-19-8",
+      "entryId": "hk23-entry-19",
+      "timeSeconds": 31426,
+      "rank": 15,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 19 東海大学 · 総合順位 15 · 総合タイム 8:43:46",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-19-9",
+      "entryId": "hk23-entry-19",
+      "timeSeconds": 35587,
+      "rank": 14,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 19 東海大学 · 総合順位 14 · 総合タイム 9:53:07",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-19-10",
@@ -276,13 +1356,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-11-1",
+      "entryId": "hk23-entry-11",
+      "timeSeconds": 3804,
+      "rank": 15,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 11 大東文化大学 · 総合順位 15 · 総合タイム 1:03:24",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-11-2",
+      "entryId": "hk23-entry-11",
+      "timeSeconds": 8099,
+      "rank": 20,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 11 大東文化大学 · 総合順位 20 · 総合タイム 2:14:59",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-11-3",
+      "entryId": "hk23-entry-11",
+      "timeSeconds": 11964,
+      "rank": 20,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 11 大東文化大学 · 総合順位 20 · 総合タイム 3:19:24",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-11-4",
+      "entryId": "hk23-entry-11",
+      "timeSeconds": 15760,
+      "rank": 19,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 11 大東文化大学 · 総合順位 19 · 総合タイム 4:22:40",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-11-5",
       "entryId": "hk23-entry-11",
       "timeSeconds": 20161,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 16, 大東文化大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 17,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 11 大東文化大学 · 総合順位 17 · 総合タイム 5:36:01 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 16, 大東文化大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-11-6",
+      "entryId": "hk23-entry-11",
+      "timeSeconds": 23725,
+      "rank": 16,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 11 大東文化大学 · 総合順位 16 · 総合タイム 6:35:25 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-11-7",
+      "entryId": "hk23-entry-11",
+      "timeSeconds": 27600,
+      "rank": 16,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 11 大東文化大学 · 総合順位 16 · 総合タイム 7:40:00 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-11-8",
+      "entryId": "hk23-entry-11",
+      "timeSeconds": 31579,
+      "rank": 17,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 11 大東文化大学 · 総合順位 17 · 総合タイム 8:46:19 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-11-9",
+      "entryId": "hk23-entry-11",
+      "timeSeconds": 35765,
+      "rank": 17,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 11 大東文化大学 · 総合順位 17 · 総合タイム 9:56:05 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-11-10",
@@ -294,13 +1446,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-15-1",
+      "entryId": "hk23-entry-15",
+      "timeSeconds": 3788,
+      "rank": 9,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 15 日本体育大学 · 総合順位 9 · 総合タイム 1:03:08",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-15-2",
+      "entryId": "hk23-entry-15",
+      "timeSeconds": 7879,
+      "rank": 12,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 15 日本体育大学 · 総合順位 12 · 総合タイム 2:11:19",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-15-3",
+      "entryId": "hk23-entry-15",
+      "timeSeconds": 11635,
+      "rank": 11,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 15 日本体育大学 · 総合順位 11 · 総合タイム 3:13:55",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-15-4",
+      "entryId": "hk23-entry-15",
+      "timeSeconds": 15601,
+      "rank": 16,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 15 日本体育大学 · 総合順位 16 · 総合タイム 4:20:01",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-15-5",
       "entryId": "hk23-entry-15",
       "timeSeconds": 20193,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 17, 日本体育大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 18,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 15 日本体育大学 · 総合順位 18 · 総合タイム 5:36:33 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 17, 日本体育大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-15-6",
+      "entryId": "hk23-entry-15",
+      "timeSeconds": 23786,
+      "rank": 18,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 15 日本体育大学 · 総合順位 18 · 総合タイム 6:36:26 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-15-7",
+      "entryId": "hk23-entry-15",
+      "timeSeconds": 27629,
+      "rank": 17,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 15 日本体育大学 · 総合順位 17 · 総合タイム 7:40:29 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-15-8",
+      "entryId": "hk23-entry-15",
+      "timeSeconds": 31558,
+      "rank": 16,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 15 日本体育大学 · 総合順位 16 · 総合タイム 8:45:58 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-15-9",
+      "entryId": "hk23-entry-15",
+      "timeSeconds": 35748,
+      "rank": 16,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 15 日本体育大学 · 総合順位 16 · 総合タイム 9:55:48 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-15-10",
@@ -312,13 +1536,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-16-1",
+      "entryId": "hk23-entry-16",
+      "timeSeconds": 3845,
+      "rank": 18,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 16 立教大学 · 総合順位 18 · 総合タイム 1:04:05",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-16-2",
+      "entryId": "hk23-entry-16",
+      "timeSeconds": 8022,
+      "rank": 18,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 16 立教大学 · 総合順位 18 · 総合タイム 2:13:42",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-16-3",
+      "entryId": "hk23-entry-16",
+      "timeSeconds": 11863,
+      "rank": 19,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 16 立教大学 · 総合順位 19 · 総合タイム 3:17:43",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-16-4",
+      "entryId": "hk23-entry-16",
+      "timeSeconds": 15711,
+      "rank": 18,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 16 立教大学 · 総合順位 18 · 総合タイム 4:21:51",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-16-5",
       "entryId": "hk23-entry-16",
       "timeSeconds": 20331,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 18, 立教大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 20,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 16 立教大学 · 総合順位 20 · 総合タイム 5:38:51 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 18, 立教大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-16-6",
+      "entryId": "hk23-entry-16",
+      "timeSeconds": 23961,
+      "rank": 20,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 16 立教大学 · 総合順位 20 · 総合タイム 6:39:21 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-16-7",
+      "entryId": "hk23-entry-16",
+      "timeSeconds": 27829,
+      "rank": 19,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 16 立教大学 · 総合順位 19 · 総合タイム 7:43:49 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-16-8",
+      "entryId": "hk23-entry-16",
+      "timeSeconds": 31779,
+      "rank": 19,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 16 立教大学 · 総合順位 19 · 総合タイム 8:49:39 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-16-9",
+      "entryId": "hk23-entry-16",
+      "timeSeconds": 35963,
+      "rank": 18,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 16 立教大学 · 総合順位 18 · 総合タイム 9:59:23 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-16-10",
@@ -330,13 +1626,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-20-1",
+      "entryId": "hk23-entry-20",
+      "timeSeconds": 3797,
+      "rank": 13,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 13 · 総合タイム 1:03:17",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-20-2",
+      "entryId": "hk23-entry-20",
+      "timeSeconds": 7871,
+      "rank": 8,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 8 · 総合タイム 2:11:11",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-20-3",
+      "entryId": "hk23-entry-20",
+      "timeSeconds": 11751,
+      "rank": 15,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 15 · 総合タイム 3:15:51",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-20-4",
+      "entryId": "hk23-entry-20",
+      "timeSeconds": 15607,
+      "rank": 17,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 17 · 総合タイム 4:20:07",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-20-5",
       "entryId": "hk23-entry-20",
       "timeSeconds": 19996,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 19, 国士舘大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 15,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 15 · 総合タイム 5:33:16 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 19, 国士舘大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-20-6",
+      "entryId": "hk23-entry-20",
+      "timeSeconds": 23728,
+      "rank": 17,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 17 · 総合タイム 6:35:28 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-20-7",
+      "entryId": "hk23-entry-20",
+      "timeSeconds": 27695,
+      "rank": 18,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 18 · 総合タイム 7:41:35 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-20-8",
+      "entryId": "hk23-entry-20",
+      "timeSeconds": 31663,
+      "rank": 18,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 18 · 総合タイム 8:47:43 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-20-9",
+      "entryId": "hk23-entry-20",
+      "timeSeconds": 36129,
+      "rank": 19,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 19 · 総合タイム 10:02:09 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-20-10",
@@ -348,13 +1716,85 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-18-1",
+      "entryId": "hk23-entry-18",
+      "timeSeconds": 3869,
+      "rank": 20,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 18 専修大学 · 総合順位 20 · 総合タイム 1:04:29",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-18-2",
+      "entryId": "hk23-entry-18",
+      "timeSeconds": 8014,
+      "rank": 17,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 18 専修大学 · 総合順位 17 · 総合タイム 2:13:34",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-18-3",
+      "entryId": "hk23-entry-18",
+      "timeSeconds": 11839,
+      "rank": 18,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 18 専修大学 · 総合順位 18 · 総合タイム 3:17:19",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-18-4",
+      "entryId": "hk23-entry-18",
+      "timeSeconds": 15785,
+      "rank": 20,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 18 専修大学 · 総合順位 20 · 総合タイム 4:23:05",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-18-5",
       "entryId": "hk23-entry-18",
       "timeSeconds": 20315,
-      "rank": null,
-      "sourceId": "hakone-2023-results",
-      "locator": "第99回大会一覧, rank row 20, 専修大学, 往路タイム",
-      "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+      "rank": 19,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 18 専修大学 · 総合順位 19 · 総合タイム 5:38:35 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2023-results (第99回大会一覧, rank row 20, 専修大学, 往路タイム)",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4085972a56d4853730cae42728783b2979f4bc41b5115196d98d5b31303b3c0f"
+    },
+    {
+      "resultId": "hk23-result-18-6",
+      "entryId": "hk23-entry-18",
+      "timeSeconds": 23885,
+      "rank": 19,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 18 専修大学 · 総合順位 19 · 総合タイム 6:38:05 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-18-7",
+      "entryId": "hk23-entry-18",
+      "timeSeconds": 27881,
+      "rank": 20,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 18 専修大学 · 総合順位 20 · 総合タイム 7:44:41 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-18-8",
+      "entryId": "hk23-entry-18",
+      "timeSeconds": 31858,
+      "rank": 20,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 18 専修大学 · 総合順位 20 · 総合タイム 8:50:58 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-18-9",
+      "entryId": "hk23-entry-18",
+      "timeSeconds": 36210,
+      "rank": 20,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 18 専修大学 · 総合順位 20 · 総合タイム 10:03:30 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-18-10",
@@ -366,6 +1806,42 @@
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
     },
     {
+      "resultId": "hk23-result-21-1",
+      "entryId": "hk23-entry-21",
+      "timeSeconds": 3779,
+      "rank": null,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 1:02:59",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 fea4590a3a9fcf4462ff6f47745736288f3a1a53f804047b8ff5a81ed86148c7"
+    },
+    {
+      "resultId": "hk23-result-21-2",
+      "entryId": "hk23-entry-21",
+      "timeSeconds": 7986,
+      "rank": null,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 2:13:06",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 b3d5ba74dd576e0ad7b29aaa478ad24c820d6785cc95793aa7e07d81a8801917"
+    },
+    {
+      "resultId": "hk23-result-21-3",
+      "entryId": "hk23-entry-21",
+      "timeSeconds": 11963,
+      "rank": null,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 3:19:23",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 37aaaed87339a685e35d2ac4ab5248d0da2b62c64ce2943972659db1f108a8d3"
+    },
+    {
+      "resultId": "hk23-result-21-4",
+      "entryId": "hk23-entry-21",
+      "timeSeconds": 15854,
+      "rank": null,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 4:24:14",
+      "revision": "記録速報 2023/01/03 14:15:55, SHA-256 bbb29c45b4f875a9239a0d92e68c0cb1bfec1a17a1c04456738db116a73a2c21"
+    },
+    {
       "resultId": "hk23-result-21-5",
       "entryId": "hk23-entry-21",
       "timeSeconds": 20212,
@@ -373,6 +1849,42 @@
       "sourceId": "hakone-2023-results",
       "locator": "第99回大会一覧, rank row 21, 関東学生連合, 往路タイム",
       "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4"
+    },
+    {
+      "resultId": "hk23-result-21-6",
+      "entryId": "hk23-entry-21",
+      "timeSeconds": 23971,
+      "rank": null,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 6:39:31 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 0c84181871bf16eb6786603a2154787df4e0be09d78e22c51f5c481139dff45e"
+    },
+    {
+      "resultId": "hk23-result-21-7",
+      "entryId": "hk23-entry-21",
+      "timeSeconds": 27910,
+      "rank": null,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 7:45:10 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4b58d5d2b73a9fc85cc2a15ac2e426417b23dd034e7a5251be730dab44171a05"
+    },
+    {
+      "resultId": "hk23-result-21-8",
+      "entryId": "hk23-entry-21",
+      "timeSeconds": 32008,
+      "rank": null,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 8:53:28 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:54, SHA-256 4d1c5b147f94124c38954ef6142f59575bff15a714a901cd16abd23b895a3a4f"
+    },
+    {
+      "resultId": "hk23-result-21-9",
+      "entryId": "hk23-entry-21",
+      "timeSeconds": 36222,
+      "rank": null,
+      "sourceId": "ntv-hk23-sokuhou",
+      "locator": "第99回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 10:03:42 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2023/01/03 14:15:53, SHA-256 95bd34618dc2643775b7539e481987ac6d4bbcc46e4e8bf3cfafed69e73165e7"
     },
     {
       "resultId": "hk23-result-21-10",
@@ -496,11 +2008,19 @@
       "sourceId": "hakone-2023-history-awards",
       "locator": "歴代区間賞 table row 5, 第99回, 第7区, 杉 彩文海",
       "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b"
+    },
+    {
+      "id": "hk23-result-02-5/section-record",
+      "resultId": "hk23-result-02-5",
+      "type": "section-record",
+      "sourceId": "hakone-2023-full",
+      "locator": "PDF p.1 往路表第6行 順天堂大学 第5区 11 四釜 峻佑（4）②◎ 1時間10分19秒（◎は新記録）",
+      "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341"
     }
   ],
   "notes": [
-    "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
-    "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
-    "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+    "关东学生联合队作为参考队，仅列累计用时。",
+    "以交接点综合成绩计算顺位变化与差距，往路及终点用时已与主办方档案核对。",
+    "第8区顺天堂大学、创价大学同为 8:36:17，按关东学连正式成绩并列第6。"
   ]
 }

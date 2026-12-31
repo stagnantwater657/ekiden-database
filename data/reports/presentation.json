@@ -259,24 +259,23 @@
       "editionNumber": 96,
       "results": 210,
       "cumulative": {
-        "official": 42,
+        "official": 210,
         "calculated": 0,
-        "missing": 168,
-        "officialTimeWithoutRank": 22
+        "missing": 0,
+        "officialTimeWithoutRank": 10
       },
       "priorRecords": {
         "sections": 10,
-        "verified": 2,
-        "unverified": 8,
+        "verified": 10,
+        "unverified": 0,
         "notApplicable": 0
       },
       "sectionAwards": 10,
       "sectionRecords": 13,
       "sectionRecordTies": 0,
       "gaps": [
-        "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
-        "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
-        "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+        "关东学生联合队作为参考队，仅列累计用时。",
+        "以交接点综合成绩计算顺位变化与差距，往路及终点用时已与主办方档案核对。"
       ],
       "sources": [
         {
@@ -302,6 +301,12 @@
           "url": "https://www.hakone-ekiden.jp/record/tournament-detail.php?tn=96",
           "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd",
           "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "ntv-hk20-sokuhou",
+          "url": "https://www.ntv.co.jp/hakone/assets_data/96/Sokuhou_020.json",
+          "revision": "記録速報 2020/01/03 14:16:25",
+          "locator": "Sokuhou_020 / 030 / 040 / 050 / 060 / 070 / 080 / 090 / 100 / 110.json · RECORD.SOGOU · /hakone/backnumber/96/sougou/<地点ID>.html"
         }
       ]
     },
@@ -310,24 +315,23 @@
       "editionNumber": 97,
       "results": 210,
       "cumulative": {
-        "official": 42,
+        "official": 210,
         "calculated": 0,
-        "missing": 168,
-        "officialTimeWithoutRank": 22
+        "missing": 0,
+        "officialTimeWithoutRank": 10
       },
       "priorRecords": {
         "sections": 10,
-        "verified": 2,
-        "unverified": 8,
+        "verified": 10,
+        "unverified": 0,
         "notApplicable": 0
       },
       "sectionAwards": 10,
       "sectionRecords": 1,
       "sectionRecordTies": 0,
       "gaps": [
-        "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
-        "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
-        "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+        "关东学生联合队作为参考队，仅列累计用时。",
+        "以交接点综合成绩计算顺位变化与差距，往路及终点用时已与主办方档案核对。"
       ],
       "sources": [
         {
@@ -353,6 +357,12 @@
           "url": "https://www.hakone-ekiden.jp/record/tournament-detail.php?tn=99",
           "revision": "Verified original, SHA-256 c938a36ba58ded929cf29762d6e8074a4669cb9eed2f3ba29f085794ca18c5c9",
           "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "ntv-hk21-sokuhou",
+          "url": "https://www.ntv.co.jp/hakone/assets_data/97/Sokuhou_020.json",
+          "revision": "記録速報 2021/01/03 14:07:09–14:07:11",
+          "locator": "Sokuhou_020 / 030 / 040 / 050 / 060 / 070 / 080 / 090 / 100 / 110.json · RECORD.SOGOU · /hakone/backnumber/97/sougou/<地点ID>.html"
         }
       ]
     },
@@ -361,24 +371,23 @@
       "editionNumber": 98,
       "results": 210,
       "cumulative": {
-        "official": 42,
+        "official": 210,
         "calculated": 0,
-        "missing": 168,
-        "officialTimeWithoutRank": 22
+        "missing": 0,
+        "officialTimeWithoutRank": 10
       },
       "priorRecords": {
         "sections": 10,
-        "verified": 2,
-        "unverified": 8,
+        "verified": 10,
+        "unverified": 0,
         "notApplicable": 0
       },
       "sectionAwards": 10,
       "sectionRecords": 3,
       "sectionRecordTies": 0,
       "gaps": [
-        "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
-        "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
-        "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+        "关东学生联合队作为参考队，仅列累计用时。",
+        "以交接点综合成绩计算顺位变化与差距，往路及终点用时已与主办方档案核对。"
       ],
       "sources": [
         {
@@ -404,6 +413,12 @@
           "url": "https://www.hakone-ekiden.jp/record/tournament-detail.php?tn=101",
           "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598",
           "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "ntv-hk22-sokuhou",
+          "url": "https://www.ntv.co.jp/hakone/assets_data/98/Sokuhou_020.json",
+          "revision": "記録速報 2022/01/03 14:01:28–14:01:30",
+          "locator": "Sokuhou_020 / 030 / 040 / 050 / 060 / 070 / 080 / 090 / 100 / 110.json · RECORD.SOGOU · /hakone/backnumber/98/sougou/<地点ID>.html"
         }
       ]
     },
@@ -412,24 +427,24 @@
       "editionNumber": 99,
       "results": 210,
       "cumulative": {
-        "official": 42,
+        "official": 210,
         "calculated": 0,
-        "missing": 168,
-        "officialTimeWithoutRank": 22
+        "missing": 0,
+        "officialTimeWithoutRank": 10
       },
       "priorRecords": {
         "sections": 10,
-        "verified": 2,
-        "unverified": 8,
+        "verified": 10,
+        "unverified": 0,
         "notApplicable": 0
       },
       "sectionAwards": 12,
-      "sectionRecords": 2,
+      "sectionRecords": 3,
       "sectionRecordTies": 0,
       "gaps": [
-        "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
-        "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
-        "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+        "关东学生联合队作为参考队，仅列累计用时。",
+        "以交接点综合成绩计算顺位变化与差距，往路及终点用时已与主办方档案核对。",
+        "第8区顺天堂大学、创价大学同为 8:36:17，按关东学连正式成绩并列第6。"
       ],
       "sources": [
         {
@@ -455,6 +470,12 @@
           "url": "https://www.hakone-ekiden.jp/record/tournament-detail.php?tn=102",
           "revision": "Verified original, SHA-256 8ba31073c923642a2019c374f0a4af9cf5efc7376549889a48a063640f62eca4",
           "locator": "Official race archive, see each cited team and section row"
+        },
+        {
+          "id": "ntv-hk23-sokuhou",
+          "url": "https://www.ntv.co.jp/hakone/assets_data/99/Sokuhou_020.json",
+          "revision": "記録速報 2023/01/03 14:15:53–14:15:55",
+          "locator": "Sokuhou_020 / 030 / 040 / 050 / 060 / 070 / 080 / 090 / 100 / 110.json · RECORD.SOGOU · /hakone/backnumber/99/sougou/<地点ID>.html"
         }
       ]
     },
@@ -932,14 +953,14 @@
   "totals": {
     "editions": 22,
     "results": 4084,
-    "officialCumulative": 3396,
+    "officialCumulative": 4068,
     "calculatedCumulative": 0,
-    "missingCumulative": 688,
-    "priorRecordsVerified": 144,
-    "priorRecordsUnverified": 32,
+    "missingCumulative": 16,
+    "priorRecordsVerified": 176,
+    "priorRecordsUnverified": 0,
     "priorRecordsNotApplicable": 0,
     "sectionAwards": 180,
-    "sectionRecords": 118,
+    "sectionRecords": 119,
     "sectionRecordTies": 4
   }
 }

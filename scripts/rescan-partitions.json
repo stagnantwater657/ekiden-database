@@ -14971,5 +14971,118 @@
     "meet_name": "第85回平成国際大学長距離競技会",
     "date": "2020-12-26",
     "date_end": "2020-12-27"
+  },
+  {
+    "sha256": "bfd265afa33179f16559e189091d30c015e5aead331a35342e31b9594fa4e692",
+    "url": "https://sites.google.com/hiu.ac.jp/rikujo/%E3%83%9B%E3%83%BC%E3%83%A0/result/2020r2",
+    "kind": "html",
+    "layout": "team-rescan-html-major20-hiu-koku1",
+    "pages": [],
+    "event": "5000m",
+    "meet_id": "meet-2020-kokushikan-long-1",
+    "meet_name": "第1回国士舘大学長距離競技会",
+    "date": "2020-10-03"
+  },
+  {
+    "sha256": "e35749d1e7f70eeef4e10a42b479497bc8257f7bde8e73fe688a1e757c79623b",
+    "url": "https://www.kgrr.org/event/2020/kgrr/99IC/hp3/rel008.html",
+    "date": "2020-11-22",
+    "event": "5000m",
+    "meet_name": "第99回関東学生陸上競技対校選手権大会",
+    "kind": "html",
+    "layout": "rescan-track20-national-kanto",
+    "pages": [],
+    "meet_id": "meet-2020-e518d468ed64031a"
+  },
+  {
+    "sha256": "65c2e062712d7f36fc599112e99e57fa6b1ab09a0bd8a2600f0ba5a7afb675cd",
+    "url": "https://iiwanet.jp/j_trackfield/wp-content/uploads/c0556cdeb446935fd1c9dc68c3b35fff.pdf",
+    "date": "2020-09-26",
+    "meet_name": "第7回順天堂大学競技会",
+    "event": "10000m",
+    "pages": [
+      6
+    ],
+    "layout": "rescan-2020-r2-juntendo",
+    "kind": "track-pdf",
+    "meet_id": "meet-2020-9914228e3cbbce9b"
+  },
+  {
+    "url": "https://www.waseda-ac.org/kyosobu/w-kirokukai/2020/6th2020waseda-trackmeet_result.pdf",
+    "date": "2020-09-30",
+    "event": "10000m",
+    "meet_name": "第6回早稲田大学競技会",
+    "sha256": "265849bc37090f16e6bb5ce7b4cfb5195ecd686d60cb9dbabced964a314e15c0",
+    "meet_id": "meet-2020-de3d6eeaa728c6a3",
+    "kind": "track-pdf",
+    "pages": [
+      3
+    ],
+    "layout": "rescan-track20-waseda"
+  },
+  {
+    "url": "https://www.waseda-ac.org/kyosobu/w-kirokukai/2020/8th2020waseda-trackmeet_result.pdf",
+    "date": "2020-11-04",
+    "event": "10000m",
+    "meet_name": "第8回早稲田大学競技会",
+    "sha256": "3164271e3a9d4a2ba35fc3210f0b6d7028f15bb754360a6e2b97ebd45a4c7548",
+    "meet_id": "meet-2020-c957cf249c4dab5f",
+    "kind": "track-pdf",
+    "pages": [
+      2
+    ],
+    "layout": "rescan-track20-waseda"
+  },
+  {
+    "url": "https://www.waseda-ac.org/kyosobu/w-kirokukai/2020/9th2020waseda-trackmeet_result.pdf",
+    "date": "2020-11-21",
+    "event": "5000m",
+    "meet_name": "第9回早稲田大学競技会",
+    "sha256": "83c94c84a0ac0a1574794c3fb9e2c09ae7d514d82888193301ddfa144be6ce38",
+    "meet_id": "meet-2020-47b30a763154d2eb",
+    "kind": "track-pdf",
+    "pages": [
+      1
+    ],
+    "layout": "rescan-track20-waseda"
+  },
+  {
+    "url": "https://www.jaaf.or.jp/files/upload/202007/08_215520.pdf",
+    "date": "2020-07-08",
+    "event": "10000m",
+    "meet_name": "ホクレン・ディスタンスチャレンジ2020 深川大会",
+    "sha256": "82ce3e10f376d6cc0d251785993471723d33f2ba661e7f3d461c04dbd6b33992",
+    "meet_id": "meet-2020-3d29224739ed3f31",
+    "pages": [
+      1
+    ],
+    "layout": "rescan-track20-hokuren",
+    "kind": "track-pdf"
+  },
+  {
+    "url": "https://www.jaaf.or.jp/files/upload/202007/15_210153.pdf",
+    "date": "2020-07-15",
+    "event": "10000m",
+    "meet_name": "ホクレン・ディスタンスチャレンジ2020 網走大会",
+    "sha256": "db7e6d8f9c9c3369c62bf30b01e0014854f1e9b5375b0af1cfe9ddcb747b40c2",
+    "meet_id": "meet-2020-d739feb667aedba3",
+    "kind": "track-pdf",
+    "pages": [
+      1
+    ],
+    "layout": "rescan-track20-abashiri"
+  },
+  {
+    "url": "https://www.waseda-ac.org/kyosobu/w-kirokukai/2020/10th2020waseda-trackmeet_result.pdf",
+    "date": "2020-12-31",
+    "event": "5000m",
+    "meet_name": "第10回早稲田大学競技会",
+    "sha256": "0e4627ef773edcf5f6cc2d040153d95d948cc2335a6e8fb9cffd14e32f1dd0f3",
+    "meet_id": "meet-2020-c0389e6ec3438aae",
+    "kind": "track-pdf",
+    "pages": [
+      1
+    ],
+    "layout": "rescan-track20-waseda"
   }
 ]

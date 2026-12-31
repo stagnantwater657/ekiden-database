@@ -1,3 +1,4 @@
+import { siteCoverage } from "../lib/site-coverage";
 import { ordinaryResultsStore } from "../lib/ordinary-data";
 import { HakoneDashboard } from "../components/hakone-dashboard";
 import { SeasonSpotlight, RaceBulletin } from "../components/season-spotlight";
@@ -34,13 +35,11 @@ export default async function Home() {
   const latest = [...db.editions]
     .sort((a, b) => b.date.localeCompare(a.date))
     .slice(0, 4);
-  const trackCount = ordinaryResultsStore.results.filter(
-    r => r.surface === "track" && r.status === "finished",
-  ).length;
+  const totals = siteCoverage(db);
   const stats = [
-    ["位选手", db.athletes.length],
-    ["条驿传记录", db.results.length],
-    ["条场地成绩", trackCount],
+    ["位选手", totals.athletes],
+    ["条驿传记录", totals.starts],
+    ["条场地成绩", totals.track],
   ] as const;
   return (
     <>

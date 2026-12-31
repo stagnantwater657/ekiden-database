@@ -29,6 +29,7 @@ export function SectionBoard({ board, raceId, section, mode, universities }: {
             {board.distanceKm != null && <span>{raceId === "hakone" && "现行 "}{board.distanceKm} km</span>} · 历代 100 杰
           </h2>
           <p>{board.years.length > 0 && "本站收录 "}{yearRanges(board.years)} · {board.athleteCount} 人 · {board.resultCount} 次正式成绩</p>
+          <p>仅计个人完赛且有正式区间名次的成绩，队伍中退不影响入榜。</p>
           {raceId === "hakone" && (
             <p>
               <a className="underline" href="https://www.hakone-ekiden.jp/record/section-ranking.php">箱根官方统计口径 ↗</a>

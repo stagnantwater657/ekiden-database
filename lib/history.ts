@@ -2,6 +2,12 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Database } from "./model.ts";
 import { seasonYearFor } from "./seasons.ts";
+import merges from "../data/registry/athlete-merges.json" with { type: "json" };
+
+// Only a reviewed same-school card can bridge an archived ID. Validate
+// both original records before projecting the pair into the live catalog.
+const retired = new Map(merges.reviewedGroups.flatMap(group =>
+  group.retired.map(card => [card.id, group] as const)));
 
 const collections = [
   "races", "sources", "athletes", "universities", "teams",
@@ -156,9 +162,13 @@ export function withHistory(base: Database, archive: unknown = readArchive()): D
   const runners = new Set<string>();
   const linked = new Set<string>();
   const undecided = new Map<string, string>();
+  const resolved = new Map<string, string>();
   for (const r of data.results) {
     const entry = entries.get(r.entryId);
-    if (!entry || sections.get(r.sectionId) !== entry.editionId || !athletes.has(r.athleteId))
+    const group = athletes.has(r.athleteId) ? undefined : retired.get(r.athleteId);
+    const athleteId = group?.primaryId ?? r.athleteId;
+    if (!entry || sections.get(r.sectionId) !== entry.editionId || !athletes.has(athleteId) ||
+        (group && entry.universityId !== group.universityId))
       throw new Error("Invalid historical result relation: " + r.id);
     if (!text(r.locator) || !r.status || !statuses.has(r.status) ||
         (r.status === "finished" && (!positive(r.rank) || !positive(r.timeSeconds))) ||
@@ -173,7 +183,8 @@ export function withHistory(base: Database, archive: unknown = readArchive()): D
           (entry.universityId !== null && entry.universityId !== r.representingUniversityId))))
       throw new Error("Invalid historical section result: " + r.id);
     slot(slots, entry.id, r.sectionId, "section start");
-    slot(runners, entry.editionId, r.athleteId, "athlete start");
+    slot(runners, entry.editionId, athleteId, "athlete start");
+    if (group) resolved.set(r.id, athleteId);
     linked.add(r.athleteId);
     undecided.set(r.id, r.athleteId);
   }
@@ -186,6 +197,7 @@ export function withHistory(base: Database, archive: unknown = readArchive()): D
   for (const d of data.identities) {
     if (!d || !text(d.recordId) || !text(d.athleteId) || undecided.get(d.recordId) !== d.athleteId ||
         !["confirmed", "new", "needs-review"].includes(d.status) ||
+        (resolved.has(d.recordId) && d.status !== "confirmed") ||
         !text(d.observedName) || !text(d.reason) ||
         !Array.isArray(d.candidateIds) || d.candidateIds.some(id => !athletes.has(id)) ||
         !Array.isArray(d.evidenceSourceIds) || !d.evidenceSourceIds.length ||
@@ -206,7 +218,9 @@ export function withHistory(base: Database, archive: unknown = readArchive()): D
     editions: base.editions.concat(data.editions),
     sections: base.sections.concat(data.sections),
     entries: base.entries.concat(data.entries),
-    results: base.results.concat(data.results),
-    identities: base.identities.concat(data.identities),
+    results: base.results.concat(data.results.map(r =>
+      resolved.has(r.id) ? { ...r, athleteId: resolved.get(r.id)! } : r)),
+    identities: base.identities.concat(data.identities.map(d =>
+      resolved.has(d.recordId) ? { ...d, athleteId: resolved.get(d.recordId)! } : d)),
   };
 }

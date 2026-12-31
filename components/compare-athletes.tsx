@@ -21,6 +21,12 @@ type Side = "left" | "right";
 type Mark = ComparisonCard["marks"][number];
 type Runner = ComparisonCard & { color: string };
 
+function affiliation(runner: Pick<ComparisonCard, "school" | "schools" | "entryTeam" | "grade">) {
+  const team = runner.entryTeam && runner.entryTeam !== runner.school ? "报名队 " + runner.entryTeam : undefined;
+  return [runner.schools.join("、") || runner.school, team, runner.grade && runner.grade + "年"]
+    .filter(Boolean).join(" · ");
+}
+
 function Icon({ name }: { name: keyof typeof icons }) {
   return <svg aria-hidden="true" width={name === "info" ? 16 : 20} height={name === "info" ? 16 : 20}
     viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -78,7 +84,7 @@ function AthletePicker({ data }: { data: AthleteComparison }) {
     <div className={styles.results} key={query + "/" + page} aria-busy={busy}>
       {busy ? <p className={styles.empty}>正在查找…</p> : rows.length ? rows.map(row =>
         <Link key={row.id} prefetch={false} scroll={false} href={replace(row.id)}>
-          <b>{row.name}</b><small>{row.school}{row.grade && ` · ${row.grade}年`}</small>
+          <b>{row.name}</b><small>{affiliation(row)}</small>
         </Link>) : <p className={styles.empty}>没有匹配的选手或学校</p>}
     </div>
     <div className={styles.pages}>
@@ -198,7 +204,8 @@ function Profile({ runner, label, year }: { runner: Runner; label: string; year:
       <FavoriteButton kind="athlete" id={runner.id} name={runner.name} />
     </div>
     {runner.entryTimes && <div className={styles.entry}>
-      <b>报名成绩</b>{events.map(([key, name], i) => <span key={key}>{name} {runner.entryTimes?.[i]}</span>)}
+      <b>报名成绩{runner.entryName && runner.entryName !== runner.name && `（${runner.entryName}）`}</b>
+      {events.map(([key, name], i) => <span key={key}>{name} {runner.entryTimes?.[i]}</span>)}
     </div>}
     <div className={styles.subhead}><h3>{label} · 赛季最佳</h3></div>
     {runner.marks.length ? runner.marks.map((m, i) =>
@@ -210,7 +217,10 @@ function Profile({ runner, label, year }: { runner: Runner; label: string; year:
     <div className={styles.subhead}><h3>三大驿传战绩</h3><small>{runner.legs.length} 次</small></div>
     {runner.legs.length ? runner.legs.map(leg => <div key={leg.sectionId} className={styles.leg}>
       <span>{leg.year}</span><span>{leg.race}</span><span>{leg.section}区</span><b>{leg.time}</b>
-      <span>{leg.award ? <em style={{ color: runner.color }}>区间赏</em> : `${leg.rank}位`}{leg.record && <small> 区间新</small>}</span>
+      <span>
+        {leg.award ? <em style={{ color: runner.color }}>区间赏</em> : `${leg.rank}位`}
+        {leg.record ? <small> 区间新</small> : leg.recordTie && <small> 区间平</small>}
+      </span>
     </div>) : <p className={styles.note}>暂无已确认的正式出场记录</p>}
   </article>;
 }
@@ -223,8 +233,10 @@ export default function CompareAthletes({ data }: { data: AthleteComparison }) {
   const available = (Object.keys(specs) as CompareSpec[]).filter(s => all.some(m => m.spec === s));
   const [spec, setSpec] = useState<CompareSpec>(available[0] ?? (event === "half-marathon" ? "road" : "unknown"));
   const [selection, setSelection] = useState<number>();
-  const left = { ...data.left, marks: data.left.marks.filter(m => m.spec === spec), color: kitColor(data.left.school) };
-  const right = { ...data.right, marks: data.right.marks.filter(m => m.spec === spec), color: rivalColor(left.school, data.right.school) };
+  const leftKit = data.left.entryTeam ?? data.left.school;
+  const rightKit = data.right.entryTeam ?? data.right.school;
+  const left = { ...data.left, marks: data.left.marks.filter(m => m.spec === spec), color: kitColor(leftKit) };
+  const right = { ...data.right, marks: data.right.marks.filter(m => m.spec === spec), color: rivalColor(leftKit, rightKit) };
   const seasons = [...left.marks, ...right.marks].map(m => m.year);
   const latest = seasons.length ? Math.max(...seasons) : 2026;
   const last = left.grade || right.grade ? Math.max(2026, latest) : latest;
@@ -232,9 +244,9 @@ export default function CompareAthletes({ data }: { data: AthleteComparison }) {
   const years = Array.from({ length: last - first + 1 }, (_, i) => first + i);
   const year = selection ?? latest;
   const side = (runner: Runner, pick: Side) => ({
-    name: runner.name, school: runner.school, favoriteId: runner.id,
+    name: runner.name, school: runner.entryTeam ?? runner.school, favoriteId: runner.id,
     caption: year + " 赛季最佳", value: markFor(runner, year)?.time ?? "—",
-    sub: runner.school + (runner.grade ? ` · ${runner.grade}年` : ""),
+    sub: affiliation(runner),
     onPick: () => router.replace(href(left.id, right.id, event, { pick }), { scroll: false }),
   });
   const a = markFor(left, year), b = markFor(right, year);
@@ -280,7 +292,7 @@ export default function CompareAthletes({ data }: { data: AthleteComparison }) {
       <div className={styles.info}>
         <p>每个赛季从 4 月开始，到次年 3 月结束。曲线取截至 {asOf} 已收录的大学正式完赛最佳成绩，按室内、室外、场地未标注和公路分开统计。缺失赛季留空。</p>
         <p>点击曲线上的年份可查看当季成绩。下方赛事名称链接到成绩来源，选手姓名链接到完整档案。</p>
-        <p>驿传交手只计两人在同届同区取得的正式名次，排除参考成绩和身份待核记录。</p>
+        <p>驿传战绩只计个人完赛且有正式区间名次的成绩，队伍中退不影响。排除参考成绩、失格和身份待核记录。交手限同届同区。</p>
         <p>报名成绩来自 <a href="https://www.kgrr.org/files/competition/148/40/103hakone_teamentrylist1217.pdf" target="_blank" rel="noopener noreferrer">第 103 回箱根驿传报名表 ↗</a>，单独展示，不计入赛季最佳。</p>
       </div>
     </Modal>}

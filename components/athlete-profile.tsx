@@ -4,7 +4,7 @@ import { officialRosterFact, officialRosterRole } from "../lib/roster-registry";
 import { OrdinaryPerformances } from "./ordinary-performances";
 import { athletePerformances } from "../lib/performance-results";
 import { corporatePerformances, corporateTeams } from "../lib/corporate-results";
-import { validMark, type Performance } from "../lib/best-performances";
+import { finishDate, validMark, type Performance } from "../lib/best-performances";
 import meetData from "../data/performances/meet-specifications.json";
 import Link from "next/link";
 import type { Source } from "../lib/model";
@@ -12,7 +12,7 @@ import type { AthleteArchive } from "../lib/profiles";
 import { yearRange } from "../lib/profiles";
 import { formatTime, queryHref } from "../lib/query";
 import { profileBests, type ProfileMark } from "../lib/profile-bests";
-import { performanceBests, seasonYear } from "../lib/performance-bests";
+import { fasterRecordedFinish, performanceBests, seasonYear, type RecordedFinish } from "../lib/performance-bests";
 import { BestPanel } from "./best-panel";
 import { ResultBadges } from "./result-badges";
 
@@ -77,26 +77,47 @@ function MarkEvidence({ mark }: { mark: ProfileMark }) {
   );
 }
 
-function MarkDetails({ label, mark, indoor }: { label: string; mark: ProfileMark; indoor?: boolean }) {
+function MarkDetails({ label, mark, indoor, recorded }: {
+  label: string;
+  mark: ProfileMark;
+  indoor?: boolean;
+  recorded?: RecordedFinish;
+}) {
+  const faster = recorded ?? mark.faster;
   return (
     <details className="pb-mark">
       <summary>
         <span className="sr-only">{label} 成绩详情</span>
-        <span className="pb-time">{mark.time}</span>
+        <span className="pb-time">{faster?.time ?? mark.time}</span>
         <span>
+          {faster && (
+            <span className="block font-semibold text-[var(--gold)]">
+              本站更快完赛
+              {recorded?.spec === "unknown" && <span className="block">场地未标</span>}
+            </span>
+          )}
           {indoor && <span className="pb-indoor">室内</span>}
           {markLabels[mark.kind]}
+          {faster && <span className="whitespace-nowrap"> {mark.time}</span>}
         </span>
       </summary>
       <div className="pb-evidence">
-        <MarkEvidence mark={mark} />
-        {mark.earlier && <p>此前核实 <a className="archive-link" href={mark.earlier.url}>{mark.earlier.time} ↗</a></p>}
+        {recorded && (
+          <div className="mb-3 border-b border-[var(--line)] pb-3">
+            <p><a className="archive-link font-semibold" href={recorded.url}>{recorded.time} · 完赛来源 ↗</a>（未核为 PB）</p>
+            <p>{finishDate(recorded)} · <span lang="ja">{recorded.meet}</span>{recorded.heat != null && " · " + recorded.heat + "组"}</p>
+            <p>原文定位 {recorded.locator}</p>
+          </div>
+        )}
         {mark.faster && (
-          <div className="mt-3 border-t border-[var(--line)] pt-3">
+          <div className="mb-3 border-b border-[var(--line)] pb-3">
             <p className="font-semibold text-[var(--gold)]">新增更快成绩 · 待核实 PB　{mark.faster.time}</p>
             <MarkEvidence mark={mark.faster} />
           </div>
         )}
+        {faster && <p className="font-semibold">{markLabels[mark.kind]} {mark.time}</p>}
+        <MarkEvidence mark={mark} />
+        {mark.earlier && <p>此前核实 <a className="archive-link" href={mark.earlier.url}>{mark.earlier.time} ↗</a></p>}
       </div>
     </details>
   );
@@ -115,12 +136,13 @@ function PersonalBests({ profile, results }: {
   const stats = held ? [] : performanceBests(profile.athlete.id, results, meetData.meets, today, slots);
   const rows = slots.map(({ event, label, best, indoor, absent }) => {
     const missing = absent ? "暂无正式成绩" : "尚未收录";
+    const series = stats.filter(item => item.event === event);
     return {
-      event, label, series: stats.filter(item => item.event === event),
+      event, label, series,
       pb: (
         <>
-          {best && <MarkDetails label={label} mark={best} />}
-          {indoor && <MarkDetails label={label} mark={indoor} indoor />}
+          {best && <MarkDetails label={label} mark={best} recorded={fasterRecordedFinish(best, series)} />}
+          {indoor && <MarkDetails label={label} mark={indoor} indoor recorded={fasterRecordedFinish(indoor, series)} />}
           {!best && !indoor && (
             <span className="pb-time" role="group" title={missing} aria-label={label + " " + missing}>—</span>
           )}

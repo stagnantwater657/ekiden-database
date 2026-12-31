@@ -30,8 +30,8 @@ test("current course records retain co-holders, university and edition links on 
   await expect(coholder).toContainText("楠岡 由浩");
   await expect(second.locator('a[href="/universities/waseda"]')).toHaveCount(1);
   await expect(coholder.locator('a[href="/universities/teikyo"]')).toHaveCount(1);
-  await expect(second.locator('a[href="/editions/all-japan-2026"]')).toHaveCount(1);
-  await expect(coholder.locator('a[href="/editions/all-japan-2026"]')).toHaveCount(1);
+  await expect(second.getByRole("link", { name: "2026 · 第58回", exact: true })).toHaveAttribute("href", "/editions/all-japan-2026?section=2");
+  await expect(coholder.getByRole("link", { name: "2026 · 第58回", exact: true })).toHaveAttribute("href", "/editions/all-japan-2026?section=2");
   await expect(second.locator("th")).toHaveAttribute("rowspan", "2");
   await expect(table.locator("thead th")).toHaveText(["区间", "距离", "区间纪录", "纪录保持者", "大学", "年份"]);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);

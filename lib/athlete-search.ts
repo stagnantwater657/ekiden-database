@@ -1,3 +1,8 @@
+import { hakoneTeams } from "./hakone-2027.ts";
+import { officialSectionRecords } from "./race-profile.ts";
+import { priorSectionRecords } from "./prior-records.ts";
+import { linkArchivedHolder } from "./history-checkpoints.ts";
+import { linkedPrior, linkedRecord } from "./record-links.ts";
 import { normalizeName } from "./identity.ts";
 import type { Athlete, Database, ResultRow } from "./model.ts";
 import { officialRosterFact } from "./roster-registry.ts";
@@ -24,6 +29,24 @@ function nameIndex(db: Database) {
     const spellings = names.get(decision.athleteId);
     const observed = normalizeName(decision.observedName);
     if (spellings && !spellings.includes(observed)) spellings.push(observed);
+  }
+  // Accept a printed spelling only on its reviewed card. No identity merges.
+  function include(id: string | null, text: string) {
+    const card = id && names.get(id);
+    const spelling = normalizeName(text);
+    if (card && spelling && !card.includes(spelling)) card.push(spelling);
+  }
+  for (const team of hakoneTeams) {
+    for (const runner of team.runners) include(runner.athleteId, runner.name);
+  }
+  const records = [
+    ...officialSectionRecords.map(record => linkedRecord(db, record)),
+    ...priorSectionRecords.flatMap(record => linkedPrior(db, linkArchivedHolder(db, record))?.holders ?? []),
+  ];
+  for (const holder of records) {
+    if (holder.resultId && starters.get(holder.resultId) === holder.athleteId) {
+      include(holder.athleteId, holder.holderName);
+    }
   }
   indexes.set(db, names);
   return names;

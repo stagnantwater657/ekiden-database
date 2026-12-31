@@ -113,7 +113,7 @@ def cgu(doc,team):
 
 
 
-def kokugakuin(doc,title,team,edition):
+def kokugakuin(doc,title,team,edition,held=None):
     box=one([b for b in doc.xpath('//div[@class="news_box"]')
              if title+"の結果" in text(b)])
     pub, race = ("Date:2020 /10 /17 ( Sat )", "17日(土)") if edition==197 else ("Date:2020 /11 /30 ( Mon )","29日(日)")
@@ -127,6 +127,12 @@ def kokugakuin(doc,title,team,edition):
             checked(cells.pop(0)==("5000m" if edition==197 else "男子5000m"),"Kokugakuin event mismatch")
         name,grade,raw=cells
         if edition==197 and ("(TR5)" in raw or name=="田高 永?"):
+            if held is not None and name != "田高 永?":
+                mark = re.fullmatch(r"(\d\d)'([0-5]\d)\"(\d\d)\(TR5\)(?: \(自己ベスト\))?", raw)
+                checked(mark and re.fullmatch(r"\d年", grade), "Unexpected footwear note")
+                row = result(f"table/{t}/row/{n}", team, name,
+                             f"{mark[1]}:{mark[2]}.{mark[3]}", None, None)
+                held.append(dict(row, reason="footwear_note", original_note="TR5", printed=raw))
             continue
         m=re.fullmatch(r"(\d\d)[’']([0-5]\d)[”\"](\d\d)(?:\(自己ベスト\))?",raw)
         checked(m is not None and re.fullmatch(r"\d年",grade),"Unreviewed Kokugakuin result")
@@ -153,7 +159,7 @@ def hiu(doc,team):
                      int(m[5]) if m[5] else None,int(m[6]) if m[6] else None)
 
 
-def parse(data, entry):
+def parse(data, entry, held=None):
     checked(entry["layout"] in PARTITIONS,"Unknown Tokai 2020 team layout")
     url,digest,day,edition,team=PARTITIONS[entry["layout"]]
     title=f"第{edition}回東海大学長距離競技会"
@@ -168,6 +174,6 @@ def parse(data, entry):
     elif team=="中央学院大学":
         yield from cgu(doc,team)
     elif team=="國學院大學":
-        yield from kokugakuin(doc,title,team,edition)
+        yield from kokugakuin(doc,title,team,edition,held)
     else:
         yield from hiu(doc,team)

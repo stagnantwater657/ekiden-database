@@ -27,6 +27,30 @@ export type BestSeries = {
   years: Record<number, RaceMark[]>;
 };
 
+export type RecordedFinish = RaceMark & Pick<BestSeries, "spec">;
+
+/** Compare only published finishes on this card. This does not date or revise a PB. */
+export function fasterRecordedFinish(
+  mark: { event: EventName; indoor?: boolean; timeMilliseconds: number; faster?: { timeMilliseconds: number } },
+  series: readonly BestSeries[],
+): RecordedFinish | undefined {
+  // Only the generic track slot can also show a finish with an unspecified venue.
+  // Prefer the documented venue on a tie without changing either series.
+  const eligible: BestSeries["spec"][] = mark.event.endsWith("marathon") ? ["road"]
+    : mark.indoor ? ["indoor"] : mark.indoor === false ? ["outdoor"] : ["outdoor", "unknown"];
+  let fastest: RecordedFinish | undefined;
+  let limit = Math.min(mark.timeMilliseconds, mark.faster?.timeMilliseconds ?? Infinity);
+  for (const spec of eligible) {
+    const group = series.find(row => row.event === mark.event && row.spec === spec);
+    const finish = group?.best.find(r => !r.id.startsWith("pb/") && r.ms < limit);
+    if (finish) {
+      fastest = { ...finish, spec };
+      limit = finish.ms;
+    }
+  }
+  return fastest;
+}
+
 const calendarYear = (day: string) => Number(day.slice(0, 4));
 export const seasonYear = (day: string) => calendarYear(day) - (day.slice(5, 7) < "04" ? 1 : 0);
 

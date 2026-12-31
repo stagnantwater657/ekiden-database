@@ -32,7 +32,7 @@ function Marks({ row, period, year, timeline }: { row: EventRow; period?: Period
                 onClick={() => setOpen(expanded ? null : first.id)}>
                 <strong>{first.time}</strong>
                 <span>
-                  {(row.series.length > 1 || spec === "indoor") && <span className={styles.spec}>{surfaces[spec]}</span>}
+                  {(row.series.length > 1 || spec === "indoor" || spec === "unknown") && <span className={styles.spec}>{surfaces[spec]}</span>}
                   {marks.length > 1 ? marks.length + " 次并列" : finishDate(first)}
                 </span>
                 {timeline && !expanded && marks.length === 1 && <span className={styles.meet} lang="ja">{first.meet}</span>}
@@ -105,7 +105,7 @@ export function BestPanel({ rows, season, hasCorporate }: { rows: EventRow[]; se
       {history ? <History rows={available} seasonTitle={seasonTitle} /> : (
         <>
           <div className={styles.columns} aria-hidden="true">
-            <span>项目</span><span>PB</span><span>本站最佳</span><span>SB · {seasonLabel(season)}</span>
+            <span>项目</span><span>PB / 更快完赛</span><span>本站最佳</span><span>SB · {seasonLabel(season)}</span>
           </div>
           <dl className={styles.list}>
             {rows.map(row => (

@@ -34,14 +34,21 @@ test("profile links follow the same entry page and row, including individual sel
   assert.ok(sheet);
   const rows = new Map(sheet.rows.map(row => [row.locator, row]));
   assert.equal(rows.size, 331);
+  // Reviewed separately against the university/meet results, outside the original declaration sheet.
+  const supplemental = new Map([
+    ["p.7 表1 行10", "athlete-57bc6522-bf0e-55c4-94c9-ee0c5d886bae"],
+    ["p.14 表1 行11", "athlete-hk25-17-2"],
+    ["p.16 表1 行2", "athlete-aj26-17-4"],
+    ["p.19 表1 行3", "athlete-aj25-17-5"],
+  ]);
   const linked = new Set<string>();
   for (const [page, team] of hakoneTeams.entries()) {
     for (const [line, runner] of team.runners.entries()) {
       const locator = `p.${page + 1} 表1 行${line + 1}`;
       const row = rows.get(locator);
-      assert.equal(runner.athleteId, row?.athleteId ?? null, locator);
+      assert.equal(runner.athleteId, row?.athleteId ?? supplemental.get(locator) ?? null, locator);
+      if (runner.athleteId) linked.add(runner.athleteId);
       if (!row) continue;
-      linked.add(row.athleteId);
       assert.equal(runner.name, row.name.replace(/\s/g, ""), locator);
       for (const [i, event] of events.entries()) {
         const raw: string | undefined = row.marks[event];
@@ -60,11 +67,13 @@ test("profile links follow the same entry page and row, including individual sel
       }
     }
   }
-  assert.equal(linked.size, 331);
+  assert.equal(linked.size, 335);
 });
 
-test("the five entries without a linked profile retain their own grades and marks", () => {
-  assert.deepEqual(runners.filter(r => r.athleteId === null).map(r => [r.name, r.grade, r.times]), [
+test("the five entries outside the declaration sheet retain their own grades and marks", () => {
+  assert.deepEqual(runners.filter(r => !r.athleteId).map(r => r.name), ["小丸統玄"]);
+  const rows = [[7,10],[14,11],[16,2],[16,14],[19,3]].map(([p,i])=>hakoneTeams[p-1].runners[i-1]);
+  assert.deepEqual(rows.map(r => [r.name, r.grade, r.times]), [
     ["田村亘之介", 2, [84274, 175112, null]],
     ["ﾏｲﾅﾀﾞﾝｶﾝ", 3, [81154, 167297, 367400]],
     ["傳法谷元", 4, [86938, 176644, 378800]],

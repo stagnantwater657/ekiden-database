@@ -9293,6 +9293,33 @@
       "revision": "316b2b5cce6f689e4aadcf8b1632577e234d572a0da265a7721e4debe0c0c5bb",
       "locator": "/pdf/page/6/line/40",
       "coverage": "Official affiliation 奈良学園大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-855a7bb114a5113e",
+      "title": "ホクレンディスタンス網走",
+      "url": "https://www.jaaf.or.jp/files/distance/document/5-5.pdf",
+      "collectedAt": "2026-12-29",
+      "revision": "c956ba4d8e88497a43d3702ab9bcc07d069fc060bb1f4b94ddca3708308bee44",
+      "locator": "/pdf/page/5/line/26/group/D",
+      "coverage": "Official affiliation 建国大学校, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-ab1fbbdc8914649e",
+      "title": "第75回香川丸亀国際ハーフマラソン",
+      "url": "https://www.jaaf.or.jp/files/upload/202303/17_102051.pdf",
+      "collectedAt": "2026-12-29",
+      "revision": "2717e45d53dcce5eedeeb3584ef66cd80dadced112553ac0aa8168514adfab2b",
+      "locator": "/pdf/page/4/line/63",
+      "coverage": "Official affiliation 国立体育大, checked against the university directory."
+    },
+    {
+      "id": "ordinary-university-625dc661878a7c3b",
+      "title": "第74回香川丸亀国際ハーフマラソン",
+      "url": "https://gold.jaic.org/kagawa/2020/2020KMIHM/rel001.html",
+      "collectedAt": "2026-12-29",
+      "revision": "b564e7fb97a77d48cb2d24fb6e07823a61242154399659669e7908ec002e8662",
+      "locator": "/html/table/2/row/170",
+      "coverage": "Official affiliation 台湾国立師範大, checked against the university directory."
     }
   ],
   "profiles": [
@@ -40235,6 +40262,21 @@
       "id": "university-efdbb7fb8fd3",
       "name": "奈良学園大学",
       "sourceId": "ordinary-university-965dd73c03ce1ef7"
+    },
+    {
+      "id": "university-5e15a461c570",
+      "name": "建国大学校",
+      "sourceId": "ordinary-university-855a7bb114a5113e"
+    },
+    {
+      "id": "university-9dc7943d1a0e",
+      "name": "國立體育大學",
+      "sourceId": "ordinary-university-ab1fbbdc8914649e"
+    },
+    {
+      "id": "university-ed987ab86573",
+      "name": "國立臺灣師範大學",
+      "sourceId": "ordinary-university-625dc661878a7c3b"
     }
   ]
 }

@@ -21,7 +21,7 @@ test("Hakone course guides preserve direct links, record attribution and older e
   await archive.getByRole("button",{name:"查看"}).click();
   await expect(archive.getByRole("article").last()).toContainText("1920");
   await expect(page.locator("#hundred")).toContainText("2017–2026");
-  await expect(page.locator("#hundred")).toContainText("仅计全队完赛 · 每人最快一次");
+  await expect(page.locator("#hundred")).toContainText("仅计个人正式区间名次，队伍中退不影响 · 每人最快一次");
   await expect(page.locator("#hundred tbody tr")).toHaveCount(100);
 });
 
@@ -30,7 +30,7 @@ test("each leg has its own route; historical gaps stay empty on mobile", async (
   await page.goto("/compare/sections/3");
   const nav=page.getByRole("navigation",{ name:"箱根区间选择" });
   await expect(nav.getByRole("link")).toHaveCount(10);
-  await expect(page.locator(".leg-holder h3 a")).toHaveCount(0);
+  await expect(page.locator(".leg-holder h3 a")).toHaveAttribute("href", "/athletes/athlete-aj21-11-3");
   await nav.getByRole("link",{name:/^2区/}).click();
   await expect(page).toHaveURL(/\/compare\/sections\/2$/);
   await expect(page.locator(".leg-profile h2")).toHaveText("鹤见 → 户塚");

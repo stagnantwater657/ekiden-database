@@ -125,7 +125,7 @@ test("Hakone dashboard preserves roster scope, accolades and separate entry band
   await chart.locator(".donut").click();
   const dialog = page.getByRole("dialog");
   await expect(dialog.locator("li")).toHaveCount(336);
-  await expect(dialog.locator("li a")).toHaveCount(331);
+  await expect(dialog.locator("li a")).toHaveCount(335);
   await expect(dialog.getByLabel("报名成绩区间")).not.toContainText("28 分台");
   await page.keyboard.press("Escape");
   await expect(dialog).not.toBeVisible();

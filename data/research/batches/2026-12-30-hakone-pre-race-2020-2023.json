@@ -1,0 +1,3753 @@
+{
+  "schemaVersion": 2,
+  "batchId": "2026-12-30-hakone-pre-race-2020-2023",
+  "researcher": "Codex",
+  "reviewedAt": "2026-12-30",
+  "records": [
+    {
+      "athleteId": "athlete-iz19-05-3",
+      "athleteName": "相澤 晃",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2021-01-01",
+        "editionId": "hakone-2021",
+        "courseVersion": "hakone-2021-official-route",
+        "sectionNumber": 2
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第97回赛前第2区纪录 1:05:57，東洋大学 相澤 晃，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+          "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），相澤 晃（東洋大）1時間5分57秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第97回 → 往復総合公式記録 p.1 → 往路第2区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=74",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第97回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+              "section": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），相澤 晃（東洋大）1時間5分57秒（R02）",
+              "access": "read",
+              "finding": "列有 相澤 晃、1時間5分57秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:05:57。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第2区、東洋大学及 1時間5分57秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第2区，東洋大学 4年 相沢 晃 1時間5分57秒",
+              "access": "read",
+              "finding": "第96回 東洋大学 4年 相沢 晃 1時間5分57秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的東洋大学第2区与第97回底部纪录行，核对本站出场 hk20-result-03-2",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 往路 東洋大学 第2区区間記録栏 相澤 晃（4）①◎ 1時間5分57秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+              "section": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），相澤 晃（東洋大）1時間5分57秒（R02）",
+              "access": "read",
+              "finding": "第97回赛前仍列该项 1:05:57。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第2区，東洋大学 4年 相沢 晃 1時間5分57秒。与第96回 往復総合公式記録 p.1 往路 東洋大学 第2区区間記録栏 相澤 晃（4）①◎ 1時間5分57秒及 hk20-result-03-2 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 相澤 晃。"
+        }
+      ],
+      "final": {
+        "value": "第97回赛前第2区纪录 1:05:57，東洋大学 相澤 晃，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2021-full",
+          "hakone-2021-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），相澤 晃（東洋大）1時間5分57秒（R02）",
+        "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第2区，東洋大学 4年 相沢 晃 1時間5分57秒。与第96回 往復総合公式記録 p.1 往路 東洋大学 第2区区間記録栏 相澤 晃（4）①◎ 1時間5分57秒及 hk20-result-03-2 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 相澤 晃。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2021-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 1:05:57。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2021-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），相澤 晃（東洋大）1時間5分57秒（R02）",
+            "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2021-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第2区，東洋大学 4年 相沢 晃 1時間5分57秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 往路 東洋大学 第2区区間記録栏 相澤 晃（4）①◎ 1時間5分57秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-hk20-11-3",
+      "athleteName": "ビンセント",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2021-01-01",
+        "editionId": "hakone-2021",
+        "courseVersion": "hakone-2021-official-route",
+        "sectionNumber": 3
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第97回赛前第3区纪录 59:25，東京国際大学 ヴィンセント，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+          "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第97回 → 往復総合公式記録 p.1 → 往路第3区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=74",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第97回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+              "section": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+              "access": "read",
+              "finding": "列有 ヴィンセント、59分25秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 59:25。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第3区、東京国際大学及 59分25秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第3区，東京国際大学 1年 ビンセント 59分25秒",
+              "access": "read",
+              "finding": "第96回 東京国際大学 1年 ビンセント 59分25秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的東京国際大学第3区与第97回底部纪录行，核对本站出场 hk20-result-11-3",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 往路 東京国際大学 第3区区間記録栏 ヴィンセント（1）①◎ 59分25秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+              "section": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+              "access": "read",
+              "finding": "第97回赛前仍列该项 59:25。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第3区，東京国際大学 1年 ビンセント 59分25秒。与第96回 往復総合公式記録 p.1 往路 東京国際大学 第3区区間記録栏 ヴィンセント（1）①◎ 59分25秒及 hk20-result-11-3 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 ビンセント。"
+        }
+      ],
+      "final": {
+        "value": "第97回赛前第3区纪录 59:25，東京国際大学 ヴィンセント，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2021-full",
+          "hakone-2021-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+        "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第3区，東京国際大学 1年 ビンセント 59分25秒。与第96回 往復総合公式記録 p.1 往路 東京国際大学 第3区区間記録栏 ヴィンセント（1）①◎ 59分25秒及 hk20-result-11-3 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 ビンセント。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2021-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 59:25。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2021-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+            "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2021-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第3区，東京国際大学 1年 ビンセント 59分25秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 往路 東京国際大学 第3区区間記録栏 ヴィンセント（1）①◎ 59分25秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-36171644-4681-597f-b6d2-88766b9a7e31",
+      "athleteName": "吉田 祐也",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2021-01-01",
+        "editionId": "hakone-2021",
+        "courseVersion": "hakone-2021-official-route",
+        "sectionNumber": 4
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第97回赛前第4区纪录 1:00:30，青山学院大学 吉田 祐也，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+          "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第97回 → 往復総合公式記録 p.1 → 往路第4区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=74",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第97回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+              "section": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+              "access": "read",
+              "finding": "列有 吉田 祐也、1時間0分30秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:00:30。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第4区、青山学院大学及 1時間0分30秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第4区，青山学院大学 4年 吉田 祐也 1時間0分30秒",
+              "access": "read",
+              "finding": "第96回 青山学院大学 4年 吉田 祐也 1時間0分30秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的青山学院大学第4区与第97回底部纪录行，核对本站出场 hk20-result-02-4",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 往路 青山学院大学 第4区区間記録栏 吉田 祐也（4）①◎ 1時間0分30秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+              "section": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+              "access": "read",
+              "finding": "第97回赛前仍列该项 1:00:30。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第4区，青山学院大学 4年 吉田 祐也 1時間0分30秒。与第96回 往復総合公式記録 p.1 往路 青山学院大学 第4区区間記録栏 吉田 祐也（4）①◎ 1時間0分30秒及 hk20-result-02-4 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 吉田 祐也。"
+        }
+      ],
+      "final": {
+        "value": "第97回赛前第4区纪录 1:00:30，青山学院大学 吉田 祐也，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2021-full",
+          "hakone-2021-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+        "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第4区，青山学院大学 4年 吉田 祐也 1時間0分30秒。与第96回 往復総合公式記録 p.1 往路 青山学院大学 第4区区間記録栏 吉田 祐也（4）①◎ 1時間0分30秒及 hk20-result-02-4 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 吉田 祐也。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2021-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 1:00:30。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2021-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+            "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2021-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第4区，青山学院大学 4年 吉田 祐也 1時間0分30秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 往路 青山学院大学 第4区区間記録栏 吉田 祐也（4）①◎ 1時間0分30秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-8b6b9504-80bb-5a65-90de-8bcfacc05e77",
+      "athleteName": "宮下 隼人",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2021-01-01",
+        "editionId": "hakone-2021",
+        "courseVersion": "hakone-2021-official-route",
+        "sectionNumber": 5
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第97回赛前第5区纪录 1:10:25，東洋大学 宮下 隼人，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+          "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第97回 → 往復総合公式記録 p.1 → 往路第5区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=74",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第97回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+              "section": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+              "access": "read",
+              "finding": "列有 宮下 隼人、1時間10分25秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:10:25。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第5区、東洋大学及 1時間10分25秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第5区，東洋大学 2年 宮下 隼人 1時間10分25秒",
+              "access": "read",
+              "finding": "第96回 東洋大学 2年 宮下 隼人 1時間10分25秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的東洋大学第5区与第97回底部纪录行，核对本站出场 hk20-result-03-5",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 往路 東洋大学 第5区区間記録栏 宮下 隼人（2）①◎ 1時間10分25秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+              "section": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+              "access": "read",
+              "finding": "第97回赛前仍列该项 1:10:25。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第5区，東洋大学 2年 宮下 隼人 1時間10分25秒。与第96回 往復総合公式記録 p.1 往路 東洋大学 第5区区間記録栏 宮下 隼人（2）①◎ 1時間10分25秒及 hk20-result-03-5 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 宮下 隼人。"
+        }
+      ],
+      "final": {
+        "value": "第97回赛前第5区纪录 1:10:25，東洋大学 宮下 隼人，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2021-full",
+          "hakone-2021-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+        "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第5区，東洋大学 2年 宮下 隼人 1時間10分25秒。与第96回 往復総合公式記録 p.1 往路 東洋大学 第5区区間記録栏 宮下 隼人（2）①◎ 1時間10分25秒及 hk20-result-03-5 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 宮下 隼人。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2021-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 1:10:25。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2021-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第97回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+            "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2021-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第5区，東洋大学 2年 宮下 隼人 1時間10分25秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 往路 東洋大学 第5区区間記録栏 宮下 隼人（2）①◎ 1時間10分25秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-hk20-14-7",
+      "athleteName": "阿部 弘輝",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2021-01-01",
+        "editionId": "hakone-2021",
+        "courseVersion": "hakone-2021-official-route",
+        "sectionNumber": 7
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第97回赛前第7区纪录 1:01:40，明治大学 阿部 弘輝，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+          "locator": "第97回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第97回 → 往復総合公式記録 p.1 → 復路第7区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=74",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第97回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+              "section": "第97回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+              "access": "read",
+              "finding": "列有 阿部 弘輝、1時間1分40秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:01:40。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第7区、明治大学及 1時間1分40秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第7区，明治大学 4年 阿部 弘輝 1時間1分40秒",
+              "access": "read",
+              "finding": "第96回 明治大学 4年 阿部 弘輝 1時間1分40秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的明治大学第7区与第97回底部纪录行，核对本站出场 hk20-result-14-7",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 復路 明治大学 第7区区間記録栏 阿部 弘輝（4）①◎ 1時間1分40秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+              "section": "第97回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+              "access": "read",
+              "finding": "第97回赛前仍列该项 1:01:40。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第7区，明治大学 4年 阿部 弘輝 1時間1分40秒。与第96回 往復総合公式記録 p.1 復路 明治大学 第7区区間記録栏 阿部 弘輝（4）①◎ 1時間1分40秒及 hk20-result-14-7 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 阿部 弘輝。"
+        }
+      ],
+      "final": {
+        "value": "第97回赛前第7区纪录 1:01:40，明治大学 阿部 弘輝，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2021-full",
+          "hakone-2021-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第97回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+        "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第7区，明治大学 4年 阿部 弘輝 1時間1分40秒。与第96回 往復総合公式記録 p.1 復路 明治大学 第7区区間記録栏 阿部 弘輝（4）①◎ 1時間1分40秒及 hk20-result-14-7 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 阿部 弘輝。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2021-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 1:01:40。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2021-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第97回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+            "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2021-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第7区，明治大学 4年 阿部 弘輝 1時間1分40秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 復路 明治大学 第7区区間記録栏 阿部 弘輝（4）①◎ 1時間1分40秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-hk20-11-3",
+      "athleteName": "ビンセント",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2022-01-01",
+        "editionId": "hakone-2022",
+        "courseVersion": "hakone-2022-official-route",
+        "sectionNumber": 2
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第98回赛前第2区纪录 1:05:49，東京国際大学 ヴィンセント，第97回（2021年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+          "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），ヴィンセント（東国大）1時間5分49秒（R03）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第98回 → 往復総合公式記録 p.1 → 往路第2区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=61",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第98回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+              "section": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），ヴィンセント（東国大）1時間5分49秒（R03）",
+              "access": "read",
+              "finding": "列有 ヴィンセント、1時間5分49秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:05:49。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2021年、第2区、東京国際大学及 1時間5分49秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第97回（2021年）第2区，東京国際大学 2年 ビンセント 1時間5分49秒",
+              "access": "read",
+              "finding": "第97回 東京国際大学 2年 ビンセント 1時間5分49秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第97回正式表中的東京国際大学第2区与第98回底部纪录行，核对本站出场 hk21-result-05-2",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+              "section": "第97回 往復総合公式記録 p.1 往路 東京国際大学 第2区区間記録栏 ヴィンセント（2）①◎ 1時間5分49秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+              "section": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），ヴィンセント（東国大）1時間5分49秒（R03）",
+              "access": "read",
+              "finding": "第98回赛前仍列该项 1:05:49。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第97回（2021年）第2区，東京国際大学 2年 ビンセント 1時間5分49秒。与第97回 往復総合公式記録 p.1 往路 東京国際大学 第2区区間記録栏 ヴィンセント（2）①◎ 1時間5分49秒及 hk21-result-05-2 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 ビンセント。"
+        }
+      ],
+      "final": {
+        "value": "第98回赛前第2区纪录 1:05:49，東京国際大学 ヴィンセント，第97回（2021年）创造",
+        "sourceIds": [
+          "hakone-2022-full",
+          "hakone-2022-history-awards",
+          "hakone-2021-full"
+        ],
+        "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），ヴィンセント（東国大）1時間5分49秒（R03）",
+        "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774"
+      },
+      "identityEvidence": "歴代の区間賞 第97回（2021年）第2区，東京国際大学 2年 ビンセント 1時間5分49秒。与第97回 往復総合公式記録 p.1 往路 東京国際大学 第2区区間記録栏 ヴィンセント（2）①◎ 1時間5分49秒及 hk21-result-05-2 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 ビンセント。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2022-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第97回的 1:05:49。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2022-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），ヴィンセント（東国大）1時間5分49秒（R03）",
+            "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2022-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第97回（2021年）第2区，東京国際大学 2年 ビンセント 1時間5分49秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2021-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第97回 往復総合公式記録 p.1 往路 東京国際大学 第2区区間記録栏 ヴィンセント（2）①◎ 1時間5分49秒",
+            "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-hk20-11-3",
+      "athleteName": "ビンセント",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2022-01-01",
+        "editionId": "hakone-2022",
+        "courseVersion": "hakone-2022-official-route",
+        "sectionNumber": 3
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第98回赛前第3区纪录 59:25，東京国際大学 ヴィンセント，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+          "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第98回 → 往復総合公式記録 p.1 → 往路第3区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=61",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第98回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+              "section": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+              "access": "read",
+              "finding": "列有 ヴィンセント、59分25秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 59:25。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第3区、東京国際大学及 59分25秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第3区，東京国際大学 1年 ビンセント 59分25秒",
+              "access": "read",
+              "finding": "第96回 東京国際大学 1年 ビンセント 59分25秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的東京国際大学第3区与第98回底部纪录行，核对本站出场 hk20-result-11-3",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 往路 東京国際大学 第3区区間記録栏 ヴィンセント（1）①◎ 59分25秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+              "section": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+              "access": "read",
+              "finding": "第98回赛前仍列该项 59:25。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第3区，東京国際大学 1年 ビンセント 59分25秒。与第96回 往復総合公式記録 p.1 往路 東京国際大学 第3区区間記録栏 ヴィンセント（1）①◎ 59分25秒及 hk20-result-11-3 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 ビンセント。"
+        }
+      ],
+      "final": {
+        "value": "第98回赛前第3区纪录 59:25，東京国際大学 ヴィンセント，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2022-full",
+          "hakone-2022-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+        "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第3区，東京国際大学 1年 ビンセント 59分25秒。与第96回 往復総合公式記録 p.1 往路 東京国際大学 第3区区間記録栏 ヴィンセント（1）①◎ 59分25秒及 hk20-result-11-3 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 ビンセント。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2022-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 59:25。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2022-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+            "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2022-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第3区，東京国際大学 1年 ビンセント 59分25秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 往路 東京国際大学 第3区区間記録栏 ヴィンセント（1）①◎ 59分25秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-36171644-4681-597f-b6d2-88766b9a7e31",
+      "athleteName": "吉田 祐也",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2022-01-01",
+        "editionId": "hakone-2022",
+        "courseVersion": "hakone-2022-official-route",
+        "sectionNumber": 4
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第98回赛前第4区纪录 1:00:30，青山学院大学 吉田 祐也，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+          "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第98回 → 往復総合公式記録 p.1 → 往路第4区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=61",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第98回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+              "section": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+              "access": "read",
+              "finding": "列有 吉田 祐也、1時間0分30秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:00:30。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第4区、青山学院大学及 1時間0分30秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第4区，青山学院大学 4年 吉田 祐也 1時間0分30秒",
+              "access": "read",
+              "finding": "第96回 青山学院大学 4年 吉田 祐也 1時間0分30秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的青山学院大学第4区与第98回底部纪录行，核对本站出场 hk20-result-02-4",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 往路 青山学院大学 第4区区間記録栏 吉田 祐也（4）①◎ 1時間0分30秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+              "section": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+              "access": "read",
+              "finding": "第98回赛前仍列该项 1:00:30。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第4区，青山学院大学 4年 吉田 祐也 1時間0分30秒。与第96回 往復総合公式記録 p.1 往路 青山学院大学 第4区区間記録栏 吉田 祐也（4）①◎ 1時間0分30秒及 hk20-result-02-4 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 吉田 祐也。"
+        }
+      ],
+      "final": {
+        "value": "第98回赛前第4区纪录 1:00:30，青山学院大学 吉田 祐也，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2022-full",
+          "hakone-2022-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+        "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第4区，青山学院大学 4年 吉田 祐也 1時間0分30秒。与第96回 往復総合公式記録 p.1 往路 青山学院大学 第4区区間記録栏 吉田 祐也（4）①◎ 1時間0分30秒及 hk20-result-02-4 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 吉田 祐也。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2022-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 1:00:30。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2022-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+            "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2022-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第4区，青山学院大学 4年 吉田 祐也 1時間0分30秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 往路 青山学院大学 第4区区間記録栏 吉田 祐也（4）①◎ 1時間0分30秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-8b6b9504-80bb-5a65-90de-8bcfacc05e77",
+      "athleteName": "宮下 隼人",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2022-01-01",
+        "editionId": "hakone-2022",
+        "courseVersion": "hakone-2022-official-route",
+        "sectionNumber": 5
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第98回赛前第5区纪录 1:10:25，東洋大学 宮下 隼人，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+          "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第98回 → 往復総合公式記録 p.1 → 往路第5区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=61",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第98回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+              "section": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+              "access": "read",
+              "finding": "列有 宮下 隼人、1時間10分25秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:10:25。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第5区、東洋大学及 1時間10分25秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第5区，東洋大学 2年 宮下 隼人 1時間10分25秒",
+              "access": "read",
+              "finding": "第96回 東洋大学 2年 宮下 隼人 1時間10分25秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的東洋大学第5区与第98回底部纪录行，核对本站出场 hk20-result-03-5",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 往路 東洋大学 第5区区間記録栏 宮下 隼人（2）①◎ 1時間10分25秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+              "section": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+              "access": "read",
+              "finding": "第98回赛前仍列该项 1:10:25。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第5区，東洋大学 2年 宮下 隼人 1時間10分25秒。与第96回 往復総合公式記録 p.1 往路 東洋大学 第5区区間記録栏 宮下 隼人（2）①◎ 1時間10分25秒及 hk20-result-03-5 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 宮下 隼人。"
+        }
+      ],
+      "final": {
+        "value": "第98回赛前第5区纪录 1:10:25，東洋大学 宮下 隼人，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2022-full",
+          "hakone-2022-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+        "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第5区，東洋大学 2年 宮下 隼人 1時間10分25秒。与第96回 往復総合公式記録 p.1 往路 東洋大学 第5区区間記録栏 宮下 隼人（2）①◎ 1時間10分25秒及 hk20-result-03-5 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 宮下 隼人。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2022-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 1:10:25。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2022-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第98回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+            "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2022-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第5区，東洋大学 2年 宮下 隼人 1時間10分25秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 往路 東洋大学 第5区区間記録栏 宮下 隼人（2）①◎ 1時間10分25秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-hk20-14-7",
+      "athleteName": "阿部 弘輝",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2022-01-01",
+        "editionId": "hakone-2022",
+        "courseVersion": "hakone-2022-official-route",
+        "sectionNumber": 7
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第98回赛前第7区纪录 1:01:40，明治大学 阿部 弘輝，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+          "locator": "第98回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第98回 → 往復総合公式記録 p.1 → 復路第7区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=61",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第98回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+              "section": "第98回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+              "access": "read",
+              "finding": "列有 阿部 弘輝、1時間1分40秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:01:40。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第7区、明治大学及 1時間1分40秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第7区，明治大学 4年 阿部 弘輝 1時間1分40秒",
+              "access": "read",
+              "finding": "第96回 明治大学 4年 阿部 弘輝 1時間1分40秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的明治大学第7区与第98回底部纪录行，核对本站出场 hk20-result-14-7",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 復路 明治大学 第7区区間記録栏 阿部 弘輝（4）①◎ 1時間1分40秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+              "section": "第98回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+              "access": "read",
+              "finding": "第98回赛前仍列该项 1:01:40。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第7区，明治大学 4年 阿部 弘輝 1時間1分40秒。与第96回 往復総合公式記録 p.1 復路 明治大学 第7区区間記録栏 阿部 弘輝（4）①◎ 1時間1分40秒及 hk20-result-14-7 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 阿部 弘輝。"
+        }
+      ],
+      "final": {
+        "value": "第98回赛前第7区纪录 1:01:40，明治大学 阿部 弘輝，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2022-full",
+          "hakone-2022-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第98回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+        "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第7区，明治大学 4年 阿部 弘輝 1時間1分40秒。与第96回 往復総合公式記録 p.1 復路 明治大学 第7区区間記録栏 阿部 弘輝（4）①◎ 1時間1分40秒及 hk20-result-14-7 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 阿部 弘輝。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2022-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 1:01:40。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2022-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第98回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+            "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2022-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第7区，明治大学 4年 阿部 弘輝 1時間1分40秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 復路 明治大学 第7区区間記録栏 阿部 弘輝（4）①◎ 1時間1分40秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-aj23-07-3",
+      "athleteName": "吉居 大和",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2023-01-01",
+        "editionId": "hakone-2023",
+        "courseVersion": "hakone-2023-official-route",
+        "sectionNumber": 1
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第99回赛前第1区纪录 1:00:40，中央大学 吉居 大和，第98回（2022年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+          "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第1区（21.3km），吉居 大和（中大）1時間0分40秒（R04）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第99回 → 往復総合公式記録 p.1 → 往路第1区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=29",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第99回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第1区（21.3km），吉居 大和（中大）1時間0分40秒（R04）",
+              "access": "read",
+              "finding": "列有 吉居 大和、1時間0分40秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:00:40。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2022年、第1区、中央大学及 1時間0分40秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第98回（2022年）第1区，中央大学 2年 吉居 大和 1時間0分40秒",
+              "access": "read",
+              "finding": "第98回 中央大学 2年 吉居 大和 1時間0分40秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第98回正式表中的中央大学第1区与第99回底部纪录行，核对本站出场 hk22-result-12-1",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+              "section": "第98回 往復総合公式記録 p.1 往路 中央大学 第1区区間記録栏 吉居 大和（2）①◎ 1時間0分40秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第1区（21.3km），吉居 大和（中大）1時間0分40秒（R04）",
+              "access": "read",
+              "finding": "第99回赛前仍列该项 1:00:40。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第98回（2022年）第1区，中央大学 2年 吉居 大和 1時間0分40秒。与第98回 往復総合公式記録 p.1 往路 中央大学 第1区区間記録栏 吉居 大和（2）①◎ 1時間0分40秒及 hk22-result-12-1 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 吉居 大和。"
+        }
+      ],
+      "final": {
+        "value": "第99回赛前第1区纪录 1:00:40，中央大学 吉居 大和，第98回（2022年）创造",
+        "sourceIds": [
+          "hakone-2023-full",
+          "hakone-2023-history-awards",
+          "hakone-2022-full"
+        ],
+        "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第1区（21.3km），吉居 大和（中大）1時間0分40秒（R04）",
+        "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341"
+      },
+      "identityEvidence": "歴代の区間賞 第98回（2022年）第1区，中央大学 2年 吉居 大和 1時間0分40秒。与第98回 往復総合公式記録 p.1 往路 中央大学 第1区区間記録栏 吉居 大和（2）①◎ 1時間0分40秒及 hk22-result-12-1 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 吉居 大和。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2023-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第98回的 1:00:40。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2023-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第1区（21.3km），吉居 大和（中大）1時間0分40秒（R04）",
+            "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2023-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第98回（2022年）第1区，中央大学 2年 吉居 大和 1時間0分40秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2022-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第98回 往復総合公式記録 p.1 往路 中央大学 第1区区間記録栏 吉居 大和（2）①◎ 1時間0分40秒",
+            "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-hk20-11-3",
+      "athleteName": "ビンセント",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2023-01-01",
+        "editionId": "hakone-2023",
+        "courseVersion": "hakone-2023-official-route",
+        "sectionNumber": 2
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第99回赛前第2区纪录 1:05:49，東京国際大学 ヴィンセント，第97回（2021年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+          "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），ヴィンセント（東国大）1時間5分49秒（R03）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第99回 → 往復総合公式記録 p.1 → 往路第2区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=29",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第99回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），ヴィンセント（東国大）1時間5分49秒（R03）",
+              "access": "read",
+              "finding": "列有 ヴィンセント、1時間5分49秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:05:49。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2021年、第2区、東京国際大学及 1時間5分49秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第97回（2021年）第2区，東京国際大学 2年 ビンセント 1時間5分49秒",
+              "access": "read",
+              "finding": "第97回 東京国際大学 2年 ビンセント 1時間5分49秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第97回正式表中的東京国際大学第2区与第99回底部纪录行，核对本站出场 hk21-result-05-2",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/74/40/97official_kiroku.pdf",
+              "section": "第97回 往復総合公式記録 p.1 往路 東京国際大学 第2区区間記録栏 ヴィンセント（2）①◎ 1時間5分49秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），ヴィンセント（東国大）1時間5分49秒（R03）",
+              "access": "read",
+              "finding": "第99回赛前仍列该项 1:05:49。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第97回（2021年）第2区，東京国際大学 2年 ビンセント 1時間5分49秒。与第97回 往復総合公式記録 p.1 往路 東京国際大学 第2区区間記録栏 ヴィンセント（2）①◎ 1時間5分49秒及 hk21-result-05-2 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 ビンセント。"
+        }
+      ],
+      "final": {
+        "value": "第99回赛前第2区纪录 1:05:49，東京国際大学 ヴィンセント，第97回（2021年）创造",
+        "sourceIds": [
+          "hakone-2023-full",
+          "hakone-2023-history-awards",
+          "hakone-2021-full"
+        ],
+        "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），ヴィンセント（東国大）1時間5分49秒（R03）",
+        "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341"
+      },
+      "identityEvidence": "歴代の区間賞 第97回（2021年）第2区，東京国際大学 2年 ビンセント 1時間5分49秒。与第97回 往復総合公式記録 p.1 往路 東京国際大学 第2区区間記録栏 ヴィンセント（2）①◎ 1時間5分49秒及 hk21-result-05-2 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 ビンセント。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2023-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第97回的 1:05:49。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2023-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第2区（23.1km），ヴィンセント（東国大）1時間5分49秒（R03）",
+            "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2023-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第97回（2021年）第2区，東京国際大学 2年 ビンセント 1時間5分49秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2021-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第97回 往復総合公式記録 p.1 往路 東京国際大学 第2区区間記録栏 ヴィンセント（2）①◎ 1時間5分49秒",
+            "revision": "Verified original, SHA-256 481d8e994e1b214908ca45e38bc2619880a04c37864f6fe9d59d9c858968a2ef",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-hk20-11-3",
+      "athleteName": "ビンセント",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2023-01-01",
+        "editionId": "hakone-2023",
+        "courseVersion": "hakone-2023-official-route",
+        "sectionNumber": 3
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第99回赛前第3区纪录 59:25，東京国際大学 ヴィンセント，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+          "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第99回 → 往復総合公式記録 p.1 → 往路第3区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=29",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第99回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+              "access": "read",
+              "finding": "列有 ヴィンセント、59分25秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 59:25。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第3区、東京国際大学及 59分25秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第3区，東京国際大学 1年 ビンセント 59分25秒",
+              "access": "read",
+              "finding": "第96回 東京国際大学 1年 ビンセント 59分25秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的東京国際大学第3区与第99回底部纪录行，核对本站出场 hk20-result-11-3",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 往路 東京国際大学 第3区区間記録栏 ヴィンセント（1）①◎ 59分25秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+              "access": "read",
+              "finding": "第99回赛前仍列该项 59:25。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第3区，東京国際大学 1年 ビンセント 59分25秒。与第96回 往復総合公式記録 p.1 往路 東京国際大学 第3区区間記録栏 ヴィンセント（1）①◎ 59分25秒及 hk20-result-11-3 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 ビンセント。"
+        }
+      ],
+      "final": {
+        "value": "第99回赛前第3区纪录 59:25，東京国際大学 ヴィンセント，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2023-full",
+          "hakone-2023-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+        "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第3区，東京国際大学 1年 ビンセント 59分25秒。与第96回 往復総合公式記録 p.1 往路 東京国際大学 第3区区間記録栏 ヴィンセント（1）①◎ 59分25秒及 hk20-result-11-3 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 ビンセント。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2023-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 59:25。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2023-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第3区（21.4km），ヴィンセント（東国大）59分25秒（R02）",
+            "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2023-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第3区，東京国際大学 1年 ビンセント 59分25秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 往路 東京国際大学 第3区区間記録栏 ヴィンセント（1）①◎ 59分25秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-36171644-4681-597f-b6d2-88766b9a7e31",
+      "athleteName": "吉田 祐也",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2023-01-01",
+        "editionId": "hakone-2023",
+        "courseVersion": "hakone-2023-official-route",
+        "sectionNumber": 4
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第99回赛前第4区纪录 1:00:30，青山学院大学 吉田 祐也，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+          "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第99回 → 往復総合公式記録 p.1 → 往路第4区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=29",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第99回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+              "access": "read",
+              "finding": "列有 吉田 祐也、1時間0分30秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:00:30。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第4区、青山学院大学及 1時間0分30秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第4区，青山学院大学 4年 吉田 祐也 1時間0分30秒",
+              "access": "read",
+              "finding": "第96回 青山学院大学 4年 吉田 祐也 1時間0分30秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的青山学院大学第4区与第99回底部纪录行，核对本站出场 hk20-result-02-4",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 往路 青山学院大学 第4区区間記録栏 吉田 祐也（4）①◎ 1時間0分30秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+              "access": "read",
+              "finding": "第99回赛前仍列该项 1:00:30。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第4区，青山学院大学 4年 吉田 祐也 1時間0分30秒。与第96回 往復総合公式記録 p.1 往路 青山学院大学 第4区区間記録栏 吉田 祐也（4）①◎ 1時間0分30秒及 hk20-result-02-4 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 吉田 祐也。"
+        }
+      ],
+      "final": {
+        "value": "第99回赛前第4区纪录 1:00:30，青山学院大学 吉田 祐也，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2023-full",
+          "hakone-2023-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+        "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第4区，青山学院大学 4年 吉田 祐也 1時間0分30秒。与第96回 往復総合公式記録 p.1 往路 青山学院大学 第4区区間記録栏 吉田 祐也（4）①◎ 1時間0分30秒及 hk20-result-02-4 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 吉田 祐也。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2023-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 1:00:30。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2023-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第4区（20.9km），吉田 祐也（青学大）1時間0分30秒（R02）",
+            "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2023-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第4区，青山学院大学 4年 吉田 祐也 1時間0分30秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 往路 青山学院大学 第4区区間記録栏 吉田 祐也（4）①◎ 1時間0分30秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-8b6b9504-80bb-5a65-90de-8bcfacc05e77",
+      "athleteName": "宮下 隼人",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2023-01-01",
+        "editionId": "hakone-2023",
+        "courseVersion": "hakone-2023-official-route",
+        "sectionNumber": 5
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第99回赛前第5区纪录 1:10:25，東洋大学 宮下 隼人，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+          "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第99回 → 往復総合公式記録 p.1 → 往路第5区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=29",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第99回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+              "access": "read",
+              "finding": "列有 宮下 隼人、1時間10分25秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:10:25。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第5区、東洋大学及 1時間10分25秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第5区，東洋大学 2年 宮下 隼人 1時間10分25秒",
+              "access": "read",
+              "finding": "第96回 東洋大学 2年 宮下 隼人 1時間10分25秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的東洋大学第5区与第99回底部纪录行，核对本站出场 hk20-result-03-5",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 往路 東洋大学 第5区区間記録栏 宮下 隼人（2）①◎ 1時間10分25秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+              "access": "read",
+              "finding": "第99回赛前仍列该项 1:10:25。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第5区，東洋大学 2年 宮下 隼人 1時間10分25秒。与第96回 往復総合公式記録 p.1 往路 東洋大学 第5区区間記録栏 宮下 隼人（2）①◎ 1時間10分25秒及 hk20-result-03-5 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 宮下 隼人。"
+        }
+      ],
+      "final": {
+        "value": "第99回赛前第5区纪录 1:10:25，東洋大学 宮下 隼人，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2023-full",
+          "hakone-2023-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+        "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第5区，東洋大学 2年 宮下 隼人 1時間10分25秒。与第96回 往復総合公式記録 p.1 往路 東洋大学 第5区区間記録栏 宮下 隼人（2）①◎ 1時間10分25秒及 hk20-result-03-5 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 宮下 隼人。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2023-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 1:10:25。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2023-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第99回 往復総合公式記録 p.1 往路「過去区間最高記録」第5区（20.8km），宮下 隼人（東洋大）1時間10分25秒（R02）",
+            "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2023-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第5区，東洋大学 2年 宮下 隼人 1時間10分25秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 往路 東洋大学 第5区区間記録栏 宮下 隼人（2）①◎ 1時間10分25秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-hk20-14-7",
+      "athleteName": "阿部 弘輝",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2023-01-01",
+        "editionId": "hakone-2023",
+        "courseVersion": "hakone-2023-official-route",
+        "sectionNumber": 7
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第99回赛前第7区纪录 1:01:40，明治大学 阿部 弘輝，第96回（2020年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+          "locator": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第99回 → 往復総合公式記録 p.1 → 復路第7区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=29",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第99回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+              "access": "read",
+              "finding": "列有 阿部 弘輝、1時間1分40秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:01:40。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2020年、第7区、明治大学及 1時間1分40秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第96回（2020年）第7区，明治大学 4年 阿部 弘輝 1時間1分40秒",
+              "access": "read",
+              "finding": "第96回 明治大学 4年 阿部 弘輝 1時間1分40秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第96回正式表中的明治大学第7区与第99回底部纪录行，核对本站出场 hk20-result-14-7",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/92/40/96official%20result.pdf",
+              "section": "第96回 往復総合公式記録 p.1 復路 明治大学 第7区区間記録栏 阿部 弘輝（4）①◎ 1時間1分40秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+              "access": "read",
+              "finding": "第99回赛前仍列该项 1:01:40。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第96回（2020年）第7区，明治大学 4年 阿部 弘輝 1時間1分40秒。与第96回 往復総合公式記録 p.1 復路 明治大学 第7区区間記録栏 阿部 弘輝（4）①◎ 1時間1分40秒及 hk20-result-14-7 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 阿部 弘輝。"
+        }
+      ],
+      "final": {
+        "value": "第99回赛前第7区纪录 1:01:40，明治大学 阿部 弘輝，第96回（2020年）创造",
+        "sourceIds": [
+          "hakone-2023-full",
+          "hakone-2023-history-awards",
+          "hakone-2020-full"
+        ],
+        "locator": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+        "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341"
+      },
+      "identityEvidence": "歴代の区間賞 第96回（2020年）第7区，明治大学 4年 阿部 弘輝 1時間1分40秒。与第96回 往復総合公式記録 p.1 復路 明治大学 第7区区間記録栏 阿部 弘輝（4）①◎ 1時間1分40秒及 hk20-result-14-7 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 阿部 弘輝。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2023-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第96回的 1:01:40。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2023-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第7区（21.3km），阿部 弘輝（明大）1時間1分40秒（R02）",
+            "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2023-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第96回（2020年）第7区，明治大学 4年 阿部 弘輝 1時間1分40秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2020-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第96回 往復総合公式記録 p.1 復路 明治大学 第7区区間記録栏 阿部 弘輝（4）①◎ 1時間1分40秒",
+            "revision": "Verified original, SHA-256 4d33cd246cc11e0aa7c8b7397acacf403606e015e23ddfe4ee590df7ad620e47",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-aa8e9299-1565-5460-9e32-c44a57b47017",
+      "athleteName": "中村 唯翔",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2023-01-01",
+        "editionId": "hakone-2023",
+        "courseVersion": "hakone-2023-official-route",
+        "sectionNumber": 9
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第99回赛前第9区纪录 1:07:15，青山学院大学 中村 唯翔，第98回（2022年）创造",
+          "sourceUrl": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+          "locator": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第9区（23.1km），中村 唯翔（青学大）1時間7分15秒（R04）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "关东学连 第99回 → 往復総合公式記録 p.1 → 復路第9区表头和过往纪录行",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/competition/?id=29",
+              "section": "エントリー・結果 → 往復総合公式記録",
+              "access": "read",
+              "finding": "核对第99回标题与正式附件链接，日期按 PDF 页眉。",
+              "category": "federation",
+              "documentType": "navigation"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第9区（23.1km），中村 唯翔（青学大）1時間7分15秒（R04）",
+              "access": "read",
+              "finding": "列有 中村 唯翔、1時間7分15秒 及创造年号。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "赛前纪录为 1:07:15。"
+        },
+        {
+          "stage": "reverse",
+          "query": "箱根大会 過去の記録 → 歴代の区間賞选手表，以 2022年、第9区、青山学院大学及 1時間7分15秒 反查",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.hakone-ekiden.jp/record/tournament-awards.php",
+              "section": "歴代の区間賞 第98回（2022年）第9区，青山学院大学 3年 中村 唯翔 1時間7分15秒",
+              "access": "read",
+              "finding": "第98回 青山学院大学 3年 中村 唯翔 1時間7分15秒。",
+              "category": "competition",
+              "documentType": "results"
+            }
+          ],
+          "result": "核对创造届次、当时校名、学年及用时。"
+        },
+        {
+          "stage": "verification",
+          "query": "对照第98回正式表中的青山学院大学第9区与第99回底部纪录行，核对本站出场 hk22-result-04-9",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/61/40/sogo.pdf",
+              "section": "第98回 往復総合公式記録 p.1 復路 青山学院大学 第9区区間記録栏 中村 唯翔（3）①◎ 1時間7分15秒",
+              "access": "read",
+              "finding": "该区间首位且有官方新纪录标记。",
+              "category": "federation",
+              "documentType": "results"
+            },
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第9区（23.1km），中村 唯翔（青学大）1時間7分15秒（R04）",
+              "access": "read",
+              "finding": "第99回赛前仍列该项 1:07:15。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "歴代の区間賞 第98回（2022年）第9区，青山学院大学 3年 中村 唯翔 1時間7分15秒。与第98回 往復総合公式記録 p.1 復路 青山学院大学 第9区区間記録栏 中村 唯翔（3）①◎ 1時間7分15秒及 hk22-result-04-9 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 中村 唯翔。"
+        }
+      ],
+      "final": {
+        "value": "第99回赛前第9区纪录 1:07:15，青山学院大学 中村 唯翔，第98回（2022年）创造",
+        "sourceIds": [
+          "hakone-2023-full",
+          "hakone-2023-history-awards",
+          "hakone-2022-full"
+        ],
+        "locator": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第9区（23.1km），中村 唯翔（青学大）1時間7分15秒（R04）",
+        "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341"
+      },
+      "identityEvidence": "歴代の区間賞 第98回（2022年）第9区，青山学院大学 3年 中村 唯翔 1時間7分15秒。与第98回 往復総合公式記録 p.1 復路 青山学院大学 第9区区間記録栏 中村 唯翔（3）①◎ 1時間7分15秒及 hk22-result-04-9 的学校、年级、区间、用时和正式顺位一致，采用该次出场已登记的 中村 唯翔。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2023-01-01",
+        "summary": "截至开赛前，当届官方过往纪录栏仍确认第98回的 1:07:15。本届区间用时和赛后刷新均不改写该栏。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "before",
+            "sourceId": "hakone-2023-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "第99回 往復総合公式記録 p.1 復路「過去区間最高記録」第9区（23.1km），中村 唯翔（青学大）1時間7分15秒（R04）",
+            "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "year",
+            "sourceId": "hakone-2023-history-awards",
+            "role": "cross-check",
+            "supports": [
+              "edition",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "歴代の区間賞 第98回（2022年）第9区，青山学院大学 3年 中村 唯翔 1時間7分15秒",
+            "revision": "Verified original, SHA-256 1ff90a3b8965d21f6c6365ee4987761fb3038ee50212f1f45ec541eb7551689b",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          },
+          {
+            "id": "run",
+            "sourceId": "hakone-2022-full",
+            "role": "identity",
+            "supports": [
+              "identity",
+              "affiliation",
+              "edition",
+              "distance",
+              "achievedOn"
+            ],
+            "locator": "第98回 往復総合公式記録 p.1 復路 青山学院大学 第9区区間記録栏 中村 唯翔（3）①◎ 1時間7分15秒",
+            "revision": "Verified original, SHA-256 3cac3506cef66f89f0d6d4596358dd49d7447b5f81de21a54241a739a6c68774",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "before",
+          "year",
+          "run"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    },
+    {
+      "athleteId": "athlete-2a764eac-5944-5066-98f5-ba63230ef8d2",
+      "athleteName": "四釜 峻佑",
+      "field": "section-record",
+      "scope": {
+        "asOf": "2023-01-02",
+        "editionId": "hakone-2023",
+        "courseVersion": "hakone-2023-official-route",
+        "sectionNumber": 5
+      },
+      "pbScope": null,
+      "status": "verified",
+      "candidates": [
+        {
+          "value": "第99回第5区 順天堂大学 四釜 峻佑 1:10:19，区间第2，区间新纪录（◎）",
+          "sourceUrl": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+          "locator": "PDF p.1 往路表第6行 順天堂大学 第5区 11 四釜 峻佑（4）②◎ 1時間10分19秒（◎は新記録）"
+        }
+      ],
+      "searches": [
+        {
+          "stage": "discovery",
+          "query": "找出早于赛前纪录且未收录纪录标记的出场，定位第99回往路第5区",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "第99回 p.1 往路「過去区間最高記録」第5区 宮下 隼人（東洋大）1時間10分25秒（R02）",
+              "access": "read",
+              "finding": "赛前纪录为1:10:25。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "顺天堂大学四釜峻佑 1:10:19 是待核候选，需查独立的区间新标记。"
+        },
+        {
+          "stage": "reverse",
+          "query": "关东学连 第99回 → 5区区間記録 → 順大 四釜 峻佑 1:10:19",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/goku.PDF",
+              "section": "p.1 第5区 上段 順大 第6行及下方区間記録第2行",
+              "access": "read",
+              "finding": "速報表标记 ◎，下方列順大区间第2。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "速報表和分段用时相符，进一步核对正式成绩。"
+        },
+        {
+          "stage": "verification",
+          "query": "往復総合公式記録 往路 顺天堂大学第5区上段 ②◎ 与表头图例",
+          "checkedAt": "2026-12-30",
+          "outcome": "found",
+          "sources": [
+            {
+              "url": "https://www.kgrr.org/files/competition/29/40/oufukusogo.pdf",
+              "section": "PDF p.1 往路表第6行 順天堂大学 第5区 11 四釜 峻佑（4）②◎ 1時間10分19秒（◎は新記録）",
+              "access": "read",
+              "finding": "正式表中②后为◎，图例标明为新纪录。",
+              "category": "federation",
+              "documentType": "results"
+            }
+          ],
+          "result": "第99回往路 顺天堂大学第5区，四釜 峻佑（4年）1:10:19，区间第2，与 hk23-result-02-5 的校名、姓名、年级、用时及顺位全部一致。"
+        }
+      ],
+      "final": {
+        "value": "第99回第5区 順天堂大学 四釜 峻佑 1:10:19，区间第2，区间新纪录（◎）",
+        "sourceIds": [
+          "hakone-2023-full"
+        ],
+        "locator": "PDF p.1 往路表第6行 順天堂大学 第5区 11 四釜 峻佑（4）②◎ 1時間10分19秒（◎は新記録）",
+        "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341"
+      },
+      "identityEvidence": "第99回往路 顺天堂大学第5区，四釜 峻佑（4年）1:10:19，区间第2，与 hk23-result-02-5 的校名、姓名、年级、用时及顺位全部一致。",
+      "updateCheck": {
+        "checked": true,
+        "asOf": "2023-01-02",
+        "summary": "正式往路成绩与该区间速報的◎标记相符。以正式表为准，仅录区间新纪录。"
+      },
+      "unresolved": [],
+      "reviewedAt": "2026-12-30",
+      "audit": {
+        "evidence": [
+          {
+            "id": "official",
+            "sourceId": "hakone-2023-full",
+            "role": "primary",
+            "supports": [
+              "value",
+              "meet",
+              "achievedOn",
+              "edition",
+              "distance",
+              "affiliation",
+              "identity"
+            ],
+            "locator": "PDF p.1 往路表第6行 順天堂大学 第5区 11 四釜 峻佑（4）②◎ 1時間10分19秒（◎は新記録）",
+            "revision": "Verified original, SHA-256 2e7e515d16e036e78a0c562d00aecd32769f43b78ddf398b3c248c2c8427d341",
+            "status": "verified",
+            "checkedAt": "2026-12-30",
+            "originKey": "hakone-organizer-kgrr",
+            "independenceNote": "关东学连官方成绩和箱根大会历史资料同属主办方资料，按同一来源链处理。"
+          }
+        ],
+        "adoptedEvidenceIds": [
+          "official"
+        ],
+        "coverage": [
+          {
+            "category": "official",
+            "status": "checked",
+            "searchIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "核对主办方当届往复综合正式成绩、相关区间及纪录标记。"
+          },
+          {
+            "category": "university",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "已有当届主办方正式表直接认定。"
+          },
+          {
+            "category": "employer",
+            "status": "not-applicable",
+            "searchIndexes": [],
+            "reason": "历史大学赛事区间纪录不涉及毕业去向。"
+          },
+          {
+            "category": "database",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "本次核验限定大会和关东学连官方原件。"
+          },
+          {
+            "category": "media",
+            "status": "not-checked",
+            "searchIndexes": [],
+            "reason": "不以第三方报道认定纪录。"
+          }
+        ],
+        "limitations": [
+          "只有主办方同一来源链，待独立复核。"
+        ],
+        "affiliation": null,
+        "performances": [],
+        "pbUpdate": null
+      }
+    }
+  ]
+}

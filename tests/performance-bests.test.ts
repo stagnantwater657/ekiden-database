@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import type { MeetSpecification, Performance } from "../lib/best-performances.ts";
-import { performanceBests, seasonYear } from "../lib/performance-bests.ts";
+import { fasterRecordedFinish, performanceBests, seasonYear } from "../lib/performance-bests.ts";
 
 const sha256 = "a".repeat(64);
 function finish(line: number, changes: Partial<Performance> = {}): Performance {
@@ -96,4 +96,105 @@ test("ineligible finishes and incomplete sources create no best rows", () => {
     ...["url", "pointer", "sha256"].map(field => ({ source: { ...source, [field]: "" } })),
   ];
   for (const change of invalid) assert.deepEqual(bests([finish(1, change)]), [], JSON.stringify(change));
+});
+
+test("an undated PB can show a faster archived finish without creating a new-result hint", () => {
+  const mark = { event: "5000m" as const, timeMilliseconds: 840110 };
+  const original = structuredClone(mark);
+  const result = finish(1, { date: "2025-01-01", dateEnd: "2025-01-02" });
+  const stats = bests([result, finish(2)]);
+  const evidence = fasterRecordedFinish(mark, stats)!;
+  assert.equal(evidence.time, "14:00.10");
+  assert.equal(evidence.date, result.date);
+  assert.equal(evidence.dateEnd, result.dateEnd);
+  assert.equal(evidence.url, result.source.url);
+  assert.equal(evidence.locator, result.source.pointer);
+  assert.equal(stats[0].best.length, 2);
+  assert.deepEqual(mark, original);
+  assert.equal(fasterRecordedFinish({ ...mark, faster: { timeMilliseconds: 840100 } }, stats), undefined);
+  for (const timeMilliseconds of [840100, 840090]) {
+    assert.equal(fasterRecordedFinish({ ...mark, timeMilliseconds }, stats), undefined);
+  }
+});
+
+test("a generic track PB can show a faster unspecified venue without changing the PB or the series", () => {
+  const mark = { event: "5000m" as const, timeMilliseconds: 841000 };
+  const result = finish(1, { indoor: null, dateEnd: "2026-04-01" });
+  const stats = bests([result]);
+  const before = structuredClone({ mark, stats });
+  assert.deepEqual(fasterRecordedFinish(mark, stats), {
+    id: result.id, spec: "unknown", time: result.timeOriginal, ms: result.timeMilliseconds,
+    date: result.date, dateEnd: result.dateEnd, meet: result.meetName, heat: result.heat,
+    url: result.source.url, locator: result.source.pointer,
+  });
+  assert.deepEqual({ mark, stats }, before);
+  for (const indoor of [true, false]) {
+    assert.equal(fasterRecordedFinish({ ...mark, indoor }, stats), undefined);
+  }
+  for (const timeMilliseconds of [840100, 840090]) {
+    assert.equal(fasterRecordedFinish({ ...mark, timeMilliseconds }, stats), undefined);
+  }
+});
+
+test("choose the fastest actual finish across eligible series, preferring a documented venue on a tie", () => {
+  const mark = { event: "5000m" as const, timeMilliseconds: 841000 };
+  const outdoor = finish(1);
+  const unknown = finish(2, { indoor: null, timeOriginal: "14:00.09", timeMilliseconds: 840090 });
+  const indoor = finish(3, { indoor: true, timeOriginal: "14:00.08", timeMilliseconds: 840080 });
+  const stats = bests([outdoor, unknown, indoor]);
+  for (const series of [stats, [...stats].reverse()]) {
+    assert.equal(fasterRecordedFinish(mark, series)?.id, unknown.id);
+    assert.equal(fasterRecordedFinish({ ...mark, indoor: true }, series)?.id, indoor.id);
+    assert.equal(fasterRecordedFinish({ ...mark, indoor: false }, series)?.id, outdoor.id);
+    // Never duplicate a separate new-result hint or promote a slower alternative above it.
+    assert.equal(fasterRecordedFinish({ ...mark, faster: { timeMilliseconds: 840090 } }, series), undefined);
+    assert.equal(fasterRecordedFinish({ ...mark, faster: { timeMilliseconds: 840100 } }, series)?.id, unknown.id);
+  }
+  for (const ms of [840100, 840110]) {
+    const other = finish(4, { indoor: null, timeMilliseconds: ms, timeOriginal: ms === 840100 ? "14:00.10" : "14:00.11" });
+    const tied = bests([other, outdoor]);
+    assert.equal(fasterRecordedFinish(mark, tied)?.id, outdoor.id);
+    assert.equal(fasterRecordedFinish(mark, tied.reverse())?.spec, "outdoor");
+  }
+});
+
+test("meeting evidence and eligibility checks still govern unspecified track rows", () => {
+  const mark = { event: "5000m" as const, timeMilliseconds: 841000 };
+  const row = finish(1, { indoor: null });
+  const indoor = { meetId: row.meetId, venue: "Test arena", indoor: true,
+    sourceUrl: "https://fixtures.example.jp/venue", note: "Indoor meet" };
+  assert.equal(fasterRecordedFinish(mark, bests([row], [indoor])), undefined);
+  assert.equal(fasterRecordedFinish(mark, bests([row], [indoor, { ...indoor, indoor: false }])), undefined);
+  for (const change of [{ athleteId: "someone-else" }, { status: "DQ" }, { variant: "OP" },
+    { source: { ...row.source, pointer: "" } }, { dateEnd: "2027-01-01" }]) {
+    assert.equal(fasterRecordedFinish(mark, bests([{ ...row, ...change }])), undefined);
+  }
+});
+
+test("a faster finish must match the event and cannot be supplied by another PB", () => {
+  const mark = { event: "5000m" as const, timeMilliseconds: 841000 };
+  const stats = bests([
+    finish(1, { indoor: null, id: "pb/5000m/2026-03-30/840100" }),
+    finish(2, { indoor: true }),
+    finish(3, { id: "pb/5000m/2026-03-31/840100" }),
+    finish(4, { event: "3000m", distanceMetres: 3000, timeOriginal: "8:20.10", timeMilliseconds: 500100 }),
+  ]);
+  assert.equal(fasterRecordedFinish(mark, stats), undefined);
+  assert.equal(fasterRecordedFinish({ ...mark, indoor: true }, stats)?.id, "finish-2");
+  assert.equal(fasterRecordedFinish({ ...mark, indoor: true }, bests([finish(5)])), undefined);
+  assert.equal(fasterRecordedFinish(mark, []), undefined);
+});
+
+test("a corporate road finish retains its own evidence and cannot stand in for a different distance", () => {
+  const run = finish(1, {
+    universityId: undefined, observedAffiliation: "Corporate club", indoor: null,
+    event: "half-marathon", surface: "road", distanceMetres: 21097.5, heat: null,
+    timeOriginal: "1:00:10", precision: "second", timeMilliseconds: 3610000,
+  });
+  const stats = bests([run]);
+  const found = fasterRecordedFinish({ event: "half-marathon", timeMilliseconds: 3620000 }, stats);
+  assert.equal(found?.time, "1:00:10");
+  assert.equal(found?.spec, "road");
+  assert.equal(found?.url, run.source.url);
+  assert.equal(fasterRecordedFinish({ event: "marathon", timeMilliseconds: 7250000 }, stats), undefined);
 });

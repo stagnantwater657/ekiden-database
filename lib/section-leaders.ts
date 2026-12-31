@@ -1,5 +1,5 @@
 import { canonicalAthleteId } from "./athlete-merges.ts";
-import type { Database, ResultRow } from "./model.ts";
+import type { Database, Entry, ResultRow, SectionResult, Team } from "./model.ts";
 
 type RankedResult = ResultRow & { timeSeconds: number; rank: number };
 
@@ -10,6 +10,21 @@ function byId<T extends { id: string }>(items: T[]) {
 // The organizer lists a different start edition for each leg after distance changes.
 // https://www.hakone-ekiden.jp/record/section-ranking.php
 const hakoneStarts = [55, 59, 55, 93, 93, 91, 62, 55, 59, 75];
+
+/** For cross-edition rankings and athlete comparisons, never team standings. */
+export function isRankedSectionFinish(
+  result: SectionResult, entry: Entry, team: Team,
+): result is SectionResult & { timeSeconds: number; rank: number } {
+  const { timeSeconds, rank, status } = result;
+  const eligibility = entry.rankingEligibility ?? (team.kind === "university" ? "official" : "reference");
+  if (eligibility !== "official" ||
+      timeSeconds === null || !Number.isSafeInteger(timeSeconds) || timeSeconds <= 0 ||
+      rank === null || !Number.isSafeInteger(rank) || rank <= 0) return false;
+  // A later withdrawal preserves an explicitly finished leg. Only legacy
+  // rows from a finishing team can qualify without an individual status.
+  if (entry.status === "did-not-finish") return status === "finished";
+  return entry.status === "finished" && (status === "finished" || status === undefined);
+}
 
 /** Compare published splits in the current ranking window, never infer a course record. */
 export function sectionLeaders(
@@ -46,25 +61,14 @@ export function sectionLeaders(
   for (const result of db.results) {
     const section = sections.get(result.sectionId);
     if (!section) continue;
-    const { timeSeconds, rank, status } = result;
-    // Older ranked rows may omit status. Some reference splits have a printed rank.
-    if (
-      (status !== undefined && status !== "finished") ||
-      timeSeconds === null || !Number.isSafeInteger(timeSeconds) || timeSeconds <= 0 ||
-      rank === null || !Number.isSafeInteger(rank) || rank <= 0
-    ) continue;
     const entry = entries.get(result.entryId);
-    if (entry?.status !== "finished" || entry.editionId !== section.editionId) continue;
+    if (!entry || entry.editionId !== section.editionId) continue;
     const team = teams.get(entry.teamId)!;
-    const eligibility = entry.rankingEligibility ??
-      (team.kind === "university" ? "official" : "reference");
-    if (eligibility !== "official") continue;
+    if (!isRankedSectionFinish(result, entry, team)) continue;
 
     const athleteId = canonicalAthleteId(result.athleteId);
     results.push({
       ...result,
-      timeSeconds,
-      rank,
       athleteId,
       athlete: athletes.get(athleteId)!,
       race,

@@ -1,3 +1,4 @@
+import { linkedRecord } from "./record-links.ts";
 import { allSources } from "./presentation.ts";
 import presentation from "../data/presentation/races.json" with { type: "json" };
 import type { Database, Source } from "./model.ts";
@@ -76,16 +77,17 @@ export function getRaceProfile(
   const metadata = raceMetadata.find((item) => item.raceId === raceId) ?? null;
   const courseMetadata =
     metadata?.courseEditionId === latest?.id ? metadata : null;
+  const linked = records.map(record => linkedRecord(db, record));
   const sections = db.sections
     .filter((section) => section.editionId === latest?.id)
     .sort((a, b) => a.number - b.number)
     .map((section) => ({
       ...section,
-      records: records.filter(
+      records: linked.filter(
         (record) => record.raceId === raceId && record.courseEditionId === latest?.id && record.sectionNumber === section.number,
       ),
       record:
-        records.find(
+        linked.find(
           (record) =>
             record.raceId === raceId &&
             record.courseEditionId === latest?.id &&

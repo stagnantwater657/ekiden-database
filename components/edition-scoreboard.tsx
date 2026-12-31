@@ -1,6 +1,8 @@
 ﻿import { parseScoreboardSort, scoreboardHref, sortScoreboardRows, type ScoreboardSort } from "../lib/scoreboard-sort";
 import type { QueryParams } from "../lib/query";
 import { getResultHonors } from "../lib/scoreboard";
+import { historicalOutbound } from "../lib/historical-outbound";
+import { getRepository } from "../lib/repository";
 import Link from "next/link";
 import type {
   EditionScoreboard as Scoreboard,
@@ -90,7 +92,7 @@ function PriorRecord({ record }: { record: PriorSectionRecord | null }) {
           )}
           {" · "}
           {holder.editionId ? (
-            <Link className="archive-link" href={`/editions/${holder.editionId}`}>
+            <Link className="archive-link" href={`/editions/${holder.editionId}?section=${record.sectionNumber}`}>
               {holder.year} 第{holder.editionNumber}回
             </Link>
           ) : (
@@ -150,7 +152,10 @@ export function SectionSwitcher({
     </nav>
   );
 }
-function FinalResults({ board }: { board: Scoreboard }) {
+function FinalResults({ board, outbound }: {
+  board: Scoreboard;
+  outbound: ReturnType<typeof historicalOutbound>;
+}) {
   const standings = [...board.finalRows, ...board.specialRows];
   const hasStages = standings.some(({ entry }) => entry.stages?.length);
   return (
@@ -236,18 +241,20 @@ function FinalResults({ board }: { board: Scoreboard }) {
           </div>
         </section>
       )}
-      {board.race.id === "hakone" && hasStages && (
+      {board.race.id === "hakone" && (hasStages || outbound) && (
         <section className="archive-section">
           <h3 className="section-heading text-base">
-            往路与复路 <small>官方分路用时</small>
+            {outbound
+              ? outbound.checkpoint ? "第 5 区终点累计用时" : "官方往路用时"
+              : <>往路与复路 <small>官方分路用时</small></>}
           </h3>
           <div className="table-scroll">
             <table className="archive-table">
               <thead>
                 <tr>
                   <th>大学 / 队伍</th>
-                  <th>往路</th>
-                  <th>复路</th>
+                  <th>{outbound?.checkpoint ? "累计用时" : "往路"}</th>
+                  {hasStages && <th>复路</th>}
                 </tr>
               </thead>
               <tbody>
@@ -256,32 +263,41 @@ function FinalResults({ board }: { board: Scoreboard }) {
                     <td>
                       <TeamLink row={row} />
                     </td>
-                    <td className="numeric">
+                    <td className="numeric" title={outbound?.points.get(row.entry.id)?.locator}>
                       {formatTime(
                         row.entry.stages?.find(
                           (stage) => stage.kind === "outbound",
-                        )?.timeSeconds ?? null,
+                        )?.timeSeconds ?? outbound?.points.get(row.entry.id)?.timeSeconds ?? null,
                       )}
                     </td>
-                    <td className="numeric">
+                    {hasStages && <td className="numeric">
                       {formatTime(
                         row.entry.stages?.find(
                           (stage) => stage.kind === "return",
                         )?.timeSeconds ?? null,
                       )}
-                    </td>
+                    </td>}
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="source-note mt-3">仅展示已核验的官方往路和复路用时。</p>
+          <p className="source-note mt-3">
+            {outbound ? <>
+              {outbound.checkpoint
+                ? "采用日本电视台公布的往路终点累计用时。"
+                : "采用大会总表公布的往路用时。"}
+              <Link className="archive-link" href={`/editions/${board.edition.id}?section=5`}>
+                查看第 5 区成绩 ↗
+              </Link>
+            </> : "仅展示已核验的官方往路和复路用时。"}
+          </p>
         </section>
       )}
     </>
   );
 }
-export function EditionScoreboard({
+export async function EditionScoreboard({
   board,
   final = false,
   query = {},
@@ -291,9 +307,18 @@ export function EditionScoreboard({
   query?: QueryParams;
 }) {
   const historical = board.edition.historical;
-  const showCumulative = !historical || board.cumulativeMode === "official";
+  const outbound = final && historical && board.race.id === "hakone"
+    ? historicalOutbound(await getRepository().catalog(), board.edition)
+    : null;
+  const sources = outbound?.sources ?? board.sources;
+  // Some historical tables print only the outbound time or final standing.
+  const showCumulative = board.rows.some(row => row.cumulative.timeSeconds !== null);
+  const showOverall = !historical || board.rows.some(row => row.cumulative.rank !== null);
+  const showMovement = !historical || board.rows.some(row => row.cumulative.movement !== null);
+  const showGap = !historical || board.rows.some(row => row.cumulative.gapSeconds !== null);
   const requestedOrder = parseScoreboardSort(query);
-  const order = !showCumulative && requestedOrder.sort !== "rank"
+  const order = (requestedOrder.sort === "cumulative" && !showCumulative)
+    || (requestedOrder.sort === "movement" && !showMovement)
     ? parseScoreboardSort({})
     : requestedOrder;
   const rows = sortScoreboardRows(board.rows, order);
@@ -366,7 +391,7 @@ export function EditionScoreboard({
       </header>
       <SectionSwitcher board={board} final={final} query={query} />
       {final ? (
-        <FinalResults board={board} />
+        <FinalResults board={board} outbound={outbound} />
       ) : (
         <>
           <div className="scoreboard-header">
@@ -439,10 +464,10 @@ export function EditionScoreboard({
                     <th>选手</th>
                     <th>区间成绩</th>
                     {showCumulative && <>
-                      <th>{isCalculated ? "计算综合顺位" : "综合顺位"}</th>
-                      {sortHeader("movement", "顺位变化")}
+                      {showOverall && <th>{isCalculated ? "计算综合顺位" : "综合顺位"}</th>}
+                      {showMovement && sortHeader("movement", "顺位变化")}
                       {sortHeader("cumulative", isCalculated ? "计算累计用时" : "累计用时")}
-                      <th>与领先队差</th>
+                      {showGap && <th>与领先队差</th>}
                     </>}
                   </tr>
                 </thead>
@@ -502,19 +527,19 @@ export function EditionScoreboard({
                         )}
                       </td>
                       {showCumulative && <>
-                        <td className="numeric">{row.cumulative.rank ?? "—"}</td>
-                        <td>
+                        {showOverall && <td className="numeric">{row.cumulative.rank ?? "—"}</td>}
+                        {showMovement && <td>
                           <RankMovement value={row.cumulative.movement} />
-                        </td>
+                        </td>}
                         <td
                           className="numeric"
                           title={row.cumulative.locator ?? undefined}
                         >
                           {formatTime(row.cumulative.timeSeconds)}
                         </td>
-                        <td className="numeric">
+                        {showGap && <td className="numeric">
                           {formatGap(row.cumulative.gapSeconds)}
-                        </td>
+                        </td>}
                       </>}
                     </tr>
                   ))}
@@ -532,8 +557,8 @@ export function EditionScoreboard({
         </>
       )}
       <details className="source-reference">
-        <summary>核查数据来源与覆盖范围（{board.sources.length}）</summary>
-        <Sources sources={board.sources} />
+        <summary>核查数据来源与覆盖范围（{sources.length}）</summary>
+        <Sources sources={sources} />
       </details>
     </>
   );

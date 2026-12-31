@@ -56,6 +56,8 @@ test("race plus section shows a top 100 with historical grades, independent plac
   const board = page.locator("#leaders");
   const rows = board.locator("tr[data-place]");
   await expect(board).toContainText("1983–2026");
+  await expect(board).toContainText("队伍中退不影响入榜");
+  await expect(board.locator('[data-result-id="hakone-2008-team-tokai-2"]')).toHaveAttribute("data-place", "86");
   await expect(rows).toHaveCount(103);
   await expect(board.locator('[data-place="99"]')).toHaveCount(5);
   await expect(board.locator("thead th")).toHaveText(["榜位", "选手名", "年级", "大学", "届次", "成绩", "区间排名"]);

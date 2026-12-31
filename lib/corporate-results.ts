@@ -98,6 +98,16 @@ export function indexCorporateResults(input: unknown) {
 
 const cards = indexCorporateResults(store);
 
+export function corporateTrackCount(): number {
+  let count = 0;
+  for (const card of cards.values()) {
+    for (const row of card.results) {
+      if (row.surface === "track" && row.status === "finished") count++;
+    }
+  }
+  return count;
+}
+
 export function corporatePerformances(athleteId: string): Performance[] {
   return structuredClone(ordinaryResults(cards.get(canonicalAthleteId(athleteId))?.results ?? []));
 }

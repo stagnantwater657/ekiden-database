@@ -1,6 +1,7 @@
 import { canonicalAthleteId } from "./athlete-merges.ts";
 import type { Database } from "./model.ts";
 import type { ordinaryResultsStore } from "./ordinary-data.ts";
+import { officialRosterRole } from "./roster-registry.ts";
 
 export type SeasonSchool = {
   id: string;
@@ -12,14 +13,21 @@ export type SeasonSchool = {
 // One best result per school, athlete and distance during the 2026 university season.
 // In particular a 27-minute runner is not counted again for a slower 28-minute run.
 export function seasonSchools(db: Database, results: typeof ordinaryResultsStore.results) {
+  // Match the eligibility of the university season boards linked from these counts.
+  const eligible = new Set(db.athletes.filter(a =>
+    officialRosterRole(a.id)?.status !== "ROLE_UNCONFIRMED").map(a => a.id));
+  for (const review of db.identities) {
+    if (review.status === "needs-review") eligible.delete(canonicalAthleteId(review.athleteId));
+  }
   const best = new Map<string, Map<string, number>[]>();
   for (const r of results) {
     if (r.status !== "finished" || r.date < "2026-04-01" || r.date >= "2027-04-01") continue;
     const k = ["5000m", "10000m", "half-marathon"].indexOf(r.event);
     if (k < 0 || r.surface !== (k === 2 ? "road" : "track")) continue;
+    const id = canonicalAthleteId(r.athleteId);
+    if (!eligible.has(id)) continue;
     if (!best.has(r.universityId)) best.set(r.universityId, [new Map(), new Map(), new Map()]);
     const marks = best.get(r.universityId)![k];
-    const id = canonicalAthleteId(r.athleteId);
     marks.set(id, Math.min(marks.get(id) ?? Infinity, r.timeMilliseconds));
   }
   const schools: SeasonSchool[] = [];

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { rankedDirectoryMatches } from "../../../lib/profiles";
+import { rankedDirectoryMatches, universityDirectoryMatches } from "../../../lib/profiles";
 import { getRepository } from "../../../lib/repository";
 import type { QueryParams } from "../../../lib/query";
 
@@ -10,7 +10,9 @@ export default async function Page({
 }) {
   const params = await searchParams;
   const query = (Array.isArray(params.q) ? params.q[0] : params.q)?.trim().slice(0, 100) ?? "";
-  const matches = query ? rankedDirectoryMatches(await getRepository().catalog(), query) : [];
+  const db = query ? await getRepository().catalog() : null;
+  const matches = db ? rankedDirectoryMatches(db, query) : [];
+  const universities = db ? universityDirectoryMatches(db, query) : [];
   const size = 50;
   const pages = Math.max(1, Math.ceil(matches.length / size));
   const requested = Number(params.directoryPage);
@@ -60,7 +62,12 @@ export default async function Page({
           搜索
         </button>
       </form>
-      {query && (
+      {universities.map(u => (
+        <Link key={u.id} className="archive-link mt-5 block py-2" href={`/universities/${u.id}`}>
+          {u.name} · 大学档案 ↗
+        </Link>
+      ))}
+      {query && (matches.length > 0 || universities.length === 0) && (
         <p role="status" className="mt-5 mb-1 flex justify-between text-sm text-[var(--muted)]">
           {matches.length ? `找到 ${matches.length} 份档案` : "没有匹配的选手"}
           {pages > 1 && <span className="tabular-nums">第 {page} / {pages} 页</span>}

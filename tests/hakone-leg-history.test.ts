@@ -13,7 +13,7 @@ test("all ten legs retain the official record, provenance and only directly link
   assert.deepEqual(legs.map((leg) => leg.records[0].timeSeconds),
     [3628, 3909, 3565, 3600, 4036, 3407, 3643, 3825, 4035, 4051]);
   assert.deepEqual(legs.map((leg) => leg.records[0].grade),
-    ["4", "4", null, null, "4", "4", "3", "4", null, "4"]);
+    ["4", "4", "1", "4", "4", "4", "3", "4", "3", "4"]);
   for (const leg of legs) {
     assert.equal(leg.records.length, 1);
     const [record] = leg.records;
@@ -177,7 +177,8 @@ test("Izumo keeps official selections and older routes, with gaps in the compara
   assert.deepEqual(izumo.map((leg) => leg.records[0].timeSeconds), [1350, 927, 1376, 1030, 1055, 1697]);
   assert.deepEqual(izumo.map((leg) => leg.years.filter((y) => y.comparable).length), [24, 24, 19, 16, 16, 24]);
   assert.ok(izumo[0].years.every((y) => ![2014, 2020].includes(y.edition.year)));
-  assert.equal(izumo[1].records[0].athleteId, null);
+  assert.equal(izumo[1].records[0].resultId, "iz22-result-05-2");
+  assert.equal(izumo[1].records[0].grade, "1");
   const third = izumo[2].years;
   assert.deepEqual([2008, 2009, 2015].map((year) => third.find((y) => y.edition.year === year)!.comparable),
     [true, false, true]);

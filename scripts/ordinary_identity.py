@@ -10,12 +10,14 @@ if __package__:
     from .performance_documents import record_id, require, unique_object
     from .race_day_identity import REVIEW_HOLDS, REVIEWED_HEATS
     from . import performance_documents as docs
+    from .reviewed_attempts import distinct_attempts
 else:
     from bulk_identity import registration as bulk_registration
     from bulk_identity import BulkIdentities, school, _official_finish, DAMAGED, NON_TEAM, key, near_name, spelling
     from performance_documents import record_id, require, unique_object
     from race_day_identity import REVIEW_HOLDS, REVIEWED_HEATS
     import performance_documents as docs
+    from reviewed_attempts import distinct_attempts
 
 VERSION = "university-results-v3"
 MAX_FINISH_MILLISECONDS = {"5000m": 1_020_000, "5km": 1_020_000,
@@ -92,9 +94,20 @@ class OrdinaryIdentities(BulkIdentities):
             return "team" if any(matches(x) for x in teams) else None
         if url.startswith("http://"):
             approved = json.loads(docs.OFFICIAL_HTTP.read_bytes(), object_pairs_hook=unique_object)
-            return "organizer" if any(matches(x) for x in approved) else None
+            return "organizer" if any(matches(x) for x in approved) else docs.reviewed_http_html.publication(row)
         # Other reviewed catalogue layouts are organizer or designated timer results.
         return "organizer" if url.startswith("https://") else None
+
+    def _distinct_heats(self, incoming, existing):
+        # A school may explicitly number two finishes without saying which heats they ran.
+        incoming = tuple(incoming)
+        if super()._distinct_heats(incoming, existing):
+            return True
+        combined = (*incoming, *existing)
+        if not distinct_attempts(combined):
+            return False
+        schools = {self.affiliation(r) for r in incoming} | {r["universityId"] for r in existing}
+        return len(schools) == 1 and None not in schools and all(self.publication(r) == "team" for r in combined)
 
     def screen(self, rows, results, excluded=()):
         """Prefer the organizer's whole finish over a second account of that finish."""
@@ -146,6 +159,20 @@ class OrdinaryIdentities(BulkIdentities):
 
     def affiliation(self, row):
         label = self.school(normalize_radicals(row["school_name_original"]))
+        # A selection label is never a school alias. An approved individual
+        # lookup must agree with the exact source row AND the established card.
+        if label == "学連":
+            link = self.links.get(record_id(row), {})
+            proof = link.get("individualSchool", {})
+            if (link.get("reviewed") is True and proof and proof.get("observed") == row["school_name_original"]
+                    and link["observed"] == row["athlete_name_original"]
+                    and proof["bib"] == row.get("raw_record", {}).get("bib")
+                    and proof["date"] == row["race_date"] and proof["event"] == row["event_type"]
+                    and proof["sourceSha256"] == row["source_file_sha256"]
+                    and proof["university"] == link["university"] and proof["athlete"] == link["athlete"]
+                    and proof["source"].startswith("https://") and docs.HASH.fullmatch(proof["sha256"])):
+                return link["university"]
+            return None
         if label in self.selections or re.search(r"選抜|学生連合|学連連合|学連$|選考チーム", label):
             return None
         uid = super().affiliation(row)

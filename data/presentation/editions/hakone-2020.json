@@ -1,18 +1,90 @@
 {
   "editionId": "hakone-2020",
-  "reviewedAt": "2026-12-20",
+  "reviewedAt": "2026-12-30",
   "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd",
   "sourceId": "hakone-2020-results",
   "cumulativeRankingBasis": "official-overall-elapsed",
   "cumulative": [
     {
+      "resultId": "hk20-result-02-1",
+      "entryId": "hk20-entry-02",
+      "timeSeconds": 3691,
+      "rank": 7,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 2 青山学院大学 · 総合順位 7 · 総合タイム 1:01:31",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-02-2",
+      "entryId": "hk20-entry-02",
+      "timeSeconds": 7714,
+      "rank": 1,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 2 青山学院大学 · 総合順位 1 · 総合タイム 2:08:34",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-02-3",
+      "entryId": "hk20-entry-02",
+      "timeSeconds": 11406,
+      "rank": 2,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 2 青山学院大学 · 総合順位 2 · 総合タイム 3:10:06",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-02-4",
+      "entryId": "hk20-entry-02",
+      "timeSeconds": 15036,
+      "rank": 1,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 2 青山学院大学 · 総合順位 1 · 総合タイム 4:10:36",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-02-5",
       "entryId": "hk20-entry-02",
       "timeSeconds": 19276,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 1, 青山学院大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 1,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 2 青山学院大学 · 総合順位 1 · 総合タイム 5:21:16 · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 1, 青山学院大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-02-6",
+      "entryId": "hk20-entry-02",
+      "timeSeconds": 22774,
+      "rank": 1,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 2 青山学院大学 · 総合順位 1 · 総合タイム 6:19:34",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-02-7",
+      "entryId": "hk20-entry-02",
+      "timeSeconds": 26577,
+      "rank": 1,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 2 青山学院大学 · 総合順位 1 · 総合タイム 7:22:57",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-02-8",
+      "entryId": "hk20-entry-02",
+      "timeSeconds": 30442,
+      "rank": 1,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 2 青山学院大学 · 総合順位 1 · 総合タイム 8:27:22",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-02-9",
+      "entryId": "hk20-entry-02",
+      "timeSeconds": 34535,
+      "rank": 1,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 2 青山学院大学 · 総合順位 1 · 総合タイム 9:35:35",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-02-10",
@@ -24,13 +96,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-01-1",
+      "entryId": "hk20-entry-01",
+      "timeSeconds": 3683,
+      "rank": 4,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 1 東海大学 · 総合順位 4 · 総合タイム 1:01:23",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-01-2",
+      "entryId": "hk20-entry-01",
+      "timeSeconds": 7716,
+      "rank": 3,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 1 東海大学 · 総合順位 3 · 総合タイム 2:08:36",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-01-3",
+      "entryId": "hk20-entry-01",
+      "timeSeconds": 11457,
+      "rank": 5,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 1 東海大学 · 総合順位 5 · 総合タイム 3:10:57",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-01-4",
+      "entryId": "hk20-entry-01",
+      "timeSeconds": 15154,
+      "rank": 4,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 1 東海大学 · 総合順位 4 · 総合タイム 4:12:34",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-01-5",
       "entryId": "hk20-entry-01",
       "timeSeconds": 19478,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 2, 東海大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 4,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 1 東海大学 · 総合順位 4 · 総合タイム 5:24:38 · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 2, 東海大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-01-6",
+      "entryId": "hk20-entry-01",
+      "timeSeconds": 22915,
+      "rank": 3,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 1 東海大学 · 総合順位 3 · 総合タイム 6:21:55",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-01-7",
+      "entryId": "hk20-entry-01",
+      "timeSeconds": 26698,
+      "rank": 2,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 1 東海大学 · 総合順位 2 · 総合タイム 7:24:58",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-01-8",
+      "entryId": "hk20-entry-01",
+      "timeSeconds": 30562,
+      "rank": 2,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 1 東海大学 · 総合順位 2 · 総合タイム 8:29:22",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-01-9",
+      "entryId": "hk20-entry-01",
+      "timeSeconds": 34757,
+      "rank": 2,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 1 東海大学 · 総合順位 2 · 総合タイム 9:39:17",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-01-10",
@@ -42,13 +186,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-07-1",
+      "entryId": "hk20-entry-07",
+      "timeSeconds": 3678,
+      "rank": 2,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 7 國學院大學 · 総合順位 2 · 総合タイム 1:01:18",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-07-2",
+      "entryId": "hk20-entry-07",
+      "timeSeconds": 7717,
+      "rank": 4,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 7 國學院大學 · 総合順位 4 · 総合タイム 2:08:37",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-07-3",
+      "entryId": "hk20-entry-07",
+      "timeSeconds": 11411,
+      "rank": 3,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 7 國學院大學 · 総合順位 3 · 総合タイム 3:10:11",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-07-4",
+      "entryId": "hk20-entry-07",
+      "timeSeconds": 15124,
+      "rank": 3,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 7 國學院大學 · 総合順位 3 · 総合タイム 4:12:04",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-07-5",
       "entryId": "hk20-entry-07",
       "timeSeconds": 19369,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 3, 國學院大學, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 2,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 7 國學院大學 · 総合順位 2 · 総合タイム 5:22:49 · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 3, 國學院大學, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-07-6",
+      "entryId": "hk20-entry-07",
+      "timeSeconds": 22910,
+      "rank": 2,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 7 國學院大學 · 総合順位 2 · 総合タイム 6:21:50",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-07-7",
+      "entryId": "hk20-entry-07",
+      "timeSeconds": 26781,
+      "rank": 3,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 7 國學院大學 · 総合順位 3 · 総合タイム 7:26:21",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-07-8",
+      "entryId": "hk20-entry-07",
+      "timeSeconds": 30751,
+      "rank": 3,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 7 國學院大學 · 総合順位 3 · 総合タイム 8:32:31",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-07-9",
+      "entryId": "hk20-entry-07",
+      "timeSeconds": 35101,
+      "rank": 5,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 7 國學院大學 · 総合順位 5 · 総合タイム 9:45:01",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-07-10",
@@ -60,13 +276,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-05-1",
+      "entryId": "hk20-entry-05",
+      "timeSeconds": 3692,
+      "rank": 8,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 5 帝京大学 · 総合順位 8 · 総合タイム 1:01:32",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-05-2",
+      "entryId": "hk20-entry-05",
+      "timeSeconds": 7741,
+      "rank": 5,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 5 帝京大学 · 総合順位 5 · 総合タイム 2:09:01",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-05-3",
+      "entryId": "hk20-entry-05",
+      "timeSeconds": 11424,
+      "rank": 4,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 5 帝京大学 · 総合順位 4 · 総合タイム 3:10:24",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-05-4",
+      "entryId": "hk20-entry-05",
+      "timeSeconds": 15155,
+      "rank": 5,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 5 帝京大学 · 総合順位 5 · 総合タイム 4:12:35",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-05-5",
       "entryId": "hk20-entry-05",
       "timeSeconds": 19635,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 4, 帝京大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 6,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 5 帝京大学 · 総合順位 6 · 総合タイム 5:27:15 · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 4, 帝京大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-05-6",
+      "entryId": "hk20-entry-05",
+      "timeSeconds": 23231,
+      "rank": 8,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 5 帝京大学 · 総合順位 8 · 総合タイム 6:27:11",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-05-7",
+      "entryId": "hk20-entry-05",
+      "timeSeconds": 27084,
+      "rank": 8,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 5 帝京大学 · 総合順位 8 · 総合タイム 7:31:24",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-05-8",
+      "entryId": "hk20-entry-05",
+      "timeSeconds": 30974,
+      "rank": 6,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 5 帝京大学 · 総合順位 6 · 総合タイム 8:36:14",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-05-9",
+      "entryId": "hk20-entry-05",
+      "timeSeconds": 35140,
+      "rank": 6,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 5 帝京大学 · 総合順位 6 · 総合タイム 9:45:40",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-05-10",
@@ -78,13 +366,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-11-1",
+      "entryId": "hk20-entry-11",
+      "timeSeconds": 3782,
+      "rank": 13,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 11 東京国際大学 · 総合順位 13 · 総合タイム 1:03:02",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-11-2",
+      "entryId": "hk20-entry-11",
+      "timeSeconds": 7760,
+      "rank": 8,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 11 東京国際大学 · 総合順位 8 · 総合タイム 2:09:20",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-11-3",
+      "entryId": "hk20-entry-11",
+      "timeSeconds": 11325,
+      "rank": 1,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 11 東京国際大学 · 総合順位 1 · 総合タイム 3:08:45",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-11-4",
+      "entryId": "hk20-entry-11",
+      "timeSeconds": 15098,
+      "rank": 2,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 11 東京国際大学 · 総合順位 2 · 総合タイム 4:11:38",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-11-5",
       "entryId": "hk20-entry-11",
       "timeSeconds": 19473,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 5, 東京国際大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 3,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 11 東京国際大学 · 総合順位 3 · 総合タイム 5:24:33 · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 5, 東京国際大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-11-6",
+      "entryId": "hk20-entry-11",
+      "timeSeconds": 23099,
+      "rank": 4,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 11 東京国際大学 · 総合順位 4 · 総合タイム 6:24:59",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-11-7",
+      "entryId": "hk20-entry-11",
+      "timeSeconds": 26941,
+      "rank": 5,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 11 東京国際大学 · 総合順位 5 · 総合タイム 7:29:01",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-11-8",
+      "entryId": "hk20-entry-11",
+      "timeSeconds": 30892,
+      "rank": 5,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 11 東京国際大学 · 総合順位 5 · 総合タイム 8:34:52",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-11-9",
+      "entryId": "hk20-entry-11",
+      "timeSeconds": 35036,
+      "rank": 3,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 11 東京国際大学 · 総合順位 3 · 総合タイム 9:43:56",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-11-10",
@@ -96,13 +456,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-14-1",
+      "entryId": "hk20-entry-14",
+      "timeSeconds": 3729,
+      "rank": 10,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 14 明治大学 · 総合順位 10 · 総合タイム 1:02:09",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-14-2",
+      "entryId": "hk20-entry-14",
+      "timeSeconds": 7801,
+      "rank": 12,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 14 明治大学 · 総合順位 12 · 総合タイム 2:10:01",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-14-3",
+      "entryId": "hk20-entry-14",
+      "timeSeconds": 11543,
+      "rank": 7,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 14 明治大学 · 総合順位 7 · 総合タイム 3:12:23",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-14-4",
+      "entryId": "hk20-entry-14",
+      "timeSeconds": 15322,
+      "rank": 9,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 14 明治大学 · 総合順位 9 · 総合タイム 4:15:22",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-14-5",
       "entryId": "hk20-entry-14",
       "timeSeconds": 19631,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 6, 明治大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 5,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 14 明治大学 · 総合順位 5 · 総合タイム 5:27:11 · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 6, 明治大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-14-6",
+      "entryId": "hk20-entry-14",
+      "timeSeconds": 23159,
+      "rank": 5,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 14 明治大学 · 総合順位 5 · 総合タイム 6:25:59",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-14-7",
+      "entryId": "hk20-entry-14",
+      "timeSeconds": 26859,
+      "rank": 4,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 14 明治大学 · 総合順位 4 · 総合タイム 7:27:39",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-14-8",
+      "entryId": "hk20-entry-14",
+      "timeSeconds": 30836,
+      "rank": 4,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 14 明治大学 · 総合順位 4 · 総合タイム 8:33:56",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-14-9",
+      "entryId": "hk20-entry-14",
+      "timeSeconds": 35043,
+      "rank": 4,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 14 明治大学 · 総合順位 4 · 総合タイム 9:44:03",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-14-10",
@@ -114,13 +546,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-19-1",
+      "entryId": "hk20-entry-19",
+      "timeSeconds": 3690,
+      "rank": 6,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 19 早稲田大学 · 総合順位 6 · 総合タイム 1:01:30",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-19-2",
+      "entryId": "hk20-entry-19",
+      "timeSeconds": 7715,
+      "rank": 2,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 19 早稲田大学 · 総合順位 2 · 総合タイム 2:08:35",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-19-3",
+      "entryId": "hk20-entry-19",
+      "timeSeconds": 11547,
+      "rank": 8,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 19 早稲田大学 · 総合順位 8 · 総合タイム 3:12:27",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-19-4",
+      "entryId": "hk20-entry-19",
+      "timeSeconds": 15292,
+      "rank": 8,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 19 早稲田大学 · 総合順位 8 · 総合タイム 4:14:52",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-19-5",
       "entryId": "hk20-entry-19",
       "timeSeconds": 19728,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 7, 早稲田大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 9,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 19 早稲田大学 · 総合順位 9 · 総合タイム 5:28:48 · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 7, 早稲田大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-19-6",
+      "entryId": "hk20-entry-19",
+      "timeSeconds": 23377,
+      "rank": 12,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 19 早稲田大学 · 総合順位 12 · 総合タイム 6:29:37",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-19-7",
+      "entryId": "hk20-entry-19",
+      "timeSeconds": 27153,
+      "rank": 9,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 19 早稲田大学 · 総合順位 9 · 総合タイム 7:32:33",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-19-8",
+      "entryId": "hk20-entry-19",
+      "timeSeconds": 31083,
+      "rank": 9,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 19 早稲田大学 · 総合順位 9 · 総合タイム 8:38:03",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-19-9",
+      "entryId": "hk20-entry-19",
+      "timeSeconds": 35240,
+      "rank": 8,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 19 早稲田大学 · 総合順位 8 · 総合タイム 9:47:20",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-19-10",
@@ -132,13 +636,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-04-1",
+      "entryId": "hk20-entry-04",
+      "timeSeconds": 3727,
+      "rank": 9,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 4 駒澤大学 · 総合順位 9 · 総合タイム 1:02:07",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-04-2",
+      "entryId": "hk20-entry-04",
+      "timeSeconds": 7825,
+      "rank": 13,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 4 駒澤大学 · 総合順位 13 · 総合タイム 2:10:25",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-04-3",
+      "entryId": "hk20-entry-04",
+      "timeSeconds": 11510,
+      "rank": 6,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 4 駒澤大学 · 総合順位 6 · 総合タイム 3:11:50",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-04-4",
+      "entryId": "hk20-entry-04",
+      "timeSeconds": 15231,
+      "rank": 6,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 4 駒澤大学 · 総合順位 6 · 総合タイム 4:13:51",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-04-5",
       "entryId": "hk20-entry-04",
       "timeSeconds": 19661,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 8, 駒澤大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 8,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 4 駒澤大学 · 総合順位 8 · 総合タイム 5:27:41 · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 8, 駒澤大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-04-6",
+      "entryId": "hk20-entry-04",
+      "timeSeconds": 23187,
+      "rank": 6,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 4 駒澤大学 · 総合順位 6 · 総合タイム 6:26:27",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-04-7",
+      "entryId": "hk20-entry-04",
+      "timeSeconds": 26994,
+      "rank": 6,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 4 駒澤大学 · 総合順位 6 · 総合タイム 7:29:54",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-04-8",
+      "entryId": "hk20-entry-04",
+      "timeSeconds": 31006,
+      "rank": 8,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 4 駒澤大学 · 総合順位 8 · 総合タイム 8:36:46",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-04-9",
+      "entryId": "hk20-entry-04",
+      "timeSeconds": 35243,
+      "rank": 9,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 4 駒澤大学 · 総合順位 9 · 総合タイム 9:47:23",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-04-10",
@@ -150,13 +726,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-15-1",
+      "entryId": "hk20-entry-15",
+      "timeSeconds": 3673,
+      "rank": 1,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 15 創価大学 · 総合順位 1 · 総合タイム 1:01:13",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-15-2",
+      "entryId": "hk20-entry-15",
+      "timeSeconds": 7751,
+      "rank": 6,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 15 創価大学 · 総合順位 6 · 総合タイム 2:09:11",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-15-3",
+      "entryId": "hk20-entry-15",
+      "timeSeconds": 11547,
+      "rank": 9,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 15 創価大学 · 総合順位 9 · 総合タイム 3:12:27",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-15-4",
+      "entryId": "hk20-entry-15",
+      "timeSeconds": 15262,
+      "rank": 7,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 15 創価大学 · 総合順位 7 · 総合タイム 4:14:22",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-15-5",
       "entryId": "hk20-entry-15",
       "timeSeconds": 19654,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 9, 創価大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 7,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 15 創価大学 · 総合順位 7 · 総合タイム 5:27:34 · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 9, 創価大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-15-6",
+      "entryId": "hk20-entry-15",
+      "timeSeconds": 23279,
+      "rank": 10,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 15 創価大学 · 総合順位 10 · 総合タイム 6:27:59",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-15-7",
+      "entryId": "hk20-entry-15",
+      "timeSeconds": 27194,
+      "rank": 11,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 15 創価大学 · 総合順位 11 · 総合タイム 7:33:14",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-15-8",
+      "entryId": "hk20-entry-15",
+      "timeSeconds": 31193,
+      "rank": 11,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 15 創価大学 · 総合順位 11 · 総合タイム 8:39:53",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-15-9",
+      "entryId": "hk20-entry-15",
+      "timeSeconds": 35377,
+      "rank": 11,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 15 創価大学 · 総合順位 11 · 総合タイム 9:49:37",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-15-10",
@@ -168,13 +816,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-03-1",
+      "entryId": "hk20-entry-03",
+      "timeSeconds": 3795,
+      "rank": 14,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 14 · 総合タイム 1:03:15",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-03-2",
+      "entryId": "hk20-entry-03",
+      "timeSeconds": 7752,
+      "rank": 7,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 7 · 総合タイム 2:09:12",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-03-3",
+      "entryId": "hk20-entry-03",
+      "timeSeconds": 11565,
+      "rank": 10,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 10 · 総合タイム 3:12:45",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-03-4",
+      "entryId": "hk20-entry-03",
+      "timeSeconds": 15530,
+      "rank": 14,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 14 · 総合タイム 4:18:50",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-03-5",
       "entryId": "hk20-entry-03",
       "timeSeconds": 19755,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 10, 東洋大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 11,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 11 · 総合タイム 5:29:15 · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 10, 東洋大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-03-6",
+      "entryId": "hk20-entry-03",
+      "timeSeconds": 23209,
+      "rank": 7,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 7 · 総合タイム 6:26:49",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-03-7",
+      "entryId": "hk20-entry-03",
+      "timeSeconds": 27021,
+      "rank": 7,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 7 · 総合タイム 7:30:21",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-03-8",
+      "entryId": "hk20-entry-03",
+      "timeSeconds": 30989,
+      "rank": 7,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 7 · 総合タイム 8:36:29",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-03-9",
+      "entryId": "hk20-entry-03",
+      "timeSeconds": 35191,
+      "rank": 7,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 7 · 総合タイム 9:46:31",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-03-10",
@@ -186,13 +906,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-10-1",
+      "entryId": "hk20-entry-10",
+      "timeSeconds": 3686,
+      "rank": 5,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 10 中央学院大学 · 総合順位 5 · 総合タイム 1:01:26",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-10-2",
+      "entryId": "hk20-entry-10",
+      "timeSeconds": 7787,
+      "rank": 10,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 10 中央学院大学 · 総合順位 10 · 総合タイム 2:09:47",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-10-3",
+      "entryId": "hk20-entry-10",
+      "timeSeconds": 11622,
+      "rank": 12,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 10 中央学院大学 · 総合順位 12 · 総合タイム 3:13:42",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-10-4",
+      "entryId": "hk20-entry-10",
+      "timeSeconds": 15391,
+      "rank": 11,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 10 中央学院大学 · 総合順位 11 · 総合タイム 4:16:31",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-10-5",
       "entryId": "hk20-entry-10",
       "timeSeconds": 19757,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 11, 中央学院大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 12,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 10 中央学院大学 · 総合順位 12 · 総合タイム 5:29:17 · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 11, 中央学院大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-10-6",
+      "entryId": "hk20-entry-10",
+      "timeSeconds": 23262,
+      "rank": 9,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 10 中央学院大学 · 総合順位 9 · 総合タイム 6:27:42",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-10-7",
+      "entryId": "hk20-entry-10",
+      "timeSeconds": 27157,
+      "rank": 10,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 10 中央学院大学 · 総合順位 10 · 総合タイム 7:32:37",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-10-8",
+      "entryId": "hk20-entry-10",
+      "timeSeconds": 31186,
+      "rank": 10,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 10 中央学院大学 · 総合順位 10 · 総合タイム 8:39:46",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-10-9",
+      "entryId": "hk20-entry-10",
+      "timeSeconds": 35322,
+      "rank": 10,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 10 中央学院大学 · 総合順位 10 · 総合タイム 9:48:42",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-10-10",
@@ -204,13 +996,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-20-1",
+      "entryId": "hk20-entry-20",
+      "timeSeconds": 3807,
+      "rank": 16,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 20 中央大学 · 総合順位 16 · 総合タイム 1:03:27",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-20-2",
+      "entryId": "hk20-entry-20",
+      "timeSeconds": 7948,
+      "rank": 18,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 20 中央大学 · 総合順位 18 · 総合タイム 2:12:28",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-20-3",
+      "entryId": "hk20-entry-20",
+      "timeSeconds": 11760,
+      "rank": 16,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 20 中央大学 · 総合順位 16 · 総合タイム 3:16:00",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-20-4",
+      "entryId": "hk20-entry-20",
+      "timeSeconds": 15531,
+      "rank": 15,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 20 中央大学 · 総合順位 15 · 総合タイム 4:18:51",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-20-5",
       "entryId": "hk20-entry-20",
       "timeSeconds": 19900,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 12, 中央大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 13,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 20 中央大学 · 総合順位 13 · 総合タイム 5:31:40 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 12, 中央大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-20-6",
+      "entryId": "hk20-entry-20",
+      "timeSeconds": 23465,
+      "rank": 13,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 20 中央大学 · 総合順位 13 · 総合タイム 6:31:05 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-20-7",
+      "entryId": "hk20-entry-20",
+      "timeSeconds": 27355,
+      "rank": 13,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 20 中央大学 · 総合順位 13 · 総合タイム 7:35:55 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-20-8",
+      "entryId": "hk20-entry-20",
+      "timeSeconds": 31396,
+      "rank": 14,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 20 中央大学 · 総合順位 14 · 総合タイム 8:43:16 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-20-9",
+      "entryId": "hk20-entry-20",
+      "timeSeconds": 35601,
+      "rank": 13,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 20 中央大学 · 総合順位 13 · 総合タイム 9:53:21 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-20-10",
@@ -222,13 +1086,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-09-1",
+      "entryId": "hk20-entry-09",
+      "timeSeconds": 3820,
+      "rank": 17,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 9 拓殖大学 · 総合順位 17 · 総合タイム 1:03:40",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-09-2",
+      "entryId": "hk20-entry-09",
+      "timeSeconds": 7798,
+      "rank": 11,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 9 拓殖大学 · 総合順位 11 · 総合タイム 2:09:58",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-09-3",
+      "entryId": "hk20-entry-09",
+      "timeSeconds": 11571,
+      "rank": 11,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 9 拓殖大学 · 総合順位 11 · 総合タイム 3:12:51",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-09-4",
+      "entryId": "hk20-entry-09",
+      "timeSeconds": 15372,
+      "rank": 10,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 9 拓殖大学 · 総合順位 10 · 総合タイム 4:16:12",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-09-5",
       "entryId": "hk20-entry-09",
       "timeSeconds": 19748,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 13, 拓殖大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 10,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 9 拓殖大学 · 総合順位 10 · 総合タイム 5:29:08 · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 13, 拓殖大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-09-6",
+      "entryId": "hk20-entry-09",
+      "timeSeconds": 23375,
+      "rank": 11,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 9 拓殖大学 · 総合順位 11 · 総合タイム 6:29:35",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-09-7",
+      "entryId": "hk20-entry-09",
+      "timeSeconds": 27243,
+      "rank": 12,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 9 拓殖大学 · 総合順位 12 · 総合タイム 7:34:03",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-09-8",
+      "entryId": "hk20-entry-09",
+      "timeSeconds": 31270,
+      "rank": 12,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 9 拓殖大学 · 総合順位 12 · 総合タイム 8:41:10",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-09-9",
+      "entryId": "hk20-entry-09",
+      "timeSeconds": 35496,
+      "rank": 12,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 9 拓殖大学 · 総合順位 12 · 総合タイム 9:51:36",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-09-10",
@@ -240,13 +1176,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-08-1",
+      "entryId": "hk20-entry-08",
+      "timeSeconds": 3823,
+      "rank": 18,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 8 順天堂大学 · 総合順位 18 · 総合タイム 1:03:43",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-08-2",
+      "entryId": "hk20-entry-08",
+      "timeSeconds": 7932,
+      "rank": 17,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 8 順天堂大学 · 総合順位 17 · 総合タイム 2:12:12",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-08-3",
+      "entryId": "hk20-entry-08",
+      "timeSeconds": 11715,
+      "rank": 14,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 8 順天堂大学 · 総合順位 14 · 総合タイム 3:15:15",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-08-4",
+      "entryId": "hk20-entry-08",
+      "timeSeconds": 15481,
+      "rank": 12,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 8 順天堂大学 · 総合順位 12 · 総合タイム 4:18:01",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-08-5",
       "entryId": "hk20-entry-08",
       "timeSeconds": 19912,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 14, 順天堂大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 14,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 8 順天堂大学 · 総合順位 14 · 総合タイム 5:31:52 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 14, 順天堂大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-08-6",
+      "entryId": "hk20-entry-08",
+      "timeSeconds": 23490,
+      "rank": 15,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 8 順天堂大学 · 総合順位 15 · 総合タイム 6:31:30 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-08-7",
+      "entryId": "hk20-entry-08",
+      "timeSeconds": 27382,
+      "rank": 14,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 8 順天堂大学 · 総合順位 14 · 総合タイム 7:36:22 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-08-8",
+      "entryId": "hk20-entry-08",
+      "timeSeconds": 31381,
+      "rank": 13,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 8 順天堂大学 · 総合順位 13 · 総合タイム 8:43:01 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-08-9",
+      "entryId": "hk20-entry-08",
+      "timeSeconds": 35661,
+      "rank": 14,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 8 順天堂大学 · 総合順位 14 · 総合タイム 9:54:21 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-08-10",
@@ -258,13 +1266,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-06-1",
+      "entryId": "hk20-entry-06",
+      "timeSeconds": 3920,
+      "rank": 19,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 6 法政大学 · 総合順位 19 · 総合タイム 1:05:20",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-06-2",
+      "entryId": "hk20-entry-06",
+      "timeSeconds": 8068,
+      "rank": 20,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 6 法政大学 · 総合順位 20 · 総合タイム 2:14:28",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-06-3",
+      "entryId": "hk20-entry-06",
+      "timeSeconds": 11960,
+      "rank": 20,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 6 法政大学 · 総合順位 20 · 総合タイム 3:19:20",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-06-4",
+      "entryId": "hk20-entry-06",
+      "timeSeconds": 15714,
+      "rank": 18,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 6 法政大学 · 総合順位 18 · 総合タイム 4:21:54",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-06-5",
       "entryId": "hk20-entry-06",
       "timeSeconds": 19980,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 15, 法政大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 16,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 6 法政大学 · 総合順位 16 · 総合タイム 5:33:00 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 15, 法政大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-06-6",
+      "entryId": "hk20-entry-06",
+      "timeSeconds": 23587,
+      "rank": 16,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 6 法政大学 · 総合順位 16 · 総合タイム 6:33:07 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-06-7",
+      "entryId": "hk20-entry-06",
+      "timeSeconds": 27484,
+      "rank": 17,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 6 法政大学 · 総合順位 17 · 総合タイム 7:38:04 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-06-8",
+      "entryId": "hk20-entry-06",
+      "timeSeconds": 31579,
+      "rank": 17,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 6 法政大学 · 総合順位 17 · 総合タイム 8:46:19 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-06-9",
+      "entryId": "hk20-entry-06",
+      "timeSeconds": 35771,
+      "rank": 15,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 6 法政大学 · 総合順位 15 · 総合タイム 9:56:11 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-06-10",
@@ -276,13 +1356,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-12-1",
+      "entryId": "hk20-entry-12",
+      "timeSeconds": 3768,
+      "rank": 12,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 12 神奈川大学 · 総合順位 12 · 総合タイム 1:02:48",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-12-2",
+      "entryId": "hk20-entry-12",
+      "timeSeconds": 8040,
+      "rank": 19,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 12 神奈川大学 · 総合順位 19 · 総合タイム 2:14:00",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-12-3",
+      "entryId": "hk20-entry-12",
+      "timeSeconds": 11917,
+      "rank": 19,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 12 神奈川大学 · 総合順位 19 · 総合タイム 3:18:37",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-12-4",
+      "entryId": "hk20-entry-12",
+      "timeSeconds": 15730,
+      "rank": 19,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 12 神奈川大学 · 総合順位 19 · 総合タイム 4:22:10",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-12-5",
       "entryId": "hk20-entry-12",
       "timeSeconds": 20051,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 16, 神奈川大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 17,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 12 神奈川大学 · 総合順位 17 · 総合タイム 5:34:11 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 16, 神奈川大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-12-6",
+      "entryId": "hk20-entry-12",
+      "timeSeconds": 23621,
+      "rank": 17,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 12 神奈川大学 · 総合順位 17 · 総合タイム 6:33:41 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-12-7",
+      "entryId": "hk20-entry-12",
+      "timeSeconds": 27467,
+      "rank": 16,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 12 神奈川大学 · 総合順位 16 · 総合タイム 7:37:47 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-12-8",
+      "entryId": "hk20-entry-12",
+      "timeSeconds": 31480,
+      "rank": 15,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 12 神奈川大学 · 総合順位 15 · 総合タイム 8:44:40 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-12-9",
+      "entryId": "hk20-entry-12",
+      "timeSeconds": 35793,
+      "rank": 16,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 12 神奈川大学 · 総合順位 16 · 総合タイム 9:56:33 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-12-10",
@@ -294,13 +1446,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-13-1",
+      "entryId": "hk20-entry-13",
+      "timeSeconds": 3681,
+      "rank": 3,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 3 · 総合タイム 1:01:21",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-13-2",
+      "entryId": "hk20-entry-13",
+      "timeSeconds": 7786,
+      "rank": 9,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 9 · 総合タイム 2:09:46",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-13-3",
+      "entryId": "hk20-entry-13",
+      "timeSeconds": 11740,
+      "rank": 15,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 15 · 総合タイム 3:15:40",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-13-4",
+      "entryId": "hk20-entry-13",
+      "timeSeconds": 15600,
+      "rank": 16,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 16 · 総合タイム 4:20:00",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-13-5",
       "entryId": "hk20-entry-13",
       "timeSeconds": 20075,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 17, 日本体育大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 18,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 18 · 総合タイム 5:34:35 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 17, 日本体育大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-13-6",
+      "entryId": "hk20-entry-13",
+      "timeSeconds": 23675,
+      "rank": 18,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 18 · 総合タイム 6:34:35 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-13-7",
+      "entryId": "hk20-entry-13",
+      "timeSeconds": 27589,
+      "rank": 18,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 18 · 総合タイム 7:39:49 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-13-8",
+      "entryId": "hk20-entry-13",
+      "timeSeconds": 31674,
+      "rank": 18,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 18 · 総合タイム 8:47:54 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-13-9",
+      "entryId": "hk20-entry-13",
+      "timeSeconds": 35955,
+      "rank": 18,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 18 · 総合タイム 9:59:15 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-13-10",
@@ -312,13 +1536,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-17-1",
+      "entryId": "hk20-entry-17",
+      "timeSeconds": 3797,
+      "rank": 15,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 17 日本大学 · 総合順位 15 · 総合タイム 1:03:17",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-17-2",
+      "entryId": "hk20-entry-17",
+      "timeSeconds": 7885,
+      "rank": 14,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 17 日本大学 · 総合順位 14 · 総合タイム 2:11:25",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-17-3",
+      "entryId": "hk20-entry-17",
+      "timeSeconds": 11648,
+      "rank": 13,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 17 日本大学 · 総合順位 13 · 総合タイム 3:14:08",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-17-4",
+      "entryId": "hk20-entry-17",
+      "timeSeconds": 15494,
+      "rank": 13,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 17 日本大学 · 総合順位 13 · 総合タイム 4:18:14",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-17-5",
       "entryId": "hk20-entry-17",
       "timeSeconds": 19973,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 18, 日本大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 15,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 17 日本大学 · 総合順位 15 · 総合タイム 5:32:53 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 18, 日本大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-17-6",
+      "entryId": "hk20-entry-17",
+      "timeSeconds": 23474,
+      "rank": 14,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 17 日本大学 · 総合順位 14 · 総合タイム 6:31:14 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-17-7",
+      "entryId": "hk20-entry-17",
+      "timeSeconds": 27405,
+      "rank": 15,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 17 日本大学 · 総合順位 15 · 総合タイム 7:36:45 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-17-8",
+      "entryId": "hk20-entry-17",
+      "timeSeconds": 31506,
+      "rank": 16,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 17 日本大学 · 総合順位 16 · 総合タイム 8:45:06 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-17-9",
+      "entryId": "hk20-entry-17",
+      "timeSeconds": 35916,
+      "rank": 17,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 17 日本大学 · 総合順位 17 · 総合タイム 9:58:36 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-17-10",
@@ -330,13 +1626,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-18-1",
+      "entryId": "hk20-entry-18",
+      "timeSeconds": 3925,
+      "rank": 20,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 18 国士舘大学 · 総合順位 20 · 総合タイム 1:05:25",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-18-2",
+      "entryId": "hk20-entry-18",
+      "timeSeconds": 7931,
+      "rank": 16,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 18 国士舘大学 · 総合順位 16 · 総合タイム 2:12:11",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-18-3",
+      "entryId": "hk20-entry-18",
+      "timeSeconds": 11868,
+      "rank": 18,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 18 国士舘大学 · 総合順位 18 · 総合タイム 3:17:48",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-18-4",
+      "entryId": "hk20-entry-18",
+      "timeSeconds": 15697,
+      "rank": 17,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 18 国士舘大学 · 総合順位 17 · 総合タイム 4:21:37",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-18-5",
       "entryId": "hk20-entry-18",
       "timeSeconds": 20317,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 19, 国士舘大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 20,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 18 国士舘大学 · 総合順位 20 · 総合タイム 5:38:37 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 19, 国士舘大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-18-6",
+      "entryId": "hk20-entry-18",
+      "timeSeconds": 23877,
+      "rank": 19,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 18 国士舘大学 · 総合順位 19 · 総合タイム 6:37:57 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-18-7",
+      "entryId": "hk20-entry-18",
+      "timeSeconds": 27789,
+      "rank": 19,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 18 国士舘大学 · 総合順位 19 · 総合タイム 7:43:09 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-18-8",
+      "entryId": "hk20-entry-18",
+      "timeSeconds": 31813,
+      "rank": 19,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 18 国士舘大学 · 総合順位 19 · 総合タイム 8:50:13 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-18-9",
+      "entryId": "hk20-entry-18",
+      "timeSeconds": 36120,
+      "rank": 19,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 18 国士舘大学 · 総合順位 19 · 総合タイム 10:02:00 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-18-10",
@@ -348,13 +1716,85 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-16-1",
+      "entryId": "hk20-entry-16",
+      "timeSeconds": 3766,
+      "rank": 11,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 16 筑波大学 · 総合順位 11 · 総合タイム 1:02:46",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-16-2",
+      "entryId": "hk20-entry-16",
+      "timeSeconds": 7930,
+      "rank": 15,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 16 筑波大学 · 総合順位 15 · 総合タイム 2:12:10",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-16-3",
+      "entryId": "hk20-entry-16",
+      "timeSeconds": 11803,
+      "rank": 17,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 16 筑波大学 · 総合順位 17 · 総合タイム 3:16:43",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-16-4",
+      "entryId": "hk20-entry-16",
+      "timeSeconds": 15736,
+      "rank": 20,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 16 筑波大学 · 総合順位 20 · 総合タイム 4:22:16",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-16-5",
       "entryId": "hk20-entry-16",
       "timeSeconds": 20273,
-      "rank": null,
-      "sourceId": "hakone-2020-results",
-      "locator": "第96回大会一覧, rank row 20, 筑波大学, 往路タイム",
-      "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+      "rank": 19,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第5区終点 芦ノ湖FINISH · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 16 筑波大学 · 総合順位 19 · 総合タイム 5:37:53 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2020-results (第96回大会一覧, rank row 20, 筑波大学, 往路タイム)",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ccadf5edd738a6f4b594d784eb96cec7c9c442526983b8257c2b42ad4036fd99"
+    },
+    {
+      "resultId": "hk20-result-16-6",
+      "entryId": "hk20-entry-16",
+      "timeSeconds": 23943,
+      "rank": 20,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 16 筑波大学 · 総合順位 20 · 総合タイム 6:39:03 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-16-7",
+      "entryId": "hk20-entry-16",
+      "timeSeconds": 27881,
+      "rank": 20,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 16 筑波大学 · 総合順位 20 · 総合タイム 7:44:41 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-16-8",
+      "entryId": "hk20-entry-16",
+      "timeSeconds": 31983,
+      "rank": 20,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 16 筑波大学 · 総合順位 20 · 総合タイム 8:53:03 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-16-9",
+      "entryId": "hk20-entry-16",
+      "timeSeconds": 36248,
+      "rank": 20,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 16 筑波大学 · 総合順位 20 · 総合タイム 10:04:08 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-16-10",
@@ -366,6 +1806,42 @@
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
     },
     {
+      "resultId": "hk20-result-21-1",
+      "entryId": "hk20-entry-21",
+      "timeSeconds": 3812,
+      "rank": null,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 1:03:32",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 e042ae2a9fec9fc0855c8bb017e28c09f7ccfa77df94e67c326328a31026cb8d"
+    },
+    {
+      "resultId": "hk20-result-21-2",
+      "entryId": "hk20-entry-21",
+      "timeSeconds": 8039,
+      "rank": null,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 2:13:59",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 64dfca59c889edef1f236cbcb214f6db7627fab7b54b722d9569b6058390fac1"
+    },
+    {
+      "resultId": "hk20-result-21-3",
+      "entryId": "hk20-entry-21",
+      "timeSeconds": 11831,
+      "rank": null,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 3:17:11",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 54efae79f404ea5b0498dfdc3e744b5d9af4a58c2348de9a4d554cf49d39ad3a"
+    },
+    {
+      "resultId": "hk20-result-21-4",
+      "entryId": "hk20-entry-21",
+      "timeSeconds": 15635,
+      "rank": null,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 4:20:35",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 846a80e076b778ff6c18145db54549708eff7fb60020563b8400b9a866d31a42"
+    },
+    {
       "resultId": "hk20-result-21-5",
       "entryId": "hk20-entry-21",
       "timeSeconds": 20094,
@@ -373,6 +1849,42 @@
       "sourceId": "hakone-2020-results",
       "locator": "第96回大会一覧, rank row 21, 関東学生連合, 往路タイム",
       "revision": "Verified original, SHA-256 6f9da80acd9a621111fcb7e992e9e500d7358e9766da8044f4258ba7f35906dd"
+    },
+    {
+      "resultId": "hk20-result-21-6",
+      "entryId": "hk20-entry-21",
+      "timeSeconds": 23639,
+      "rank": null,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 6:33:59 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 a6c931813a845ce2ac5fa5cd18df3cbb1780a948bf76ce8c6e5b8e8a10cc54aa"
+    },
+    {
+      "resultId": "hk20-result-21-7",
+      "entryId": "hk20-entry-21",
+      "timeSeconds": 27610,
+      "rank": null,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 7:40:10 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 10d6eedbedf7ef144b1d8d68b19e90d333764da55e4c12faacb57898c12490ae"
+    },
+    {
+      "resultId": "hk20-result-21-8",
+      "entryId": "hk20-entry-21",
+      "timeSeconds": 31606,
+      "rank": null,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 8:46:46 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 84fe6c8e219c3a81197bfb73c28b70ccbe6d8fa8e5eb0eeac520d290e59cd6e4"
+    },
+    {
+      "resultId": "hk20-result-21-9",
+      "entryId": "hk20-entry-21",
+      "timeSeconds": 35828,
+      "rank": null,
+      "sourceId": "ntv-hk20-sokuhou",
+      "locator": "第96回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 9:57:08 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2020/01/03 14:16:25, SHA-256 ac4ffcab895421c56582e38ae0fb29cab179e79d2e32514ae63df82ca5204ae4"
     },
     {
       "resultId": "hk20-result-21-10",
@@ -571,8 +2083,7 @@
     }
   ],
   "notes": [
-    "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
-    "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
-    "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+    "关东学生联合队作为参考队，仅列累计用时。",
+    "以交接点综合成绩计算顺位变化与差距，往路及终点用时已与主办方档案核对。"
   ]
 }

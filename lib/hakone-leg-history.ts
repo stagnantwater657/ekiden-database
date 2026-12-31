@@ -1,3 +1,4 @@
+import { hasReviewedSpelling } from "./record-links.ts";
 import { canonicalAthleteId } from "./athlete-merges.ts";
 import type { Database, Edition, ResultRow, Section, Source } from "./model.ts";
 import { getRaceProfile, type OfficialSectionRecord } from "./race-profile.ts";
@@ -124,7 +125,7 @@ export function raceLegHistory(
       const year = years.find((y) => y.comparable && y.edition.id === record.editionId &&
         y.edition.year === record.year && y.edition.number === record.editionNumber);
       const start = year?.runners.find((r) => r.id === record.resultId && r.athleteId === athleteId &&
-        r.athlete.name === record.holderName && r.entry.universityId === record.universityId &&
+        (r.athlete.name === record.holderName || hasReviewedSpelling(record)) && r.entry.universityId === record.universityId &&
         r.timeSeconds === record.timeSeconds);
       const source = profile.sources.find((s) => s.id === record.sourceId) ?? null;
       return {

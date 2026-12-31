@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
 import { database } from "../data/index.ts";
-import { mergedCatalog } from "../lib/athlete-merges.ts";
+import { canonicalAthleteId, mergedCatalog } from "../lib/athlete-merges.ts";
 import { withHistory } from "../lib/history.ts";
 import type { Database } from "../lib/model.ts";
 import { athleteArchive, searchAthleteDirectory } from "../lib/profiles.ts";
@@ -24,7 +24,9 @@ test("the official archive extends, never replaces, all three series", async () 
   assert.equal(ivy.filter(r => r.locator?.includes("原榜母校")).length, 24);
   assert.ok(ivy.every(r => r.representingUniversityId === null));
   const registered = new Set(core.athletes.map(a => a.id));
-  assert.equal(new Set(archive.results.map(r => r.athleteId).filter(id => registered.has(id))).size, 191);
+  const registeredIds = archive.results.map(r => r.athleteId).filter(id => registered.has(canonicalAthleteId(id)));
+  assert.equal(new Set(registeredIds).size, 191);
+  assert.equal(new Set(registeredIds.map(canonicalAthleteId)).size, 190);
   for (const [race, start, count, rows] of [
     ["hakone", 1, 95, 14000], ["all-japan", 34, 17, 3532], ["izumo", 13, 17, 2163],
   ] as const) {
@@ -104,4 +106,29 @@ test("a stale import, cross-edition link or unsupported identity cannot silently
   assert.throws(() => withHistory(core, changed({ sectionId: "hakone-1920-s1" })), /relation/);
   assert.throws(() => withHistory(core, changed({ timeSeconds: null, status: "finished" })), /section result/);
   assert.throws(() => withHistory(core, { ...archive, identities: archive.identities.slice(1) }), /Missing historical identity/);
+});
+
+test("confirmed historical starts follow reviewed same-school cards without editing the archive", () => {
+  const original = structuredClone(archive);
+  const view = withHistory(core, archive);
+  const redirected = archive.results.filter(r => canonicalAthleteId(r.athleteId) !== r.athleteId);
+  assert.equal(redirected.length, 18);
+  assert.equal(new Set(redirected.map(r => r.athleteId)).size, 9);
+  for (const r of redirected) {
+    const athleteId = canonicalAthleteId(r.athleteId);
+    const identity = archive.identities.find(d => d.recordId === r.id)!;
+    assert.equal(identity.athleteId, r.athleteId);
+    assert.equal(identity.status, "confirmed");
+    assert.deepEqual(view.results.find(x => x.id === r.id), { ...r, athleteId });
+    assert.deepEqual(view.identities.find(d => d.recordId === r.id), { ...identity, athleteId });
+  }
+  assert.deepEqual(archive, original);
+  const first = redirected[0];
+  const altered = (change: object) => ({ ...archive, identities: archive.identities.map(d =>
+    d.recordId === first.id ? { ...d, ...change } : d) });
+  assert.throws(() => withHistory(core, altered({ athleteId: canonicalAthleteId(first.athleteId) })), /identity/);
+  assert.throws(() => withHistory(core, altered({ status: "new" })), /identity/);
+  const invalid = { ...archive, results: archive.results.map(r =>
+    r.id === first.id ? { ...r, athleteId: "athlete-aj19-15-3" } : r) };
+  assert.throws(() => withHistory(core, invalid), /relation/);
 });

@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { database } from "../data/index.ts";
+import { getRepository } from "../lib/repository.ts";
 import { sectionLeaders } from "../lib/section-leaders.ts";
 
 test("Hakone 2 ranks the full sample before cutting off, preserving all ties and official places", () => {
@@ -115,4 +116,37 @@ test("a printed time alone cannot qualify a split or a non-official entry", () =
     const db = { ...database, results: [row], entries: [{ ...entry, ...fields }] };
     assert.equal(sectionLeaders(db, "hakone", 2, "athletes")!.athleteCount, 0);
   }
+});
+
+test("only an explicit individual finish survives an official team's later withdrawal", () => {
+  const row = database.results.find((r) => r.id === "hk26-result-07-2")!;
+  const entry = database.entries.find((e) => e.id === row.entryId)!;
+  const withdrawn = { ...entry, status: "did-not-finish" as const, finalRank: null, totalTimeSeconds: null };
+  const valid = { ...row, status: "finished" as const };
+  const invalid = [
+    { status: undefined }, { status: "reference" }, { status: "did-not-finish" },
+    { status: "disqualified" }, { rank: null }, { rank: 1.5 }, { timeSeconds: null }, { timeSeconds: 0 },
+  ] as const;
+  const results = [valid, ...invalid.map((change, i) => ({ ...valid, ...change, id: "invalid-" + i }))];
+  const board = sectionLeaders({ ...database, results, entries: [withdrawn] }, "hakone", 2, "results")!;
+  assert.deepEqual(board.rows.map(r => [r.id, r.rank, r.entry.finalRank]), [[row.id, 1, null]]);
+  for (const change of [
+    { rankingEligibility: "reference" }, { status: "reference" }, { status: "unknown" },
+    { status: "disqualified" }, { status: "unranked" }, { status: "did-not-start" },
+  ] as const) {
+    const db = { ...database, results: [valid], entries: [{ ...withdrawn, ...change }] };
+    assert.equal(sectionLeaders(db, "hakone", 2, "athletes")!.athleteCount, 0);
+  }
+});
+
+test("a later withdrawal can change a personal best or tie at the results cutoff", async () => {
+  const db = await getRepository().catalog();
+  const best = sectionLeaders(db, "hakone", 2, "athletes")!;
+  const runner = best.rows.filter(r => r.athleteId === "athlete-history-hk-5443");
+  assert.deepEqual(runner.map(r => [r.id, r.place, r.rank]), [["hakone-2008-team-tokai-2", 86, 4]]);
+  const results = sectionLeaders(db, "izumo", 2, "results")!;
+  const last = results.rows.filter(r => r.place === 100);
+  assert.equal(last.length, 6);
+  assert.ok(last.some(r => r.id === "izumo-2017-team-university-29abf9102602-2" && r.rank === 9));
+  assert.ok(!sectionLeaders(db, "all-japan", 1, "results")!.years.includes(2003));
 });

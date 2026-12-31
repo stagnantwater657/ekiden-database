@@ -35,11 +35,11 @@ test("every imported edition and section carries an explicit pre-race record sta
   }
   assert.equal(
     priorSectionRecords.filter((record) => record.status === "verified").length,
-    144,
+    176,
   );
   assert.equal(
     priorSectionRecords.filter((record) => record.status !== "verified").length,
-    32,
+    0,
   );
 });
 

@@ -1,18 +1,90 @@
 {
   "editionId": "hakone-2022",
-  "reviewedAt": "2026-12-20",
+  "reviewedAt": "2026-12-30",
   "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598",
   "sourceId": "hakone-2022-results",
   "cumulativeRankingBasis": "official-overall-elapsed",
   "cumulative": [
     {
+      "resultId": "hk22-result-04-1",
+      "entryId": "hk22-entry-04",
+      "timeSeconds": 3685,
+      "rank": 5,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 4 青山学院大学 · 総合順位 5 · 総合タイム 1:01:25",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-04-2",
+      "entryId": "hk22-entry-04",
+      "timeSeconds": 7714,
+      "rank": 2,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 4 青山学院大学 · 総合順位 2 · 総合タイム 2:08:34",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-04-3",
+      "entryId": "hk22-entry-04",
+      "timeSeconds": 11374,
+      "rank": 1,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 4 青山学院大学 · 総合順位 1 · 総合タイム 3:09:34",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-04-4",
+      "entryId": "hk22-entry-04",
+      "timeSeconds": 15080,
+      "rank": 1,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 4 青山学院大学 · 総合順位 1 · 総合タイム 4:11:20",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-04-5",
       "entryId": "hk22-entry-04",
       "timeSeconds": 19326,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 1, 青山学院大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 1,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 4 青山学院大学 · 総合順位 1 · 総合タイム 5:22:06 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 1, 青山学院大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-04-6",
+      "entryId": "hk22-entry-04",
+      "timeSeconds": 22869,
+      "rank": 1,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 4 青山学院大学 · 総合順位 1 · 総合タイム 6:21:09",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-04-7",
+      "entryId": "hk22-entry-04",
+      "timeSeconds": 26628,
+      "rank": 1,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 4 青山学院大学 · 総合順位 1 · 総合タイム 7:23:48",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-04-8",
+      "entryId": "hk22-entry-04",
+      "timeSeconds": 30517,
+      "rank": 1,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 4 青山学院大学 · 総合順位 1 · 総合タイム 8:28:37",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-04-9",
+      "entryId": "hk22-entry-04",
+      "timeSeconds": 34552,
+      "rank": 1,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 4 青山学院大学 · 総合順位 1 · 総合タイム 9:35:52",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-04-10",
@@ -24,13 +96,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-07-1",
+      "entryId": "hk22-entry-07",
+      "timeSeconds": 3832,
+      "rank": 18,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 7 順天堂大学 · 総合順位 18 · 総合タイム 1:03:52",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-07-2",
+      "entryId": "hk22-entry-07",
+      "timeSeconds": 7896,
+      "rank": 17,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 7 順天堂大学 · 総合順位 17 · 総合タイム 2:11:36",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-07-3",
+      "entryId": "hk22-entry-07",
+      "timeSeconds": 11575,
+      "rank": 10,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 7 順天堂大学 · 総合順位 10 · 総合タイム 3:12:55",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-07-4",
+      "entryId": "hk22-entry-07",
+      "timeSeconds": 15266,
+      "rank": 7,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 7 順天堂大学 · 総合順位 7 · 総合タイム 4:14:26",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-07-5",
       "entryId": "hk22-entry-07",
       "timeSeconds": 19570,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 2, 順天堂大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 5,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 7 順天堂大学 · 総合順位 5 · 総合タイム 5:26:10 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 2, 順天堂大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-07-6",
+      "entryId": "hk22-entry-07",
+      "timeSeconds": 23072,
+      "rank": 3,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 7 順天堂大学 · 総合順位 3 · 総合タイム 6:24:32",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-07-7",
+      "entryId": "hk22-entry-07",
+      "timeSeconds": 26920,
+      "rank": 3,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 7 順天堂大学 · 総合順位 3 · 総合タイム 7:28:40",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-07-8",
+      "entryId": "hk22-entry-07",
+      "timeSeconds": 30789,
+      "rank": 2,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 7 順天堂大学 · 総合順位 2 · 総合タイム 8:33:09",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-07-9",
+      "entryId": "hk22-entry-07",
+      "timeSeconds": 35028,
+      "rank": 2,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 7 順天堂大学 · 総合順位 2 · 総合タイム 9:43:48",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-07-10",
@@ -42,13 +186,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-01-1",
+      "entryId": "hk22-entry-01",
+      "timeSeconds": 3679,
+      "rank": 2,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 1 駒澤大学 · 総合順位 2 · 総合タイム 1:01:19",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-01-2",
+      "entryId": "hk22-entry-01",
+      "timeSeconds": 7652,
+      "rank": 1,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 1 駒澤大学 · 総合順位 1 · 総合タイム 2:07:32",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-01-3",
+      "entryId": "hk22-entry-01",
+      "timeSeconds": 11493,
+      "rank": 5,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 1 駒澤大学 · 総合順位 5 · 総合タイム 3:11:33",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-01-4",
+      "entryId": "hk22-entry-01",
+      "timeSeconds": 15255,
+      "rank": 6,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 1 駒澤大学 · 総合順位 6 · 総合タイム 4:14:15",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-01-5",
       "entryId": "hk22-entry-01",
       "timeSeconds": 19534,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 3, 駒澤大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 3,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 1 駒澤大学 · 総合順位 3 · 総合タイム 5:25:34 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 3, 駒澤大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-01-6",
+      "entryId": "hk22-entry-01",
+      "timeSeconds": 23067,
+      "rank": 2,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 1 駒澤大学 · 総合順位 2 · 総合タイム 6:24:27",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-01-7",
+      "entryId": "hk22-entry-01",
+      "timeSeconds": 26919,
+      "rank": 2,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 1 駒澤大学 · 総合順位 2 · 総合タイム 7:28:39",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-01-8",
+      "entryId": "hk22-entry-01",
+      "timeSeconds": 30986,
+      "rank": 6,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 1 駒澤大学 · 総合順位 6 · 総合タイム 8:36:26",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-01-9",
+      "entryId": "hk22-entry-01",
+      "timeSeconds": 35113,
+      "rank": 4,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 1 駒澤大学 · 総合順位 4 · 総合タイム 9:45:13",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-01-10",
@@ -60,13 +276,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-03-1",
+      "entryId": "hk22-entry-03",
+      "timeSeconds": 3727,
+      "rank": 12,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 12 · 総合タイム 1:02:07",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-03-2",
+      "entryId": "hk22-entry-03",
+      "timeSeconds": 7749,
+      "rank": 8,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 8 · 総合タイム 2:09:09",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-03-3",
+      "entryId": "hk22-entry-03",
+      "timeSeconds": 11515,
+      "rank": 6,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 6 · 総合タイム 3:11:55",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-03-4",
+      "entryId": "hk22-entry-03",
+      "timeSeconds": 15372,
+      "rank": 12,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 12 · 総合タイム 4:16:12",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-03-5",
       "entryId": "hk22-entry-03",
       "timeSeconds": 19714,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 4, 東洋大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 9,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 9 · 総合タイム 5:28:34 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 4, 東洋大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-03-6",
+      "entryId": "hk22-entry-03",
+      "timeSeconds": 23273,
+      "rank": 9,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 9 · 総合タイム 6:27:53",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-03-7",
+      "entryId": "hk22-entry-03",
+      "timeSeconds": 27126,
+      "rank": 9,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 9 · 総合タイム 7:32:06",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-03-8",
+      "entryId": "hk22-entry-03",
+      "timeSeconds": 31030,
+      "rank": 9,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 9 · 総合タイム 8:37:10",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-03-9",
+      "entryId": "hk22-entry-03",
+      "timeSeconds": 35169,
+      "rank": 7,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 3 東洋大学 · 総合順位 7 · 総合タイム 9:46:09",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-03-10",
@@ -78,13 +366,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-10-1",
+      "entryId": "hk22-entry-10",
+      "timeSeconds": 3709,
+      "rank": 7,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 10 東京国際大学 · 総合順位 7 · 総合タイム 1:01:49",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-10-2",
+      "entryId": "hk22-entry-10",
+      "timeSeconds": 7731,
+      "rank": 4,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 10 東京国際大学 · 総合順位 4 · 総合タイム 2:08:51",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-10-3",
+      "entryId": "hk22-entry-10",
+      "timeSeconds": 11386,
+      "rank": 2,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 10 東京国際大学 · 総合順位 2 · 総合タイム 3:09:46",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-10-4",
+      "entryId": "hk22-entry-10",
+      "timeSeconds": 15177,
+      "rank": 2,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 10 東京国際大学 · 総合順位 2 · 総合タイム 4:12:57",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-10-5",
       "entryId": "hk22-entry-10",
       "timeSeconds": 19615,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 5, 東京国際大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 7,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 10 東京国際大学 · 総合順位 7 · 総合タイム 5:26:55 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 5, 東京国際大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-10-6",
+      "entryId": "hk22-entry-10",
+      "timeSeconds": 23188,
+      "rank": 7,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 10 東京国際大学 · 総合順位 7 · 総合タイム 6:26:28",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-10-7",
+      "entryId": "hk22-entry-10",
+      "timeSeconds": 27034,
+      "rank": 6,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 10 東京国際大学 · 総合順位 6 · 総合タイム 7:30:34",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-10-8",
+      "entryId": "hk22-entry-10",
+      "timeSeconds": 30971,
+      "rank": 4,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 10 東京国際大学 · 総合順位 4 · 総合タイム 8:36:11",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-10-9",
+      "entryId": "hk22-entry-10",
+      "timeSeconds": 35168,
+      "rank": 6,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 10 東京国際大学 · 総合順位 6 · 総合タイム 9:46:08",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-10-10",
@@ -96,13 +456,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-12-1",
+      "entryId": "hk22-entry-12",
+      "timeSeconds": 3640,
+      "rank": 1,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 1 · 総合タイム 1:00:40",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-12-2",
+      "entryId": "hk22-entry-12",
+      "timeSeconds": 7772,
+      "rank": 11,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 11 · 総合タイム 2:09:32",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-12-3",
+      "entryId": "hk22-entry-12",
+      "timeSeconds": 11530,
+      "rank": 7,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 7 · 総合タイム 3:12:10",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-12-4",
+      "entryId": "hk22-entry-12",
+      "timeSeconds": 15267,
+      "rank": 8,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 8 · 総合タイム 4:14:27",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-12-5",
       "entryId": "hk22-entry-12",
       "timeSeconds": 19585,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 6, 中央大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 6,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 6 · 総合タイム 5:26:25 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 6, 中央大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-12-6",
+      "entryId": "hk22-entry-12",
+      "timeSeconds": 23113,
+      "rank": 5,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 5 · 総合タイム 6:25:13",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-12-7",
+      "entryId": "hk22-entry-12",
+      "timeSeconds": 27062,
+      "rank": 7,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 7 · 総合タイム 7:31:02",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-12-8",
+      "entryId": "hk22-entry-12",
+      "timeSeconds": 30964,
+      "rank": 3,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 3 · 総合タイム 8:36:04",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-12-9",
+      "entryId": "hk22-entry-12",
+      "timeSeconds": 35075,
+      "rank": 3,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 12 中央大学 · 総合順位 3 · 総合タイム 9:44:35",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-12-10",
@@ -114,13 +546,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-02-1",
+      "entryId": "hk22-entry-02",
+      "timeSeconds": 3741,
+      "rank": 15,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 2 創価大学 · 総合順位 15 · 総合タイム 1:02:21",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-02-2",
+      "entryId": "hk22-entry-02",
+      "timeSeconds": 7742,
+      "rank": 6,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 2 創価大学 · 総合順位 6 · 総合タイム 2:09:02",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-02-3",
+      "entryId": "hk22-entry-02",
+      "timeSeconds": 11584,
+      "rank": 11,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 2 創価大学 · 総合順位 11 · 総合タイム 3:13:04",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-02-4",
+      "entryId": "hk22-entry-02",
+      "timeSeconds": 15252,
+      "rank": 5,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 2 創価大学 · 総合順位 5 · 総合タイム 4:14:12",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-02-5",
       "entryId": "hk22-entry-02",
       "timeSeconds": 19664,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 7, 創価大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 8,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 2 創価大学 · 総合順位 8 · 総合タイム 5:27:44 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 7, 創価大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-02-6",
+      "entryId": "hk22-entry-02",
+      "timeSeconds": 23208,
+      "rank": 8,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 2 創価大学 · 総合順位 8 · 総合タイム 6:26:48",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-02-7",
+      "entryId": "hk22-entry-02",
+      "timeSeconds": 27030,
+      "rank": 5,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 2 創価大学 · 総合順位 5 · 総合タイム 7:30:30",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-02-8",
+      "entryId": "hk22-entry-02",
+      "timeSeconds": 30976,
+      "rank": 5,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 2 創価大学 · 総合順位 5 · 総合タイム 8:36:16",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-02-9",
+      "entryId": "hk22-entry-02",
+      "timeSeconds": 35223,
+      "rank": 9,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 2 創価大学 · 総合順位 9 · 総合タイム 9:47:03",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-02-10",
@@ -132,13 +636,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-09-1",
+      "entryId": "hk22-entry-09",
+      "timeSeconds": 3686,
+      "rank": 6,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 9 國學院大學 · 総合順位 6 · 総合タイム 1:01:26",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-09-2",
+      "entryId": "hk22-entry-09",
+      "timeSeconds": 7757,
+      "rank": 10,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 9 國學院大學 · 総合順位 10 · 総合タイム 2:09:17",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-09-3",
+      "entryId": "hk22-entry-09",
+      "timeSeconds": 11476,
+      "rank": 4,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 9 國學院大學 · 総合順位 4 · 総合タイム 3:11:16",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-09-4",
+      "entryId": "hk22-entry-09",
+      "timeSeconds": 15186,
+      "rank": 3,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 9 國學院大學 · 総合順位 3 · 総合タイム 4:13:06",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-09-5",
       "entryId": "hk22-entry-09",
       "timeSeconds": 19549,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 8, 國學院大學, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 4,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 9 國學院大學 · 総合順位 4 · 総合タイム 5:25:49 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 8, 國學院大學, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-09-6",
+      "entryId": "hk22-entry-09",
+      "timeSeconds": 23151,
+      "rank": 6,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 9 國學院大學 · 総合順位 6 · 総合タイム 6:25:51",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-09-7",
+      "entryId": "hk22-entry-09",
+      "timeSeconds": 27133,
+      "rank": 10,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 9 國學院大學 · 総合順位 10 · 総合タイム 7:32:13",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-09-8",
+      "entryId": "hk22-entry-09",
+      "timeSeconds": 31075,
+      "rank": 10,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 9 國學院大學 · 総合順位 10 · 総合タイム 8:37:55",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-09-9",
+      "entryId": "hk22-entry-09",
+      "timeSeconds": 35162,
+      "rank": 5,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 9 國學院大學 · 総合順位 5 · 総合タイム 9:46:02",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-09-10",
@@ -150,13 +726,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-08-1",
+      "entryId": "hk22-entry-08",
+      "timeSeconds": 3711,
+      "rank": 8,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 8 帝京大学 · 総合順位 8 · 総合タイム 1:01:51",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-08-2",
+      "entryId": "hk22-entry-08",
+      "timeSeconds": 7741,
+      "rank": 5,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 8 帝京大学 · 総合順位 5 · 総合タイム 2:09:01",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-08-3",
+      "entryId": "hk22-entry-08",
+      "timeSeconds": 11440,
+      "rank": 3,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 8 帝京大学 · 総合順位 3 · 総合タイム 3:10:40",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-08-4",
+      "entryId": "hk22-entry-08",
+      "timeSeconds": 15250,
+      "rank": 4,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 8 帝京大学 · 総合順位 4 · 総合タイム 4:14:10",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-08-5",
       "entryId": "hk22-entry-08",
       "timeSeconds": 19483,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 9, 帝京大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 2,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 8 帝京大学 · 総合順位 2 · 総合タイム 5:24:43 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 9, 帝京大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-08-6",
+      "entryId": "hk22-entry-08",
+      "timeSeconds": 23082,
+      "rank": 4,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 8 帝京大学 · 総合順位 4 · 総合タイム 6:24:42",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-08-7",
+      "entryId": "hk22-entry-08",
+      "timeSeconds": 26985,
+      "rank": 4,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 8 帝京大学 · 総合順位 4 · 総合タイム 7:29:45",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-08-8",
+      "entryId": "hk22-entry-08",
+      "timeSeconds": 31026,
+      "rank": 7,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 8 帝京大学 · 総合順位 7 · 総合タイム 8:37:06",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-08-9",
+      "entryId": "hk22-entry-08",
+      "timeSeconds": 35255,
+      "rank": 10,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 8 帝京大学 · 総合順位 10 · 総合タイム 9:47:35",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-08-10",
@@ -168,13 +816,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-16-1",
+      "entryId": "hk22-entry-16",
+      "timeSeconds": 3718,
+      "rank": 9,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 16 法政大学 · 総合順位 9 · 総合タイム 1:01:58",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-16-2",
+      "entryId": "hk22-entry-16",
+      "timeSeconds": 7749,
+      "rank": 9,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 16 法政大学 · 総合順位 9 · 総合タイム 2:09:09",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-16-3",
+      "entryId": "hk22-entry-16",
+      "timeSeconds": 11549,
+      "rank": 8,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 16 法政大学 · 総合順位 8 · 総合タイム 3:12:29",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-16-4",
+      "entryId": "hk22-entry-16",
+      "timeSeconds": 15303,
+      "rank": 9,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 16 法政大学 · 総合順位 9 · 総合タイム 4:15:03",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-16-5",
       "entryId": "hk22-entry-16",
       "timeSeconds": 19776,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 10, 法政大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 13,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 16 法政大学 · 総合順位 13 · 総合タイム 5:29:36 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 10, 法政大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-16-6",
+      "entryId": "hk22-entry-16",
+      "timeSeconds": 23296,
+      "rank": 11,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 16 法政大学 · 総合順位 11 · 総合タイム 6:28:16",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-16-7",
+      "entryId": "hk22-entry-16",
+      "timeSeconds": 27145,
+      "rank": 11,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 16 法政大学 · 総合順位 11 · 総合タイム 7:32:25",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-16-8",
+      "entryId": "hk22-entry-16",
+      "timeSeconds": 31125,
+      "rank": 12,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 16 法政大学 · 総合順位 12 · 総合タイム 8:38:45",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-16-9",
+      "entryId": "hk22-entry-16",
+      "timeSeconds": 35287,
+      "rank": 11,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 16 法政大学 · 総合順位 11 · 総合タイム 9:48:07",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-16-10",
@@ -186,13 +906,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-05-1",
+      "entryId": "hk22-entry-05",
+      "timeSeconds": 3684,
+      "rank": 3,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 5 東海大学 · 総合順位 3 · 総合タイム 1:01:24",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-05-2",
+      "entryId": "hk22-entry-05",
+      "timeSeconds": 7885,
+      "rank": 16,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 5 東海大学 · 総合順位 16 · 総合タイム 2:11:25",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-05-3",
+      "entryId": "hk22-entry-05",
+      "timeSeconds": 11711,
+      "rank": 17,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 5 東海大学 · 総合順位 17 · 総合タイム 3:15:11",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-05-4",
+      "entryId": "hk22-entry-05",
+      "timeSeconds": 15510,
+      "rank": 17,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 5 東海大学 · 総合順位 17 · 総合タイム 4:18:30",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-05-5",
       "entryId": "hk22-entry-05",
       "timeSeconds": 19754,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 11, 東海大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 10,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 5 東海大学 · 総合順位 10 · 総合タイム 5:29:14 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 11, 東海大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-05-6",
+      "entryId": "hk22-entry-05",
+      "timeSeconds": 23287,
+      "rank": 10,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 5 東海大学 · 総合順位 10 · 総合タイム 6:28:07",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-05-7",
+      "entryId": "hk22-entry-05",
+      "timeSeconds": 27076,
+      "rank": 8,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 5 東海大学 · 総合順位 8 · 総合タイム 7:31:16",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-05-8",
+      "entryId": "hk22-entry-05",
+      "timeSeconds": 31029,
+      "rank": 8,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 5 東海大学 · 総合順位 8 · 総合タイム 8:37:09",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-05-9",
+      "entryId": "hk22-entry-05",
+      "timeSeconds": 35205,
+      "rank": 8,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 5 東海大学 · 総合順位 8 · 総合タイム 9:46:45",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-05-10",
@@ -204,13 +996,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-15-1",
+      "entryId": "hk22-entry-15",
+      "timeSeconds": 3723,
+      "rank": 11,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 15 神奈川大学 · 総合順位 11 · 総合タイム 1:02:03",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-15-2",
+      "entryId": "hk22-entry-15",
+      "timeSeconds": 7842,
+      "rank": 12,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 15 神奈川大学 · 総合順位 12 · 総合タイム 2:10:42",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-15-3",
+      "entryId": "hk22-entry-15",
+      "timeSeconds": 11659,
+      "rank": 15,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 15 神奈川大学 · 総合順位 15 · 総合タイム 3:14:19",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-15-4",
+      "entryId": "hk22-entry-15",
+      "timeSeconds": 15447,
+      "rank": 15,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 15 神奈川大学 · 総合順位 15 · 総合タイム 4:17:27",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-15-5",
       "entryId": "hk22-entry-15",
       "timeSeconds": 19766,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 12, 神奈川大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 12,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 15 神奈川大学 · 総合順位 12 · 総合タイム 5:29:26 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 12, 神奈川大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-15-6",
+      "entryId": "hk22-entry-15",
+      "timeSeconds": 23341,
+      "rank": 12,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 15 神奈川大学 · 総合順位 12 · 総合タイム 6:29:01",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-15-7",
+      "entryId": "hk22-entry-15",
+      "timeSeconds": 27220,
+      "rank": 13,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 15 神奈川大学 · 総合順位 13 · 総合タイム 7:33:40",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-15-8",
+      "entryId": "hk22-entry-15",
+      "timeSeconds": 31176,
+      "rank": 13,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 15 神奈川大学 · 総合順位 13 · 総合タイム 8:39:36",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-15-9",
+      "entryId": "hk22-entry-15",
+      "timeSeconds": 35373,
+      "rank": 13,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 15 神奈川大学 · 総合順位 13 · 総合タイム 9:49:33",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-15-10",
@@ -222,13 +1086,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-06-1",
+      "entryId": "hk22-entry-06",
+      "timeSeconds": 3743,
+      "rank": 16,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 6 早稲田大学 · 総合順位 16 · 総合タイム 1:02:23",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-06-2",
+      "entryId": "hk22-entry-06",
+      "timeSeconds": 7868,
+      "rank": 13,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 6 早稲田大学 · 総合順位 13 · 総合タイム 2:11:08",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-06-3",
+      "entryId": "hk22-entry-06",
+      "timeSeconds": 11611,
+      "rank": 13,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 6 早稲田大学 · 総合順位 13 · 総合タイム 3:13:31",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-06-4",
+      "entryId": "hk22-entry-06",
+      "timeSeconds": 15351,
+      "rank": 10,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 6 早稲田大学 · 総合順位 10 · 総合タイム 4:15:51",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-06-5",
       "entryId": "hk22-entry-06",
       "timeSeconds": 19755,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 13, 早稲田大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 11,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 6 早稲田大学 · 総合順位 11 · 総合タイム 5:29:15 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 13, 早稲田大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-06-6",
+      "entryId": "hk22-entry-06",
+      "timeSeconds": 23368,
+      "rank": 14,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 6 早稲田大学 · 総合順位 14 · 総合タイム 6:29:28",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-06-7",
+      "entryId": "hk22-entry-06",
+      "timeSeconds": 27196,
+      "rank": 12,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 6 早稲田大学 · 総合順位 12 · 総合タイム 7:33:16",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-06-8",
+      "entryId": "hk22-entry-06",
+      "timeSeconds": 31119,
+      "rank": 11,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 6 早稲田大学 · 総合順位 11 · 総合タイム 8:38:39",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-06-9",
+      "entryId": "hk22-entry-06",
+      "timeSeconds": 35361,
+      "rank": 12,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 6 早稲田大学 · 総合順位 12 · 総合タイム 9:49:21",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-06-10",
@@ -240,13 +1176,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-11-1",
+      "entryId": "hk22-entry-11",
+      "timeSeconds": 3733,
+      "rank": 13,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 11 明治大学 · 総合順位 13 · 総合タイム 1:02:13",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-11-2",
+      "entryId": "hk22-entry-11",
+      "timeSeconds": 7884,
+      "rank": 15,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 11 明治大学 · 総合順位 15 · 総合タイム 2:11:24",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-11-3",
+      "entryId": "hk22-entry-11",
+      "timeSeconds": 11703,
+      "rank": 16,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 11 明治大学 · 総合順位 16 · 総合タイム 3:15:03",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-11-4",
+      "entryId": "hk22-entry-11",
+      "timeSeconds": 15446,
+      "rank": 14,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 11 明治大学 · 総合順位 14 · 総合タイム 4:17:26",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-11-5",
       "entryId": "hk22-entry-11",
       "timeSeconds": 19940,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 14, 明治大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 17,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 11 明治大学 · 総合順位 17 · 総合タイム 5:32:20 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 14, 明治大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-11-6",
+      "entryId": "hk22-entry-11",
+      "timeSeconds": 23508,
+      "rank": 16,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 11 明治大学 · 総合順位 16 · 総合タイム 6:31:48 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-11-7",
+      "entryId": "hk22-entry-11",
+      "timeSeconds": 27290,
+      "rank": 14,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 11 明治大学 · 総合順位 14 · 総合タイム 7:34:50 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-11-8",
+      "entryId": "hk22-entry-11",
+      "timeSeconds": 31251,
+      "rank": 14,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 11 明治大学 · 総合順位 14 · 総合タイム 8:40:51 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-11-9",
+      "entryId": "hk22-entry-11",
+      "timeSeconds": 35477,
+      "rank": 15,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 11 明治大学 · 総合順位 15 · 総合タイム 9:51:17 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-11-10",
@@ -258,13 +1266,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-20-1",
+      "entryId": "hk22-entry-20",
+      "timeSeconds": 3723,
+      "rank": 10,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 10 · 総合タイム 1:02:03",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-20-2",
+      "entryId": "hk22-entry-20",
+      "timeSeconds": 7724,
+      "rank": 3,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 3 · 総合タイム 2:08:44",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-20-3",
+      "entryId": "hk22-entry-20",
+      "timeSeconds": 11570,
+      "rank": 9,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 9 · 総合タイム 3:12:50",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-20-4",
+      "entryId": "hk22-entry-20",
+      "timeSeconds": 15359,
+      "rank": 11,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 11 · 総合タイム 4:15:59",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-20-5",
       "entryId": "hk22-entry-20",
       "timeSeconds": 19789,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 15, 国士舘大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 14,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 14 · 総合タイム 5:29:49 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 15, 国士舘大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-20-6",
+      "entryId": "hk22-entry-20",
+      "timeSeconds": 23362,
+      "rank": 13,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 13 · 総合タイム 6:29:22",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-20-7",
+      "entryId": "hk22-entry-20",
+      "timeSeconds": 27293,
+      "rank": 15,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 15 · 総合タイム 7:34:53",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-20-8",
+      "entryId": "hk22-entry-20",
+      "timeSeconds": 31297,
+      "rank": 15,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 15 · 総合タイム 8:41:37",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-20-9",
+      "entryId": "hk22-entry-20",
+      "timeSeconds": 35446,
+      "rank": 14,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 20 国士舘大学 · 総合順位 14 · 総合タイム 9:50:46",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-20-10",
@@ -276,13 +1356,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-17-1",
+      "entryId": "hk22-entry-17",
+      "timeSeconds": 3887,
+      "rank": 20,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 17 中央学院大学 · 総合順位 20 · 総合タイム 1:04:47",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-17-2",
+      "entryId": "hk22-entry-17",
+      "timeSeconds": 8100,
+      "rank": 20,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 17 中央学院大学 · 総合順位 20 · 総合タイム 2:15:00",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-17-3",
+      "entryId": "hk22-entry-17",
+      "timeSeconds": 11890,
+      "rank": 19,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 17 中央学院大学 · 総合順位 19 · 総合タイム 3:18:10",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-17-4",
+      "entryId": "hk22-entry-17",
+      "timeSeconds": 15767,
+      "rank": 18,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 17 中央学院大学 · 総合順位 18 · 総合タイム 4:22:47",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-17-5",
       "entryId": "hk22-entry-17",
       "timeSeconds": 20164,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 16, 中央学院大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 18,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 17 中央学院大学 · 総合順位 18 · 総合タイム 5:36:04 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 16, 中央学院大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-17-6",
+      "entryId": "hk22-entry-17",
+      "timeSeconds": 23691,
+      "rank": 18,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 17 中央学院大学 · 総合順位 18 · 総合タイム 6:34:51 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-17-7",
+      "entryId": "hk22-entry-17",
+      "timeSeconds": 27606,
+      "rank": 18,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 17 中央学院大学 · 総合順位 18 · 総合タイム 7:40:06 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-17-8",
+      "entryId": "hk22-entry-17",
+      "timeSeconds": 31574,
+      "rank": 17,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 17 中央学院大学 · 総合順位 17 · 総合タイム 8:46:14 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-17-9",
+      "entryId": "hk22-entry-17",
+      "timeSeconds": 35827,
+      "rank": 16,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 17 中央学院大学 · 総合順位 16 · 総合タイム 9:57:07 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-17-10",
@@ -294,13 +1446,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-13-1",
+      "entryId": "hk22-entry-13",
+      "timeSeconds": 3838,
+      "rank": 19,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 19 · 総合タイム 1:03:58",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-13-2",
+      "entryId": "hk22-entry-13",
+      "timeSeconds": 7879,
+      "rank": 14,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 14 · 総合タイム 2:11:19",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-13-3",
+      "entryId": "hk22-entry-13",
+      "timeSeconds": 11646,
+      "rank": 14,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 14 · 総合タイム 3:14:06",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-13-4",
+      "entryId": "hk22-entry-13",
+      "timeSeconds": 15457,
+      "rank": 16,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 16 · 総合タイム 4:17:37",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-13-5",
       "entryId": "hk22-entry-13",
       "timeSeconds": 19927,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 17, 日本体育大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 16,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 16 · 総合タイム 5:32:07 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 17, 日本体育大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-13-6",
+      "entryId": "hk22-entry-13",
+      "timeSeconds": 23623,
+      "rank": 17,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 17 · 総合タイム 6:33:43 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-13-7",
+      "entryId": "hk22-entry-13",
+      "timeSeconds": 27597,
+      "rank": 17,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 17 · 総合タイム 7:39:57 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-13-8",
+      "entryId": "hk22-entry-13",
+      "timeSeconds": 31726,
+      "rank": 18,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 18 · 総合タイム 8:48:46 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-13-9",
+      "entryId": "hk22-entry-13",
+      "timeSeconds": 36031,
+      "rank": 17,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 13 日本体育大学 · 総合順位 17 · 総合タイム 10:00:31 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-13-10",
@@ -312,13 +1536,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-14-1",
+      "entryId": "hk22-entry-14",
+      "timeSeconds": 3734,
+      "rank": 14,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 14 山梨学院大学 · 総合順位 14 · 総合タイム 1:02:14",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-14-2",
+      "entryId": "hk22-entry-14",
+      "timeSeconds": 7743,
+      "rank": 7,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 14 山梨学院大学 · 総合順位 7 · 総合タイム 2:09:03",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-14-3",
+      "entryId": "hk22-entry-14",
+      "timeSeconds": 11590,
+      "rank": 12,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 14 山梨学院大学 · 総合順位 12 · 総合タイム 3:13:10",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-14-4",
+      "entryId": "hk22-entry-14",
+      "timeSeconds": 15413,
+      "rank": 13,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 14 山梨学院大学 · 総合順位 13 · 総合タイム 4:16:53",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-14-5",
       "entryId": "hk22-entry-14",
       "timeSeconds": 19902,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 18, 山梨学院大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 15,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 14 山梨学院大学 · 総合順位 15 · 総合タイム 5:31:42 · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 18, 山梨学院大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-14-6",
+      "entryId": "hk22-entry-14",
+      "timeSeconds": 23467,
+      "rank": 15,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 14 山梨学院大学 · 総合順位 15 · 総合タイム 6:31:07",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-14-7",
+      "entryId": "hk22-entry-14",
+      "timeSeconds": 27396,
+      "rank": 16,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 14 山梨学院大学 · 総合順位 16 · 総合タイム 7:36:36",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-14-8",
+      "entryId": "hk22-entry-14",
+      "timeSeconds": 31552,
+      "rank": 16,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 14 山梨学院大学 · 総合順位 16 · 総合タイム 8:45:52",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-14-9",
+      "entryId": "hk22-entry-14",
+      "timeSeconds": 36036,
+      "rank": 18,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 14 山梨学院大学 · 総合順位 18 · 総合タイム 10:00:36 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-14-10",
@@ -330,13 +1626,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-18-1",
+      "entryId": "hk22-entry-18",
+      "timeSeconds": 3800,
+      "rank": 17,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 18 駿河台大学 · 総合順位 17 · 総合タイム 1:03:20",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-18-2",
+      "entryId": "hk22-entry-18",
+      "timeSeconds": 8019,
+      "rank": 19,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 18 駿河台大学 · 総合順位 19 · 総合タイム 2:13:39",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-18-3",
+      "entryId": "hk22-entry-18",
+      "timeSeconds": 11834,
+      "rank": 18,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 18 駿河台大学 · 総合順位 18 · 総合タイム 3:17:14",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-18-4",
+      "entryId": "hk22-entry-18",
+      "timeSeconds": 15852,
+      "rank": 20,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 18 駿河台大学 · 総合順位 20 · 総合タイム 4:24:12",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-18-5",
       "entryId": "hk22-entry-18",
       "timeSeconds": 20471,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 19, 駿河台大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 20,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 18 駿河台大学 · 総合順位 20 · 総合タイム 5:41:11 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 19, 駿河台大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-18-6",
+      "entryId": "hk22-entry-18",
+      "timeSeconds": 23998,
+      "rank": 20,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 18 駿河台大学 · 総合順位 20 · 総合タイム 6:39:58 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-18-7",
+      "entryId": "hk22-entry-18",
+      "timeSeconds": 27924,
+      "rank": 20,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 18 駿河台大学 · 総合順位 20 · 総合タイム 7:45:24 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-18-8",
+      "entryId": "hk22-entry-18",
+      "timeSeconds": 31940,
+      "rank": 20,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 18 駿河台大学 · 総合順位 20 · 総合タイム 8:52:20 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-18-9",
+      "entryId": "hk22-entry-18",
+      "timeSeconds": 36211,
+      "rank": 20,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 18 駿河台大学 · 総合順位 20 · 総合タイム 10:03:31 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-18-10",
@@ -348,13 +1716,85 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-19-1",
+      "entryId": "hk22-entry-19",
+      "timeSeconds": 3684,
+      "rank": 4,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 19 専修大学 · 総合順位 4 · 総合タイム 1:01:24",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-19-2",
+      "entryId": "hk22-entry-19",
+      "timeSeconds": 7948,
+      "rank": 18,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 19 専修大学 · 総合順位 18 · 総合タイム 2:12:28",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-19-3",
+      "entryId": "hk22-entry-19",
+      "timeSeconds": 11942,
+      "rank": 20,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 19 専修大学 · 総合順位 20 · 総合タイム 3:19:02",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-19-4",
+      "entryId": "hk22-entry-19",
+      "timeSeconds": 15776,
+      "rank": 19,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 19 専修大学 · 総合順位 19 · 総合タイム 4:22:56",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-19-5",
       "entryId": "hk22-entry-19",
       "timeSeconds": 20326,
-      "rank": null,
-      "sourceId": "hakone-2022-results",
-      "locator": "第98回大会一覧, rank row 20, 専修大学, 往路タイム",
-      "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+      "rank": 19,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第5区終点 箱根・芦ノ湖 · Sokuhou_060.json · RECORD.SOGOU · TEAM_ID 19 専修大学 · 総合順位 19 · 総合タイム 5:38:46 · 繰り上げスタート（KURIAGE_FLG=1） · 往路タイム照合 hakone-2022-results (第98回大会一覧, rank row 20, 専修大学, 往路タイム)",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 25c7bd867ed977ae7ebcace351e419368c990313b52f56b9d3cd16d743568ee6"
+    },
+    {
+      "resultId": "hk22-result-19-6",
+      "entryId": "hk22-entry-19",
+      "timeSeconds": 23928,
+      "rank": 19,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 19 専修大学 · 総合順位 19 · 総合タイム 6:38:48 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-19-7",
+      "entryId": "hk22-entry-19",
+      "timeSeconds": 27779,
+      "rank": 19,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 19 専修大学 · 総合順位 19 · 総合タイム 7:42:59 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-19-8",
+      "entryId": "hk22-entry-19",
+      "timeSeconds": 31828,
+      "rank": 19,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 19 専修大学 · 総合順位 19 · 総合タイム 8:50:28 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-19-9",
+      "entryId": "hk22-entry-19",
+      "timeSeconds": 36071,
+      "rank": 19,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 19 専修大学 · 総合順位 19 · 総合タイム 10:01:11 · 繰り上げスタート（KURIAGE_FLG=1）",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-19-10",
@@ -366,6 +1806,42 @@
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
     },
     {
+      "resultId": "hk22-result-21-1",
+      "entryId": "hk22-entry-21",
+      "timeSeconds": 3701,
+      "rank": null,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第1区終点 鶴見中継所 · Sokuhou_020.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 1:01:41",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 c8fd41c9885f0559b1faa0a90bb6843812fd5f0ab326cce329b75de69b9852e8"
+    },
+    {
+      "resultId": "hk22-result-21-2",
+      "entryId": "hk22-entry-21",
+      "timeSeconds": 7797,
+      "rank": null,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第2区終点 戸塚中継所 · Sokuhou_030.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 2:09:57",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 5b2880d0f343711d7d5d8a17d94ca25106557b595ab9f429401e06266c88a31d"
+    },
+    {
+      "resultId": "hk22-result-21-3",
+      "entryId": "hk22-entry-21",
+      "timeSeconds": 11624,
+      "rank": null,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第3区終点 平塚中継所 · Sokuhou_040.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 3:13:44",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 d86a68a6f8fce5b765a721663f18738fc483b963aef14730825f864f1e71e644"
+    },
+    {
+      "resultId": "hk22-result-21-4",
+      "entryId": "hk22-entry-21",
+      "timeSeconds": 15434,
+      "rank": null,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第4区終点 小田原中継所 · Sokuhou_050.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 4:17:14",
+      "revision": "記録速報 2022/01/03 14:01:30, SHA-256 071561748b67306e6e1bfe33d0fe74827b164eeeb5c877f660ec699db443d322"
+    },
+    {
       "resultId": "hk22-result-21-5",
       "entryId": "hk22-entry-21",
       "timeSeconds": 19815,
@@ -373,6 +1849,42 @@
       "sourceId": "hakone-2022-results",
       "locator": "第98回大会一覧, rank row 21, 関東学生連合, 往路タイム",
       "revision": "Verified original, SHA-256 e20c0f1bb0dd6963e6c63d744066a90d17c8b6baa37396c90986761d7542e598"
+    },
+    {
+      "resultId": "hk22-result-21-6",
+      "entryId": "hk22-entry-21",
+      "timeSeconds": 23368,
+      "rank": null,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第6区終点 小田原中継所 · Sokuhou_070.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 6:29:28",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b0bc06a2f3d4542e27ada8aa5d9886bdd40af5fcf44586bd7076ad9acb1cc34b"
+    },
+    {
+      "resultId": "hk22-result-21-7",
+      "entryId": "hk22-entry-21",
+      "timeSeconds": 27361,
+      "rank": null,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第7区終点 平塚中継所 · Sokuhou_080.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 7:36:01",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 92c78441b92c3bb4dce592cc33f306f50738fd8a6fc9afded59ac2eb624351f3"
+    },
+    {
+      "resultId": "hk22-result-21-8",
+      "entryId": "hk22-entry-21",
+      "timeSeconds": 31330,
+      "rank": null,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第8区終点 戸塚中継所 · Sokuhou_090.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 8:42:10",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 c6f8eaee05bbc559e90856b406391f2694cae53c8b6cfc65115b3a59f5c30489"
+    },
+    {
+      "resultId": "hk22-result-21-9",
+      "entryId": "hk22-entry-21",
+      "timeSeconds": 35473,
+      "rank": null,
+      "sourceId": "ntv-hk22-sokuhou",
+      "locator": "第98回 第9区終点 鶴見中継所 · Sokuhou_100.json · RECORD.SOGOU · TEAM_ID 21 関東学生連合 · 総合順位 OP · 総合タイム 9:51:13",
+      "revision": "記録速報 2022/01/03 14:01:29, SHA-256 b60b5117a459334ceff72f7a1a573e7754a07a7429447d61a60c87977a59cbae"
     },
     {
       "resultId": "hk22-result-21-10",
@@ -491,8 +2003,7 @@
     }
   ],
   "notes": [
-    "Official runner and team totals from the organizer’s historical archive with named contemporary official broadcasts for twelve rows missing from the team summaries.",
-    "Kanto selection is outside the official ranks in all four editions. Affiliation is taken only from the one-to-one KGRR registration/selection evidence.",
-    "No aggregate time/rank inferred from road crossing; stage ranking omitted pending direct row confirmation."
+    "关东学生联合队作为参考队，仅列累计用时。",
+    "以交接点综合成绩计算顺位变化与差距，往路及终点用时已与主办方档案核对。"
   ]
 }

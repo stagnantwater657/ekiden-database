@@ -1,0 +1,25 @@
+[
+  {
+    "sha256": "bfd265afa33179f16559e189091d30c015e5aead331a35342e31b9594fa4e692",
+    "url": "https://sites.google.com/hiu.ac.jp/rikujo/%E3%83%9B%E3%83%BC%E3%83%A0/result/2020r2",
+    "meet_id": "meet-2020-hiu-85",
+    "event": "5000m",
+    "date": "2020-12-26",
+    "name": "堤 真人",
+    "team": "平成国際大学",
+    "athlete": "athlete-9aec9bc1-7ae8-5d0b-91fa-3211d3282e75",
+    "university": "university-13d0f5d5778d",
+    "paragraph": "/html/paragraph/10",
+    "round": "timed-final",
+    "attempts": [
+      {
+        "time": "15:18.57",
+        "milliseconds": 918570
+      },
+      {
+        "time": "14:43.15",
+        "milliseconds": 883150
+      }
+    ]
+  }
+]

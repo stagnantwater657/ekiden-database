@@ -2878,5 +2878,65 @@
       "basis": "Independent factual compilation from the official collegiate federation bulletin and results. Only results and source locators are published. No redistribution of source documents or layout. Permission is not inferred.",
       "permissionReference": null
     }
+  },
+  {
+    "id": "ntv-hk20-sokuhou",
+    "title": "日本テレビ 箱根駅伝 記録速報 第96回 各区間終点（中継所）",
+    "url": "https://www.ntv.co.jp/hakone/assets_data/96/Sokuhou_020.json",
+    "collectedAt": "2026-12-30",
+    "locator": "Sokuhou_020 / 030 / 040 / 050 / 060 / 070 / 080 / 090 / 100 / 110.json · RECORD.SOGOU · /hakone/backnumber/96/sougou/<地点ID>.html",
+    "coverage": "第96回 20校・関東学生連合の総合タイムと公式校の総合順位。1～9区を補完し、10区を照合。走行順（TSUKA）は対象外。",
+    "revision": "記録速報 2020/01/03 14:16:25",
+    "usage": {
+      "policyUrl": "https://www.ntv.co.jp/ntv_notice/terms.html",
+      "reviewedAt": "2026-12-30",
+      "basis": "NTV terms, rights notice and robots.txt reviewed. Only independently organized elapsed times, ranks and early-start flags are retained. No programme material, images, text or layouts are reproduced. Public access does not imply written permission.",
+      "permissionReference": null
+    }
+  },
+  {
+    "id": "ntv-hk21-sokuhou",
+    "title": "日本テレビ 箱根駅伝 記録速報 第97回 各区間終点（中継所）",
+    "url": "https://www.ntv.co.jp/hakone/assets_data/97/Sokuhou_020.json",
+    "collectedAt": "2026-12-30",
+    "locator": "Sokuhou_020 / 030 / 040 / 050 / 060 / 070 / 080 / 090 / 100 / 110.json · RECORD.SOGOU · /hakone/backnumber/97/sougou/<地点ID>.html",
+    "coverage": "第97回 20校・関東学生連合の総合タイムと公式校の総合順位。1～9区を補完し、10区を照合。走行順（TSUKA）は対象外。",
+    "revision": "記録速報 2021/01/03 14:07:09–14:07:11",
+    "usage": {
+      "policyUrl": "https://www.ntv.co.jp/ntv_notice/terms.html",
+      "reviewedAt": "2026-12-30",
+      "basis": "NTV terms, rights notice and robots.txt reviewed. Only independently organized elapsed times, ranks and early-start flags are retained. No programme material, images, text or layouts are reproduced. Public access does not imply written permission.",
+      "permissionReference": null
+    }
+  },
+  {
+    "id": "ntv-hk22-sokuhou",
+    "title": "日本テレビ 箱根駅伝 記録速報 第98回 各区間終点（中継所）",
+    "url": "https://www.ntv.co.jp/hakone/assets_data/98/Sokuhou_020.json",
+    "collectedAt": "2026-12-30",
+    "locator": "Sokuhou_020 / 030 / 040 / 050 / 060 / 070 / 080 / 090 / 100 / 110.json · RECORD.SOGOU · /hakone/backnumber/98/sougou/<地点ID>.html",
+    "coverage": "第98回 20校・関東学生連合の総合タイムと公式校の総合順位。1～9区を補完し、10区を照合。走行順（TSUKA）は対象外。",
+    "revision": "記録速報 2022/01/03 14:01:28–14:01:30",
+    "usage": {
+      "policyUrl": "https://www.ntv.co.jp/ntv_notice/terms.html",
+      "reviewedAt": "2026-12-30",
+      "basis": "NTV terms, rights notice and robots.txt reviewed. Only independently organized elapsed times, ranks and early-start flags are retained. No programme material, images, text or layouts are reproduced. Public access does not imply written permission.",
+      "permissionReference": null
+    }
+  },
+  {
+    "id": "ntv-hk23-sokuhou",
+    "title": "日本テレビ 箱根駅伝 記録速報 第99回 各区間終点（中継所）",
+    "url": "https://www.ntv.co.jp/hakone/assets_data/99/Sokuhou_020.json",
+    "collectedAt": "2026-12-30",
+    "locator": "Sokuhou_020 / 030 / 040 / 050 / 060 / 070 / 080 / 090 / 100 / 110.json · RECORD.SOGOU · /hakone/backnumber/99/sougou/<地点ID>.html",
+    "coverage": "第99回 20校・関東学生連合の総合タイムと公式校の総合順位。1～9区を補完し、10区を照合。走行順（TSUKA）は対象外。第8区の順天堂大学・創価大学は関東学連公式記録を採用。",
+    "revision": "記録速報 2023/01/03 14:15:53–14:15:55",
+    "usage": {
+      "policyUrl": "https://www.ntv.co.jp/ntv_notice/terms.html",
+      "reviewedAt": "2026-12-30",
+      "basis": "NTV terms, rights notice and robots.txt reviewed. Only independently organized elapsed times, ranks and early-start flags are retained. No programme material, images, text or layouts are reproduced. Public access does not imply written permission.",
+      "permissionReference": null
+    }
   }
 ]

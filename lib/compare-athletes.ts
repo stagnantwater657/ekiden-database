@@ -1,5 +1,4 @@
 import meetData from "../data/performances/meet-specifications.json" with { type: "json" };
-import { canonicalAthleteId } from "./athlete-merges.ts";
 import { athleteNameMatcher } from "./athlete-search.ts";
 import { allRunners, entryTime } from "./hakone-board.ts";
 import { normalizeSchool } from "./compare-schools.ts";
@@ -8,9 +7,11 @@ import type { Database } from "./model.ts";
 import { ordinaryResultsStore } from "./ordinary-data.ts";
 import { performanceBests, type BestSeries } from "./performance-bests.ts";
 import { athleteArchive } from "./profiles.ts";
+import { publishedAthleteId, publishedAthletes } from "./published-cards.ts";
 import { formatTime, type QueryParams } from "./query.ts";
 import { additions, officialRosterRole } from "./roster-registry.ts";
 import { getResultHonors } from "./scoreboard.ts";
+import { isRankedSectionFinish } from "./section-leaders.ts";
 
 export type CompareEvent = "5000m" | "10000m" | "half-marathon";
 export type CompareSpec = BestSeries["spec"];
@@ -22,45 +23,68 @@ const featured = [
 const races = new Map([
   ["hakone", "箱根驿传"], ["all-japan", "全日本大学驿传"], ["izumo", "出云驿传"],
 ]);
-const registrations = new Map(allRunners.flatMap(runner =>
-  runner.athleteId ? [[canonicalAthleteId(runner.athleteId), runner] as const] : []));
 const compactName = (name: string) => name.normalize("NFKC").replace(/\s/g, "");
+type DirectoryRow = {
+  id: string; name: string; school: string; schools: string[];
+  grade?: number; entryTeam?: string;
+};
 
 // Keep references to the ordinary store on the server. Only resolve bests for
 // the two selected cards, never for every athlete returned by a name search.
 function buildIndex(db: Database) {
-  const performances = Map.groupBy(ordinaryResultsStore.results, r => canonicalAthleteId(r.athleteId));
+  const registrations = new Map(allRunners.flatMap(runner =>
+    runner.athleteId ? [[publishedAthleteId(db, runner.athleteId), runner] as const] : []));
+  const performances = Map.groupBy(ordinaryResultsStore.results, r => publishedAthleteId(db, r.athleteId));
   const pending = new Set(db.identities.filter(i => i.status === "needs-review").map(i => i.athleteId));
   const cleared = new Map(db.identities.filter(i => i.status !== "needs-review").map(i => [i.recordId, i.athleteId]));
   const schools = new Map(db.universities.map(u => [u.id, u.name]));
-  const entries = new Map(db.entries.map(e => [e.id, e.universityId]));
-  const affiliation = new Map<string, string>();
+  const entries = new Map(db.entries.map(e => [e.id, e]));
+  const dates = new Map(db.editions.map(e => [e.id, e.date]));
+  const affiliations = new Map<string, Map<string, string>>();
+  function addSchool(id: string, uid: string, date = "") {
+    const name = schools.get(uid);
+    if (!name) return;
+    const names = affiliations.get(id) ?? new Map<string, string>();
+    const label = normalizeSchool(name);
+    if (!names.has(label) || names.get(label)! < date) names.set(label, date);
+    affiliations.set(id, names);
+  }
   for (const start of db.results) {
-    const school = start.representingUniversityId ?? entries.get(start.entryId);
-    if (school && cleared.get(start.id) === start.athleteId) affiliation.set(start.athleteId, school);
+    const entry = entries.get(start.entryId);
+    const school = start.representingUniversityId ?? entry?.universityId;
+    if (entry && school && cleared.get(start.id) === start.athleteId)
+      addSchool(start.athleteId, school, dates.get(entry.editionId));
   }
   for (const profile of additions.profiles) {
-    const latest = profile.identitySources.at(-1);
-    if (latest) affiliation.set(profile.athleteId, latest.universityId);
+    for (const source of profile.identitySources) addSchool(profile.athleteId, source.universityId);
   }
-  const cards = new Map(db.athletes.map(a => [a.id, a]));
-  const directory = new Map<string, { id: string; name: string; school: string; grade?: number }>();
+  const cards = new Map(publishedAthletes(db).map(a => [a.id, a]));
+  const directory = new Map<string, DirectoryRow>();
+  const searchKeys = new Map<string, string>();
   // List current Hakone entries first, then other published cards.
   for (const id of [...registrations.keys(), ...cards.keys()]) {
     const card = cards.get(id);
     if (!card || directory.has(id) || officialRosterRole(id)?.status === "ROLE_UNCONFIRMED") continue;
-    if (pending.has(id) && !affiliation.has(id)) continue;
+    if (pending.has(id) && !affiliations.has(id)) continue;
     const registration = registrations.get(id);
-    const uid = affiliation.get(id) ?? performances.get(id)?.[0]?.universityId;
-    directory.set(id, {
-      id, name: compactName(registration?.name ?? card.name),
-      school: registration?.team ?? normalizeSchool((uid && schools.get(uid)) ?? "暂无大学资料"),
-      grade: registration?.grade,
-    });
+    // A selection team identifies this entry, never a university. Keep every
+    // documented school searchable, even when the runner later changed teams.
+    if (!pending.has(id)) {
+      for (const row of performances.get(id) ?? []) addSchool(id, row.universityId, row.date);
+    }
+    // Use the latest dated start for the kit when no university entered the runner.
+    const names = [...(affiliations.get(id) ?? [])]
+      .sort(([, a], [, b]) => a.localeCompare(b)).map(([name]) => name);
+    const entryTeam = registration?.team;
+    const entrySchool = entryTeam === "关东学生联合" ? undefined : entryTeam;
+    if (entrySchool && !names.includes(entrySchool)) names.push(entrySchool);
+    const school = entrySchool ?? names.at(-1) ?? "暂无大学资料";
+    const name = compactName(card.name);
+    directory.set(id, { id, name, school, schools: names, entryTeam, grade: registration?.grade });
+    const terms = [name, registration?.name, entryTeam, ...names].filter(Boolean);
+    searchKeys.set(id, normalizeName(terms.join("·")).replaceAll("大学", "大"));
   }
-  const searchKeys = new Map([...directory.values()].map(row =>
-    [row.id, normalizeName(row.name + "·" + row.school).replaceAll("大学", "大")]));
-  return { performances, pending, cleared, cards, directory, searchKeys };
+  return { performances, pending, cleared, cards, directory, searchKeys, registrations };
 }
 
 const indexes = new WeakMap<Database, ReturnType<typeof buildIndex>>();
@@ -71,6 +95,10 @@ function indexFor(db: Database) {
     indexes.set(db, index);
   }
   return index;
+}
+
+export function canCompareAthlete(db: Database, id: string): boolean {
+  return indexFor(db).directory.has(publishedAthleteId(db, id.trim()));
 }
 
 function searchCompareAthletes(db: Database, params: QueryParams, left: string, right: string) {
@@ -90,7 +118,7 @@ function searchCompareAthletes(db: Database, params: QueryParams, left: string, 
 }
 
 function comparisonCard(db: Database, id: string, event: CompareEvent, asOf: string) {
-  const { directory, performances, pending, cleared } = indexFor(db);
+  const { directory, performances, pending, cleared, registrations } = indexFor(db);
   const runner = directory.get(id)!;
   const entry = registrations.get(id);
   const rows = pending.has(id) ? [] : (performances.get(id) ?? [])
@@ -105,26 +133,23 @@ function comparisonCard(db: Database, id: string, event: CompareEvent, asOf: str
     .sort((a, b) => b.year - a.year || a.date.localeCompare(b.date));
 
   const legs = athleteArchive(db, id)!.groups.flatMap(({ race, rows }) => rows.flatMap(r => {
-    const eligibility = r.entry.rankingEligibility ?? (r.team.kind === "university" ? "official" : "reference");
-    // Legacy ranked splits omit status. Printed reference ranks are never official.
-    if (!races.has(race.id) || cleared.get(r.id) !== id || eligibility !== "official" ||
-        r.entry.status !== "finished" || (r.status !== undefined && r.status !== "finished") ||
-        !r.rank || !r.timeSeconds || r.edition.date > asOf) return [];
+    if (!races.has(race.id) || cleared.get(r.id) !== id || r.edition.date > asOf ||
+        !isRankedSectionFinish(r, r.entry, r.team)) return [];
     const honors = getResultHonors(r.id);
     return [{
       sectionId: r.sectionId, section: r.section.number, race: races.get(race.id)!,
       year: r.edition.year, date: r.edition.date, time: formatTime(r.timeSeconds), rank: r.rank,
-      award: !!honors?.sectionAward, record: !!honors?.sectionRecord,
+      award: !!honors?.sectionAward, record: !!honors?.sectionRecord, recordTie: !!honors?.sectionRecordTie,
     }];
   })).sort((a, b) => b.date.localeCompare(a.date));
-  return { ...runner, entryTimes: entry?.times.map((cs, i) => entryTime(cs, i)), marks, legs };
+  return { ...runner, entryName: entry?.name, entryTimes: entry?.times.map((cs, i) => entryTime(cs, i)), marks, legs };
 }
 export type ComparisonCard = ReturnType<typeof comparisonCard>;
 
 export function compareAthletes(db: Database, params: QueryParams, asOf: string) {
   const { directory } = indexFor(db);
   const resolve = (value: QueryParams[string]) => {
-    const id = canonicalAthleteId(typeof value === "string" ? value.trim() : "");
+    const id = publishedAthleteId(db, typeof value === "string" ? value.trim() : "");
     return directory.has(id) ? id : undefined;
   };
   const defaults = featured[0];

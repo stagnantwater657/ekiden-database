@@ -344,6 +344,7 @@ export function buildEditionScoreboard(
     ]),
     ...(supplement?.cumulative.map((point) => point.sourceId) ?? []),
     ...(supplement?.honors.map((fact) => fact.sourceId) ?? []),
+    ...rows.flatMap(row => honorFacts(row.id).map(fact => fact.sourceId)),
   ]);
   const hasPoints = rows.some(row => row.cumulative.mode === "official");
   const sectionMode = hasOfficial && !hasPoints ? "unavailable" : cumulativeMode;

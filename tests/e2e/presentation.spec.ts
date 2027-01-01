@@ -56,9 +56,11 @@ test("official Hakone checkpoint standings replace the former gap and keep revis
   await expect(page.locator("main")).toContainText("官方累计成绩");
   await expect(page.locator('tr[data-result-id="hk26-result-01-6"]')).toContainText("6:15:23");
   await page.goto("/editions/izumo-2023?section=5");
-  await expect(page.locator('tr[data-result-id="iz23-result-03-5"] .result-badge--award')).toHaveCount(0);
+  const revised = page.locator('tr[data-result-id="iz23-result-03-5"]');
+  await expect(revised.locator(".result-badge--award")).toHaveText("区間賞");
+  await expect(revised.locator(".result-badges")).toHaveAttribute("title", /按正式区间第1名认定/);
   await expect(page.locator('tr[data-result-id="iz23-result-10-5"] .result-badge')).toHaveCount(0);
-  await expect(page.locator("main")).toContainText("补授");
+  await expect(page.locator("main")).toContainText(/安原太陽.*按正式区间第1名认定.*未确认实际补授/);
 });
 
 test("section overview shows the record in force before the race, never the one set during it", async ({ page }) => {

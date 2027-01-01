@@ -173,8 +173,14 @@
 .mark b, .leg b { font-size: 15px; }
 .mark small, .leg small { font-size: 12px; }
 .mark small, .leg span:last-child, .leg b { text-align: right; }
-.leg small { color: #ffb377; white-space: nowrap; }
-.leg em { font-style: normal; background: #ffffff0c; padding: 2px 6px; font-size: 12px; border-radius: 4px; }
+.cross :global(.result-badges), .leg :global(.result-badges) {
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 3px 0 0;
+  gap: 3px;
+}
+.leg :global(.result-badges) { justify-content: flex-end; margin: 0 0 0 3px; }
+.cross :global(.result-badge), .leg :global(.result-badge) { padding: 3px; white-space: nowrap; }
 
 .dialog {
   padding: 0;
@@ -235,7 +241,6 @@
   .leg, .mark { font-size: 12px; padding: 7px 10px; gap: 4px; }
   .leg { grid-template-columns: 33px 1fr 30px 61px 74px; }
   .mark { grid-template-columns: 32px 70px 1fr 58px; }
-  .leg em { font-size: 10px; padding: 2px 4px; }
   .mark b, .leg b { font-size: 13px; }
 }
 @media (max-width: 430px) {

@@ -39,6 +39,11 @@
 .leg-contender{display:flex;align-items:center;gap:10px;border-left:1px solid #293e59;padding-left:14px;font-weight:700;overflow-wrap:anywhere}
 .leg-contender+.leg-contender{margin-top:10px}
 .leg-time{margin-left:auto;text-align:right;white-space:nowrap;flex:none}
+.leg-other-honors{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:#c1d3e8}
+.leg-other-honors a{font-weight:700}
+.leg-time .result-badges{display:flex;justify-content:flex-end;gap:3px;margin:2px 0 0}
+.leg-holder .result-badges{flex-wrap:wrap}
+.leg-time .result-badge{padding:2px 3px}
 .leg-time b{font:600 17px var(--race-num)}
 .leg-position{display:none}
 .leg-place:nth-child(2) .leg-time b{color:#ffd182}
@@ -49,6 +54,8 @@
 .leg-more>:last-child{text-align:right}
 .leg-board-note{flex-wrap:wrap;justify-content:flex-start;gap:6px 17px}
 .leg-board-note a:first-of-type{margin-left:auto}
+.record-columns .result-badges{display:flex;flex-wrap:wrap;gap:3px;margin:3px 0 0}
+.record-columns .result-badge{padding:2px 3px;white-space:nowrap}
 @media(max-width:1050px){
   .leg-grid{grid-template-columns:78px repeat(3,minmax(0,1fr)) 71px;gap:8px;padding-inline:12px}
   .leg-contender{padding-left:8px;gap:4px;font-size:13px}

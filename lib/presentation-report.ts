@@ -1,4 +1,4 @@
-import { editionPresentations, allSources } from "./presentation.ts";
+import { editionPresentations, allSources, honorFacts } from "./presentation.ts";
 import { priorSectionRecords } from "./prior-records.ts";
 import { buildEditionScoreboard } from "./scoreboard.ts";
 import { officialSectionRecords } from "./race-profile.ts";
@@ -24,14 +24,15 @@ export function presentationReport(db: Database) {
       else if (record.status === "unverified") priorCounts.unverified++;
       else priorCounts.notApplicable++;
     }
-    const sourceIds = new Set([...prior.map((p) => p.sourceId).filter((id): id is string => !!id), ...(supplement?.cumulative.map((p) => p.sourceId) ?? []), ...(supplement?.honors.map((h) => h.sourceId) ?? [])]);
+    const honors = rows.flatMap(row => honorFacts(row.id));
+    const sourceIds = new Set([...prior.map((p) => p.sourceId).filter((id): id is string => !!id), ...(supplement?.cumulative.map((p) => p.sourceId) ?? []), ...honors.map(h => h.sourceId)]);
     return {
       editionId: edition.id, editionNumber: edition.number, results: rows.length,
       cumulative: counts,
       priorRecords: priorCounts,
-      sectionAwards: supplement?.honors.filter((h) => h.type === "section-award").length ?? 0,
-      sectionRecords: supplement?.honors.filter((h) => h.type === "section-record").length ?? 0,
-      sectionRecordTies: supplement?.honors.filter((h) => h.type === "section-record-tie").length ?? 0,
+      sectionAwards: honors.filter(h => h.type === "section-award").length,
+      sectionRecords: honors.filter(h => h.type === "section-record").length,
+      sectionRecordTies: honors.filter(h => h.type === "section-record-tie").length,
       gaps: supplement?.notes ?? ["No reviewed supplement"],
       sources: allSources(db).filter((s) => sourceIds.has(s.id)).map(({id,url,revision,locator}) => ({id,url,revision,locator})),
     };

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ResultBadges } from "../../../../components/result-badges";
 import { Sources } from "../../../../components/database";
 import { guidePath, isGuideRace } from "../../../../lib/section-guide";
 import { getRaceProfile } from "../../../../lib/race-profile";
@@ -170,6 +171,7 @@ export default async function Page({
                       </>}
                       <td title={record ? `${record.locator} · ${record.revision}` : undefined}>
                         {record ? record.athleteId ? <Link className="archive-link" href={`/athletes/${record.athleteId}`}>{record.holderName}</Link> : record.holderName : "—"}
+                        {record?.resultId && <ResultBadges resultId={record.resultId} />}
                       </td>
                       <td>
                         {record ? record.universityId ? <Link className="archive-link" href={`/universities/${record.universityId}`}>{record.universityName}</Link> : record.universityName : "—"}

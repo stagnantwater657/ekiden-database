@@ -3,7 +3,7 @@ import { officialSectionRecords } from "./race-profile.ts";
 import { priorSectionRecords } from "./prior-records.ts";
 import { linkArchivedHolder } from "./history-checkpoints.ts";
 import { linkedPrior, linkedRecord } from "./record-links.ts";
-import { normalizeName } from "./identity.ts";
+import { nameSearchKey } from "./search-key.ts";
 import type { Athlete, Database, ResultRow } from "./model.ts";
 import { officialRosterFact } from "./roster-registry.ts";
 
@@ -19,7 +19,7 @@ function nameIndex(db: Database) {
     const reading = officialRosterFact(athlete.id, "reading")?.raw;
     const spellings = [athlete.name, ...(athlete.aliases ?? [])];
     if (reading) spellings.push(reading);
-    names.set(athlete.id, [...new Set(spellings.map(normalizeName))]);
+    names.set(athlete.id, [...new Set(spellings.map(nameSearchKey))]);
   }
   // Only a confirmed spelling tied to this exact start may extend a card.
   const starters = new Map(db.results.map(row => [row.id, row.athleteId]));
@@ -27,13 +27,13 @@ function nameIndex(db: Database) {
     if (decision.status !== "confirmed" ||
         starters.get(decision.recordId) !== decision.athleteId) continue;
     const spellings = names.get(decision.athleteId);
-    const observed = normalizeName(decision.observedName);
+    const observed = nameSearchKey(decision.observedName);
     if (spellings && !spellings.includes(observed)) spellings.push(observed);
   }
   // Accept a printed spelling only on its reviewed card. No identity merges.
   function include(id: string | null, text: string) {
     const card = id && names.get(id);
-    const spelling = normalizeName(text);
+    const spelling = nameSearchKey(text);
     if (card && spelling && !card.includes(spelling)) card.push(spelling);
   }
   for (const team of hakoneTeams) {
@@ -53,7 +53,7 @@ function nameIndex(db: Database) {
 }
 
 export function athleteNameMatcher(db: Database, query: string) {
-  const key = normalizeName(query);
+  const key = nameSearchKey(query);
   if (!key) return () => true;
   const names = nameIndex(db);
   return (athlete: Athlete) =>

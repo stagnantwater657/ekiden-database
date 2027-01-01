@@ -71,9 +71,11 @@ test("overview keeps explicit co-awards, non-winning record badges and the pre-r
   await expect(record).not.toContainText("30:51");
   await expect(page.locator('tr[data-result-id="aj26-result-01-2"] .result-badge--record')).toHaveText("区間新");
   await page.goto("/editions/izumo-2023?section=5");
-  // Revised first place did not receive a retroactive official award.
-  await expect(overview).toContainText("区间赏尚待核验");
-  await expect(overview.locator(".result-badge--award")).toHaveCount(0);
+  // Use the revised section rank without inferring a retroactive ceremony.
+  await expect(awards.locator(".result-badge--award")).toHaveCount(1);
+  await expect(awards.getByRole("link",{name:"安原 太陽",exact:true})).toBeVisible();
+  await expect(awards).toContainText("17:51");
+  await expect(awards).not.toContainText("創価大");
 });
 
 for (const width of [1280, 740, 390]) {

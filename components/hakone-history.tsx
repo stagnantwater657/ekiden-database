@@ -3,6 +3,7 @@ import { representedUniversityId } from "../lib/athlete-search";
 import { formatTime, type QueryParams } from "../lib/query";
 import type { GuideRace } from "../lib/section-guide";
 import type { LegHistoryData, LegRunner } from "../lib/hakone-leg-history";
+import { ResultBadges } from "./result-badges";
 import { RaceIcon } from "./race-icon";
 import { CourseProfile } from "./hakone-course";
 
@@ -17,7 +18,8 @@ export function LegOverview({ history, race }: {history: LegHistoryData; race: G
       {records.length===0 && <p>暂无官方纪录</p>}
       {records.map(r=><div key={r.id} className="leg-holder">
         <strong>{formatTime(r.timeSeconds)}</strong>
-        <h3 lang="ja">{r.athleteId?<Link href={"/athletes/"+r.athleteId}>{r.holderName} ↗</Link>:r.holderName}</h3>
+        <h3 lang="ja">{r.athleteId?<Link href={"/athletes/"+r.athleteId}>{r.holderName} ↗</Link>:r.holderName}
+          {r.resultId && <ResultBadges resultId={r.resultId} />}</h3>
         <p>{r.universityId?<Link href={"/universities/"+r.universityId}>{r.universityName}</Link>:r.universityName}
           {r.grade && " · "+r.grade+"年"}</p>
         <div className="leg-profile-line">
@@ -41,9 +43,8 @@ function Contender({row, schools}:{row:LegRunner;schools:Map<string,string>}) {
     </div>
     <div className="leg-time">
       <b>{formatTime(row.timeSeconds)}</b>
-      {row.honors?.sectionRecord?<small>区间新</small>:row.honors?.sectionRecordTie?<small>区间平</small>:
-        row.rank===1?(row.honors?.sectionAward && <small>区间赏</small>):
-        row.gapSeconds!==null && <small>+{row.gapSeconds} 秒</small>}
+      {row.honors ? <ResultBadges resultId={row.id} /> :
+        row.rank!==1 && row.gapSeconds!==null && <small>+{row.gapSeconds} 秒</small>}
     </div>
   </div>;
 }
@@ -74,7 +75,7 @@ export function LegHistory({ history, params, schools, path }:{
       </form>
     </div>
     <div className="leg-grid leg-labels"><span>届次</span><span>区间 1 位</span><span>区间 2 位</span><span>区间 3 位</span><span>前两名差距</span></div>
-    {groups[index]?.map(({edition,section,comparable,runners,leadSeconds})=>
+    {groups[index]?.map(({edition,section,comparable,runners,otherHonors,leadSeconds})=>
       <article key={edition.id} className="leg-grid">
         <div className="leg-edition">
           <Link href={"/editions/"+edition.id+"?section="+sectionNumber} prefetch={false}>{edition.year} ↗</Link>
@@ -89,6 +90,13 @@ export function LegHistory({ history, params, schools, path }:{
           </div>;
         })}
         <div className="leg-lead">{leadSeconds===null?"—":leadSeconds===0?"同秒":leadSeconds+" 秒"}</div>
+        {otherHonors.length>0 && <div className="leg-other-honors">
+          <span>其他获赏或创纪录选手</span>
+          {otherHonors.map(row=><span key={row.id}>
+            <Link href={"/athletes/"+row.athleteId} prefetch={false}>{row.athlete.name}</Link>
+            {" · "}{formatTime(row.timeSeconds)}<ResultBadges resultId={row.id} />
+          </span>)}
+        </div>}
       </article>)}
     <nav className="leg-more" aria-label="翻阅历届成绩">
       {index>0?<Link href={href(index-1)} prefetch={false}>← 较新</Link>:<span/>}

@@ -1,13 +1,97 @@
 import { editionPresentations, presentationSources } from "../data/presentation/index.ts";
+import archive from "../data/presentation/historical-honors.json" with { type: "json" };
+import rankAwards from "../data/presentation/rank-awards.json" with { type: "json" };
 import type { Database, Source } from "./model.ts";
 import type { EditionPresentation, HonorFact } from "./presentation-model.ts";
 export { editionPresentations, presentationSources };
+
+// Historical source revisions live on the cited Source. Keep the verified
+// elapsed time with the citation so a changed or mislinked result fails validation.
+type HistoricalHonor = Omit<HonorFact, "id" | "revision"> & { timeSeconds: number };
+interface HistoricalHonors {
+  reviewedAt: string;
+  sources: Source[];
+  honors: HistoricalHonor[];
+}
+const historical = archive as HistoricalHonors;
+const explicitHonors = [...editionPresentations.flatMap(edition => edition.honors), ...historical.honors];
+export const explicitAwardIds: ReadonlySet<string> = new Set(
+  explicitHonors.filter(fact => fact.type === "section-award").map(fact => fact.resultId),
+);
+// Keep the import CLI able to rebuild a stale supplement before it is used.
+const honorsByResult = Map.groupBy(
+  [...explicitHonors, ...(Array.isArray(rankAwards) ? rankAwards as HistoricalHonor[] : [])],
+  fact => fact?.resultId,
+);
+
 export function allSources(db: Database): Source[] {
-  return [...db.sources, ...presentationSources];
+  return [...db.sources, ...presentationSources, ...historical.sources];
 }
-export function honorFacts(resultId: string): HonorFact[] {
-  return editionPresentations.flatMap((edition) => edition.honors.filter((fact) => fact.resultId === resultId));
+export function honorFacts(resultId: string): readonly (HonorFact | HistoricalHonor)[] {
+  return honorsByResult.get(resultId) ?? [];
 }
+
+function text(value: unknown): value is string {
+  return typeof value === "string" && !!value.trim();
+}
+function validDate(value: unknown): boolean {
+  return text(value) && /^\d{4}-\d{2}-\d{2}$/.test(value) &&
+    Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
+}
+function https(value: unknown): boolean {
+  if (!text(value) || !/^https:\/\/[^/\s]\S*$/.test(value) || !URL.canParse(value)) return false;
+  const url = new URL(value);
+  return !!url.hostname && !url.username && !url.password;
+}
+
+/** Requires the combined catalog from withHistory. Never assign a rank from an award. */
+export function validateHistoricalHonors(db: Database, data: HistoricalHonors = historical): void {
+  if (!validDate(data?.reviewedAt) || !Array.isArray(data.sources) || !Array.isArray(data.honors))
+    throw new Error("Invalid historical honors supplement");
+  const sources = new Map([...db.sources, ...presentationSources].map(s => [s.id, s]));
+  for (const source of data.sources) {
+    if (!text(source?.id) || sources.has(source.id))
+      throw new Error("Invalid or duplicate historical honor source: " + source?.id);
+    const usage = source.usage;
+    if (!text(source.title) || !text(source.locator) || !text(source.coverage) ||
+        !https(source.url) || !text(source.revision) || !validDate(source.collectedAt) ||
+        !usage || !https(usage.policyUrl) || !validDate(usage.reviewedAt) || !text(usage.basis) ||
+        (usage.permissionReference !== null && !text(usage.permissionReference)))
+      throw new Error("Invalid historical honor source metadata: " + source.id);
+    sources.set(source.id, source);
+  }
+  const editions = new Set(db.editions.filter(e => e.historical).map(e => e.id));
+  const entries = new Map(db.entries.map(e => [e.id, e]));
+  const sections = new Map(db.sections.map(s => [s.id, s]));
+  const results = new Map(db.results.map(r => [r.id, r]));
+  const seen = new Set<string>();
+  for (const fact of data.honors) {
+    const result = results.get(fact?.resultId);
+    const entry = result && entries.get(result.entryId);
+    if (!result || !entry || !editions.has(entry.editionId) ||
+        sections.get(result.sectionId)?.editionId !== entry.editionId)
+      throw new Error("Invalid historical honor relationship: " + fact?.resultId);
+    if (!text(sources.get(fact.sourceId)?.revision) || !text(fact.locator))
+      throw new Error("Missing historical honor evidence: " + result.id);
+    if (!Number.isSafeInteger(fact.timeSeconds) || fact.timeSeconds <= 0 || fact.timeSeconds !== result.timeSeconds)
+      throw new Error("Inconsistent historical honor time: " + result.id);
+    // A team can withdraw after a valid leg. Some official award lists also
+    // name a guest winner or identify a recipient whose rank is unavailable.
+    const unranked = result.status === "unranked" && result.rank === null;
+    if (entry.status === "disqualified" || entry.status === "did-not-start" ||
+        !(result.status === "finished" || (result.status === "reference" && result.rank === 1) || unranked))
+      throw new Error("Invalid historical honor status: " + result.id);
+    if (fact.type === "section-award" && !unranked && result.rank !== 1)
+      throw new Error("Inconsistent historical award rank: " + result.id);
+    if (!["section-award", "section-record", "section-record-tie"].includes(fact.type))
+      throw new Error("Unknown historical honor type: " + result.id);
+    // A new record and an equal record are mutually exclusive on a single run.
+    const key = result.id + "/" + (fact.type === "section-award" ? "award" : "record");
+    if (seen.has(key)) throw new Error("Duplicate or conflicting historical honor: " + result.id);
+    seen.add(key);
+  }
+}
+
 /** Validate supplement facts against immutable results; never manufacture facts. */
 export function validatePresentation(db: Database, bundles: EditionPresentation[] = editionPresentations, extraSources: Source[] = presentationSources): void {
   const fail = (message: string): never => { throw new Error(`Presentation: ${message}`); };

@@ -25,6 +25,8 @@
    node --experimental-strip-types scripts/data-import.ts > data/reports/validation.json
    ```
 
+   三大驿传按[正式区间第一规则](official-records-completion.md#三大驿传区间赏固定规则)自动补区间赏，含并列第一。写入时同步更新 `data/presentation/rank-awards.json`。单独修订历史成绩、资格或明确奖项后用 `npm run data:import -- --refresh-rank-awards` 重建，并执行 `npm run data:validate`、`npm run presentation:report`，核对受影响的区间、百杰榜及个人页面。区间新和平纪录独立核验。
+
    导入前验证所有关联和完整阵容，验证通过才写文件，manifest最后更新。文件替换逐个原子执行，不是跨文件事务；中断后检查git diff并重跑，只有完整通过检查的提交才发布。同一届内容相同重复导入不会增加实体；同ID不同内容直接报错，不静默覆盖。既有届次补录使用[受控修订流程](data-revisions.md)，先审核带前后哈希的差异；普通导入同ID冲突保护不变。
 6. 对既有批次复现导入：
 

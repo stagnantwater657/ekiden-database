@@ -1,8 +1,38 @@
 import { expect, test } from "@playwright/test";
 
+test("Hakone leg 9 keeps the award and record separate across the board, guide and race", async ({ page }) => {
+  await page.goto("/results?race=hakone&section=9");
+  const leaders = page.locator("#leaders");
+  const shinoto = leaders.locator('[data-result-id="hakone-2008-team-chuo-gakuin-9"]');
+  const fujikawa = leaders.locator('[data-result-id="hakone-2015-team-aoyama-gakuin-9"]');
+  await expect(shinoto).toContainText("篠藤 淳");
+  await expect(shinoto).toHaveAttribute("data-place", "7");
+  await expect(shinoto.locator(".result-badge")).toHaveText(["区間賞", "区間新"]);
+  await expect(fujikawa).toContainText("藤川 拓也");
+  await expect(fujikawa.locator(".result-badge")).toHaveText(["区間賞"]);
+  await page.setViewportSize({ width: 360, height: 800 });
+  await expect(shinoto.locator(".result-badge--award")).toBeVisible();
+  await expect(shinoto.locator(".result-badge--record")).toBeVisible();
+  expect(await leaders.evaluate(e => e.scrollWidth <= e.clientWidth)).toBe(true);
+  await shinoto.locator('a[href^="/editions/"]').click();
+  await expect(page).toHaveURL(/hakone-2008\?section=9/);
+  await expect(page.locator('tr[data-result-id="hakone-2008-team-chuo-gakuin-9"] .result-badge'))
+    .toHaveText(["区間賞", "区間新"]);
+  await page.locator(".source-reference summary").click();
+  await expect(page.locator('.source-reference a[href="https://www.hakone-ekiden.jp/record/sections.php"]')).toBeVisible();
+  await page.goto("/compare/sections/9?group=3");
+  const runner = page.locator(".leg-contender").filter({ hasText: "篠藤 淳" });
+  await expect(runner.locator(".leg-time .result-badge")).toHaveText(["区間賞", "区間新"]);
+  const guideRow = page.locator('#hundred [data-result-id="hakone-2008-team-chuo-gakuin-9"]');
+  await expect(guideRow.locator(".result-badge")).toHaveText(["区間賞", "区間新"]);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
 test("an inaugural Hakone result opens the right athlete and both historical starts", async ({ page }) => {
   await page.goto("/results?race=hakone&year=1920&section=1");
   await expect(page.getByRole("status")).toHaveText("共 4 条成绩");
+  await expect(page.locator("tr[data-result-id]").filter({ hasText: "山下 馬之介" })
+    .locator(".result-badge--award")).toHaveText("区間賞");
   const winner = page.locator('a[href="/athletes/athlete-history-hk-156"]').first();
   await expect(winner).toContainText("山下");
   await winner.click();

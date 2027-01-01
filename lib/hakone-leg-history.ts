@@ -23,6 +23,8 @@ export interface LegYear {
   section: Section;
   comparable: boolean;
   runners: LegRunner[];
+  /** Explicit honors outside the three placing columns never enter the rank or gap calculation. */
+  otherHonors: Pick<ResultRow, "id" | "athleteId" | "athlete" | "timeSeconds">[];
   /** First to second, zero for joint leaders. Missing places are never filled. */
   leadSeconds: number | null;
 }
@@ -82,7 +84,7 @@ export function raceLegHistory(
     const comparable = (firstEligibleEdition === null || edition.number >= firstEligibleEdition) &&
       (section.distanceKm === distanceKm ||
         (firstEligibleEdition !== null && edition.historical === true && section.distanceKm === null));
-    bySection.set(section.id, { edition, section, comparable, runners: [], leadSeconds: null });
+    bySection.set(section.id, { edition, section, comparable, runners: [], otherHonors: [], leadSeconds: null });
   }
 
   const entries = byId(db.entries);
@@ -93,19 +95,24 @@ export function raceLegHistory(
   for (const result of db.results) {
     const year = bySection.get(result.sectionId);
     const { rank, timeSeconds, status } = result;
-    if (!year || (status !== undefined && status !== "finished") ||
-      rank === null || !Number.isSafeInteger(rank) || rank < 1 || rank > 3 ||
-      timeSeconds === null || !Number.isSafeInteger(timeSeconds) || timeSeconds <= 0) continue;
+    if (!year || timeSeconds === null || !Number.isSafeInteger(timeSeconds) || timeSeconds <= 0) continue;
     const entry = entries.get(result.entryId);
     if (!entry || entry.editionId !== year.edition.id) continue;
     // An explicitly finished leg can carry an official place even if the team
     // later withdrew or the archive lacks its final standing.
-    if (entry.status !== "finished" && !(status === "finished" &&
-      (entry.status === "did-not-finish" || entry.status === "unknown"))) continue;
+    const finished = entry.status === "finished" || (status === "finished" &&
+      (entry.status === "did-not-finish" || entry.status === "unknown"));
     const team = teams.get(entry.teamId)!;
     const eligibility = entry.rankingEligibility ?? (team.kind === "university" ? "official" : "reference");
-    if (eligibility !== "official") continue;
+    if (entry.status === "disqualified" || entry.status === "did-not-start") continue;
     const athleteId = canonicalAthleteId(result.athleteId);
+    if (!finished || eligibility !== "official" || (status !== undefined && status !== "finished") ||
+        rank === null || !Number.isSafeInteger(rank) || rank < 1 || rank > 3) {
+      if (getResultHonors(result.id)) year.otherHonors.push({
+        id: result.id, athleteId, athlete: athletes.get(athleteId)!, timeSeconds,
+      });
+      continue;
+    }
     year.runners.push({
       ...result, rank, timeSeconds, athleteId, athlete: athletes.get(athleteId)!,
       entry, team, university: entry.universityId ? universities.get(entry.universityId)! : null,

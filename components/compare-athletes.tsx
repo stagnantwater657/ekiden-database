@@ -6,6 +6,7 @@ import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import type { AthleteComparison, CompareEvent, CompareSpec, ComparisonCard } from "../lib/compare-athletes";
 import { kitColor } from "../lib/team-kits";
 import { CompareHero, rivalColor } from "./compare-hero";
+import { HonorBadges } from "./honor-badges";
 import { FavoriteButton } from "./race-favorites";
 import styles from "./compare-athletes.module.css";
 
@@ -185,9 +186,9 @@ function HeadToHead({ left, right }: { left: Runner; right: Runner }) {
       <h2><Icon name="cup" />驿传同区交手</h2><small>{matches.length} 次</small>
     </div>
     {matches.length ? matches.map(({ a, b }) => <div key={a.sectionId} className={styles.cross}>
-      <div><b style={{ color: a.rank < b.rank ? left.color : undefined }}>{a.time}</b><small>区间{a.rank}位</small></div>
+      <div><b style={{ color: a.rank < b.rank ? left.color : undefined }}>{a.time}</b><small>区间{a.rank}位</small><HonorBadges {...a} /></div>
       <div>{a.race}<small>{a.year} · {a.section}区</small></div>
-      <div><b style={{ color: b.rank < a.rank ? right.color : undefined }}>{b.time}</b><small>区间{b.rank}位</small></div>
+      <div><b style={{ color: b.rank < a.rank ? right.color : undefined }}>{b.time}</b><small>区间{b.rank}位</small><HonorBadges {...b} /></div>
     </div>) : <p className={styles.empty}>暂无同届同区的正式交手</p>}
   </section>;
 }
@@ -218,8 +219,8 @@ function Profile({ runner, label, year }: { runner: Runner; label: string; year:
     {runner.legs.length ? runner.legs.map(leg => <div key={leg.sectionId} className={styles.leg}>
       <span>{leg.year}</span><span>{leg.race}</span><span>{leg.section}区</span><b>{leg.time}</b>
       <span>
-        {leg.award ? <em style={{ color: runner.color }}>区间赏</em> : `${leg.rank}位`}
-        {leg.record ? <small> 区间新</small> : leg.recordTie && <small> 区间平</small>}
+        {!leg.award && `${leg.rank}位`}
+        <HonorBadges {...leg} />
       </span>
     </div>) : <p className={styles.note}>暂无已确认的正式出场记录</p>}
   </article>;

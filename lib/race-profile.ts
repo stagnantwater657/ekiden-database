@@ -1,5 +1,5 @@
 import { linkedRecord } from "./record-links.ts";
-import { allSources } from "./presentation.ts";
+import { allSources, honorFacts } from "./presentation.ts";
 import presentation from "../data/presentation/races.json" with { type: "json" };
 import type { Database, Source } from "./model.ts";
 
@@ -125,7 +125,10 @@ export function getRaceProfile(
     ...(latest ? [latest.sourceId] : []),
     ...sections.map((section) => section.sourceId),
     ...sections.flatMap((section) =>
-      section.records.map((record) => record.sourceId),
+      section.records.flatMap(record => [
+        record.sourceId,
+        ...(record.resultId ? honorFacts(record.resultId).map(fact => fact.sourceId) : []),
+      ]),
     ),
     ...archive.flatMap(({ winners }) =>
       winners.flatMap(({ entry }) =>

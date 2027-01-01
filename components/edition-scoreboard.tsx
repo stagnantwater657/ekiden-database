@@ -324,6 +324,10 @@ export async function EditionScoreboard({
   const rows = sortScoreboardRows(board.rows, order);
   const hasSectionRanks = rows.some((row) => row.rank != null);
   const winners = board.rows.filter((row) => getResultHonors(row.id)?.sectionAward);
+  const otherRecords = board.rows.filter(row => {
+    const honors = getResultHonors(row.id);
+    return honors && !honors.sectionAward && (honors.sectionRecord || honors.sectionRecordTie);
+  });
   const sortHeader = (key: ScoreboardSort["sort"], label: string) => (
     <th scope="col" aria-sort={order.sort === key ? (order.direction === "asc" ? "ascending" : "descending") : "none"}>
       <Link className="score-sort" href={scoreboardHref(board.edition.id, query, {section:String(board.section.number), sort:key, direction:order.sort === key && order.direction === "asc" ? "desc" : "asc"})}>
@@ -426,7 +430,7 @@ export async function EditionScoreboard({
               </Link>
             </div>
           </div>
-          {(!historical || winners.length > 0 || board.priorRecord?.status === "verified") && (
+          {(!historical || winners.length > 0 || otherRecords.length > 0 || board.priorRecord?.status === "verified") && (
           <section className="section-overview" aria-label="本区间成绩概览">
             <div>
               <h3>区间赏</h3>
@@ -443,6 +447,20 @@ export async function EditionScoreboard({
               <h3>区间纪录</h3>
               <PriorRecord record={board.priorRecord} />
             </div>
+            {otherRecords.length > 0 && (
+              <div className="col-span-full">
+                <h3>本届其他破纪录或平纪录选手</h3>
+                <div className="flex flex-wrap gap-x-6">
+                  {otherRecords.map(row => (
+                    <p key={row.id}>
+                      <Link className="archive-link" href={`/athletes/${row.athlete.id}`}>{row.athlete.name}</Link>
+                      {" · "}<span className="time">{formatTime(row.timeSeconds)}</span>
+                      <ResultBadges resultId={row.id} />
+                    </p>
+                  ))}
+                </div>
+              </div>
+            )}
           </section>
           )}
           {board.rows.length ? (

@@ -49,7 +49,7 @@ test("all editions stay in descending order with the correct per-leg comparison 
     }
   }
   assert.equal(year(1, 1920).runners[0].athlete.name, "山下 馬之介");
-  assert.equal(year(1, 1920).runners[0].honors, null);
+  assert.equal(year(1, 1920).runners[0].honors?.sectionAward, true);
   assert.equal(year(4, 2016).comparable, false);
   assert.equal(year(4, 2017).comparable, true);
 });

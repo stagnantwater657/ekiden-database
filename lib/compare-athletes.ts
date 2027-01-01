@@ -2,7 +2,7 @@ import meetData from "../data/performances/meet-specifications.json" with { type
 import { athleteNameMatcher } from "./athlete-search.ts";
 import { allRunners, entryTime } from "./hakone-board.ts";
 import { normalizeSchool } from "./compare-schools.ts";
-import { normalizeName } from "./identity.ts";
+import { nameSearchKey } from "./search-key.ts";
 import type { Database } from "./model.ts";
 import { ordinaryResultsStore } from "./ordinary-data.ts";
 import { performanceBests, type BestSeries } from "./performance-bests.ts";
@@ -82,7 +82,7 @@ function buildIndex(db: Database) {
     const name = compactName(card.name);
     directory.set(id, { id, name, school, schools: names, entryTeam, grade: registration?.grade });
     const terms = [name, registration?.name, entryTeam, ...names].filter(Boolean);
-    searchKeys.set(id, normalizeName(terms.join("·")).replaceAll("大学", "大"));
+    searchKeys.set(id, nameSearchKey(terms.join("·")).replaceAll("大学", "大"));
   }
   return { performances, pending, cleared, cards, directory, searchKeys, registrations };
 }
@@ -107,7 +107,7 @@ function searchCompareAthletes(db: Database, params: QueryParams, left: string, 
   const excluded = side === "left" ? right : left;
   const { directory, cards, searchKeys } = indexFor(db);
   const query = typeof params.q === "string" ? params.q.slice(0, 80) : "";
-  const key = normalizeName(query).replaceAll("大学", "大");
+  const key = nameSearchKey(query).replaceAll("大学", "大");
   const matches = athleteNameMatcher(db, key);
   const rows = [...directory.values()].filter(row => row.id !== excluded && (
     !key || matches(cards.get(row.id)!) || searchKeys.get(row.id)!.includes(key)

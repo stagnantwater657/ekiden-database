@@ -1,6 +1,6 @@
 import { additions as roster, officialRosterRole, rosterProfile } from "./roster-registry.ts";
 import { athleteNameMatcher, representedUniversityId } from "./athlete-search.ts";
-import { normalizeName } from "./identity.ts";
+import { nameSearchKey, schoolSearchKey } from "./search-key.ts";
 import { ordinaryResultsStore as ordinary } from "./ordinary-data.ts";
 import { canonicalAthleteId } from "./athlete-merges.ts";
 import { publishedAthleteId, publishedAthletes } from "./published-cards.ts";
@@ -360,16 +360,16 @@ export function athleteDirectoryRows(
 // The navigation search accepts universities as well as athletes. Keep the
 // two result types separate, including distinct schools with similar names.
 export function universityDirectoryMatches(db: Database, query: string) {
-  const key = normalizeName(query).replace(/大学$/, "大");
-  return key ? db.universities.filter(u => normalizeName(u.name).replace(/大学$/, "大") === key) : [];
+  const key = schoolSearchKey(query);
+  return key ? db.universities.filter(u => schoolSearchKey(u.name) === key) : [];
 }
 
 export function rankedDirectoryMatches(db: Database, query: string) {
-  const key = normalizeName(query);
+  const key = nameSearchKey(query);
   if (!key) return [];
   const rows = athleteDirectoryRows(db, searchAthleteDirectory(db, query));
   return rows.map(({ athlete, schools, starts, finishedCount }) => {
-    const name = normalizeName(athlete.name);
+    const name = nameSearchKey(athlete.name);
     const match = name === key ? 2 : name.startsWith(key) ? 1 : 0;
     const raced = starts.length > 0 || finishedCount > 0;
     return { athlete, schools: [...schools], match, raced };

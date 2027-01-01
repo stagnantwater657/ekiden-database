@@ -64,8 +64,12 @@ test("Izumo uses revised ranks, explicit awards and every new/tied record includ
     assert.equal(data.cumulative.length, points);
     assert.deepEqual(["section-award", "section-record", "section-record-tie"].map((type) => data.honors.filter((h) => h.type === type).length), [awards, records, ties]);
   }
-  // Corrected individual rank alone cannot establish a re-awarded prize.
-  assert.equal(getResultHonors("iz23-result-03-5"), null);
+  // The revised fifth-leg winner is displayed alongside the six explicitly cited awards.
+  const revised = buildEditionScoreboard(database, "izumo-2023", 5)!.rows.find(r => r.id === "iz23-result-03-5")!;
+  assert.deepEqual([revised.athlete.name, revised.rank], ["安原 太陽", 1]);
+  const honors = getResultHonors(revised.id)!;
+  assert.deepEqual([honors.sectionAward, honors.sectionRecord, honors.sectionRecordTie], [true, false, false]);
+  assert.match(honors.locator, /按正式区间第1名认定/);
   assert.equal(getResultHonors("iz23-result-03-2")!.sectionAward, true);
   assert.equal(getResultHonors("iz23-result-05-2")!.sectionAward, true);
   assert.equal(getResultHonors("iz26-result-21-5")!.sectionRecord, true);
@@ -154,6 +158,8 @@ test("committed coverage report is reproducible and every result is counted once
   assert.deepEqual(JSON.parse(readFileSync(new URL("../data/reports/presentation.json",import.meta.url),"utf8")),report);
   assert.equal(report.totals.editions,22);
   assert.equal(report.totals.results,4084);
+  assert.equal(report.totals.sectionAwards,181);
+  assert.equal(report.editions.find(e => e.editionId === "izumo-2023")!.sectionAwards,7);
   assert.equal(report.totals.officialCumulative,4068);
   assert.equal(report.totals.missingCumulative,16);
   assert.equal(report.totals.priorRecordsVerified,176);

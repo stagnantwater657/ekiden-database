@@ -4,6 +4,7 @@ import { sectionLeaders } from "../lib/section-leaders";
 import { representedUniversityId } from "../lib/athlete-search";
 import { formatTime, type QueryParams } from "../lib/query";
 import { RaceIcon } from "./race-icon";
+import { ResultBadges } from "./result-badges";
 
 import { guidePath, guideRaces, guides, yearRanges, type GuideRace } from "../lib/section-guide";
 import { raceLegHistory } from "../lib/hakone-leg-history";
@@ -62,8 +63,9 @@ export async function RaceSection({race, section, params, legacy=false}:{
         <table key={i}><thead><tr>{["位","选手","年级","大学","届次","用时","区间"].map(s=><th key={s}>{s}</th>)}</tr></thead>
           <tbody>{part.map(r=>{
             const uid=representedUniversityId(r);
-            return <tr key={r.id}><td>{r.place}</td>
-              <th><Link href={"/athletes/"+r.athleteId} prefetch={false}>{r.athlete.name}</Link></th>
+            return <tr key={r.id} data-result-id={r.id}><td>{r.place}</td>
+              <th><Link href={"/athletes/"+r.athleteId} prefetch={false}>{r.athlete.name}</Link>
+                <ResultBadges resultId={r.id}/></th>
               <td>{r.grade?r.grade+"年":"—"}</td>
               <td>{uid?<Link href={"/universities/"+uid} prefetch={false}>{schools.find(s=>s.id===uid)?.name}</Link>:r.team.name}</td>
               <td><Link href={"/editions/"+r.edition.id+"?section="+section} prefetch={false}>{r.edition.number}回</Link></td>

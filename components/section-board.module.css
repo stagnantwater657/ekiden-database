@@ -149,5 +149,9 @@
   .edition { grid-area: edition; }
   .position { grid-area: position; text-align: right; }
   .position > span:first-child::before { content: "区间"; }
-  .position :global(.result-badges) { display: none; }
+  .position :global(.result-badges) {
+    display: flex;
+    justify-content: flex-end;
+    margin: 3px 0 0;
+  }
 }
